@@ -282,11 +282,10 @@
         var ancre = app.querySelector(".actus-bar")
             || document.getElementById("actus-pagination-top") || app;
         var y = ancre.getBoundingClientRect().top + window.pageYOffset - 76;
-        try {
-            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
-        } catch (e) {
-            window.scrollTo(0, Math.max(0, y));
-        }
+        /* Défilement IMMÉDIAT, pas « smooth » : mesuré sur la page en ligne,
+           l'animation s'arrêtait 67 px trop bas (le thème reprend la main sur
+           le défilement animé). Un saut net atterrit exactement sous l'en-tête. */
+        window.scrollTo(0, Math.max(0, y));
     }
 
     /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
