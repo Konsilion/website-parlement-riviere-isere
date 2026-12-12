@@ -10,9 +10,9 @@ hide:
   <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
 
   <details class="actus-info">
-    <summary>Comment marchent les repères « à lire » et « lu »</summary>
-    <p>Sur chaque carte, deux boutons : « à lire » et « lu ». Un clic range l'article dans l'un ou l'autre, et votre choix est retrouvé la fois suivante. La case « Masquer les lus » retire de la page les articles déjà lus.</p>
-    <p>Cette mémoire est celle de votre navigateur, sur cet appareil : un article lu sur votre téléphone reste à lire sur votre ordinateur, et effacer les données du navigateur remet tout à zéro. Le Parlement ne reçoit aucune information sur vos lectures.</p>
+    <summary>Comment marche le repère « non lu / lu »</summary>
+    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante. La case « Masquer les lus » retire de la page les articles déjà lus.</p>
+    <p>Cette mémoire est celle de votre navigateur, sur cet appareil : un article lu sur votre téléphone reste non lu sur votre ordinateur, et effacer les données du navigateur remet tout à zéro. Le Parlement ne reçoit aucune information sur vos lectures.</p>
   </details>
 
   <div class="actus-bar">
@@ -29,7 +29,7 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="SYMBHI (Isère et Drac)" checked><span>SYMBHI (Isère et Drac)</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-a-lire" hidden> · <span class="actus-a-lire-nb">0</span> à lire</span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
     <label class="actus-masque"><input type="checkbox" class="actus-masque-lus"><span>Masquer les lus</span></label>
     <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
       <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
@@ -45,9 +45,11 @@ hide:
       <span class="actus-texte">S'émouvoir, selon l'étymologie, c'est se mettre en mouvement... Voici donc quelques beaux livres, romans graphiques et bandes dessinées pour vous en donner l'occasion. Pendant la Grande Dépression qui succéda à la crise économique de 1929…</span>
       <span class="actus-date">12 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -57,9 +59,11 @@ hide:
       <span class="actus-texte">Le « commodat », ou prêt à usage, permet à des propriétaires de mettre leurs terres agricoles gratuitement à disposition d'autrui. En Provence, un collectif d'habitants s'en est emparé pour entretenir une oliveraie, où ils produisent une…</span>
       <span class="actus-date">12 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -69,9 +73,11 @@ hide:
       <span class="actus-texte">Les relations piétons-vélos sont-elles condamnées à se tendre ? La multiplication du nombre de cyclistes depuis 2020, dans des rues et routes souvent mal adaptées, couplée à un sentiment d'irrespect, nourrit des incompréhensions. Paris…</span>
       <span class="actus-date">12 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -81,9 +87,11 @@ hide:
       <span class="actus-texte">La sixième étape des négociations, terminée jeudi 10 décembre, n'a pas fait grand bruit. Ces discussions pendant dix jours à Nairobi (Kenya) étaient pourtant sur un sujet d'une importance considérable : la création d'un traité fiscal…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -93,9 +101,11 @@ hide:
       <span class="actus-texte">Le Sénat prépare son cadeau de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Adopté en commission des…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -105,9 +115,11 @@ hide:
       <span class="actus-texte">En avril, le Gouvernement se donnait jusqu'en juin pour chiffrer l'empreinte carbone maximale des Jeux olympiques et paralympiques d'hiver Alpes 2030. La version définitive de la feuille de route environnement, adoptée lundi 7 décembre par…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -117,9 +129,11 @@ hide:
       <span class="actus-texte">Alors que les catastrophes naturelles ont déjà coûté plus de 7 milliards d'euros en 2026, un rapport de la direction générale du Trésor montre qu'une adaptation anticipée et ciblée permettra de limiter la facture économique du changement…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -129,9 +143,11 @@ hide:
       <span class="actus-texte">Des réflexions engagées à l'occasion des conférences territoriales sur l'eau, le Gouvernement a dégagé 15 actions qu'il souhaite prioriser. Elles s'inscrivent dans la continuité du plan eau, pour lequel 41 actions sont finalisées sur 53.</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -141,9 +157,11 @@ hide:
       <span class="actus-texte">C'est le montant des pertes économiques que les onze aciéries les plus émettrices de l'Union européenne pourraient éviter au cours de la prochaine décennie, selon les travaux du Centre for Research on Energy and Clean Air (CREA) publiés le…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -153,9 +171,11 @@ hide:
       <span class="actus-texte">Le ministère de la Transition écologique met en consultation du 9 décembre 2026 au 15 janvier 2027, un projet de décret et un projet d'arrêté qui appliquent la loi du 8 juillet 2026 visant à réduire l'impact environnemental de l'industrie…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -165,9 +185,11 @@ hide:
       <span class="actus-texte">Et si l'hiver 2026-2027 devenait le point de départ d'un mouvement mondial qui sauve l'Humanité et préserve le vivant ? Alessandro Pignocchi imagine ce futur possible, tandis que blocages et révoltes se poursuivent. Alessandro Pignocchi…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -177,9 +199,11 @@ hide:
       <span class="actus-texte">Le Rassemblement national s'obstine à vouloir relancer l'exploration et l'exploitation de gisements d'hydrocarbures sur tout le territoire. Une idée qui reprend les thèmes favoris de l'extrême droite : le localisme, la souveraineté…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -189,9 +213,11 @@ hide:
       <span class="actus-texte">Que faire du graphite radioactif des anciens réacteurs de la filière uranium naturel graphite gaz ( UNGG ) de Chinon, en Indre-et-Loire ? Dans un avis publié le 4 décembre, l'Autorité environnementale (Ae) examine les projets d' EDF pour…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -201,9 +227,11 @@ hide:
       <span class="actus-texte">Les inserts et poêles à bûches peuvent dégrader l'air autour des maisons, et aussi celui que respirent leurs occupants. C'est ce que montre la campagne de mesures menée par l'association Respire avec le CNRS dans 53 maisons individuelles…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -213,9 +241,11 @@ hide:
       <span class="actus-texte">L'été 2026 a été mortel pour les bovins. Du 25 mai au 16 août, période marquée par des canicules particulièrement intenses en Hexagone, la mortalité bovine au niveau national est restée « constamment supérieure à la mortalité moyenne…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -225,9 +255,11 @@ hide:
       <span class="actus-texte">Le procès de quatre agriculteurs pour violences aggravées et le saccage d'un domicile d'un responsable d'une association écologiste s'est tenu à La Rochelle le 10 décembre. Absents à l'audience, ils avaient reconnu avoir agi en…</span>
       <span class="actus-date">11 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -237,9 +269,11 @@ hide:
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a…</span>
       <span class="actus-date">4 décembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -249,9 +283,11 @@ hide:
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion. Après une première intervention…</span>
       <span class="actus-date">19 novembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -261,9 +297,11 @@ hide:
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une…</span>
       <span class="actus-date">17 novembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -273,9 +311,11 @@ hide:
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement de la structure, qui se dote d'un…</span>
       <span class="actus-date">16 novembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -285,9 +325,11 @@ hide:
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la commune afin de protéger la route…</span>
       <span class="actus-date">6 novembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -297,9 +339,11 @@ hide:
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face…</span>
       <span class="actus-date">6 novembre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -309,9 +353,11 @@ hide:
       <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles. L’article Isère Amont : curage de la plage de dépôts n° 2 est apparu en premier sur Symbhi .</span>
       <span class="actus-date">29 octobre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -321,9 +367,11 @@ hide:
       <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue nécessaire par la baisse du niveau du lac…</span>
       <span class="actus-date">28 octobre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -333,9 +381,11 @@ hide:
       <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès…</span>
       <span class="actus-date">21 octobre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -345,9 +395,11 @@ hide:
       <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire. L’article Schéma d’aménagement…</span>
       <span class="actus-date">8 octobre 2026</span>
     </a>
-    <div class="actus-etats" role="group" aria-label="État de lecture">
-      <button type="button" class="actus-etat actif" data-etat="a-lire" aria-pressed="true" title="Marquer comme à lire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4-6 4V5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg><span>À lire</span></button>
-      <button type="button" class="actus-etat" data-etat="lu" aria-pressed="false" title="Marquer comme lu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Lu</span></button>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
     </div>
   </div>
   </div>
