@@ -14,14 +14,6 @@ hide:
     </a>
   </div>
 
-  <details class="actus-info">
-    <summary>Gérer votre profil de lecture</summary>
-    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante.</p>
-    <p>Le menu « Affichage » règle ce que la page montre : la case « Afficher les lus », cochée par défaut, garde les articles déjà lus dans la page, décochez-la pour ne voir que les non lus.</p>
-    <p>La croix, en bas à droite d'une carte, la masque : elle quitte la page jusqu'à ce que la case « Afficher les masquées », dans le même menu, soit cochée.</p>
-    <p>Cette mémoire est celle de votre navigateur, sur cet appareil : un article lu sur votre téléphone reste non lu sur votre ordinateur, et effacer les données du navigateur remet tout à zéro. Le Parlement ne reçoit aucune information sur vos lectures.</p>
-  </details>
-
   <div class="actus-bar">
     <div class="actus-dd">
       <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="actus-dd-menu">
@@ -521,4 +513,10 @@ hide:
   </div>
   </div>
   <p class="actus-vide" hidden>Aucun article pour cette sélection.</p>
+
+  <details class="actus-info">
+    <summary>Gérer votre profil de lecture</summary>
+    <p>Vos réglages (articles lus, cartes masquées, sources affichées) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
+    <p>Ils ne suivent donc pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone repart de zéro. Et si vous effacez les données de votre navigateur, tout est perdu.</p>
+  </details>
 </div>
