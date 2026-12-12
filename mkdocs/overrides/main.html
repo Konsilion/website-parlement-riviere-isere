@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{#
+  Découverte automatique du flux RSS du Parlement : un lecteur de flux
+  (ou un partenaire qui colle l'adresse du site) trouve le flux sans
+  connaître son chemin. Le fichier est généré par
+  scripts/actualites_rss.py à côté de la page Actualités.
+#}
+{% block extrahead %}
+  {{ super() }}
+  <link rel="alternate" type="application/rss+xml"
+        title="Actualités du Parlement de la rivière Isère"
+        href="{{ 'flux/parlement.xml' | url }}">
+{% endblock %}

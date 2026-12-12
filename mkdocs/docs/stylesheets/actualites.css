@@ -167,6 +167,44 @@
     color: var(--actus-doux) !important;
 }
 
+/* --- Abonnement au flux RSS -------------------------------------- */
+.md-typeset .actus-rss,
+.actus-rss {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem !important;
+    line-height: 1 !important;
+    font-weight: 600;
+    color: var(--actus-bleu) !important;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 999px;
+    padding: 10px 16px;
+    text-decoration: none !important;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease,
+                background-color 0.15s ease;
+}
+
+.md-typeset .actus-rss:hover,
+.actus-rss:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    background: #f4f7fc;
+    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.18);
+}
+
+.actus-rss:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.actus-rss-ico {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    color: #e8710a;
+}
+
 /* --- Grille de cartes -------------------------------------------- */
 .actus-grid {
     display: grid;
@@ -211,6 +249,11 @@
     background: #eaf1fa;
     border-radius: 999px;
     padding: 4px 10px;
+}
+
+.actus-tag--parlement {
+    color: #fff;
+    background: #0b4387;
 }
 
 .actus-tag.src-1 { color: #14603c; background: #e7f4ec; }
@@ -269,5 +312,10 @@
 
     .actus-compteur {
         margin-left: 0 !important;
+    }
+
+    .actus-rss {
+        width: 100%;
+        justify-content: center;
     }
 }
