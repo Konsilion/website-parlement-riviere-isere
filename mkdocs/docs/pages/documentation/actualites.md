@@ -169,4 +169,4 @@ Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explicatio
 
 ---
 
-<small>Dernière mise à jour : 12/12/2026 à 20:15. Les flux se gèrent dans le classeur « Flux actualités.xlsx », dossier « comité de pilotage - Grenoblois » du nuage.</small>
+<small>Dernière mise à jour : 12/12/2026 à 20:16. Les flux se gèrent dans le classeur « Flux actualités.xlsx », dossier « comité de pilotage - Grenoblois » du nuage.</small>
