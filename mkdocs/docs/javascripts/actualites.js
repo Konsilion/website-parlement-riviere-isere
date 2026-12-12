@@ -281,10 +281,14 @@
            compteur et ses filtres, pas seulement les numéros de page. */
         var ancre = app.querySelector(".actus-bar")
             || document.getElementById("actus-pagination-top") || app;
-        var y = ancre.getBoundingClientRect().top + window.pageYOffset - 76;
+        /* Hauteur RÉELLE de l'en-tête collant (96 px sur ordinateur, 48 sur
+           téléphone) : une valeur fixe laissait la barre à moitié cachée. */
+        var entete = document.querySelector(".md-header");
+        var marge = (entete ? entete.getBoundingClientRect().height : 76) + 8;
+        var y = ancre.getBoundingClientRect().top + window.pageYOffset - marge;
         /* Défilement IMMÉDIAT, pas « smooth » : mesuré sur la page en ligne,
-           l'animation s'arrêtait 67 px trop bas (le thème reprend la main sur
-           le défilement animé). Un saut net atterrit exactement sous l'en-tête. */
+           l'animation s'arrêtait 67 px trop bas. Un saut net atterrit juste
+           sous l'en-tête. */
         window.scrollTo(0, Math.max(0, y));
     }
 
