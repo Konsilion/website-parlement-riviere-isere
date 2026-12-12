@@ -14,6 +14,8 @@
     /* Rouge brun clair du bouton « masquer » (croix en bas de carte). */
     --actus-brun: #a45a3c;
     margin-bottom: 40px;
+    /* Rapproche le bloc du titre : l'espace sous le h1 était trop grand. */
+    margin-top: -36px;
 }
 
 .actus [hidden] {
@@ -30,8 +32,15 @@
 .md-typeset .actus-tete .actus-rss,
 .actus-tete .actus-rss {
     float: right;
-    /* Remonté de 95 px : le bouton partage la ligne du titre h1 de la page. */
-    margin: -95px 0 14px 18px;
+    /* Remonté sur la ligne du titre h1 (voir la recette : centres confondus). */
+    margin: -59px 0 14px 18px;
+}
+
+/* Bouton icône seule : le libellé « Flux RSS » reste dans le HTML pour les
+   lecteurs d'écran (aria-label + title), mais ne s'affiche pas. */
+.md-typeset .actus-tete .actus-rss > span,
+.actus-tete .actus-rss > span {
+    display: none;
 }
 
 /* --- Intro ------------------------------------------------------- */
@@ -263,20 +272,23 @@
     color: #4a5867 !important;
 }
 
-/* --- Abonnement au flux RSS -------------------------------------- */
+/* --- Abonnement au flux RSS (bouton icône, 40 × 40) --------------- */
 .md-typeset .actus-rss,
 .actus-rss {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
+    width: 40px;
+    height: 40px;
     font-size: 0.9rem !important;
     line-height: 1 !important;
     font-weight: 600;
     color: var(--actus-bleu) !important;
     background: #fff;
     border: 1px solid var(--actus-bord);
-    border-radius: 999px;
-    padding: 10px 16px;
+    border-radius: 50%;
+    padding: 0;
     text-decoration: none !important;
     transition: border-color 0.15s ease, box-shadow 0.15s ease,
                 background-color 0.15s ease;
@@ -625,9 +637,8 @@
     .md-typeset .actus-tete .actus-rss,
     .actus-tete .actus-rss {
         float: right;
-        display: inline-flex;
-        width: fit-content;
-        margin: -95px 0 14px 16px;
+        width: 40px;
+        margin: -59px 0 14px 16px;
     }
 }
 
@@ -636,6 +647,6 @@
 @media screen and (max-width: 350px) {
     .md-typeset .actus-tete .actus-rss,
     .actus-tete .actus-rss {
-        margin-top: -32px;
+        margin-top: 4px;
     }
 }
