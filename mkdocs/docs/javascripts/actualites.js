@@ -277,8 +277,10 @@
        On vise la barre du haut quand la page en porte une, sinon le haut de
        la grille, en déduisant la hauteur de l'en-tête collant du site. */
     function remonterEnHaut() {
-        var ancre = document.getElementById("actus-pagination-top")
-            || app.querySelector(".actus-bar") || app;
+        /* Ancre = la barre de filtres, pour que le visiteur retrouve aussi le
+           compteur et ses filtres, pas seulement les numéros de page. */
+        var ancre = app.querySelector(".actus-bar")
+            || document.getElementById("actus-pagination-top") || app;
         var y = ancre.getBoundingClientRect().top + window.pageYOffset - 76;
         try {
             window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
