@@ -65,7 +65,12 @@
     var CLE_AFFICHE_LUS = "actus-afficher-lus.v1";
     var CLE_SEULS_LUS = "actus-lus-seuls.v1";
     var CLE_MASQUEES = "actus-masquees.v1";
-    var CLE_AFFICHE = "actus-afficher-masquees.v1";
+    /* Clé de la case « Afficher les masquées ». Sémantique EXCLUSIVE
+       (12/12/2026, demande CEO) : cochée, la page ne montre QUE les cartes
+       masquées. L'ancienne clé voulait dire l'inverse (« les afficher en
+       plus »), d'où une nouvelle clé et l'effacement de l'ancienne. */
+    var CLE_AFFICHE = "actus-masquees-seules.v1";
+    var CLE_AFFICHE_ANCIENNE = "actus-afficher-masquees.v1";
 
     /* Trois gabarits de page se succèdent, le HTML porte le sens :
        - sans data-mode : « Masquer les lus », case décochée au repos,
@@ -139,7 +144,12 @@
     }
 
     function lireAffiche() {
-        try { return window.localStorage.getItem(CLE_AFFICHE) === "1"; } catch (e) { return false; }
+        try {
+            /* Une valeur mémorisée sous l'ancien sens dirait le contraire
+               ici : on l'efface plutôt que de la relire. */
+            window.localStorage.removeItem(CLE_AFFICHE_ANCIENNE);
+            return window.localStorage.getItem(CLE_AFFICHE) === "1";
+        } catch (e) { return false; }
     }
 
     function ecrireAffiche(etat) {
@@ -312,24 +322,30 @@
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
 
-        /* Case des lus : toujours visible dans les gabarits « Afficher les
-           lus » (afficher et seuls) ; dans l'ancien « Masquer les lus » elle
-           n'apparaît qu'une fois un article lu. */
-        var lusTotal = cartes.filter(estLu).length;
-        if (masqueLusLabel) {
-            masqueLusLabel.hidden = (modeAfficher || modeSeuls) ? false : (lusTotal === 0);
-        }
-        if (!modeAfficher && !modeSeuls && masqueLus && lusTotal === 0 && masqueLus.checked) {
-            masqueLus.checked = false;
-            ecrireMasque(false);
-        }
-
-        /* « Afficher les masquées » n'apparaît que si une croix a servi. */
+        /* « Afficher les masquées » n'apparaît que si une croix a servi,
+           et ne vaut que pour les masquées : cochée, la page ne montre
+           QUE les cartes masquées (vue exclusive, demande CEO). */
         var masqueesTotal = cartes.filter(estMasquee).length;
         if (afficheMasqueesLabel) { afficheMasqueesLabel.hidden = masqueesTotal === 0; }
         if (afficheMasquees && masqueesTotal === 0 && afficheMasquees.checked) {
             afficheMasquees.checked = false;
             ecrireAffiche(false);
+        }
+        var montrerMasquees = afficheMasquees ? afficheMasquees.checked : false;
+
+        /* Case des lus : toujours visible dans les gabarits « Afficher les
+           lus » (afficher et seuls) ; dans l'ancien « Masquer les lus » elle
+           n'apparaît qu'une fois un article lu. Elle n'a rien à filtrer dans
+           la vue « masquées seules » : on la cache le temps de cette vue. */
+        var lusTotal = cartes.filter(estLu).length;
+        if (masqueLusLabel) {
+            masqueLusLabel.hidden = montrerMasquees
+                ? true
+                : ((modeAfficher || modeSeuls) ? false : (lusTotal === 0));
+        }
+        if (!modeAfficher && !modeSeuls && masqueLus && lusTotal === 0 && masqueLus.checked) {
+            masqueLus.checked = false;
+            ecrireMasque(false);
         }
 
         /* Cochée = lus affichés (gabarit « afficher ») ou lus masqués
@@ -339,7 +355,6 @@
         var masquerLusActif = masqueLus
             ? (modeAfficher ? !masqueLus.checked : (!modeSeuls && masqueLus.checked))
             : false;
-        var montrerMasquees = afficheMasquees ? afficheMasquees.checked : false;
         var visibles = [];
         var nonLus = 0;
 
@@ -349,7 +364,10 @@
             var masquee = estMasquee(carte);
             var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
                                        : !(masquerLusActif && lu);
-            if (parSource && parLecture && (montrerMasquees || !masquee)) {
+            /* Vue « masquées seules » : exclusive, et l'état de lecture n'y
+               intervient pas (une carte masquée reste visible même lue). */
+            if (montrerMasquees) { parLecture = true; }
+            if (parSource && parLecture && (montrerMasquees ? masquee : !masquee)) {
                 visibles.push(carte);
                 if (!lu) { nonLus += 1; }
             }
@@ -399,12 +417,14 @@
         /* Menu « Affichage » : rappelle d'un mot ce qui est montré. */
         if (resumeAffichage) {
             var reglages = [];
-            if (modeSeuls) {
+            if (montrerMasquees) {
+                /* Vue exclusive : les cartes de lecture n'y jouent pas. */
+                reglages.push("masquées seules");
+            } else if (modeSeuls) {
                 reglages.push(seulsLus ? "lus seuls" : "non lus");
             } else if (masquerLusActif) {
                 reglages.push("sans les lus");
             }
-            if (montrerMasquees) { reglages.push("masquées"); }
             resumeAffichage.textContent = reglages.length ? reglages.join(" · ") : "Tout";
             if (ddAffichage) {
                 ddAffichage.toggle.classList.toggle("actif",
@@ -508,7 +528,7 @@
        petit fichier .json téléchargé, puis rechargé ailleurs. Aucune
        donnée ne part vers un serveur. */
     var CLES_PROFIL = [CLE_LUS, CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS,
-        CLE_MASQUEES, CLE_AFFICHE];
+        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE];
     var info = app.querySelector(".actus-info");
 
     if (info) {
