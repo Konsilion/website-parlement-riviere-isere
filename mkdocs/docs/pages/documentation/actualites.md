@@ -30,7 +30,7 @@ hide:
       </div>
     </div>
     <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
-    <label class="actus-masque"><input type="checkbox" class="actus-masque-lus"><span>Masquer les lus</span></label>
+    <label class="actus-masque" hidden><input type="checkbox" class="actus-masque-lus"><span>Masquer les lus</span></label>
     <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
       <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
       <span>S'abonner au flux RSS</span>
