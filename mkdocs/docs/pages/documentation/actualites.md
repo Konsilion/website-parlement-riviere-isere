@@ -40,19 +40,6 @@ hide:
       </div>
     </div>
     <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
-    <div class="actus-pagebar">
-      <nav id="actus-pagination-top" class="actus-pagination actus-pagination--haut" aria-label="Pagination haut"></nav>
-      <label class="actus-page-taille">
-        <span>Afficher</span>
-        <select>
-          <option value="12" selected>12</option>
-          <option value="24">24</option>
-          <option value="48">48</option>
-          <option value="all">Tout</option>
-        </select>
-        <span>par page</span>
-      </label>
-    </div>
   </div>
 
   <div class="actus-grid">
