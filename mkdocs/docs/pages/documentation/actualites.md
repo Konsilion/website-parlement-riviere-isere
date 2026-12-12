@@ -51,7 +51,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">40</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">60</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <div class="actus-grid">
@@ -761,6 +761,366 @@ hide:
       <span class="actus-titre">le 12 décembre, découvrez les métiers du sport !</span>
       <span class="actus-texte">Que vous soyez un actif, un jeune en réflexion sur votre orientation ou tout simplement curieux d’en savoir plus sur les métiers du sport, c’est la date à ne pas manquer ! Avec le soutien du Pays Voironnais, de la Région Auvergne…</span>
       <span class="actus-date">30 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Arlysère">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/thermokit/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Arlysère</span>
+      <span class="actus-titre">Prêt du Thermo’Kit | du 16/11 au 31/03</span>
+      <span class="actus-texte">Arlysère vous aide à repérer les déperditions de chaleur de votre logement Du 16 novembre 2026 au 31 mars 2027, Arlysère prête gratuitement aux habitants un Thermo’Kit pour identifier les pertes de chaleur dans leur logement et mieux…</span>
+      <span class="actus-date">30 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Arlysère">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/velo-station-arlysere-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Arlysère</span>
+      <span class="actus-titre">Pédalez malin avec la Vélo Station Arlysère !</span>
+      <span class="actus-texte">Cet automne, pédalez malin avec la Vélo Station Arlysère ! Dès le 1er novembre, la Vélo Station Arlysère propose la location de vélos à assistance électrique (VAE) pour une durée pouvant aller jusqu’à 3 mois. Une solution pratique pour…</span>
+      <span class="actus-date">30 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC de l&#x27;Oisans">
+    <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/27/navette-oisans-hiver-2026-2027/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">CC de l'Oisans</span>
+      <span class="actus-titre">Navette OISANS hiver 2026-2027</span>
+      <span class="actus-texte">L’article Navette OISANS hiver 2026-2027 est apparu en premier sur CC Oisans .</span>
+      <span class="actus-date">27 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/728/45-transports-et-parkings-gratuits-animations-pour-les-fetes-priorite-au-commerce-de-proximite.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
+      <span class="actus-titre">Transports et parkings gratuits, animations : pour les fêtes, priorité au commerce de proximité</span>
+      <span class="actus-texte">À l'approche des fêtes, la Métropole, la Ville de Grenoble et le Smmag se mobilisent pour soutenir les commerces de proximité : stationnement gratuit, transports en accès libre, animations pour toute la famille et aides aux commerçants...</span>
+      <span class="actus-date">25 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29422/2613-nouvel-equipement-deux-chalets-compost-a-tignes-val-claret.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <span class="actus-titre">Nouvel équipement ! Deux chalets compost à Tignes Val Claret</span>
+      <span class="actus-texte">Financés par la communauté de communes de Haute Tarentaise (CCHT) et aménagés par la commune de Tignes, ces équipements viennent remplacer les anciens composteurs classiques en milieu ouvert.</span>
+      <span class="actus-date">25 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/pucage-des-bacs-ce-quil-faut-savoir/" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Communauté du Pays Voironnais</span>
+      <span class="actus-titre">Puçage des bacs : ce qu’il faut savoir</span>
+      <span class="actus-texte">Le Pays Voironnais fait évoluer progressivement son dispositif de suivi de la collecte des déchets. Objectifs : améliorer la qualité du tri, favoriser le recyclage et renforcer la sécurité des agents de collecte. Pour cela, de nouveaux…</span>
+      <span class="actus-date">25 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC de l&#x27;Oisans">
+    <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/25/truc-pousser-ensemble-la-chansonnette/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">CC de l'Oisans</span>
+      <span class="actus-titre">TRUC : pousser ensemble la chansonnette</span>
+      <span class="actus-texte">L’article TRUC : pousser ensemble la chansonnette est apparu en premier sur CC Oisans .</span>
+      <span class="actus-date">25 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29388/2613-semaine-europeenne-de-la-reduction-des-dechets-serd.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <span class="actus-titre">Semaine Européenne de la Réduction des Déchets (SERD)</span>
+      <span class="actus-texte">La SERD est organisée chaque année partout en Europe, lors de la dernière semaine de novembre.</span>
+      <span class="actus-date">23 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/avec-quel-appareil-a-bois-vous-chauffez-vous/" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Communauté du Pays Voironnais</span>
+      <span class="actus-titre">Avec quel appareil à bois vous chauffez-vous ?</span>
+      <span class="actus-texte">Le Pays Voironnais organise une enquète téléphonique et en ligne à destination des habitants du territoire pour connaître le parc de chauffage au bois. Dans le but de dimensionner l’aide au remplacement des chauffages au bois non…</span>
+      <span class="actus-date">23 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29381/2613-les-quatre-saisons-de-l-academie-festival-de-musique-des-arcs-au-sein-de-l-ecole-de-musique.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <span class="actus-titre">Les quatre saisons de l'Académie Festival de Musique des Arcs au sein de l'école de musique</span>
+      <span class="actus-texte">Lorsque les artistes de l’Académie Festival de Musique des Arcs viennent à l’école de musique de Haute Tarentaise, leur souhait est de partager des moments musicaux ou des séances de médiations culturelles avec le plus grand nombre. Chaque…</span>
+      <span class="actus-date">22 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/pucage-de-bacs-les-communes-en-cours/" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Communauté du Pays Voironnais</span>
+      <span class="actus-titre">Puçage de bacs : les communes en cours</span>
+      <span class="actus-texte">De novembre 2026 à février 2028, les bacs de collecte à roulettes vont être équipés d’une puce électronique. Les camions de collecte seront également dotés d’un système permettant de reconnaître ces puces et d’un dispositif d’intelligence…</span>
+      <span class="actus-date">20 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC de la Matheysine">
+    <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/actu-ram/tabula-spectacle-de-fin-dannee/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">CC de la Matheysine</span>
+      <span class="actus-titre">TABULA Spectacle de fin d’année</span>
+      <span class="actus-texte">Chaque année, le Relais Petite Enfance de la Communauté de Communes de la Matheysine propose un spectacle de fin d’année destiné aux familles et aux assistantes maternelles, pour partager un moment convivial autour de... Cet article TABULA…</span>
+      <span class="actus-date">20 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/le-musee-de-la-prehistoire-vercors-inaugure-son-nouveau-parcours-de-visite" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite</span>
+      <span class="actus-texte">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite r_bruyere ven, 20/11/2026 - 10:43 Texte Samedi 14 novembre 2026, de nombreux élus et partenaires se sont réunis pour inaugurer officiellement le nouveau parcours…</span>
+      <span class="actus-date">20 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/experienciel-astronomes-Vercors" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">Experien'Ciel, des astronomes dans le Vercors</span>
+      <span class="actus-texte">Experien'Ciel, des astronomes dans le Vercors r_bruyere ven, 20/11/2026 - 09:18 Texte Dans le cadre de sa Réserve internationale de ciel étoilé , le Parc du Vercors souhaite sensibiliser le plus grand nombre aux richesses du ciel et de…</span>
+      <span class="actus-date">20 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/sencabaner-giono-FIFMA-20261204" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre</span>
+      <span class="actus-texte">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre r_bruyere jeu, 19/11/2026 - 18:47 Texte S’encabaner avec Giono , suite et fin de la saison 2026 au Festival International d’Autrans ! Rendez-vous le vendredi 4…</span>
+      <span class="actus-date">19 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/tetentaires-cabanes-et-abris" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris !</span>
+      <span class="actus-texte">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris ! r_bruyere jeu, 19/11/2026 - 18:32 Texte En 2025, le Parc et la compagnie Tête en terre , accompagnés par la Direction régionale des affaires culturelles (DRAC)…</span>
+      <span class="actus-date">19 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-reproduction-des-grands-rapaces-ca-commence" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">La reproduction des grands rapaces, ça commence !</span>
+      <span class="actus-texte">La reproduction des grands rapaces, ça commence ! r_bruyere jeu, 19/11/2026 - 18:19 Texte Avec ses nombreuses parois rocheuses, le Vercors accueille plusieurs espèces dites « rupestres », dont le cycle de vie dépend étroitement des…</span>
+      <span class="actus-date">19 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/formation-collectivites-Lizmap" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Parc naturel régional du Vercors</span>
+      <span class="actus-titre">Consultation du cadastre | Formation des collectivités</span>
+      <span class="actus-texte">Consultation du cadastre | Formation des collectivités r_bruyere jeu, 19/11/2026 - 17:57 Texte Consultation du cadastre : place à l'outil libre Lizmap ! Durant les mois d'octobre et de novembre, le Parc a organisé six sessions de formation…</span>
+      <span class="actus-date">19 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
+    <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-titre">Torrent de l’Aiguille à Biviers : des travaux pour renforcer la protection contre les crues</span>
+      <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion. Après une première intervention…</span>
+      <span class="actus-date">19 novembre 2026</span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC de la Matheysine">
+    <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/atelier-danse-parentenfant/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">CC de la Matheysine</span>
+      <span class="actus-titre">Atelier danse parent/enfant</span>
+      <span class="actus-texte">Des activités à partager entre parents et enfants, pour vivre des moments privilégiés et ludiques : c’est l’idée de ces ateliers danse, animés par un danseur professionnel. Mercredi 9 décembre : de 9h à 10h... Cet article Atelier danse…</span>
+      <span class="actus-date">18 novembre 2026</span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
