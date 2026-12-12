@@ -517,6 +517,6 @@ hide:
   <details class="actus-info">
     <summary>Gérer votre profil de lecture</summary>
     <p>Vos réglages (articles lus, cartes masquées, sources affichées) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
-    <p>Ils ne suivent donc pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone repart de zéro. Et si vous effacez les données de votre navigateur, tout est perdu.</p>
+    <p>Ils ne suivent pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone a ses propres réglages. Et si vous effacez les données de votre navigateur, ils s'effacent aussi.</p>
   </details>
 </div>
