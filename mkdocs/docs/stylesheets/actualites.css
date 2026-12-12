@@ -585,13 +585,11 @@
 .actus-tag.src-6 { color: #4a4a0f; background: #f3f3e2; }
 .actus-tag.src-7 { color: #1b3a8a; background: #e9edfa; }
 
-/* Étiquette de sous-source (colonne « Tag » du classeur) : posée dans le
-   titre, sur sa première ligne, purement indicative, elle ne filtre rien.
+/* Étiquette de sous-source (colonne « Tag » du classeur) : posée à DROITE,
+   sur la même ligne que la date. Purement indicative, elle ne filtre rien.
    Fond blanc et texte bleu pour se distinguer du badge de source. */
 .actus-card .actus-sous-tag {
     display: inline-block;
-    margin-right: 7px;
-    vertical-align: 2px;
     padding: 1px 7px;
     border: 1px solid #9cb8d8;
     border-radius: 999px;
@@ -605,30 +603,50 @@
     white-space: nowrap;
 }
 
+/* Ligne de pied de carte : date à gauche, étiquette de sous-source à droite. */
+.actus-card .actus-pied {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+/* Vignette du flux, entre le badge de source et le titre. Absente quand le
+   flux n'expose pas d'image : aucune réserve de place, aucune icône cassée
+   (`onerror` retire l'image si le site d'origine refuse le lien). */
+.actus-card .actus-vignette {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 9px;
+    background: #eef2f7;
+}
+
+/* Titre EN ENTIER (demande CEO 13/12/2026) : plus aucune troncature à 3 lignes. */
 .actus-card .actus-titre {
     font-size: 1.06rem !important;
     line-height: 1.4 !important;
     font-weight: 600;
     color: var(--actus-titre);
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: block;
+    overflow: visible;
 }
 
+/* Résumé entier lui aussi : le générateur le coupe déjà à 336 caractères. */
 .actus-card .actus-texte {
     font-size: 0.92rem !important;
     line-height: 1.55 !important;
     color: var(--actus-texte);
-    display: -webkit-box;
-    -webkit-line-clamp: 3;
-    -webkit-box-orient: vertical;
-    overflow: hidden;
+    display: block;
+    overflow: visible;
 }
 
 .actus-card .actus-date {
-    margin-top: auto;
-    padding-top: 6px;
+    margin-top: 0;
+    padding-top: 0;
     font-size: 0.78rem !important;
     line-height: 1.3 !important;
     color: var(--actus-doux);
