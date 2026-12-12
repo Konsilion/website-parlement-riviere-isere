@@ -2,6 +2,7 @@
 title: Actualités
 description: Les actualités de l'eau, des rivières et du territoire, rassemblées depuis les flux suivis par le Parlement.
 hide:
+    - navigation
     - toc
 ---
 
