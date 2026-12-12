@@ -8,9 +8,9 @@ hide:
 
 <div id="actus-app" class="actus">
   <div class="actus-tete">
-    <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
+    <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" aria-label="S'abonner au flux RSS des actualités du Parlement" title="S'abonner au flux RSS des actualités du Parlement">
       <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
-      <span>S'abonner au flux RSS</span>
+      <span>Flux RSS</span>
     </a>
     <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
   </div>
