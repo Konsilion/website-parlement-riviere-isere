@@ -12,11 +12,10 @@ hide:
       <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
       <span>Flux RSS</span>
     </a>
-    <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
   </div>
 
   <details class="actus-info">
-    <summary>Comment marchent le repère « non lu / lu » et la croix</summary>
+    <summary>Gérer votre profil de lecture</summary>
     <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante.</p>
     <p>Le menu « Affichage » règle ce que la page montre : la case « Afficher les lus », cochée par défaut, garde les articles déjà lus dans la page, décochez-la pour ne voir que les non lus.</p>
     <p>La croix, en bas à droite d'une carte, la masque : elle quitte la page jusqu'à ce que la case « Afficher les masquées », dans le même menu, soit cochée.</p>
