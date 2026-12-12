@@ -35,7 +35,7 @@ hide:
         <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="actus-dd-menu" id="actus-dd-affichage" hidden>
-        <label class="actus-dd-opt"><input type="checkbox" class="actus-masque-lus" data-mode="afficher" checked><span>Afficher les lus</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" class="actus-masque-lus" data-mode="seuls"><span>Afficher les lus</span></label>
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
