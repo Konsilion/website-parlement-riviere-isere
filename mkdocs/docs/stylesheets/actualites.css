@@ -172,7 +172,12 @@
     font-weight: 600;
 }
 
-/* --- Case « Masquer les lus » ------------------------------------ */
+/* --- Case « Masquer les lus » (montrée par le JS dès qu'un article
+       est lu, masquée sinon) ------------------------------------------ */
+.actus-masque[hidden] {
+    display: none !important;
+}
+
 .actus-masque {
     display: inline-flex;
     align-items: center;

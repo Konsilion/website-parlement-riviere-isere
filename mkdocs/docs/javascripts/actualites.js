@@ -19,6 +19,7 @@
     var compteurLusNb = app.querySelector(".actus-non-lus-nb");
     var compteurLusMot = app.querySelector(".actus-non-lus-mot");
     var masqueLus = app.querySelector(".actus-masque-lus");
+    var masqueLusLabel = app.querySelector(".actus-masque");
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!dd || !toggle || !menu || !cartes.length) { return; }
@@ -114,6 +115,15 @@
         var actives = {};
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
+
+        /* « Masquer les lus » n'a de sens que si un article est lu. */
+        var lusTotal = cartes.filter(estLu).length;
+        if (masqueLusLabel) { masqueLusLabel.hidden = lusTotal === 0; }
+        if (masqueLus && lusTotal === 0 && masqueLus.checked) {
+            masqueLus.checked = false;
+            ecrireMasque(false);
+        }
+
         var masquer = masqueLus ? masqueLus.checked : false;
         var nb = 0;
         var nonLus = 0;
