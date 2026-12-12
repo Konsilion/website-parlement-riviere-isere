@@ -167,7 +167,7 @@
     color: var(--actus-doux) !important;
 }
 
-.actus-compteur .actus-compteur-a-lire {
+.actus-compteur .actus-compteur-non-lus {
     color: var(--actus-bleu) !important;
     font-weight: 600;
 }
@@ -323,15 +323,89 @@
     opacity: 0.9;
 }
 
-/* --- Repères « à lire » / « lu » --------------------------------- */
+/* --- Interrupteur « non lu » / « lu » ----------------------------- */
 .actus-etats {
     display: flex;
+    align-items: center;
     gap: 6px;
     margin-top: 12px;
     padding-top: 11px;
     border-top: 1px solid #eef2f7;
 }
 
+.md-typeset .actus-switch,
+.actus-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font: inherit;
+    background: none;
+    border: 0;
+    padding: 2px 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.actus-switch-piste {
+    position: relative;
+    display: block;
+    flex: none;
+    width: 38px;
+    height: 22px;
+    border-radius: 999px;
+    background: #ccd6e2;
+    transition: background-color 0.18s ease;
+}
+
+.actus-switch-bouton {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(16, 35, 60, 0.35);
+    transition: transform 0.18s ease;
+}
+
+.md-typeset .actus-switch-mot,
+.actus-switch-mot {
+    font-size: 0.78rem !important;
+    line-height: 1 !important;
+    color: var(--actus-doux) !important;
+    white-space: nowrap;
+}
+
+.actus-switch:hover .actus-switch-piste {
+    background: #b9c6d5;
+}
+
+.actus-switch.actif .actus-switch-piste {
+    background: var(--actus-bleu);
+}
+
+.actus-switch.actif:hover .actus-switch-piste {
+    background: #093a76;
+}
+
+.actus-switch.actif .actus-switch-bouton {
+    transform: translateX(16px);
+}
+
+.md-typeset .actus-switch.actif .actus-switch-mot,
+.actus-switch.actif .actus-switch-mot {
+    color: var(--actus-bleu) !important;
+    font-weight: 600;
+}
+
+.actus-switch:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 3px;
+    border-radius: 999px;
+}
+
+/* --- Compatibilité : anciennes pastilles « à lire / lu » ---------- */
 .actus-etat {
     display: inline-flex;
     align-items: center;

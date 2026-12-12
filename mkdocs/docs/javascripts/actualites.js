@@ -1,4 +1,4 @@
-/* Page « Actualités » : filtre de sources et repères « à lire / lu ».
+/* Page « Actualités » : filtre de sources et interrupteur « non lu / lu ».
    Le site est statique : les états de lecture vivent dans le localStorage du
    visiteur, jamais sur un serveur. Sans #actus-app dans la page, ce script ne
    fait rien. */
@@ -15,8 +15,9 @@
     var resume = app.querySelector(".actus-dd-resume");
     var compteur = app.querySelector(".actus-compteur-nb");
     var compteurMot = app.querySelector(".actus-compteur-mot");
-    var compteurLus = app.querySelector(".actus-compteur-a-lire");
-    var compteurLusNb = app.querySelector(".actus-a-lire-nb");
+    var compteurLus = app.querySelector(".actus-compteur-non-lus");
+    var compteurLusNb = app.querySelector(".actus-non-lus-nb");
+    var compteurLusMot = app.querySelector(".actus-non-lus-mot");
     var masqueLus = app.querySelector(".actus-masque-lus");
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
@@ -79,6 +80,18 @@
     function dessiner(carte) {
         var lu = estLu(carte);
         carte.classList.toggle("est-lu", lu);
+
+        /* Interrupteur : position et libellé suivent l'état. */
+        var interrupteurs = carte.querySelectorAll(".actus-switch");
+        Array.prototype.forEach.call(interrupteurs, function (b) {
+            b.classList.toggle("actif", lu);
+            b.setAttribute("aria-checked", lu ? "true" : "false");
+            b.title = lu ? "Marquer comme non lu" : "Marquer comme lu";
+            var mot = b.querySelector(".actus-switch-mot");
+            if (mot) { mot.textContent = lu ? "lu" : "non lu"; }
+        });
+
+        /* Compatibilité : anciennes cartes à deux boutons « à lire / lu ». */
         var boutons = carte.querySelectorAll(".actus-etat");
         Array.prototype.forEach.call(boutons, function (b) {
             var actif = (b.getAttribute("data-etat") === "lu") === lu;
@@ -103,7 +116,7 @@
         var total = cases.length;
         var masquer = masqueLus ? masqueLus.checked : false;
         var nb = 0;
-        var aLire = 0;
+        var nonLus = 0;
 
         cartes.forEach(function (carte) {
             var parSource = actives[carte.getAttribute("data-source")] === true;
@@ -112,15 +125,18 @@
             carte.hidden = !visible;
             if (visible) {
                 nb += 1;
-                if (!lu) { aLire += 1; }
+                if (!lu) { nonLus += 1; }
             }
         });
 
         if (compteur) { compteur.textContent = String(nb); }
         if (compteurMot) { compteurMot.textContent = nb === 1 ? "article" : "articles"; }
         if (compteurLus && compteurLusNb) {
-            compteurLusNb.textContent = String(aLire);
-            compteurLus.hidden = nb === aLire;
+            compteurLusNb.textContent = String(nonLus);
+            if (compteurLusMot) {
+                compteurLusMot.textContent = nonLus === 1 ? "non lu" : "non lus";
+            }
+            compteurLus.hidden = nb === nonLus;
         }
         if (vide) { vide.hidden = nb !== 0; }
 
@@ -140,14 +156,20 @@
 
     /* --- Interactions -------------------------------------------- */
     app.addEventListener("click", function (e) {
-        var bouton = e.target.closest ? e.target.closest(".actus-etat") : null;
-        if (!bouton) { return; }
+        var cible = e.target;
+        if (!cible || !cible.closest) { return; }
+        var interrupteur = cible.closest(".actus-switch");
+        var bouton = cible.closest(".actus-etat");
+        if (!interrupteur && !bouton) { return; }
         e.preventDefault();
         e.stopPropagation();
-        var carte = bouton.closest(".actus-card");
+        var carte = (interrupteur || bouton).closest(".actus-card");
         if (!carte) { return; }
         var cle = cleDe(carte);
-        if (bouton.getAttribute("data-etat") === "lu") { lus[cle] = true; }
+        if (interrupteur) {
+            /* Un clic bascule : non lu <-> lu. */
+            if (estLu(carte)) { delete lus[cle]; } else { lus[cle] = true; }
+        } else if (bouton.getAttribute("data-etat") === "lu") { lus[cle] = true; }
         else { delete lus[cle]; }
         ecrireLus(lus);
         dessiner(carte);
