@@ -30,7 +30,7 @@
 .md-typeset .actus-tete .actus-rss,
 .actus-tete .actus-rss {
     float: right;
-    margin: 2px 0 12px 18px;
+    margin: -26px 0 14px 18px;
 }
 
 /* --- Intro ------------------------------------------------------- */
@@ -624,8 +624,9 @@
     .md-typeset .actus-tete .actus-rss,
     .actus-tete .actus-rss {
         float: none;
-        width: 100%;
+        display: flex;
+        width: fit-content;
         justify-content: center;
-        margin: 0 0 14px;
+        margin: -28px 0 26px auto;
     }
 }
