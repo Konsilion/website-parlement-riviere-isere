@@ -46,6 +46,20 @@
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!toggle || !menu || !cartes.length) { return; }
 
+    /* Pagination des cartes : même mécanique que les grilles Konnect
+       (médiathèque) — barres ‹ numéros › en haut et en bas, choix du nombre
+       de cartes par page. Un ancien gabarit de page (encore en ligne pendant
+       la propagation du CSS/JS) ne porte ni barres ni sélecteur : la
+       pagination reste alors éteinte et toutes les cartes s'affichent. */
+    var navHaut = app.querySelector("#actus-pagination-top");
+    var navBas = app.querySelector("#actus-pagination");
+    var tailleSelect = app.querySelector(".actus-page-taille select");
+    var paginationActive = !!(navHaut && navBas);
+    var pageTaille = paginationActive
+        ? ((tailleSelect && tailleSelect.value) ? tailleSelect.value : "12")
+        : "all";
+    var pageCourante = 0;
+
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
     var CLE_LUS = "actus-lus.v1";
@@ -221,6 +235,85 @@
         dds.forEach(function (d) { if (d !== garde) { ouvrir(d, false); } });
     }
 
+    /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
+    function taillePage() {
+        if (pageTaille === "all") { return Math.max(cartes.length, 1); }
+        return Math.max(parseInt(pageTaille, 10) || 12, 1);
+    }
+
+    function rendrePagination(totalPages) {
+        if (!paginationActive) { return; }
+        var navs = [navHaut, navBas];
+        if (pageTaille === "all" || totalPages <= 1) {
+            navs.forEach(function (nav) { nav.innerHTML = ""; });
+            return;
+        }
+
+        var html = '<button type="button" class="actus-page-btn" data-page="prev"'
+            + (pageCourante === 0 ? " disabled" : "")
+            + ' aria-label="Page précédente">‹</button>';
+
+        /* Tous les numéros jusqu'à 6 pages, sinon une fenêtre
+           [première, dernière, courante ± 1] avec des « … ». */
+        if (totalPages <= 6) {
+            for (var i = 0; i < totalPages; i += 1) {
+                html += '<button type="button" class="actus-page-num'
+                    + (i === pageCourante ? " active" : "") + '" data-page="'
+                    + i + '">' + (i + 1) + "</button>";
+            }
+        } else {
+            var gardees = {};
+            [0, totalPages - 1, pageCourante, pageCourante - 1, pageCourante + 1]
+                .forEach(function (p) {
+                    if (p >= 0 && p < totalPages) { gardees[p] = true; }
+                });
+            var dernier = -1;
+            for (var j = 0; j < totalPages; j += 1) {
+                if (gardees[j]) {
+                    html += '<button type="button" class="actus-page-num'
+                        + (j === pageCourante ? " active" : "") + '" data-page="'
+                        + j + '">' + (j + 1) + "</button>";
+                    dernier = j;
+                } else if (dernier !== -2) {
+                    html += '<span class="actus-page-ellipse">…</span>';
+                    dernier = -2;
+                }
+            }
+        }
+
+        html += '<button type="button" class="actus-page-btn" data-page="next"'
+            + (pageCourante >= totalPages - 1 ? " disabled" : "")
+            + ' aria-label="Page suivante">›</button>';
+
+        navs.forEach(function (nav) {
+            nav.innerHTML = html;
+            Array.prototype.forEach.call(
+                nav.querySelectorAll("button[data-page]"),
+                function (boutonPage) {
+                    boutonPage.addEventListener("click", function () {
+                        var cible = boutonPage.getAttribute("data-page");
+                        var avant = pageCourante;
+                        if (cible === "prev") {
+                            pageCourante = Math.max(0, pageCourante - 1);
+                        } else if (cible === "next") {
+                            pageCourante = pageCourante + 1;
+                        } else {
+                            pageCourante = parseInt(cible, 10) || 0;
+                        }
+                        if (pageCourante !== avant) { filtre(); }
+                    });
+                });
+        });
+    }
+
+    /* Tout changement de filtre ramène à la première page (comme dans les
+       grilles). Les bascules « lu » et « masquer » gardent la page courante :
+       la carte quitte alors la page et la suivante remonte à sa place. */
+    function changerFiltre() {
+        pageCourante = 0;
+        filtre();
+    }
+
     function filtre() {
         var actives = {};
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
@@ -254,7 +347,7 @@
             ? (modeAfficher ? !masqueLus.checked : (!modeSeuls && masqueLus.checked))
             : false;
         var montrerMasquees = afficheMasquees ? afficheMasquees.checked : false;
-        var nb = 0;
+        var visibles = [];
         var nonLus = 0;
 
         cartes.forEach(function (carte) {
@@ -263,13 +356,28 @@
             var masquee = estMasquee(carte);
             var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
                                        : !(masquerLusActif && lu);
-            var visible = parSource && parLecture && (montrerMasquees || !masquee);
-            carte.hidden = !visible;
-            if (visible) {
-                nb += 1;
+            if (parSource && parLecture && (montrerMasquees || !masquee)) {
+                visibles.push(carte);
                 if (!lu) { nonLus += 1; }
             }
         });
+
+        /* La tranche se calcule sur les cartes visibles APRÈS filtres, et la
+           page courante est ramenée dans ses bornes si un filtre l'a fait
+           disparaître (calque des grilles Konnect). */
+        var parPage = taillePage();
+        var totalPages = Math.max(1, Math.ceil(visibles.length / parPage));
+        if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
+        if (pageCourante < 0) { pageCourante = 0; }
+        var debut = pageCourante * parPage;
+        var surPage = visibles.slice(debut, debut + parPage);
+
+        cartes.forEach(function (carte) {
+            carte.hidden = surPage.indexOf(carte) === -1;
+        });
+        rendrePagination(totalPages);
+
+        var nb = visibles.length;
 
         if (compteur) { compteur.textContent = String(nb); }
         if (compteurMot) { compteurMot.textContent = nb === 1 ? "article" : "articles"; }
@@ -359,12 +467,12 @@
         });
     }
 
-    cases.forEach(function (c) { c.addEventListener("change", filtre); });
+    cases.forEach(function (c) { c.addEventListener("change", changerFiltre); });
 
     if (toutBtn) {
         toutBtn.addEventListener("click", function () {
             cases.forEach(function (c) { c.checked = true; });
-            filtre();
+            changerFiltre();
         });
     }
 
@@ -372,7 +480,7 @@
         masqueLus.checked = lireMasque();
         masqueLus.addEventListener("change", function () {
             ecrireMasque(masqueLus.checked);
-            filtre();
+            changerFiltre();
         });
     }
 
@@ -380,7 +488,14 @@
         afficheMasquees.checked = lireAffiche();
         afficheMasquees.addEventListener("change", function () {
             ecrireAffiche(afficheMasquees.checked);
-            filtre();
+            changerFiltre();
+        });
+    }
+
+    if (paginationActive && tailleSelect) {
+        tailleSelect.addEventListener("change", function () {
+            pageTaille = tailleSelect.value || "12";
+            changerFiltre();
         });
     }
 
