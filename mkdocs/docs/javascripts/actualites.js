@@ -1,7 +1,8 @@
-/* Page « Actualités » : filtre de sources et interrupteur « non lu / lu ».
-   Le site est statique : les états de lecture vivent dans le localStorage du
-   visiteur, jamais sur un serveur. Sans #actus-app dans la page, ce script ne
-   fait rien. */
+/* Page « Actualités » : filtre de sources, interrupteur « non lu / lu » et
+   croix « masquer la carte ».
+   Le site est statique : les états de lecture et de masquage vivent dans le
+   localStorage du visiteur, jamais sur un serveur. Sans #actus-app dans la
+   page, ce script ne fait rien. */
 (function () {
     "use strict";
 
@@ -20,6 +21,8 @@
     var compteurLusMot = app.querySelector(".actus-non-lus-mot");
     var masqueLus = app.querySelector(".actus-masque-lus");
     var masqueLusLabel = app.querySelector(".actus-masque");
+    var afficheMasquees = app.querySelector(".actus-afficher-masquees");
+    var afficheMasqueesLabel = app.querySelector(".actus-masque--afficher");
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!dd || !toggle || !menu || !cartes.length) { return; }
@@ -28,6 +31,14 @@
 
     var CLE_LUS = "actus-lus.v1";
     var CLE_MASQUE = "actus-masquer-lus.v1";
+    var CLE_AFFICHE_LUS = "actus-afficher-lus.v1";
+    var CLE_MASQUEES = "actus-masquees.v1";
+    var CLE_AFFICHE = "actus-afficher-masquees.v1";
+
+    /* Deux gabarits de page coexistent : l'ancien « Masquer les lus »
+       (case décochée au repos) et le nouveau « Afficher les lus » (case
+       cochée par défaut). Le HTML le dit lui-même : data-mode="afficher". */
+    var modeAfficher = !!(masqueLus && masqueLus.getAttribute("data-mode") === "afficher");
 
     /* --- Mémoire du navigateur ------------------------------------ */
     function lireLus() {
@@ -43,13 +54,52 @@
     }
 
     function lireMasque() {
-        try { return window.localStorage.getItem(CLE_MASQUE) === "1"; } catch (e) { return false; }
+        try {
+            if (modeAfficher) {
+                var brut = window.localStorage.getItem(CLE_AFFICHE_LUS);
+                return brut === null ? true : brut === "1";
+            }
+            return window.localStorage.getItem(CLE_MASQUE) === "1";
+        } catch (e) { return modeAfficher; }
     }
 
     function ecrireMasque(etat) {
         try {
+            if (modeAfficher) {
+                window.localStorage.setItem(CLE_AFFICHE_LUS, etat ? "1" : "0");
+                return;
+            }
             if (etat) { window.localStorage.setItem(CLE_MASQUE, "1"); }
             else { window.localStorage.removeItem(CLE_MASQUE); }
+        } catch (e) {}
+    }
+
+    function lireMasquees() {
+        try {
+            var brut = window.localStorage.getItem(CLE_MASQUEES);
+            var objet = brut ? JSON.parse(brut) : {};
+            return (objet && typeof objet === "object") ? objet : {};
+        } catch (e) { return {}; }
+    }
+
+    function ecrireMasquees(objet) {
+        try {
+            if (Object.keys(objet).length) {
+                window.localStorage.setItem(CLE_MASQUEES, JSON.stringify(objet));
+            } else {
+                window.localStorage.removeItem(CLE_MASQUEES);
+            }
+        } catch (e) {}
+    }
+
+    function lireAffiche() {
+        try { return window.localStorage.getItem(CLE_AFFICHE) === "1"; } catch (e) { return false; }
+    }
+
+    function ecrireAffiche(etat) {
+        try {
+            if (etat) { window.localStorage.setItem(CLE_AFFICHE, "1"); }
+            else { window.localStorage.removeItem(CLE_AFFICHE); }
         } catch (e) {}
     }
 
@@ -65,22 +115,31 @@
     }
 
     var lus = lireLus();
+    var masquees = lireMasquees();
 
     /* Purge : un article sorti du flux ne laisse pas de trace. */
     var vivants = {};
     cartes.forEach(function (carte) { vivants[cleDe(carte)] = true; });
-    var purge = false;
+    var purgeLus = false;
     Object.keys(lus).forEach(function (k) {
-        if (vivants[k] !== true) { delete lus[k]; purge = true; }
+        if (vivants[k] !== true) { delete lus[k]; purgeLus = true; }
     });
-    if (purge) { ecrireLus(lus); }
+    if (purgeLus) { ecrireLus(lus); }
+    var purgeMasquees = false;
+    Object.keys(masquees).forEach(function (k) {
+        if (vivants[k] !== true) { delete masquees[k]; purgeMasquees = true; }
+    });
+    if (purgeMasquees) { ecrireMasquees(masquees); }
 
     /* --- Rendu de l'état d'une carte ------------------------------ */
     function estLu(carte) { return lus[cleDe(carte)] === true; }
+    function estMasquee(carte) { return masquees[cleDe(carte)] === true; }
 
     function dessiner(carte) {
         var lu = estLu(carte);
+        var masquee = estMasquee(carte);
         carte.classList.toggle("est-lu", lu);
+        carte.classList.toggle("est-masquee", masquee);
 
         /* Interrupteur : position et libellé suivent l'état. */
         var interrupteurs = carte.querySelectorAll(".actus-switch");
@@ -90,6 +149,17 @@
             b.title = lu ? "Marquer comme non lu" : "Marquer comme lu";
             var mot = b.querySelector(".actus-switch-mot");
             if (mot) { mot.textContent = lu ? "lu" : "non lu"; }
+        });
+
+        /* Croix « masquer » : l'état vit dans le bouton, jamais dans le
+           lien de la carte (un bouton dans un <a> serait invalide). */
+        var croix = carte.querySelectorAll(".actus-masquer");
+        Array.prototype.forEach.call(croix, function (b) {
+            b.classList.toggle("actif", masquee);
+            b.setAttribute("aria-checked", masquee ? "true" : "false");
+            b.title = masquee ? "Afficher cette carte" : "Masquer cette carte";
+            var mot = b.querySelector(".actus-masquer-mot");
+            if (mot) { mot.textContent = masquee ? "masquée" : "masquer"; }
         });
 
         /* Compatibilité : anciennes cartes à deux boutons « à lire / lu ». */
@@ -103,7 +173,8 @@
 
     cartes.forEach(dessiner);
 
-    /* --- Filtre des sources + « masquer les lus » ----------------- */
+    /* --- Filtres : sources, « afficher les lus », « afficher les
+       masquées » ---------------------------------------------------- */
     function ouvert() { return toggle.getAttribute("aria-expanded") === "true"; }
 
     function ouvrir(etat) {
@@ -116,22 +187,40 @@
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
 
-        /* « Masquer les lus » n'a de sens que si un article est lu. */
+        /* Case des lus : dans le nouveau gabarit « Afficher les lus » elle
+           est toujours visible (cochée par défaut) ; dans l'ancien
+           « Masquer les lus » elle n'apparaît qu'une fois un article lu. */
         var lusTotal = cartes.filter(estLu).length;
-        if (masqueLusLabel) { masqueLusLabel.hidden = lusTotal === 0; }
-        if (masqueLus && lusTotal === 0 && masqueLus.checked) {
+        if (masqueLusLabel) {
+            masqueLusLabel.hidden = modeAfficher ? false : (lusTotal === 0);
+        }
+        if (!modeAfficher && masqueLus && lusTotal === 0 && masqueLus.checked) {
             masqueLus.checked = false;
             ecrireMasque(false);
         }
 
-        var masquer = masqueLus ? masqueLus.checked : false;
+        /* « Afficher les masquées » n'apparaît que si une croix a servi. */
+        var masqueesTotal = cartes.filter(estMasquee).length;
+        if (afficheMasqueesLabel) { afficheMasqueesLabel.hidden = masqueesTotal === 0; }
+        if (afficheMasquees && masqueesTotal === 0 && afficheMasquees.checked) {
+            afficheMasquees.checked = false;
+            ecrireAffiche(false);
+        }
+
+        /* Cochée = lus affichés (nouveau gabarit) ou lus masqués (ancien). */
+        var masquerLusActif = masqueLus
+            ? (modeAfficher ? !masqueLus.checked : masqueLus.checked)
+            : false;
+        var montrerMasquees = afficheMasquees ? afficheMasquees.checked : false;
         var nb = 0;
         var nonLus = 0;
 
         cartes.forEach(function (carte) {
             var parSource = actives[carte.getAttribute("data-source")] === true;
             var lu = estLu(carte);
-            var visible = parSource && !(masquer && lu);
+            var masquee = estMasquee(carte);
+            var visible = parSource && !(masquerLusActif && lu)
+                          && (montrerMasquees || !masquee);
             carte.hidden = !visible;
             if (visible) {
                 nb += 1;
@@ -170,12 +259,21 @@
         if (!cible || !cible.closest) { return; }
         var interrupteur = cible.closest(".actus-switch");
         var bouton = cible.closest(".actus-etat");
-        if (!interrupteur && !bouton) { return; }
+        var croix = cible.closest(".actus-masquer");
+        if (!interrupteur && !bouton && !croix) { return; }
         e.preventDefault();
         e.stopPropagation();
-        var carte = (interrupteur || bouton).closest(".actus-card");
+        var carte = (interrupteur || bouton || croix).closest(".actus-card");
         if (!carte) { return; }
         var cle = cleDe(carte);
+        if (croix) {
+            /* Un clic bascule : masquée <-> affichée. */
+            if (estMasquee(carte)) { delete masquees[cle]; } else { masquees[cle] = true; }
+            ecrireMasquees(masquees);
+            dessiner(carte);
+            filtre();
+            return;
+        }
         if (interrupteur) {
             /* Un clic bascule : non lu <-> lu. */
             if (estLu(carte)) { delete lus[cle]; } else { lus[cle] = true; }
@@ -204,6 +302,14 @@
         masqueLus.checked = lireMasque();
         masqueLus.addEventListener("change", function () {
             ecrireMasque(masqueLus.checked);
+            filtre();
+        });
+    }
+
+    if (afficheMasquees) {
+        afficheMasquees.checked = lireAffiche();
+        afficheMasquees.addEventListener("change", function () {
+            ecrireAffiche(afficheMasquees.checked);
             filtre();
         });
     }

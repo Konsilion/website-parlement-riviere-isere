@@ -11,6 +11,8 @@
     --actus-titre: #12263f;
     --actus-texte: #596571;
     --actus-doux: #8b95a3;
+    /* Rouge brun clair du bouton « masquer » (croix en bas de carte). */
+    --actus-brun: #a45a3c;
     margin-bottom: 40px;
 }
 
@@ -172,8 +174,9 @@
     font-weight: 600;
 }
 
-/* --- Case « Masquer les lus » (montrée par le JS dès qu'un article
-       est lu, masquée sinon) ------------------------------------------ */
+/* --- Case des lus (« Afficher les lus », cochée par défaut dans le
+       gabarit courant ; l'ancien « Masquer les lus » la révélait dès
+       qu'un article était lu) ---------------------------------------- */
 .actus-masque[hidden] {
     display: none !important;
 }
@@ -408,6 +411,75 @@
     outline: 2px solid var(--actus-bleu);
     outline-offset: 3px;
     border-radius: 999px;
+}
+
+/* --- Bouton « masquer la carte » : une croix, rouge brun clair,
+       calée en bas à droite de chaque carte ------------------------- */
+.actus-etats .actus-masquer {
+    margin-left: auto;
+}
+
+.md-typeset .actus-masquer,
+.actus-masquer {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--actus-brun);
+    background: #fbf1ec;
+    border: 1px solid #ecd5cb;
+    border-radius: 999px;
+    padding: 5px 10px 5px 7px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease,
+                color 0.15s ease;
+}
+
+.actus-masquer:hover {
+    background: #f6e3db;
+    border-color: #dfbcaa;
+}
+
+.actus-masquer:focus-visible {
+    outline: 2px solid var(--actus-brun);
+    outline-offset: 2px;
+}
+
+.md-typeset .actus-masquer .actus-masquer-mot,
+.actus-masquer .actus-masquer-mot {
+    font-size: 0.75rem !important;
+    line-height: 1 !important;
+    color: inherit !important;
+    white-space: nowrap;
+}
+
+.actus-masquer-croix {
+    width: 12px;
+    height: 12px;
+    flex: none;
+}
+
+/* Carte marquée comme masquée (visible seulement via « Afficher les
+   masquées ») : le bouton passe en plein. */
+.md-typeset .actus-masquer.actif,
+.actus-masquer.actif {
+    color: #fff;
+    background: var(--actus-brun);
+    border-color: var(--actus-brun);
+    font-weight: 600;
+}
+
+.actus-masquer.actif:hover {
+    background: #8c4a2f;
+    border-color: #8c4a2f;
+}
+
+/* Case « Afficher les masquées » : même famille de couleur que la croix. */
+.actus-masque--afficher input {
+    accent-color: var(--actus-brun);
 }
 
 /* --- Compatibilité : anciennes pastilles « à lire / lu » ---------- */
