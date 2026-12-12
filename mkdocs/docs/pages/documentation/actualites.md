@@ -10,8 +10,9 @@ hide:
   <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
 
   <details class="actus-info">
-    <summary>Comment marche le repère « non lu / lu »</summary>
-    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante. La case « Masquer les lus » retire de la page les articles déjà lus.</p>
+    <summary>Comment marchent le repère « non lu / lu » et la croix</summary>
+    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante. La case « Afficher les lus », cochée par défaut, garde les articles déjà lus dans la page : décochez-la pour ne voir que les non lus.</p>
+    <p>La croix, en bas à droite d'une carte, la masque : elle quitte la page jusqu'à ce que la case « Afficher les masquées » soit cochée.</p>
     <p>Cette mémoire est celle de votre navigateur, sur cet appareil : un article lu sur votre téléphone reste non lu sur votre ordinateur, et effacer les données du navigateur remet tout à zéro. Le Parlement ne reçoit aucune information sur vos lectures.</p>
   </details>
 
@@ -30,7 +31,8 @@ hide:
       </div>
     </div>
     <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
-    <label class="actus-masque" hidden><input type="checkbox" class="actus-masque-lus"><span>Masquer les lus</span></label>
+    <label class="actus-masque"><input type="checkbox" class="actus-masque-lus" data-mode="afficher" checked><span>Afficher les lus</span></label>
+    <label class="actus-masque actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
     <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
       <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
       <span>S'abonner au flux RSS</span>
@@ -50,6 +52,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -63,6 +69,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -78,6 +88,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -91,6 +105,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -106,6 +124,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -119,6 +141,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -134,6 +160,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -147,6 +177,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -162,6 +196,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -175,6 +213,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -190,6 +232,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -203,6 +249,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -218,6 +268,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Actu-Environnement">
@@ -231,6 +285,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -246,6 +304,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="Reporterre">
@@ -259,6 +321,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -274,6 +340,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -287,6 +357,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -302,6 +376,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -315,6 +393,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -330,6 +412,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -343,6 +429,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -358,6 +448,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -371,6 +465,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
@@ -386,6 +484,10 @@ hide:
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
       </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
     </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)">
@@ -399,6 +501,10 @@ hide:
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
         <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
       </button>
     </div>
   </div>
