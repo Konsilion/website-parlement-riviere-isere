@@ -20,7 +20,7 @@
     display: none !important;
 }
 
-/* --- En-tête : abonnement au flux, flottant en haut à droite ----- */
+/* --- En-tête : abonnement au flux, sur la ligne du titre --------- */
 .actus-tete::after {
     content: "";
     display: block;
@@ -30,7 +30,8 @@
 .md-typeset .actus-tete .actus-rss,
 .actus-tete .actus-rss {
     float: right;
-    margin: -26px 0 14px 18px;
+    /* Remonté de 95 px : le bouton partage la ligne du titre h1 de la page. */
+    margin: -95px 0 14px 18px;
 }
 
 /* --- Intro ------------------------------------------------------- */
@@ -623,10 +624,18 @@
 
     .md-typeset .actus-tete .actus-rss,
     .actus-tete .actus-rss {
-        float: none;
-        display: flex;
+        float: right;
+        display: inline-flex;
         width: fit-content;
-        justify-content: center;
-        margin: -28px 0 26px auto;
+        margin: -95px 0 14px 16px;
+    }
+}
+
+/* Écrans très étroits (≤ 350 px) : le bouton ne tient plus sur la ligne
+   du titre sans le recouvrir, il repasse juste sous le titre. */
+@media screen and (max-width: 350px) {
+    .md-typeset .actus-tete .actus-rss,
+    .actus-tete .actus-rss {
+        margin-top: -32px;
     }
 }
