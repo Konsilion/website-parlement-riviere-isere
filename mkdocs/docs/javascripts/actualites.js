@@ -1,5 +1,5 @@
-/* Page « Actualités » : filtre de sources, interrupteur « non lu / lu » et
-   croix « masquer la carte ».
+/* Page « Actualités » : menus « Sources » et « Affichage », interrupteur
+   « non lu / lu » et croix « masquer la carte ».
    Le site est statique : les états de lecture et de masquage vivent dans le
    localStorage du visiteur, jamais sur un serveur. Sans #actus-app dans la
    page, ce script ne fait rien. */
@@ -9,11 +9,30 @@
     var app = document.getElementById("actus-app");
     if (!app) { return; }
 
-    var dd = app.querySelector(".actus-dd");
-    var toggle = app.querySelector(".actus-dd-toggle");
-    var menu = app.querySelector(".actus-dd-menu");
-    var toutBtn = app.querySelector(".actus-dd-all");
-    var resume = app.querySelector(".actus-dd-resume");
+    /* Plusieurs menus déroulants cohabitent : « Sources » (une case par
+       média) et « Affichage » (les lus, les cartes masquées). Le menu des
+       sources est celui qui porte le bouton « Tout afficher ». */
+    var dds = Array.prototype.slice.call(app.querySelectorAll(".actus-dd"))
+        .map(function (racine) {
+            return {
+                racine: racine,
+                toggle: racine.querySelector(".actus-dd-toggle"),
+                menu: racine.querySelector(".actus-dd-menu"),
+                resume: racine.querySelector(".actus-dd-resume")
+            };
+        })
+        .filter(function (d) { return d.toggle && d.menu; });
+
+    var ddSources = dds.filter(function (d) {
+        return d.racine.querySelector(".actus-dd-all");
+    })[0] || dds[0];
+    var ddAffichage = dds.filter(function (d) { return d !== ddSources; })[0] || null;
+
+    var toggle = ddSources ? ddSources.toggle : null;
+    var menu = ddSources ? ddSources.menu : null;
+    var toutBtn = ddSources ? ddSources.racine.querySelector(".actus-dd-all") : null;
+    var resume = ddSources ? ddSources.resume : null;
+    var resumeAffichage = ddAffichage ? ddAffichage.resume : null;
     var compteur = app.querySelector(".actus-compteur-nb");
     var compteurMot = app.querySelector(".actus-compteur-mot");
     var compteurLus = app.querySelector(".actus-compteur-non-lus");
@@ -25,7 +44,7 @@
     var afficheMasqueesLabel = app.querySelector(".actus-masque--afficher");
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
-    if (!dd || !toggle || !menu || !cartes.length) { return; }
+    if (!toggle || !menu || !cartes.length) { return; }
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
@@ -175,11 +194,16 @@
 
     /* --- Filtres : sources, « afficher les lus », « afficher les
        masquées » ---------------------------------------------------- */
-    function ouvert() { return toggle.getAttribute("aria-expanded") === "true"; }
+    function ouvert(d) { return d.toggle.getAttribute("aria-expanded") === "true"; }
 
-    function ouvrir(etat) {
-        toggle.setAttribute("aria-expanded", etat ? "true" : "false");
-        menu.hidden = !etat;
+    function ouvrir(d, etat) {
+        d.toggle.setAttribute("aria-expanded", etat ? "true" : "false");
+        d.menu.hidden = !etat;
+    }
+
+    /* Un seul menu ouvert à la fois. */
+    function fermerAutres(garde) {
+        dds.forEach(function (d) { if (d !== garde) { ouvrir(d, false); } });
     }
 
     function filtre() {
@@ -251,6 +275,17 @@
                 resume.textContent = coches + (coches > 1 ? " sources" : " source");
             }
         }
+
+        /* Menu « Affichage » : rappelle d'un mot ce qui est écarté. */
+        if (resumeAffichage) {
+            var reglages = [];
+            if (masquerLusActif) { reglages.push("sans les lus"); }
+            if (montrerMasquees) { reglages.push("masquées"); }
+            resumeAffichage.textContent = reglages.length ? reglages.join(" · ") : "Tout";
+            if (ddAffichage) {
+                ddAffichage.toggle.classList.toggle("actif", reglages.length > 0);
+            }
+        }
     }
 
     /* --- Interactions -------------------------------------------- */
@@ -286,8 +321,19 @@
 
     toggle.addEventListener("click", function (e) {
         e.preventDefault();
-        ouvrir(!ouvert());
+        var etat = !ouvert(ddSources);
+        fermerAutres(ddSources);
+        ouvrir(ddSources, etat);
     });
+
+    if (ddAffichage) {
+        ddAffichage.toggle.addEventListener("click", function (e) {
+            e.preventDefault();
+            var etat = !ouvert(ddAffichage);
+            fermerAutres(ddAffichage);
+            ouvrir(ddAffichage, etat);
+        });
+    }
 
     cases.forEach(function (c) { c.addEventListener("change", filtre); });
 
@@ -315,14 +361,19 @@
     }
 
     document.addEventListener("click", function (e) {
-        if (ouvert() && !dd.contains(e.target)) { ouvrir(false); }
+        dds.forEach(function (d) {
+            if (ouvert(d) && !d.racine.contains(e.target)) { ouvrir(d, false); }
+        });
     });
 
     document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && ouvert()) {
-            ouvrir(false);
-            toggle.focus();
-        }
+        if (e.key !== "Escape") { return; }
+        dds.forEach(function (d) {
+            if (ouvert(d)) {
+                ouvrir(d, false);
+                d.toggle.focus();
+            }
+        });
     });
 
     filtre();

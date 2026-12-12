@@ -20,6 +20,19 @@
     display: none !important;
 }
 
+/* --- En-tête : abonnement au flux, flottant en haut à droite ----- */
+.actus-tete::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+.md-typeset .actus-tete .actus-rss,
+.actus-tete .actus-rss {
+    float: right;
+    margin: 2px 0 12px 18px;
+}
+
 /* --- Intro ------------------------------------------------------- */
 .md-typeset .actus-intro,
 .actus-intro {
@@ -159,6 +172,16 @@
     height: 15px;
     margin: 0;
     cursor: pointer;
+}
+
+/* Menu « Affichage » : les deux cases qui règlent ce que la page montre
+   (articles lus, cartes masquées). */
+.actus-dd--affichage .actus-dd-menu {
+    min-width: 236px;
+}
+
+.actus-dd--affichage .actus-dd-opt span {
+    white-space: nowrap;
 }
 
 .md-typeset .actus-compteur,
@@ -598,8 +621,11 @@
         margin-left: 0 !important;
     }
 
-    .actus-rss {
+    .md-typeset .actus-tete .actus-rss,
+    .actus-tete .actus-rss {
+        float: none;
         width: 100%;
         justify-content: center;
+        margin: 0 0 14px;
     }
 }
