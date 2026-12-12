@@ -1,5 +1,7 @@
-/* Page « Actualités » : filtre de sources (dropdown à cases à cocher).
-   Sans #actus-app dans la page, ce script ne fait rien. */
+/* Page « Actualités » : filtre de sources et repères « à lire / lu ».
+   Le site est statique : les états de lecture vivent dans le localStorage du
+   visiteur, jamais sur un serveur. Sans #actus-app dans la page, ce script ne
+   fait rien. */
 (function () {
     "use strict";
 
@@ -13,12 +15,81 @@
     var resume = app.querySelector(".actus-dd-resume");
     var compteur = app.querySelector(".actus-compteur-nb");
     var compteurMot = app.querySelector(".actus-compteur-mot");
-    var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
+    var compteurLus = app.querySelector(".actus-compteur-a-lire");
+    var compteurLusNb = app.querySelector(".actus-a-lire-nb");
+    var masqueLus = app.querySelector(".actus-masque-lus");
     var vide = app.querySelector(".actus-vide");
-    if (!dd || !toggle || !menu) { return; }
+    var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
+    if (!dd || !toggle || !menu || !cartes.length) { return; }
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
+    var CLE_LUS = "actus-lus.v1";
+    var CLE_MASQUE = "actus-masquer-lus.v1";
+
+    /* --- Mémoire du navigateur ------------------------------------ */
+    function lireLus() {
+        try {
+            var brut = window.localStorage.getItem(CLE_LUS);
+            var objet = brut ? JSON.parse(brut) : {};
+            return (objet && typeof objet === "object") ? objet : {};
+        } catch (e) { return {}; }
+    }
+
+    function ecrireLus(objet) {
+        try { window.localStorage.setItem(CLE_LUS, JSON.stringify(objet)); } catch (e) {}
+    }
+
+    function lireMasque() {
+        try { return window.localStorage.getItem(CLE_MASQUE) === "1"; } catch (e) { return false; }
+    }
+
+    function ecrireMasque(etat) {
+        try {
+            if (etat) { window.localStorage.setItem(CLE_MASQUE, "1"); }
+            else { window.localStorage.removeItem(CLE_MASQUE); }
+        } catch (e) {}
+    }
+
+    /* --- Clé stable d'une carte : son lien, sans ancre ------------ */
+    function cleDe(carte) {
+        var lien = carte.querySelector(".actus-card-lien");
+        if (!lien) { return ""; }
+        var href = lien.getAttribute("href") || "";
+        var hrefAbsolu;
+        try { hrefAbsolu = new URL(href, window.location.href).href; }
+        catch (e) { hrefAbsolu = href; }
+        return hrefAbsolu.split("#")[0];
+    }
+
+    var lus = lireLus();
+
+    /* Purge : un article sorti du flux ne laisse pas de trace. */
+    var vivants = {};
+    cartes.forEach(function (carte) { vivants[cleDe(carte)] = true; });
+    var purge = false;
+    Object.keys(lus).forEach(function (k) {
+        if (vivants[k] !== true) { delete lus[k]; purge = true; }
+    });
+    if (purge) { ecrireLus(lus); }
+
+    /* --- Rendu de l'état d'une carte ------------------------------ */
+    function estLu(carte) { return lus[cleDe(carte)] === true; }
+
+    function dessiner(carte) {
+        var lu = estLu(carte);
+        carte.classList.toggle("est-lu", lu);
+        var boutons = carte.querySelectorAll(".actus-etat");
+        Array.prototype.forEach.call(boutons, function (b) {
+            var actif = (b.getAttribute("data-etat") === "lu") === lu;
+            b.classList.toggle("actif", actif);
+            b.setAttribute("aria-pressed", actif ? "true" : "false");
+        });
+    }
+
+    cartes.forEach(dessiner);
+
+    /* --- Filtre des sources + « masquer les lus » ----------------- */
     function ouvert() { return toggle.getAttribute("aria-expanded") === "true"; }
 
     function ouvrir(etat) {
@@ -30,16 +101,27 @@
         var actives = {};
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
+        var masquer = masqueLus ? masqueLus.checked : false;
         var nb = 0;
+        var aLire = 0;
 
         cartes.forEach(function (carte) {
-            var visible = actives[carte.getAttribute("data-source")] === true;
+            var parSource = actives[carte.getAttribute("data-source")] === true;
+            var lu = estLu(carte);
+            var visible = parSource && !(masquer && lu);
             carte.hidden = !visible;
-            if (visible) { nb += 1; }
+            if (visible) {
+                nb += 1;
+                if (!lu) { aLire += 1; }
+            }
         });
 
         if (compteur) { compteur.textContent = String(nb); }
         if (compteurMot) { compteurMot.textContent = nb === 1 ? "article" : "articles"; }
+        if (compteurLus && compteurLusNb) {
+            compteurLusNb.textContent = String(aLire);
+            compteurLus.hidden = nb === aLire;
+        }
         if (vide) { vide.hidden = nb !== 0; }
 
         var coches = cases.filter(function (c) { return c.checked; }).length;
@@ -56,6 +138,22 @@
         }
     }
 
+    /* --- Interactions -------------------------------------------- */
+    app.addEventListener("click", function (e) {
+        var bouton = e.target.closest ? e.target.closest(".actus-etat") : null;
+        if (!bouton) { return; }
+        e.preventDefault();
+        e.stopPropagation();
+        var carte = bouton.closest(".actus-card");
+        if (!carte) { return; }
+        var cle = cleDe(carte);
+        if (bouton.getAttribute("data-etat") === "lu") { lus[cle] = true; }
+        else { delete lus[cle]; }
+        ecrireLus(lus);
+        dessiner(carte);
+        filtre();
+    });
+
     toggle.addEventListener("click", function (e) {
         e.preventDefault();
         ouvrir(!ouvert());
@@ -66,6 +164,14 @@
     if (toutBtn) {
         toutBtn.addEventListener("click", function () {
             cases.forEach(function (c) { c.checked = true; });
+            filtre();
+        });
+    }
+
+    if (masqueLus) {
+        masqueLus.checked = lireMasque();
+        masqueLus.addEventListener("change", function () {
+            ecrireMasque(masqueLus.checked);
             filtre();
         });
     }

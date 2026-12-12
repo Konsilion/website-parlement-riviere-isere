@@ -167,6 +167,70 @@
     color: var(--actus-doux) !important;
 }
 
+.actus-compteur .actus-compteur-a-lire {
+    color: var(--actus-bleu) !important;
+    font-weight: 600;
+}
+
+/* --- Case « Masquer les lus » ------------------------------------ */
+.actus-masque {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    color: var(--actus-titre);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.md-typeset .actus-masque span,
+.actus-masque span {
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    color: inherit !important;
+}
+
+.actus-masque input {
+    accent-color: var(--actus-bleu);
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    cursor: pointer;
+}
+
+/* --- Accordéon d'information (fermé par défaut) ------------------ */
+.actus-info {
+    max-width: 44em;
+    margin: 0 0 26px;
+    padding: 0 16px 2px;
+    background: #f4f8fd;
+    border: 1px solid #d7e3f3;
+    border-radius: 12px;
+}
+
+.actus-info > summary {
+    cursor: pointer;
+    padding: 12px 0;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--actus-bleu);
+}
+
+.actus-info[open] > summary {
+    border-bottom: 1px solid #d7e3f3;
+    margin-bottom: 12px;
+}
+
+.md-typeset .actus-info p,
+.actus-info p {
+    margin: 0 0 12px !important;
+    font-size: 0.9rem !important;
+    line-height: 1.55 !important;
+    color: #4a5867 !important;
+}
+
 /* --- Abonnement au flux RSS -------------------------------------- */
 .md-typeset .actus-rss,
 .actus-rss {
@@ -216,12 +280,10 @@
 .actus-card {
     display: flex;
     flex-direction: column;
-    gap: 10px;
     background: #fff;
     border: 1px solid var(--actus-bord);
     border-radius: 14px;
-    padding: 20px;
-    text-decoration: none !important;
+    padding: 18px 20px 12px;
     color: inherit;
     transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
@@ -234,9 +296,80 @@
                 0 0 18px rgba(11, 67, 135, 0.22);
 }
 
-.actus-card:focus-visible {
+/* Le lien couvre le corps de la carte : tag, titre, résumé, date. */
+.actus-card-lien {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    text-decoration: none !important;
+    color: inherit;
+    transition: opacity 0.18s ease;
+}
+
+.actus-card-lien:focus-visible {
     outline: 2px solid var(--actus-bleu);
-    outline-offset: 2px;
+    outline-offset: 4px;
+    border-radius: 8px;
+}
+
+/* Carte lue : légèrement estompée, le survol la ravive. */
+.md-typeset .actus-card.est-lu .actus-card-lien,
+.actus-card.est-lu .actus-card-lien {
+    opacity: 0.55;
+}
+
+.actus-card.est-lu:hover .actus-card-lien {
+    opacity: 0.9;
+}
+
+/* --- Repères « à lire » / « lu » --------------------------------- */
+.actus-etats {
+    display: flex;
+    gap: 6px;
+    margin-top: 12px;
+    padding-top: 11px;
+    border-top: 1px solid #eef2f7;
+}
+
+.actus-etat {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--actus-doux);
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 5px 10px 5px 8px;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease,
+                border-color 0.15s ease;
+}
+
+.actus-etat svg {
+    width: 13px;
+    height: 13px;
+    flex: none;
+}
+
+.actus-etat:hover {
+    color: var(--actus-bleu);
+    border-color: var(--actus-bord);
+}
+
+.actus-etat:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 1px;
+}
+
+.actus-etat.actif {
+    color: #fff;
+    background: var(--actus-bleu);
+    border-color: var(--actus-bleu);
+    font-weight: 600;
 }
 
 .actus-tag {
