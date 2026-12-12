@@ -7,69 +7,9 @@ hide:
 
 Cette page se met à jour toute seule, toutes les quinze minutes, à partir des flux d'actualité suivis par le Parlement. Les titres renvoient vers les articles d'origine, chacun reste chez son média.
 
-Sources suivies : **Reporterre**, **SYMBHI (Isère et Drac)**, **Le Dauphiné Libéré**.
+Sources suivies : **Reporterre**, **SYMBHI (Isère et Drac)**, **Actu-Environnement**.
 
-*Flux en pause : Actu-Environnement.*
-
-## [Concours. Miss France 2027 : qui succédera à Hinaupoko Devèze ? Suivez la cérémonie avec nous](https://www.ledauphine.com/societe/2026/12/12/miss-france-2027-qui-succedera-a-hinaupoko-deveze-suivez-la-ceremonie-avec-nous)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Le titre de Miss France 2027 sera remis ce samedi soir au Futuroscope. Suivez avec nous la cérémonie, retransmise en direct sur TF1 et présentée par l'indéboulonnable Jean-Pierre Foucault.
-
-## [Savoie. Cryptomonnaies, enlèvement et séquestration : l’affaire à Challes-les-Eaux connaît un nouveau rebondissement](https://www.ledauphine.com/faits-divers-justice/2026/12/12/cryptomonnaies-enlevement-et-sequestration-l-affaire-a-challes-les-eaux-connait-un-nouveau-rebondissement)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-L’enquête sur l’enlèvement lié aux cryptomonnaies à Challes-les-Eaux prend une nouvelle dimension. Quatre suspects supplémentaires viennent d’être mis en examen par le parquet national anti-criminalité organisée. Deux d’entre eux ont été…
-
-## [Savoie. « Les mots nous manquent, ça aurait pu être nous » : forte émotion à Tignes après la mort d’un moniteur de ski en hors-piste](https://www.ledauphine.com/faits-divers-justice/2026/12/12/les-mots-nous-manquent-ca-aurait-pu-etre-nous-forte-emotion-a-tignes-apres-la-mort-d-un-moniteur-de-ski-en-hors-piste)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Retrouvé mort samedi matin dans le secteur des Tufs, à Tignes, un moniteur de ski de 30 ans aurait été enseveli à la suite d’une avalanche ou du détachement d’une corniche. Les circonstances de l’accident restent à déterminer. Sa…
-
-## [Disparition. Jean-Louis Calméjane, ancien commentateur du rugby sur France Télévisions, est mort à l'âge de 76 ans](https://www.ledauphine.com/sport/2026/12/12/jean-louis-calmejane-ancien-commentateur-du-rugby-sur-france-televisions-est-mort-a-l-age-de-76-ans)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Ancien commentateur du rugby sur Antenne 2 puis France Télévisions, Jean-Louis Calméjane est décédé à l'âge de 76 ans. Il était également spécialiste du golf.
-
-## [Haute-Savoie. Tentative de cambriolage à L’Auberge de Montmin, deux étoiles au Michelin : « L’alarme et les fumigènes ont bien fait le boulot »](https://www.ledauphine.com/faits-divers-justice/2026/12/12/l-auberge-de-montmin-deux-etoiles-au-michelin-victime-d-une-tentative-de-cambriolage-l-alarme-et-les-fumigenes-ont-bien-fait-le-boulot)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Un ou plusieurs individus ont brisé des fenêtres pour s’introduire, dans la nuit du 11 au 12 décembre, vers 3 heures du matin, à L’Auberge de Montmin, établissement doublement étoilé tenu par le couple Favario. Ils ont été mis en fuite par…
-
-## [Drôme. Affaire du docteur Pieniek : l’Ordre des médecins porte plainte et se constitue partie civile](https://www.ledauphine.com/faits-divers-justice/2026/12/12/affaire-du-docteur-pieniek-l-ordre-des-medecins-porte-plainte-et-se-constitue-partie-civile)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Deux jours après les révélations du Dauphiné Libéré sur la mise en examen pour agressions sexuelles sur mineurs du docteur romanais Pierre Pieniek, l’Ordre des médecins de la Drôme s’est réuni jeudi 10 décembre en conseil plénier. Sa…
-
-## [Internet. Emmanuel Macron, prince Harry, Angelina Jolie... Les passeports et visas de plusieurs personnalités exposés](https://www.ledauphine.com/science-et-technologie/2026/12/12/emmanuel-macron-prince-harry-angelina-jolie-les-passeports-et-visas-de-plusieurs-personnalites-exposes)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Un chercheur en cybersécurité dit avoir pu pénétrer dans le système d'immigration de six pays, et avoir accès aux passeports et visas de personnalités publiques.
-
-## [Savoie. Un asticot découvert dans un plat de pâtes dans un lycée, aucun cas d’infection alimentaire selon le chef d'établissement](https://www.ledauphine.com/education/2026/12/12/un-asticot-decouvert-dans-un-plat-de-pates-au-lycee-rene-perrin)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-La découverte d’un asticot dans un plat de pâtes servi aux internes du lycée René-Perrin, à Ugine, mercredi soir, a entraîné le retrait immédiat des plats et le lancement de plusieurs analyses. Le proviseur assure qu’aucun cas…
-
-## [Biathlon - Coupe du monde. Polémique sur la poursuite du Grand-Bornand : Éric Perrot déclassé après un imbroglio d'une heure](https://www.ledauphine.com/skichrono/2026/12/12/coupe-du-monde-au-grand-bornand-eric-perrot-va-t-il-prendre-sa-revanche-suivez-la-poursuite-hommes)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Gros imbroglio ce samedi, au Grand-Bornand, après la victoire du Norvégien Sturla Holm Laegreid lors de la poursuite. Le jury a mis plus d'une heure pour délibérer sur le sprint pour la troisième place entre Eric Perrot et le Suédois…
-
-## [Consommation. « On va vers de fortes augmentations » : déjà 30 000 lockers en France, un danger pour nos centres-villes ?](https://www.ledauphine.com/economie/2026/12/12/lockers-un-danger-pour-nos-centres-villes)
-
-*Le Dauphiné Libéré, 12 décembre 2026*
-
-Pratiques et accessibles, les consignes automatiques pour récupérer les colis investissent nos villes. Pourtant, leur installation n’est pas si anodine. Analyse.
+*Flux en pause : Le Dauphiné Libéré.*
 
 ## [S'émouvoir, c'est déjà résister](https://reporterre.net/S-emouvoir-c-est-deja-resister)
 
@@ -101,6 +41,36 @@ La sixième étape des négociations, terminée jeudi 10 décembre, n'a pas fait
 
 Le Sénat prépare son cadeau de Noël à l'usine de retraitement de La Hague (Manche). La chambre haute examinera, le 14 décembre, le projet de loi portant diverses dispositions relatives au secteur nucléaire. Adopté en commission des…
 
+## [JO Alpes 2030 : la feuille de route environnementale chiffre son plafond carbone](https://www.actu-environnement.com/ae/news/jo-hiver-alpes-2030-feuille-route-environnementale-carbone-48918.php4#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+En avril, le Gouvernement se donnait jusqu'en juin pour chiffrer l'empreinte carbone maximale des Jeux olympiques et paralympiques d'hiver Alpes 2030. La version définitive de la feuille de route environnement, adoptée lundi 7 décembre par…
+
+## [L'inaction climatique, un risque majeur pour l'économie française](https://www.actu-environnement.com/ae/news/rapport-inaction-climatique-economie-ministre-roland-lescure-48920.php4#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+Alors que les catastrophes naturelles ont déjà coûté plus de 7 milliards d'euros en 2026, un rapport de la direction générale du Trésor montre qu'une adaptation anticipée et ciblée permettra de limiter la facture économique du changement…
+
+## [Le Gouvernement cible 15 actions prioritaires pour l'eau](https://www.actu-environnement.com/ae/news/gouvernement-cible-quinze-actions-prioritaires-eau-48919.php4#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+Des réflexions engagées à l'occasion des conférences territoriales sur l'eau, le Gouvernement a dégagé 15 actions qu'il souhaite prioriser. Elles s'inscrivent dans la continuité du plan eau, pour lequel 41 actions sont finalisées sur 53.
+
+## [Le chiffre du jour : 68 milliards d'euros](https://www.actu-environnement.com/dit-aujourdhui/1855.html#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+C'est le montant des pertes économiques que les onze aciéries les plus émettrices de l'Union européenne pourraient éviter au cours de la prochaine décennie, selon les travaux du Centre for Research on Energy and Clean Air (CREA) publiés le…
+
+## [Mode ultra-express : les critères de définition mis en consultation](https://www.actu-environnement.com/ae/news/mode-ultra-express-criteres-definition-consultation-48917.php4#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+Le ministère de la Transition écologique met en consultation du 9 décembre 2026 au 15 janvier 2027, un projet de décret et un projet d'arrêté qui appliquent la loi du 8 juillet 2026 visant à réduire l'impact environnemental de l'industrie…
+
 ## [« Un sac Vuitton contre de la soupe de courges » : l'hiver 2027 vu par Alessandro Pignocchi](https://reporterre.net/Un-sac-Vuitton-contre-de-la-soupe-de-courges-l-hiver-2027-vu-par-Alessandro-Pignocchi)
 
 *Reporterre, 11 décembre 2026*
@@ -118,6 +88,12 @@ Le Rassemblement national s'obstine à vouloir relancer l'exploration et l'explo
 *Reporterre, 11 décembre 2026*
 
 Que faire du graphite radioactif des anciens réacteurs de la filière uranium naturel graphite gaz ( UNGG ) de Chinon, en Indre-et-Loire ? Dans un avis publié le 4 décembre, l'Autorité environnementale (Ae) examine les projets d' EDF pour…
+
+## [Chauffage au bois : une pollution mesurée jusque dans les logements](https://www.actu-environnement.com/ae/news/chauffage-bois-pollution-air-interieur-48916.php4#xtor=RSS-6)
+
+*Actu-Environnement, 11 décembre 2026*
+
+Les inserts et poêles à bûches peuvent dégrader l'air autour des maisons, et aussi celui que respirent leurs occupants. C'est ce que montre la campagne de mesures menée par l'association Respire avec le CNRS dans 53 maisons individuelles…
 
 ## [Bovins et été caniculaire : une surmortalité de 60 % la dernière semaine de juin 2026](https://reporterre.net/Bovins-morts-de-chaud-une-surmortalite-de-60-la-derniere-semaine-de-juin-2026)
 
