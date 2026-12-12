@@ -241,9 +241,10 @@
 }
 
 /* --- Accordéon d'information (fermé par défaut) ------------------ */
+.md-typeset .actus-info,
 .actus-info {
     max-width: 44em;
-    margin: 0 0 26px;
+    margin: 28px 0 0;
     padding: 0 16px 2px;
     background: #f4f8fd;
     border: 1px solid #d7e3f3;
