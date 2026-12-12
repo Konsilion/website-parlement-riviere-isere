@@ -51,13 +51,21 @@
     var CLE_LUS = "actus-lus.v1";
     var CLE_MASQUE = "actus-masquer-lus.v1";
     var CLE_AFFICHE_LUS = "actus-afficher-lus.v1";
+    var CLE_SEULS_LUS = "actus-lus-seuls.v1";
     var CLE_MASQUEES = "actus-masquees.v1";
     var CLE_AFFICHE = "actus-afficher-masquees.v1";
 
-    /* Deux gabarits de page coexistent : l'ancien « Masquer les lus »
-       (case décochée au repos) et le nouveau « Afficher les lus » (case
-       cochée par défaut). Le HTML le dit lui-même : data-mode="afficher". */
-    var modeAfficher = !!(masqueLus && masqueLus.getAttribute("data-mode") === "afficher");
+    /* Trois gabarits de page se succèdent, le HTML porte le sens :
+       - sans data-mode : « Masquer les lus », case décochée au repos,
+         cochée = les lus disparaissent ;
+       - data-mode="afficher" : case cochée par défaut, cochée = les lus
+         restent affichés avec les non lus ;
+       - data-mode="seuls" (courant) : case décochée par défaut, filtre
+         exclusif — décochée on ne voit que les non lus, cochée on ne voit
+         que les lus. */
+    var modeSeuls = !!(masqueLus && masqueLus.getAttribute("data-mode") === "seuls");
+    var modeAfficher = !modeSeuls && !!(masqueLus
+        && masqueLus.getAttribute("data-mode") === "afficher");
 
     /* --- Mémoire du navigateur ------------------------------------ */
     function lireLus() {
@@ -74,6 +82,9 @@
 
     function lireMasque() {
         try {
+            if (modeSeuls) {
+                return window.localStorage.getItem(CLE_SEULS_LUS) === "1";
+            }
             if (modeAfficher) {
                 var brut = window.localStorage.getItem(CLE_AFFICHE_LUS);
                 return brut === null ? true : brut === "1";
@@ -84,6 +95,10 @@
 
     function ecrireMasque(etat) {
         try {
+            if (modeSeuls) {
+                window.localStorage.setItem(CLE_SEULS_LUS, etat ? "1" : "0");
+                return;
+            }
             if (modeAfficher) {
                 window.localStorage.setItem(CLE_AFFICHE_LUS, etat ? "1" : "0");
                 return;
@@ -211,14 +226,14 @@
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
 
-        /* Case des lus : dans le nouveau gabarit « Afficher les lus » elle
-           est toujours visible (cochée par défaut) ; dans l'ancien
-           « Masquer les lus » elle n'apparaît qu'une fois un article lu. */
+        /* Case des lus : toujours visible dans les gabarits « Afficher les
+           lus » (afficher et seuls) ; dans l'ancien « Masquer les lus » elle
+           n'apparaît qu'une fois un article lu. */
         var lusTotal = cartes.filter(estLu).length;
         if (masqueLusLabel) {
-            masqueLusLabel.hidden = modeAfficher ? false : (lusTotal === 0);
+            masqueLusLabel.hidden = (modeAfficher || modeSeuls) ? false : (lusTotal === 0);
         }
-        if (!modeAfficher && masqueLus && lusTotal === 0 && masqueLus.checked) {
+        if (!modeAfficher && !modeSeuls && masqueLus && lusTotal === 0 && masqueLus.checked) {
             masqueLus.checked = false;
             ecrireMasque(false);
         }
@@ -231,9 +246,12 @@
             ecrireAffiche(false);
         }
 
-        /* Cochée = lus affichés (nouveau gabarit) ou lus masqués (ancien). */
+        /* Cochée = lus affichés (gabarit « afficher ») ou lus masqués
+           (ancien gabarit). En mode « seuls », la case est un choix
+           exclusif : décochée on ne garde que les non lus. */
+        var seulsLus = !!(modeSeuls && masqueLus && masqueLus.checked);
         var masquerLusActif = masqueLus
-            ? (modeAfficher ? !masqueLus.checked : masqueLus.checked)
+            ? (modeAfficher ? !masqueLus.checked : (!modeSeuls && masqueLus.checked))
             : false;
         var montrerMasquees = afficheMasquees ? afficheMasquees.checked : false;
         var nb = 0;
@@ -243,8 +261,9 @@
             var parSource = actives[carte.getAttribute("data-source")] === true;
             var lu = estLu(carte);
             var masquee = estMasquee(carte);
-            var visible = parSource && !(masquerLusActif && lu)
-                          && (montrerMasquees || !masquee);
+            var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
+                                       : !(masquerLusActif && lu);
+            var visible = parSource && parLecture && (montrerMasquees || !masquee);
             carte.hidden = !visible;
             if (visible) {
                 nb += 1;
@@ -259,7 +278,7 @@
             if (compteurLusMot) {
                 compteurLusMot.textContent = nonLus === 1 ? "non lu" : "non lus";
             }
-            compteurLus.hidden = nb === nonLus;
+            compteurLus.hidden = nonLus === 0 || nb === nonLus;
         }
         if (vide) { vide.hidden = nb !== 0; }
 
@@ -276,14 +295,19 @@
             }
         }
 
-        /* Menu « Affichage » : rappelle d'un mot ce qui est écarté. */
+        /* Menu « Affichage » : rappelle d'un mot ce qui est montré. */
         if (resumeAffichage) {
             var reglages = [];
-            if (masquerLusActif) { reglages.push("sans les lus"); }
+            if (modeSeuls) {
+                reglages.push(seulsLus ? "lus seuls" : "non lus");
+            } else if (masquerLusActif) {
+                reglages.push("sans les lus");
+            }
             if (montrerMasquees) { reglages.push("masquées"); }
             resumeAffichage.textContent = reglages.length ? reglages.join(" · ") : "Tout";
             if (ddAffichage) {
-                ddAffichage.toggle.classList.toggle("actif", reglages.length > 0);
+                ddAffichage.toggle.classList.toggle("actif",
+                    modeSeuls ? (seulsLus || montrerMasquees) : reglages.length > 0);
             }
         }
     }
