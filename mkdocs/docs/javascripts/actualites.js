@@ -47,11 +47,11 @@
     if (!toggle || !menu || !cartes.length) { return; }
 
     /* Pagination des cartes : même mécanique que les grilles Konnect
-       (médiathèque), en BAS de grille seulement, 12 cartes par page pour
-       tous les visiteurs. Un ancien gabarit de page (encore en ligne
-       pendant la propagation du CSS/JS) porte une barre de plus en haut et
-       un sélecteur de taille : la barre du haut est alors rendue comme les
-       autres, et le sélecteur reste sans effet (12 par défaut). */
+       (médiathèque), 12 cartes par page pour tous les visiteurs. Depuis le
+       13/12/2026 (demande CEO) DEUX barres, une au-dessus de la grille
+       (#actus-pagination-top) et une en dessous (#actus-pagination) : le JS
+       rend les deux avec le même contenu. Une page sans barre du haut reste
+       valide (le tableau `navs` filtre les absentes). */
     var navHaut = app.querySelector("#actus-pagination-top");
     var navBas = app.querySelector("#actus-pagination");
     var paginationActive = !!navBas;
@@ -71,6 +71,12 @@
        plus »), d'où une nouvelle clé et l'effacement de l'ancienne. */
     var CLE_AFFICHE = "actus-masquees-seules.v1";
     var CLE_AFFICHE_ANCIENNE = "actus-afficher-masquees.v1";
+    /* Sources décochées dans le menu « Sources » (13/12/2026, demande CEO :
+       retrouver ses réglages après un rafraîchissement). Objet
+       { "nom de la source": true } = les sources MASQUÉES. On mémorise les
+       sources écartées, pas celles gardées : une source nouvelle dans le
+       classeur apparaît ainsi cochée par défaut chez tout le monde. */
+    var CLE_SOURCES = "actus-sources.v1";
 
     /* Trois gabarits de page se succèdent, le HTML porte le sens :
        - sans data-mode : « Masquer les lus », case décochée au repos,
@@ -159,6 +165,28 @@
         } catch (e) {}
     }
 
+    /* Sources décochées : lues au chargement, réécrites à chaque clic. */
+    function lireSourcesEcartees() {
+        try {
+            var brut = window.localStorage.getItem(CLE_SOURCES);
+            if (!brut) { return null; }
+            var objet = JSON.parse(brut);
+            return (objet && typeof objet === "object") ? objet : null;
+        } catch (e) { return null; }
+    }
+
+    function ecrireSourcesEcartees() {
+        var ecartees = {};
+        var n = 0;
+        cases.forEach(function (c) {
+            if (!c.checked) { ecartees[c.value] = true; n += 1; }
+        });
+        try {
+            if (n) { window.localStorage.setItem(CLE_SOURCES, JSON.stringify(ecartees)); }
+            else { window.localStorage.removeItem(CLE_SOURCES); }
+        } catch (e) {}
+    }
+
     /* --- Clé stable d'une carte : son lien, sans ancre ------------ */
     function cleDe(carte) {
         var lien = carte.querySelector(".actus-card-lien");
@@ -243,6 +271,22 @@
         dds.forEach(function (d) { if (d !== garde) { ouvrir(d, false); } });
     }
 
+    /* Remonte à la grille après un changement de page (13/12/2026, demande
+       CEO) : sans cela, cliquer « 2 » en bas de page laissait le visiteur
+       sur la pagination du bas, devant des cartes qu'il ne voyait pas.
+       On vise la barre du haut quand la page en porte une, sinon le haut de
+       la grille, en déduisant la hauteur de l'en-tête collant du site. */
+    function remonterEnHaut() {
+        var ancre = document.getElementById("actus-pagination-top")
+            || app.querySelector(".actus-bar") || app;
+        var y = ancre.getBoundingClientRect().top + window.pageYOffset - 76;
+        try {
+            window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+        } catch (e) {
+            window.scrollTo(0, Math.max(0, y));
+        }
+    }
+
     /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
     function rendrePagination(totalPages) {
         if (!paginationActive) { return; }
@@ -303,7 +347,10 @@
                         } else {
                             pageCourante = parseInt(cible, 10) || 0;
                         }
-                        if (pageCourante !== avant) { filtre(); }
+                        if (pageCourante !== avant) {
+                            filtre();
+                            remonterEnHaut();
+                        }
                     });
                 });
         });
@@ -480,11 +527,26 @@
         });
     }
 
-    cases.forEach(function (c) { c.addEventListener("change", changerFiltre); });
+    /* Restauration des sources écartées AVANT le premier rendu : le visiteur
+       retrouve sa sélection au rechargement, comme ses articles lus. */
+    var sourcesEcartees = lireSourcesEcartees();
+    if (sourcesEcartees) {
+        cases.forEach(function (c) {
+            if (sourcesEcartees[c.value] === true) { c.checked = false; }
+        });
+    }
+
+    cases.forEach(function (c) {
+        c.addEventListener("change", function () {
+            ecrireSourcesEcartees();
+            changerFiltre();
+        });
+    });
 
     if (toutBtn) {
         toutBtn.addEventListener("click", function () {
             cases.forEach(function (c) { c.checked = true; });
+            ecrireSourcesEcartees();
             changerFiltre();
         });
     }
@@ -528,7 +590,7 @@
        petit fichier .json téléchargé, puis rechargé ailleurs. Aucune
        donnée ne part vers un serveur. */
     var CLES_PROFIL = [CLE_LUS, CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS,
-        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE];
+        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_SOURCES];
     var info = app.querySelector(".actus-info");
 
     if (info) {

@@ -675,6 +675,13 @@
     display: none;
 }
 
+/* Barre du haut (13/12/2026, demande CEO) : même dessin que celle du bas,
+   mais collée à la grille par une marge BASSE et non haute. */
+.actus-pagination#actus-pagination-top {
+    margin-top: 0.15rem;
+    margin-bottom: 1.1rem;
+}
+
 .actus-page-btn,
 .actus-page-num {
     min-width: 2.1rem;
