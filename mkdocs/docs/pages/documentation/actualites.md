@@ -7,12 +7,19 @@ hide:
 ---
 
 <div id="actus-app" class="actus">
-  <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
+  <div class="actus-tete">
+    <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
+      <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
+      <span>S'abonner au flux RSS</span>
+    </a>
+    <p class="actus-intro">L'eau, les rivières et le territoire, dans les médias que nous suivons.</p>
+  </div>
 
   <details class="actus-info">
     <summary>Comment marchent le repère « non lu / lu » et la croix</summary>
-    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante. La case « Afficher les lus », cochée par défaut, garde les articles déjà lus dans la page : décochez-la pour ne voir que les non lus.</p>
-    <p>La croix, en bas à droite d'une carte, la masque : elle quitte la page jusqu'à ce que la case « Afficher les masquées » soit cochée.</p>
+    <p>Sur chaque carte, un interrupteur à deux positions : à gauche « non lu », à droite « lu ». Un clic le bascule, et votre choix est retrouvé la fois suivante.</p>
+    <p>Le menu « Affichage » règle ce que la page montre : la case « Afficher les lus », cochée par défaut, garde les articles déjà lus dans la page, décochez-la pour ne voir que les non lus.</p>
+    <p>La croix, en bas à droite d'une carte, la masque : elle quitte la page jusqu'à ce que la case « Afficher les masquées », dans le même menu, soit cochée.</p>
     <p>Cette mémoire est celle de votre navigateur, sur cet appareil : un article lu sur votre téléphone reste non lu sur votre ordinateur, et effacer les données du navigateur remet tout à zéro. Le Parlement ne reçoit aucune information sur vos lectures.</p>
   </details>
 
@@ -30,13 +37,18 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="SYMBHI (Isère et Drac)" checked><span>SYMBHI (Isère et Drac)</span></label>
       </div>
     </div>
+    <div class="actus-dd actus-dd--affichage">
+      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="actus-dd-affichage">
+        <span>Affichage</span>
+        <span class="actus-dd-resume">Tout</span>
+        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="actus-dd-menu" id="actus-dd-affichage" hidden>
+        <label class="actus-dd-opt"><input type="checkbox" class="actus-masque-lus" data-mode="afficher" checked><span>Afficher les lus</span></label>
+        <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
+      </div>
+    </div>
     <p class="actus-compteur"><span class="actus-compteur-nb">26</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
-    <label class="actus-masque"><input type="checkbox" class="actus-masque-lus" data-mode="afficher" checked><span>Afficher les lus</span></label>
-    <label class="actus-masque actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
-    <a class="actus-rss" href="https://parlement-isere.org/flux/parlement.xml" target="_blank" rel="noopener" title="S'abonner au flux RSS des actualités du Parlement">
-      <svg class="actus-rss-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4a16 16 0 0 1 16 16M4 11a9 9 0 0 1 9 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="5.5" cy="18.5" r="2" fill="currentColor"/></svg>
-      <span>S'abonner au flux RSS</span>
-    </a>
   </div>
 
   <div class="actus-grid">
