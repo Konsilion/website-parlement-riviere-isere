@@ -47,18 +47,16 @@
     if (!toggle || !menu || !cartes.length) { return; }
 
     /* Pagination des cartes : même mécanique que les grilles Konnect
-       (médiathèque) — barres ‹ numéros › en haut et en bas, choix du nombre
-       de cartes par page. Un ancien gabarit de page (encore en ligne pendant
-       la propagation du CSS/JS) ne porte ni barres ni sélecteur : la
-       pagination reste alors éteinte et toutes les cartes s'affichent. */
+       (médiathèque), en BAS de grille seulement, 12 cartes par page pour
+       tous les visiteurs. Un ancien gabarit de page (encore en ligne
+       pendant la propagation du CSS/JS) porte une barre de plus en haut et
+       un sélecteur de taille : la barre du haut est alors rendue comme les
+       autres, et le sélecteur reste sans effet (12 par défaut). */
     var navHaut = app.querySelector("#actus-pagination-top");
     var navBas = app.querySelector("#actus-pagination");
-    var tailleSelect = app.querySelector(".actus-page-taille select");
-    var paginationActive = !!(navHaut && navBas);
-    var pageTaille = paginationActive
-        ? ((tailleSelect && tailleSelect.value) ? tailleSelect.value : "12")
-        : "all";
+    var paginationActive = !!navBas;
     var pageCourante = 0;
+    var PAR_PAGE = 12;
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
@@ -236,15 +234,10 @@
     }
 
     /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
-    function taillePage() {
-        if (pageTaille === "all") { return Math.max(cartes.length, 1); }
-        return Math.max(parseInt(pageTaille, 10) || 12, 1);
-    }
-
     function rendrePagination(totalPages) {
         if (!paginationActive) { return; }
-        var navs = [navHaut, navBas];
-        if (pageTaille === "all" || totalPages <= 1) {
+        var navs = [navHaut, navBas].filter(function (nav) { return !!nav; });
+        if (totalPages <= 1) {
             navs.forEach(function (nav) { nav.innerHTML = ""; });
             return;
         }
@@ -365,7 +358,7 @@
         /* La tranche se calcule sur les cartes visibles APRÈS filtres, et la
            page courante est ramenée dans ses bornes si un filtre l'a fait
            disparaître (calque des grilles Konnect). */
-        var parPage = taillePage();
+        var parPage = PAR_PAGE;
         var totalPages = Math.max(1, Math.ceil(visibles.length / parPage));
         if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
         if (pageCourante < 0) { pageCourante = 0; }
@@ -488,13 +481,6 @@
         afficheMasquees.checked = lireAffiche();
         afficheMasquees.addEventListener("change", function () {
             ecrireAffiche(afficheMasquees.checked);
-            changerFiltre();
-        });
-    }
-
-    if (paginationActive && tailleSelect) {
-        tailleSelect.addEventListener("change", function () {
-            pageTaille = tailleSelect.value || "12";
             changerFiltre();
         });
     }

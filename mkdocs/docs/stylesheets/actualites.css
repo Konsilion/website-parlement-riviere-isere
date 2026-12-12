@@ -623,46 +623,7 @@
 
 /* --- Pagination des cartes (calque des grilles Konnect) ----------
    Même mécanique et même dessin que la médiathèque : barre ‹ numéros ›
-   en haut (dans la barre de filtres) et en bas (sous la grille), avec le
-   choix du nombre de cartes par page. Les deux barres portent le même
-   HTML et restent synchronisées par le script. */
-.actus-pagebar {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-    flex-wrap: wrap;
-}
-
-.actus-page-taille {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    margin: 0;
-    font-size: 0.85rem;
-    color: var(--actus-doux);
-    white-space: nowrap;
-}
-
-.actus-page-taille select {
-    width: auto;
-    margin: 0;
-    padding: 0.3rem 0.45rem;
-    font-family: inherit;
-    font-size: 0.85rem;
-    line-height: 1.2;
-    color: var(--actus-titre);
-    background: #fff;
-    border: 1px solid var(--actus-bord);
-    border-radius: 4px;
-    box-shadow: none;
-}
-
-.actus-page-taille select:focus {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: -1px;
-    border-color: var(--actus-bleu);
-}
-
+   sous la grille, 12 cartes par page. */
 .actus-pagination {
     display: flex;
     flex-wrap: wrap;
@@ -674,11 +635,6 @@
 
 .actus-pagination:empty {
     display: none;
-}
-
-.actus-pagination--haut {
-    margin-top: 0;
-    justify-content: flex-start;
 }
 
 .actus-page-btn,
