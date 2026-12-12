@@ -13,6 +13,7 @@ nav:
         - Scientifique : pages/commissions/scientifique/index.md
 
     - Documentation :
+        - Actualités : pages/documentation/actualites.md
         - pages/documentation/index.md
         - pages/documentation/liste_autres_collectifs.md
         - pages/documentation/services_informationnels.md
