@@ -24,9 +24,18 @@
         .filter(function (d) { return d.toggle && d.menu; });
 
     var ddSources = dds.filter(function (d) {
-        return d.racine.querySelector(".actus-dd-all");
+        return d.racine.classList.contains("actus-dd--sources");
+    })[0] || dds.filter(function (d) {
+        return !!d.racine.querySelector(".actus-dd-all");
     })[0] || dds[0];
-    var ddAffichage = dds.filter(function (d) { return d !== ddSources; })[0] || null;
+    /* Menu « Date » (13/12/2026) : identifié par sa classe, pas par sa place
+       dans la barre, sinon un troisième menu le confond avec « Affichage ». */
+    var ddDate = dds.filter(function (d) {
+        return d.racine.classList.contains("actus-dd--date");
+    })[0] || null;
+    var ddAffichage = dds.filter(function (d) {
+        return d !== ddSources && d !== ddDate;
+    })[0] || null;
 
     var toggle = ddSources ? ddSources.toggle : null;
     var menu = ddSources ? ddSources.menu : null;
@@ -77,6 +86,9 @@
        sources écartées, pas celles gardées : une source nouvelle dans le
        classeur apparaît ainsi cochée par défaut chez tout le monde. */
     var CLE_SOURCES = "actus-sources.v1";
+    /* Période affichée par le menu « Date » (13/12/2026). Valeur vide = toute
+       la période ; « 2026 » = l'année entière ; « 2026-12 » = le mois. */
+    var CLE_DATE = "actus-date.v1";
 
     /* Trois gabarits de page se succèdent, le HTML porte le sens :
        - sans data-mode : « Masquer les lus », case décochée au repos,
@@ -185,6 +197,81 @@
             if (n) { window.localStorage.setItem(CLE_SOURCES, JSON.stringify(ecartees)); }
             else { window.localStorage.removeItem(CLE_SOURCES); }
         } catch (e) {}
+    }
+
+    /* --- Période affichée (menu « Date ») ------------------------- */
+    var MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin",
+        "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+
+    function lireDate() {
+        try { return window.localStorage.getItem(CLE_DATE) || ""; } catch (e) { return ""; }
+    }
+
+    function ecrireDate(valeur) {
+        try {
+            if (valeur) { window.localStorage.setItem(CLE_DATE, valeur); }
+            else { window.localStorage.removeItem(CLE_DATE); }
+        } catch (e) {}
+    }
+
+    var dateFiltre = lireDate();
+    var libellesDate = { "": "Toutes" };
+
+    /* Menu construit à partir des dates RÉELLEMENT présentes sur les cartes,
+       une année puis ses mois, du plus récent au plus ancien. Un mois vide
+       n'apparaît pas, il ne sert donc à rien d'en proposer la liste. */
+    function construireMenuDate() {
+        if (!ddDate) { return; }
+        var zone = ddDate.menu.querySelector(".actus-dd-dates") || ddDate.menu;
+        var annees = {};
+        cartes.forEach(function (c) {
+            var jour = c.getAttribute("data-jour") || "";
+            if (jour.length < 7) { return; }
+            var an = jour.slice(0, 4);
+            var mo = jour.slice(5, 7);
+            if (!annees[an]) { annees[an] = {}; }
+            annees[an][mo] = true;
+        });
+        var liste = Object.keys(annees).sort().reverse();
+        var html = '<button type="button" class="actus-dd-date" data-date="">'
+            + 'Toutes les dates</button>';
+        liste.forEach(function (an) {
+            libellesDate[an] = an;
+            html += '<button type="button" class="actus-dd-date actus-dd-date--an"'
+                + ' data-date="' + an + '">Année ' + an + "</button>";
+            Object.keys(annees[an]).sort().reverse().forEach(function (mo) {
+                var libelle = (MOIS_COURTS[parseInt(mo, 10) - 1] || mo) + " " + an;
+                libellesDate[an + "-" + mo] = libelle;
+                html += '<button type="button" class="actus-dd-date actus-dd-date--mois"'
+                    + ' data-date="' + an + "-" + mo + '">' + libelle + "</button>";
+            });
+        });
+        zone.innerHTML = html;
+        Array.prototype.forEach.call(zone.querySelectorAll(".actus-dd-date"),
+            function (bouton) {
+                bouton.addEventListener("click", function () {
+                    dateFiltre = bouton.getAttribute("data-date") || "";
+                    ecrireDate(dateFiltre);
+                    ouvrir(ddDate, false);
+                    changerFiltre();
+                });
+            });
+    }
+
+    function dessinerMenuDate() {
+        if (!ddDate) { return; }
+        Array.prototype.forEach.call(
+            ddDate.menu.querySelectorAll(".actus-dd-date"),
+            function (bouton) {
+                var valeur = bouton.getAttribute("data-date") || "";
+                var actif = valeur === dateFiltre;
+                bouton.classList.toggle("actif", actif);
+                bouton.setAttribute("aria-pressed", actif ? "true" : "false");
+            });
+        if (ddDate.resume) {
+            ddDate.resume.textContent = libellesDate[dateFiltre] || dateFiltre;
+        }
+        ddDate.toggle.classList.toggle("actif", dateFiltre !== "");
     }
 
     /* --- Clé stable d'une carte : son lien, sans ancre ------------ */
@@ -412,6 +499,10 @@
 
         cartes.forEach(function (carte) {
             var parSource = actives[carte.getAttribute("data-source")] === true;
+            /* Période : la valeur mémorisée est un préfixe de la date ISO de
+               la carte (« 2026 » pour l'année, « 2026-12 » pour le mois). */
+            var jour = carte.getAttribute("data-jour") || "";
+            var parDate = dateFiltre === "" || jour.indexOf(dateFiltre) === 0;
             var lu = estLu(carte);
             var masquee = estMasquee(carte);
             var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
@@ -419,7 +510,8 @@
             /* Vue « masquées seules » : exclusive, et l'état de lecture n'y
                intervient pas (une carte masquée reste visible même lue). */
             if (montrerMasquees) { parLecture = true; }
-            if (parSource && parLecture && (montrerMasquees ? masquee : !masquee)) {
+            if (parSource && parDate && parLecture
+                    && (montrerMasquees ? masquee : !masquee)) {
                 visibles.push(carte);
                 if (!lu) { nonLus += 1; }
             }
@@ -483,6 +575,8 @@
                     modeSeuls ? (seulsLus || montrerMasquees) : reglages.length > 0);
             }
         }
+
+        dessinerMenuDate();
     }
 
     /* --- Interactions -------------------------------------------- */
@@ -529,6 +623,15 @@
             var etat = !ouvert(ddAffichage);
             fermerAutres(ddAffichage);
             ouvrir(ddAffichage, etat);
+        });
+    }
+
+    if (ddDate) {
+        ddDate.toggle.addEventListener("click", function (e) {
+            e.preventDefault();
+            var etat = !ouvert(ddDate);
+            fermerAutres(ddDate);
+            ouvrir(ddDate, etat);
         });
     }
 
@@ -595,7 +698,7 @@
        petit fichier .json téléchargé, puis rechargé ailleurs. Aucune
        donnée ne part vers un serveur. */
     var CLES_PROFIL = [CLE_LUS, CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS,
-        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_SOURCES];
+        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_SOURCES, CLE_DATE];
     var info = app.querySelector(".actus-info");
 
     if (info) {
@@ -730,5 +833,6 @@
         });
     }
 
+    construireMenuDate();
     filtre();
 })();
