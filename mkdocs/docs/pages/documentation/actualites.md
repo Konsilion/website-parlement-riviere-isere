@@ -23,6 +23,11 @@ hide:
       </button>
       <div class="actus-dd-menu" id="actus-dd-menu" hidden>
         <button type="button" class="actus-dd-all">Tout afficher</button>
+        <p class="actus-dd-groupe">Établissements publics</p>
+        <label class="actus-dd-opt"><input type="checkbox" value="Agence de l&#x27;eau Rhône Méditerranée Corse" checked><span>Agence de l'eau Rhône Méditerranée Corse</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="EPTB Isère" checked><span>EPTB Isère</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="Parc naturel régional du Vercors" checked><span>Parc naturel régional du Vercors</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="SYMBHI (Isère et Drac)" checked><span>SYMBHI (Isère et Drac)</span></label>
         <p class="actus-dd-groupe">Collectivités</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Arlysère" checked><span>Arlysère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="CC Bièvre Est" checked><span>CC Bièvre Est</span></label>
@@ -35,11 +40,6 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="Département de l&#x27;Isère" checked><span>Département de l'Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Grenoble-Alpes Métropole" checked><span>Grenoble-Alpes Métropole</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Saint-Marcellin Vercors Isère Communauté" checked><span>Saint-Marcellin Vercors Isère Communauté</span></label>
-        <p class="actus-dd-groupe">Établissements publics</p>
-        <label class="actus-dd-opt"><input type="checkbox" value="Agence de l&#x27;eau Rhône Méditerranée Corse" checked><span>Agence de l'eau Rhône Méditerranée Corse</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" value="EPTB Isère" checked><span>EPTB Isère</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" value="Parc naturel régional du Vercors" checked><span>Parc naturel régional du Vercors</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" value="SYMBHI (Isère et Drac)" checked><span>SYMBHI (Isère et Drac)</span></label>
         <p class="actus-dd-groupe">Médias</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Le Dauphiné Libéré" checked><span>Le Dauphiné Libéré</span></label>
       </div>
