@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797169595.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « C’était très violent » : une femme de 79 ans agressée en pleine rue à Vienne samedi après-midi</span>
+      <span class="actus-texte">L’individu a essayé de lui arracher un collier puis son téléphone, et l’a traînée par terre devant de nombreux témoins. Il a rapidement été interpellé par la police.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/le-trail-du-lac-de-paladru-recherche-ses-benevoles-pour-l-edition-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B55299CA-CD32-46AB-B501-1B9E0F724F29/NW_listB/le-trail-du-lac-de-paladru-recherche-ses-benevoles-pour-l-edition-2027-1797169076.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -458,25 +477,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A82EB18-9252-4CFC-ABAF-099279AE5C88/NW_listB/a-partir-du-black-friday-on-monte-a-2-600-colis-par-jour-dans-les-coulisses-de-la-poste-pour-le-rush-des-fetes-de-fin-d-annee-1797097615.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vienne. « À partir du Black Friday, on monte à 2 600 colis par jour » : dans les coulisses de La Poste pour le rush des fêtes de fin d’année</span>
       <span class="actus-texte">C’est la période faste à La Poste. Au centre de tri de Vienne, le nombre de colis a quasiment doublé depuis fin novembre avec 2 400 paquets qui transitent chaque jour. Reportage au cœur de la machine à livrer les cadeaux de Noël.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/les-derbies-font-partie-de-l-adn-integrante-de-notre-sport" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/990F8717-547F-48A9-9B30-621FB9A241D9/NW_listB/les-derbies-font-partie-de-l-adn-integrante-de-notre-sport-voiron-vinay-un-choc-au-sommet-1797098505.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Fédérale 2. « Les derbies font partie de l’ADN intégrante de notre sport » : Voiron - Vinay, un choc au sommet</span>
-      <span class="actus-texte">Avant le derby et le choc de la 11e journée de la poule 3 de Fédérale 2 entre Voiron (2e , 36 points) et Vinay (3e , 34 points) ce dimanche (14h45), Maxime De Lajudie (SOV) et Abel Mandiangu Dibala (USV) ont été interrogés sur cette rencontre. Le premier espère, qu’à domicile, son…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
