@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/le-fctc-renverse-sud-lyonnais-au-terme-d-un-final-haletant" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64E91949-309D-4D11-9A13-D18F75F7B222/NW_listB/notre-esprit-de-groupe-fait-notre-force-la-tour-saint-clair-renverse-sud-lyonnais-au-terme-d-un-final-haletant-1797199923.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Régional 2. « Notre esprit de groupe fait notre force » : La Tour/Saint-Clair renverse Sud Lyonnais au terme d’un final haletant</span>
+      <span class="actus-texte">Au terme d’une rencontre riche en rebondissements, le FC La Tour/Saint-Clair a décroché une précieuse victoire face à Sud Lyonnais (3-2) samedi. Les Nord-Isérois ont fait preuve de caractère pour renverser…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/le-rcsj-s-offre-son-cadeau-de-fin-d-annee" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B9847967-2023-4B39-8476-8CCBCEB4AAE5/NW_listB/une-victoire-et-le-bonus-offensif-les-saint-jeannais-s-offrent-un-cadeau-de-noel-avant-l-heure-contre-andrezieux-boutheon-1797199663.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,25 +342,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/je-ne-peux-pas-me-permettre-de-depenser-200-euros-dans-des-cadeaux-l-association-du-village-2-organise-un-noel-solidaire-a-echirolles" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/35E70896-1051-42BE-8237-192C5DB9A906/NW_listB/je-ne-peux-pas-me-permettre-de-depenser-200-euros-dans-des-cadeaux-l-association-du-village-2-organise-un-noel-solidaire-a-echirolles-1797192344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. « Je ne peux pas me permettre de dépenser 200 euros dans des cadeaux » : l’association du Village 2 organise un Noël solidaire à Échirolles</span>
-      <span class="actus-texte">L’association solidaire du Village 2 a organisé, samedi 12 décembre, une journée de Noël à la maison des habitants Jacques-Prévert d’Échirolles. Une centaine de personnes se sont réunies afin de partager…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BDBFD93-E4B5-47A7-B008-F102A46F2A8A/NW_listB/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives-1797182794.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -382,7 +382,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797194745.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797200623.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">CHU Grenoble Alpes. Rénovation de l'hôpital Michallon : nouveau parking, bâtiment de 7 niveaux... Ce qui est prévu jusqu'en 2035</span>
       <span class="actus-texte">C’est un projet immobilier colossal qu’a lancé, en 2023, le CHU Grenoble Alpes. Pour rénover le site Michallon, construit en 1972, et dont le bâtiment de 161 000 m² ne répondait plus aux normes de sécurité…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
