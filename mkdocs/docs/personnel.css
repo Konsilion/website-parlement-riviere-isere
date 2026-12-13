@@ -284,8 +284,19 @@ body.ksln-embed .md-content {
 }
 
 body.ksln-embed .md-content__inner {
-    margin: 1.2rem 0.8rem !important;
-    padding-top: 0 !important;
+    /* Le premier bloc démarrait à -12 px (coins arrondis des filtres coupés
+       par le bord de l'iframe) : deux marges négatives se cumulaient, celle
+       du conteneur mkdocs et celle de `.actus` (écrite pour la page
+       Actualités, qui tire son bloc sous son titre). En mode embarqué, le
+       titre n'est plus là : on remet la marge à zéro et on rend l'air
+       nécessaire au-dessus du premier bloc. La mesure de hauteur faite par
+       embed.js part des enfants, elle suit ce rembourrage. */
+    margin: 0 0.8rem !important;
+    padding-top: 20px !important;
+}
+
+body.ksln-embed .actus {
+    margin-top: 0 !important;
 }
 
 body.ksln-embed .md-content__inner::before {

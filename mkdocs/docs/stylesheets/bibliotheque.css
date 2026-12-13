@@ -64,121 +64,99 @@
     box-shadow: 0 0 0 1px var(--actus-bleu);
 }
 
-/* --- Pastille de type, en haut de carte ------------------------- */
-/* Couleurs par type : le fond, la bordure et le texte forment une
-   pastille discrète, lisible en clair (contraste du texte ≥ 4,5:1 sur
-   son fond). La teinte suit la médiathèque du Parlement (bleu Word pour
-   les rapports, gris pour les documents, orange pour les présentations,
-   violet pour l'audio) et se décline dans le même esprit. */
+/* --- Étiquette de type, en haut de carte ------------------------ */
+/* Même objet que l'étiquette de source des cartes d'Actualités
+   (.actus-tag) : un pavé bleu plein, à angles droits, collé au bord
+   gauche de la carte, cerné de blanc en haut, à droite et en bas, texte
+   blanc en capitales. Pas de liseré à gauche : ce bord touche le filet
+   de la carte. Les marges négatives annulent le rembourrage de la
+   carte, sinon le pavé flotte au lieu de tenir au cadre. */
 .biblio-type {
     align-self: flex-start;
     display: inline-block;
     flex: none;
-    max-width: 100%;
-    padding: 2px 9px 2px;
-    font-size: 11px !important;
-    line-height: 1.45 !important;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    border: 1px solid #d9d9dc;
-    border-radius: 100px;
-    background: #f0f0f1;
-    color: #5a5a5e;
+    max-width: calc(100% + var(--actus-pad));
+    margin-left: calc(-1 * var(--actus-pad));
+    padding: 3px 14px 4px var(--actus-pad);
+    font-size: 0.66rem !important;
+    line-height: 1.25 !important;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--actus-bleu-fond);
+    border: 0 solid #fff;
+    border-width: 2px 2px 2px 0;
+    border-radius: 0;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
 }
 
-.biblio-type--rapport {
-    background: #e3ecf7;
-    border-color: #c3d3eb;
+/* Palette des types : elle ne colore plus l'étiquette de carte, bleue
+   pour tous les types, mais les Puces du menu « Type » (chaque option
+   garde sa couleur et se repère d'un coup d'œil). Le sélecteur exige la
+   classe de la puce, sinon il repeindrait le texte de l'étiquette. */
+.biblio-puce.biblio-type--rapport {
     color: #2b579a;
 }
 
-.biblio-type--document {
-    background: #f0f0f1;
-    border-color: #d9d9dc;
+.biblio-puce.biblio-type--document {
     color: #5a5a5e;
 }
 
-.biblio-type--page-web {
-    background: #e6f4f1;
-    border-color: #c2e2d9;
+.biblio-puce.biblio-type--page-web {
     color: #1f6f5c;
 }
 
-.biblio-type--article-revue {
-    background: #e8f3e6;
-    border-color: #c8e0c2;
+.biblio-puce.biblio-type--article-revue {
     color: #2e6b2a;
 }
 
-.biblio-type--article-presse,
-.biblio-type--article-magazine {
-    background: #fdf1e3;
-    border-color: #f2d9b8;
+.biblio-puce.biblio-type--article-presse,
+.biblio-puce.biblio-type--article-magazine {
     color: #8a5a12;
 }
 
-.biblio-type--carte {
-    background: #e9eef8;
-    border-color: #cbd6ec;
+.biblio-puce.biblio-type--carte {
     color: #3b4f8a;
 }
 
-.biblio-type--presentation {
-    background: #fbeae3;
-    border-color: #f2c9bc;
-    /* #c2401f plafonnait à 4,44:1 sur ce fond : sous le seuil de 4,5:1.
-       #b93a1a reste l'orange PowerPoint et monte à 4,88:1. */
+.biblio-puce.biblio-type--presentation {
+    /* #c2401f plafonnait à 4,44:1 sur fond clair : #b93a1a le remplace. */
     color: #b93a1a;
 }
 
-.biblio-type--texte-juridique {
-    background: #efe9f7;
-    border-color: #d8cbee;
+.biblio-puce.biblio-type--texte-juridique {
     color: #5b3a8e;
 }
 
-.biblio-type--audio {
-    background: #f1e9fb;
-    border-color: #dccaf4;
+.biblio-puce.biblio-type--audio {
     color: #6d28d9;
 }
 
-.biblio-type--lettre {
-    background: #f3f0ea;
-    border-color: #ddd5c7;
+.biblio-puce.biblio-type--lettre {
     color: #6b5a3e;
 }
 
-.biblio-type--these {
-    background: #e7f1f8;
-    border-color: #c5dcee;
+.biblio-puce.biblio-type--these {
     color: #1f5e8a;
 }
 
-.biblio-type--livre {
-    background: #f7eee9;
-    border-color: #e6cfc2;
+.biblio-puce.biblio-type--livre {
     color: #8a4b2a;
 }
 
-.biblio-type--newsletter {
-    background: #fbf6dd;
-    border-color: #e8dfa8;
+.biblio-puce.biblio-type--newsletter {
     color: #7a6a12;
 }
 
-.biblio-type--autre {
-    background: #f0f0f1;
-    border-color: #d9d9dc;
+.biblio-puce.biblio-type--autre {
     color: #5a5a5e;
 }
 
-/* Puce du menu « Type » : 10 px, de la couleur du texte de son type
-   (currentColor vient des règles `.biblio-type--<slug>` ci-dessus, que
-   la puce porte aussi). Cette règle est écrite APRÈS la palette : à
+/* Puce du menu « Type » : 10 px, de la couleur de son type (règles
+   ci-dessus, que la puce porte aussi). Écrite APRÈS la palette : à
    spécificité égale, c'est elle qui donne le rond plein. */
 .biblio-puce {
     display: inline-block;
