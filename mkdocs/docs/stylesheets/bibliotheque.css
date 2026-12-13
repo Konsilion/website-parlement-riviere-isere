@@ -293,17 +293,8 @@
     text-transform: uppercase;
 }
 
-/* La pointe du signet, à droite : le repère visuel d'un marque-page. */
-.biblio-signet::after {
-    content: "";
-    margin-left: auto;
-    padding-left: 12px;
-    width: 0;
-    height: 0;
-    border-left: 6px solid transparent;
-    border-right: 6px solid transparent;
-    border-top: 8px solid #b9cbe4;
-}
+/* La pointe du signet est retirée (demande CEO 13/12/2026) : le bandeau reste
+   un simple aplat, sans triangle à droite. */
 
 /* --- Téléphone : le champ de recherche passe au-dessus des menus - */
 @media screen and (max-width: 600px) {
