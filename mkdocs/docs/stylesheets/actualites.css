@@ -1258,3 +1258,224 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
                 rgba(23, 32, 43, 0.82) 78%,
                 #17202b 100%);
 }
+
+/* ------------------------------------------------------------------
+   Carrousel de la page d'accueil (13/12/2026).
+   Une seule ligne d'actualités, défilement automatique. Le HTML est
+   construit par javascripts/actus-accueil.js à partir de la page
+   Actualités : rien n'est stocké en double.
+   ------------------------------------------------------------------ */
+
+.actus-accueil {
+    /* Mêmes bleus que la page Actualités, redéclarés ici : le bloc vit
+       hors de `.actus`, il ne peut pas hériter de ses variables. */
+    --aa-bleu: #0b4387;
+    --aa-bord: #e2e8f0;
+    --aa-titre: #12263f;
+    --aa-doux: #6d7885;
+    --aa-fond: #ffffff;
+    position: relative;
+    margin: 6px 0 0;
+}
+
+.actus-accueil [hidden] { display: none !important; }
+
+/* Attente et message d'absence, remplacés par le JS. */
+.md-typeset .actus-accueil-vide,
+.actus-accueil-vide {
+    margin: 0 !important;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    color: var(--aa-doux) !important;
+}
+
+/* Rail : une ligne, défilement horizontal natif (le doigt et la molette
+   fonctionnent sans JavaScript), barre de défilement masquée. */
+.actus-accueil-rail {
+    display: flex;
+    /* Chaque carte garde sa hauteur naturelle : sans vignette, elle est
+       courte, sans grand vide blanc au milieu (le flux de la page
+       Actualités mêle des articles avec et sans photo). */
+    align-items: flex-start;
+    gap: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 2px 2px 8px;
+    outline: none;
+}
+
+.actus-accueil-rail::-webkit-scrollbar { display: none; }
+
+.actus-accueil-rail:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 3px;
+    border-radius: 13px;
+}
+
+/* Trois cartes par vue sur ordinateur, deux sur tablette, une sur
+   téléphone. */
+.actus-accueil-carte {
+    flex: 0 0 calc((100% - 36px) / 3);
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    background: var(--aa-fond);
+    border: 1px solid var(--aa-bord);
+    border-radius: 13px;
+    overflow: hidden;
+    text-decoration: none !important;
+    color: inherit !important;
+    box-shadow: 0 1px 3px rgba(18, 38, 63, 0.06);
+    transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+.actus-accueil-carte:hover,
+.actus-accueil-carte:focus-visible {
+    border-color: var(--aa-bleu);
+    box-shadow: 0 6px 18px rgba(11, 67, 135, 0.13);
+}
+
+.actus-accueil-carte:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 2px;
+}
+
+.actus-accueil-vignette {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #eef2f7;
+}
+
+.actus-accueil-vignette img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    margin: 0 !important;
+}
+
+.actus-accueil-corps {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 18px 16px;
+    flex: 1 1 auto;
+}
+
+.actus-accueil-source {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--aa-bleu);
+}
+
+.actus-accueil-titre {
+    font-size: 0.95rem;
+    line-height: 1.35;
+    font-weight: 700;
+    color: var(--aa-titre);
+}
+
+.actus-accueil-date {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 0.72rem;
+    color: var(--aa-doux);
+}
+
+/* Flèches : discrètes, posées sur la première et la dernière carte. */
+.actus-accueil-fleche {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid var(--aa-bord);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--aa-bleu);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(18, 38, 63, 0.12);
+    transition: background 0.18s, border-color 0.18s, opacity 0.18s;
+    z-index: 2;
+}
+
+.actus-accueil-fleche:hover {
+    background: #fff;
+    border-color: var(--aa-bleu);
+}
+
+.actus-accueil-fleche:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 2px;
+}
+
+.actus-accueil-fleche:disabled {
+    opacity: 0.35;
+    cursor: default;
+    pointer-events: none;
+}
+
+.actus-accueil-fleche--prec { left: 4px; }
+.actus-accueil-fleche--suiv { right: 4px; }
+
+/* Bouton « Plus d'actualités », centré sous le carrousel. */
+.md-typeset .actus-accueil-plus,
+.actus-accueil-plus {
+    margin: 22px 0 0 !important;
+    padding: 0 !important;
+    text-align: center;
+}
+
+.actus-accueil-plus .md-button {
+    margin: 0 auto !important;
+}
+
+@media screen and (max-width: 960px) {
+    .actus-accueil-carte { flex: 0 0 calc((100% - 18px) / 2); }
+}
+
+@media screen and (max-width: 640px) {
+    .actus-accueil-carte { flex: 0 0 100%; }
+    /* Sur téléphone le doigt fait défiler : les flèches encombrent. */
+    .actus-accueil-fleche { display: none; }
+    .actus-accueil-rail { padding: 2px 0 6px; }
+}
+
+/* Mode sombre : la page d'accueil impose pour l'instant un fond clair,
+   ces règles gardent le bloc lisible si ce fond change. */
+body[data-md-color-scheme="slate"] .actus-accueil {
+    --aa-bleu: #9dc0f0;
+    --aa-bord: #2d3b4d;
+    --aa-titre: #e8eef6;
+    --aa-doux: #93a1b1;
+    --aa-fond: #17202b;
+}
+
+body[data-md-color-scheme="slate"] .actus-accueil-fleche {
+    background: rgba(23, 32, 43, 0.94);
+    color: #9dc0f0;
+}
+
+body[data-md-color-scheme="slate"] .actus-accueil-fleche:hover {
+    background: #17202b;
+    border-color: #9dc0f0;
+}
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette {
+    background: #223040;
+}

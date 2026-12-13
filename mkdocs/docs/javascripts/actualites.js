@@ -6,6 +6,35 @@
 (function () {
     "use strict";
 
+    /* Sources cochées par DÉFAUT dans le menu « Sources » (demande CEO
+       13/12/2026) : EPTB Isère, SYMBHI et les annonces du Parlement.
+       Appliqué SEULEMENT au visiteur qui n'a jamais touché au menu : dès
+       qu'une préférence est enregistrée, c'est elle qui décide.
+       Cette liste est la SEULE source de vérité : le carrousel de la page
+       d'accueil (actus-accueil.js) la lit dans window.KSLN_ACTUS ci-dessous.
+       Ne jamais la recopier ailleurs, un second exemplaire divergerait. */
+    var SOURCES_DEFAUT = [
+        "EPTB Isère",
+        "SYMBHI (Isère et Drac)",
+        "Parlement de la rivière Isère"
+    ];
+
+    /* Clés du navigateur partagées avec le carrousel d'accueil.
+       CLE_SOURCES porte les sources DÉCOCHÉES { "nom": true }. Trois états :
+       clé ABSENTE = première visite, le défaut ci-dessus s'applique ;
+       objet vide {} = le visiteur a tout coché (« Tout afficher ») ;
+       objet rempli = sa sélection. */
+    var CLE_SOURCES = "actus-sources.v1";
+    var CLE_MASQUEES = "actus-masquees.v1";
+    var CLE_DATE = "actus-date.v1";
+
+    window.KSLN_ACTUS = {
+        sourcesDefaut: SOURCES_DEFAUT,
+        cleSources: CLE_SOURCES,
+        cleMasquees: CLE_MASQUEES,
+        cleDate: CLE_DATE
+    };
+
     var app = document.getElementById("actus-app");
     if (!app) { return; }
 
@@ -243,22 +272,16 @@
     var CLE_MASQUE = "actus-masquer-lus.v1";
     var CLE_AFFICHE_LUS = "actus-afficher-lus.v1";
     var CLE_SEULS_LUS = "actus-lus-seuls.v1";
-    var CLE_MASQUEES = "actus-masquees.v1";
+    var CLE_MASQUEES = "actus-masquees.v1"; /* en tête du fichier, avec le reste */
     /* Clé de la case « Afficher les masquées ». Sémantique EXCLUSIVE
        (12/12/2026, demande CEO) : cochée, la page ne montre QUE les cartes
        masquées. L'ancienne clé voulait dire l'inverse (« les afficher en
        plus »), d'où une nouvelle clé et l'effacement de l'ancienne. */
     var CLE_AFFICHE = "actus-masquees-seules.v1";
     var CLE_AFFICHE_ANCIENNE = "actus-afficher-masquees.v1";
-    /* Sources décochées dans le menu « Sources » (13/12/2026, demande CEO :
-       retrouver ses réglages après un rafraîchissement). Objet
-       { "nom de la source": true } = les sources MASQUÉES. On mémorise les
-       sources écartées, pas celles gardées : une source nouvelle dans le
-       classeur apparaît ainsi cochée par défaut chez tout le monde. */
-    var CLE_SOURCES = "actus-sources.v1";
-    /* Période affichée par le menu « Date » (13/12/2026). Valeur vide = toute
-       la période ; « 2026 » = l'année entière ; « 2026-12 » = le mois. */
-    var CLE_DATE = "actus-date.v1";
+    /* CLE_SOURCES (« actus-sources.v1 ») et CLE_DATE (« actus-date.v1 ») sont
+       déclarées en tête du fichier : objets { "nom de la source": true } des
+       sources DÉCOCHÉES, et période « 2026 » / « 2026-12 ». */
 
     /* Trois gabarits de page se succèdent, le HTML porte le sens :
        - sans data-mode : « Masquer les lus », case décochée au repos,
@@ -359,13 +382,16 @@
 
     function ecrireSourcesEcartees() {
         var ecartees = {};
-        var n = 0;
         cases.forEach(function (c) {
-            if (!c.checked) { ecartees[c.value] = true; n += 1; }
+            if (!c.checked) { ecartees[c.value] = true; }
         });
         try {
-            if (n) { window.localStorage.setItem(CLE_SOURCES, JSON.stringify(ecartees)); }
-            else { window.localStorage.removeItem(CLE_SOURCES); }
+            /* Aucune source écartée = « Tout afficher » : on écrit un objet
+               VIDE au lieu d'effacer la clé. Depuis que le défaut n'est plus
+               « toutes les sources », une clé absente veut dire « défaut » et
+               non « tout » : l'effacer annulerait le choix du visiteur au
+               rechargement suivant. Absente = défaut, {} = toutes. */
+            window.localStorage.setItem(CLE_SOURCES, JSON.stringify(ecartees));
         } catch (e) {}
     }
 
@@ -882,6 +908,14 @@
     if (sourcesEcartees) {
         cases.forEach(function (c) {
             if (sourcesEcartees[c.value] === true) { c.checked = false; }
+        });
+    } else {
+        /* Aucune préférence enregistrée = première visite du visiteur : on
+           n'allume QUE les sources du défaut (EPTB Isère, SYMBHI, Parlement).
+           Le choix n'est PAS écrit dans le navigateur : le défaut reste
+           vivant et suit le classeur, il ne se fige qu'au premier clic. */
+        cases.forEach(function (c) {
+            c.checked = SOURCES_DEFAUT.indexOf(c.value) !== -1;
         });
     }
 

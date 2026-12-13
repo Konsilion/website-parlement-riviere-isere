@@ -25,7 +25,17 @@ Le **Parlement de la rivière Isère** entend donner une voix à la rivière :
 [En savoir plus ➜](./pages/le_parlement/){ .md-button .md-button--primary }
 [Nous contacter](./pages/contact/){ .md-button .md-button--secondary }
 
-<br><br><br>
+## Les dernières actualités
+
+<div id="actus-accueil" class="actus-accueil">
+  <p class="actus-accueil-vide">Chargement des dernières actualités…</p>
+</div>
+
+<p class="actus-accueil-plus">
+  <a class="md-button md-button--primary" href="./pages/documentation/actualites/">Plus d'actualités</a>
+</p>
+
+<br>
 
 <style>
     body { 
