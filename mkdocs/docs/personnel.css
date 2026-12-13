@@ -250,3 +250,44 @@ article p, article li {
     border-top: 0.05rem solid var(--md-default-fg-color--lightest);
     width: 100%;
 }
+
+/* ============ MODE EMBARQUÉ (iframe du site WordPress) ============
+   L'URL porte ?embed=1 : javascripts/embed.js pose la classe
+   body.ksln-embed et l'on ne garde que le contenu de l'application
+   (ni barre du haut, ni onglets, ni colonne de gauche, ni pied de page).
+   Le site normal n'est pas touché. */
+body.ksln-embed .md-header,
+body.ksln-embed .md-tabs,
+body.ksln-embed .md-sidebar,
+body.ksln-embed .md-footer,
+body.ksln-embed .md-top,
+body.ksln-embed .md-skip,
+body.ksln-embed .md-content__button {
+    display: none !important;
+}
+
+body.ksln-embed .md-main__inner {
+    margin-top: 0 !important;
+}
+
+body.ksln-embed .md-container {
+    background: #ffffff !important;
+}
+
+body.ksln-embed .md-grid {
+    max-width: none !important;
+}
+
+body.ksln-embed .md-content {
+    margin: 0 auto !important;
+    max-width: 1250px;
+}
+
+body.ksln-embed .md-content__inner {
+    margin: 1.2rem 0.8rem !important;
+    padding-top: 0 !important;
+}
+
+body.ksln-embed .md-content__inner::before {
+    display: none !important;
+}
