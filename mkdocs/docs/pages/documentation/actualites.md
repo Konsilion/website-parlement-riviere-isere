@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/gouiri-le-retour-aux-sources" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E7F87FC2-B6F3-45F7-B4C9-8E16F3B345FD/NW_listB/ol-om-un-olympico-particulier-pour-l-iserois-amine-gouiri-1797105930.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 1. OL - OM : un Olympico particulier pour l'Isérois Amine Gouiri</span>
+      <span class="actus-texte">Élu joueur du mois de novembre en Ligue 1, le Nord-Isérois apparaît aujourd’hui comme le véritable fer de lance de l’attaque marseillaise. Il est très attendu ce dimanche à Lyon où il a été formé.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/12/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4598DDF1-1112-46E2-9284-BBE1678CB3D1/NW_listB/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux-1797106697.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -439,25 +458,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0ED6549-0DF3-44E0-8079-3DC5AEF62DA0/NW_listB/ca-fait-plaisir-de-gagner-a-domicile-le-bctm-renverse-l-asvel-1796578097.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Basket-ball - Wonderligue. « Ça fait plaisir de gagner à domicile » : le BCTM renverse l’Asvel</span>
       <span class="actus-texte">Malgré un début de match qui laissait craindre le pire, le BCTM a renversé la vapeur face à l’Asvel ce samedi et s’adjuge la première victoire du club en Wonderligue au Charlaix (65-54).</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32D29B00-6603-403A-9866-943EC30C88E6/NW_listB/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac-1797117718.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Élite 1 féminine. Trois renforts et des choses à se faire pardonner : les Amazones du FCG vont défier Blagnac</span>
-      <span class="actus-texte">Une semaine de pause de pause et ça repart. Les Amazones du FCG (7es, 10 pts) se rendent à Blagnac (6e, 13 pts) avec l’ambition de mieux faire contre un concurrent direct (à 13 heures).</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
