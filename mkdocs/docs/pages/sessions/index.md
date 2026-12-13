@@ -39,7 +39,7 @@ L'objectif du Parlement est double :
 
 - à court terme, organiser une **réappropriation démocratique** des enjeux de l'eau ;
 - à plus long terme, obtenir la **reconnaissance de la personnalité juridique de la rivière Isère**, sur le modèle du Parlement de Loire, de l'Appel du Rhône, ou encore du fleuve Whanganui en Nouvelle-Zélande.
-## [Déroulé](premiere_session.md])
+## [Déroulé](premiere_session.md)
 Une **soixantaine de personnes** se sont réunies pour ce premier moment fort. La session s'est structurée autour de **quatre axes de travail** qui deviendront les quatre commissions permanentes du Parlement :
 
 - **Axe politique** (gouvernance et participation citoyenne)
