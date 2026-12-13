@@ -91,7 +91,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Parlement" data-jour="2026-03-21">
-    <a class="actus-card-lien" href="https://parlement-isere.org/pages/sessions/film_deambulation_2026-03-21/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Le Parlement</span>
       <span class="actus-titre">La déambulation au bord de l'Isère en vidéo</span>
       <span class="actus-texte">Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif, entre enquête, écoute et attention au vivant.</span>
