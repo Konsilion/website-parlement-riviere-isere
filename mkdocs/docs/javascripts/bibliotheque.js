@@ -215,10 +215,21 @@
     }
 
     function carteHtml(item) {
+        /* Le signet (dossier Zotero de premier niveau) se pose ENTRE le titre
+           et la description (demande CEO 13/12/2026) : il suit le titre dans
+           le flux du corps de carte. */
+        var premier = dossierPremierNiveau(item);
+        var signet = premier
+            ? '<span class="biblio-signet" title="'
+                + G.echapper(cheminComplet(item)) + '">'
+                + G.echapper(premier) + "</span>"
+            : "";
+
         var corps = '<span class="biblio-type biblio-type--'
             + G.echapper(item.type_slug) + '">' + G.echapper(item.type_label)
             + "</span>"
             + '<span class="actus-titre">' + G.echapper(item.titre) + "</span>"
+            + signet
             /* Résumé gardé ENTIER : la troncature à trois lignes est purement
                visuelle (CSS), jamais faite en JavaScript. */
             + (item.resume
@@ -238,16 +249,10 @@
                 + corps + "</div>";
         }
 
-        var premier = dossierPremierNiveau(item);
+        /* Le chemin complet vit dans le title du signet : le pied de carte
+           n'annonce plus le dossier, l'information reste au survol. */
         return '<article class="actus-card biblio-card" data-type="'
             + G.echapper(item.type_slug) + '" data-cle="' + G.echapper(item.cle) + '">'
-            /* Le chemin complet vit dans le title du signet : le pied de carte
-               n'annonce plus le dossier, l'information reste au survol. */
-            + (premier
-                ? '<span class="biblio-signet" title="'
-                    + G.echapper(cheminComplet(item)) + '">'
-                    + G.echapper(premier) + "</span>"
-                : "")
             + corps
             + G.boutonsEtat()
             + "</article>";
