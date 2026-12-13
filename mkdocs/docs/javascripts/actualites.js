@@ -79,11 +79,12 @@
     /* --- Familles, compteurs et pastilles des menus (13/12/2026) ---
        Le menu « Sources » range les médias sous un intertitre de famille.
        Cet intertitre devient un bouton : il coche ou décoche d'un coup tous
-       les médias de la famille, porte une pastille verte dont la densité
-       suit le nombre de cartes, et le compte entre parenthèses en fin de
-       ligne. Tout se construit ici, jamais dans le gabarit : la page est
-       réécrite toutes les 15 min par le cron et ne doit pas écraser ces
-       contrôles. */
+       les médias de la famille, et porte le compte entre parenthèses en fin
+       de ligne. Chaque MÉDIA porte sa propre pastille verte de volume, dont
+       la teinte se calcule dans sa section (min et max de la famille) :
+       décision CEO du 13/12/2026, la pastille quitte le titre de section.
+       Tout se construit ici, jamais dans le gabarit : la page est réécrite
+       toutes les 15 min par le cron et ne doit pas écraser ces contrôles. */
     var familleDe = {};
     var familles = [];
     var compteursSource = [];
@@ -103,8 +104,9 @@
         el.textContent = "(" + n + ")";
     }
 
-    /* Vert d'autant plus soutenu que la famille porte de cartes, et pastille
-       un peu plus large : le volume se lit sans compter. */
+    /* Vert d'autant plus soutenu que le média porte de cartes, et pastille
+       un peu plus large : le volume se lit sans compter. Le niveau est
+       calculé média par média, dans les bornes de sa section. */
     function teintePastille(niveau) {
         var clair = [204, 229, 214];
         var fonce = [26, 110, 63];
@@ -162,19 +164,14 @@
                 carre.className = "actus-famille-case";
                 carre.setAttribute("aria-hidden", "true");
 
-                var pastille = document.createElement("span");
-                pastille.className = "actus-pastille";
-                pastille.setAttribute("aria-hidden", "true");
-
                 var libelle = document.createElement("span");
                 libelle.className = "actus-famille-nom";
                 libelle.textContent = nom;
 
                 bouton.appendChild(carre);
-                bouton.appendChild(pastille);
                 bouton.appendChild(libelle);
                 courante.nb = ajouterNb(bouton, "actus-famille-nb");
-                courante.pastille = pastille;
+                courante.medias = [];
                 courante.bouton = bouton;
                 el.appendChild(bouton);
 
@@ -187,7 +184,16 @@
                     courante.cases.push(champ);
                     familleDe[champ.value] = courante.nom;
                 }
-                compteursSource.push({ champ: champ, el: ajouterNb(el) });
+                /* Pastille du média : posée juste après sa case, avant le nom.
+                   Le nom reste ainsi sur la même colonne d'une ligne à l'autre,
+                   et la pastille ne dépend plus du titre de la section. */
+                var pastille = document.createElement("span");
+                pastille.className = "actus-pastille";
+                pastille.setAttribute("aria-hidden", "true");
+                el.insertBefore(pastille, champ.nextSibling);
+                if (courante) { courante.medias.push({ pastille: pastille }); }
+                compteursSource.push({ champ: champ, el: ajouterNb(el),
+                                       pastille: pastille, famille: courante });
             }
         });
 
@@ -772,18 +778,44 @@
             poserNb(c.el, comptesSource[c.champ.value] || 0);
         });
 
-        /* Familles : compte, pastille (densité relative à la famille la plus
-           fournie, pour que l'écart se voie même quand tout est petit) et
-           état du bouton « tout / rien ». */
-        var plusFournie = 0;
+        /* Pastilles de volume, une par média. La teinte se lit DANS la
+           section : le plus petit média de la famille prend le vert le plus
+           clair, le plus gros le vert le plus soutenu. Bornes recalculées à
+           chaque filtre, la comparaison porte donc sur ce qui est affiché. */
         familles.forEach(function (f) {
-            var n = comptesFamille[f.nom] || 0;
-            if (n > plusFournie) { plusFournie = n; }
+            var volumes = f.cases.map(function (c) {
+                return comptesSource[c.value] || 0;
+            });
+            var bas = null;
+            var haut = 0;
+            volumes.forEach(function (n) {
+                if (n > 0 && (bas === null || n < bas)) { bas = n; }
+                if (n > haut) { haut = n; }
+            });
+            if (bas === null) { bas = 0; }
+            f.cases.forEach(function (c, i) {
+                var n = volumes[i];
+                var niveau = 0;
+                if (n > 0) {
+                    /* Famille où tous les médias pèsent pareil : tout au vert
+                       soutenu, il n'y a pas de plus petit à éclaircir. */
+                    niveau = (haut === bas) ? 1 : (n - bas) / (haut - bas);
+                }
+                if (f.medias[i]) { dessinerPastille(f.medias[i].pastille, n, niveau); }
+            });
         });
+        /* Média hors de toute famille (menu sans intertitre) : pastille pleine
+           dès qu'il porte une carte, aucune comparaison possible. */
+        compteursSource.forEach(function (c) {
+            if (c.famille) { return; }
+            var n = comptesSource[c.champ.value] || 0;
+            dessinerPastille(c.pastille, n, n > 0 ? 1 : 0);
+        });
+
+        /* Familles : compte et état du bouton « tout / rien ». */
         familles.forEach(function (f) {
             var n = comptesFamille[f.nom] || 0;
             poserNb(f.nb, n);
-            dessinerPastille(f.pastille, n, plusFournie ? n / plusFournie : 0);
             var cochees = f.cases.filter(function (c) { return c.checked; }).length;
             var toutes = cochees > 0 && cochees === f.cases.length;
             var aucune = cochees === 0;

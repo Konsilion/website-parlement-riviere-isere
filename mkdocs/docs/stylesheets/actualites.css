@@ -201,10 +201,11 @@
 
 /* Titre de famille dans le menu « Sources » (Collectivités, Établissements
    publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
-   il porte un bouton qui coche ou décoche d'un coup toute la famille, une
-   pastille verte dont la densité suit le nombre de cartes, et le compte
-   entre parenthèses en fin de ligne. La marge est portée par le paragraphe,
-   le rembourrage par le bouton, pour que le survol couvre toute la ligne. */
+   il porte un bouton qui coche ou décoche d'un coup toute la famille, et le
+   compte entre parenthèses en fin de ligne. La pastille de volume est passée
+   sur chaque MÉDIA (demande CEO du 13/12/2026). La marge est portée par le
+   paragraphe, le rembourrage par le bouton, pour que le survol couvre toute
+   la ligne. */
 .actus-dd-groupe {
     display: flex;
     margin: 10px 0 2px !important;
@@ -299,9 +300,11 @@
     border-radius: 1px;
 }
 
-/* Pastille verte du volume : sa taille et sa teinte sont posées par le JS
-   (8 à 12 px, du vert clair au vert soutenu). Le survol annonce le nombre
-   exact de cartes de la famille dans la sélection affichée. */
+/* Pastille verte du volume d'un média : sa taille et sa teinte sont posées
+   par le JS (8 à 12 px, du vert clair au vert soutenu), dans les bornes de
+   sa SECTION — le plus petit média de la famille en clair, le plus gros en
+   soutenu. Le survol annonce le nombre exact de cartes du média dans la
+   sélection affichée. */
 .actus-pastille {
     flex: 0 0 auto;
     width: 10px;
