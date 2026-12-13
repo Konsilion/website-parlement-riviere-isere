@@ -64,13 +64,15 @@
     box-shadow: 0 0 0 1px var(--actus-bleu);
 }
 
-/* --- Étiquette de type, en haut de carte ------------------------ */
+/* --- Étiquette de type, entre le titre et la description --------- */
 /* Même objet que l'étiquette de source des cartes d'Actualités
    (.actus-tag) : un pavé bleu plein, à angles droits, collé au bord
    gauche de la carte, cerné de blanc en haut, à droite et en bas, texte
    blanc en capitales. Pas de liseré à gauche : ce bord touche le filet
    de la carte. Les marges négatives annulent le rembourrage de la
-   carte, sinon le pavé flotte au lieu de tenir au cadre. */
+   carte, sinon le pavé flotte au lieu de tenir au cadre. Sa place est
+   sous le titre depuis le 13/12/2026 (demande CEO) : elle coiffait
+   auparavant le haut de la carte. */
 .biblio-type {
     align-self: flex-start;
     display: inline-block;
@@ -264,15 +266,13 @@
     margin: 24px 0 !important;
 }
 
-/* --- Signet : le dossier Zotero de PREMIER NIVEAU, entre le titre et la
-   description (demande CEO 13/12/2026 ; il coiffait auparavant le haut de la
-   carte) ---
-   Un bandeau qui annonce la racine de l'arbre où le document est rangé
-   (« Etudes & Rapports », « Gestion de l'eau », « Parlement de la rivière
-   Isère »). Le pied de carte ne montre que les deux derniers niveaux : sans ce
-   bandeau, la racine restait invisible. Marges négatives latérales = annulation
-   du rembourrage de la carte, la bande reste pleine largeur ; plus de marge
-   haute négative ni de coins arrondis, le signet n'est plus collé au bord. */
+/* --- Signet : le dossier Zotero de PREMIER NIVEAU, en haut de carte ---
+   Un bandeau plein cadre, collé aux trois bords du haut, qui annonce la
+   racine de l'arbre où le document est rangé (« Etudes & Rapports »,
+   « Gestion de l'eau », « Parlement de la rivière Isère »). Le pied de carte
+   ne montre que les deux derniers niveaux : sans ce bandeau, la racine
+   restait invisible. Marges négatives = annulation du rembourrage de la
+   carte, sinon le bandeau flotte au lieu de tenir au cadre. */
 .biblio-card {
     position: relative;
 }
@@ -280,11 +280,11 @@
 .biblio-signet {
     display: flex;
     align-items: center;
-    margin: 0 calc(-1 * var(--actus-pad));
+    margin: calc(-1 * var(--actus-haut)) calc(-1 * var(--actus-pad)) 12px;
     padding: 7px 20px 6px;
     background: #eaf1fa;
-    border-top: 1px solid #d7e6ff;
     border-bottom: 1px solid #d7e6ff;
+    border-radius: 13px 13px 0 0;
     color: var(--actus-bleu);
     font-size: 0.7rem;
     font-weight: 700;
