@@ -716,3 +716,34 @@
         margin-left: 0 !important;
     }
 }
+
+
+/* --- Tailles de carte alignées sur la vitrine WordPress (14/12/2026) ---
+   Demande CEO : ramener les tailles des cartes des applications embarquées
+   (iframe des Actualités, de la Bibliothèque, et toute application à venir)
+   sur celles des cartes de la vitrine, qui font RÉFÉRENCE. La police est
+   déjà la même des deux côtés depuis le 14/12/2026 : Roboto (Customizer
+   Kadence pour la vitrine, thème Material ici).
+
+   Valeurs relevées sur vitrine.parlement-isere.org :
+
+       titre de carte : 24 px, graisse 700, interligne 1.4
+       texte de carte : 17 px, graisse 400, interligne 1.6
+
+   Seules ces deux tailles changent : couleurs, badges, pavés de type,
+   interrupteurs, menus et pagination gardent le dessin du site.
+   ------------------------------------------------------------------ */
+
+/* Les tailles et interlignes portent !important dans le bloc « carte » plus
+   haut : la reprise doit en porter aussi, sinon elle perd en silence. */
+.actus-card .actus-titre {
+    font-size: 24px !important;
+    font-weight: 700;
+    line-height: 1.4 !important;
+}
+
+
+.actus-card .actus-texte {
+    font-size: 17px !important;
+    line-height: 1.6 !important;
+}
