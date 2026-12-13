@@ -130,6 +130,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/un-quinquagenaire-grievement-blesse-a-l-arme-blanche-sa-compagne-en-garde-a-vue" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24725BEB-D0CC-4A4B-AEA5-3305DCC14265/NW_listB/un-quinquagenaire-grievement-blesse-a-l-arme-blanche-sa-compagne-en-garde-a-vue-1797180882.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Un quinquagénaire grièvement blessé à l’arme blanche, sa compagne en garde à vue</span>
+      <span class="actus-texte">Un homme de 51 ans a été grièvement blessé à l’arme blanche ce dimanche à Voiron. Sa compagne a été placée en garde à vue.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D41BE15-B399-46F7-ACB9-2FE9A857A68B/NW_listB/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents-1797177607.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Précarité en hausse : les associations solidaires, inquiètes, serrent les dents</span>
+      <span class="actus-texte">Comme vider la mer à la petite cuillère : malgré leur mobilisation, les associations voironnaises venant en aide aux plus démunis ne peuvent que déplorer la hausse de la précarité et s’inquiètent du devenir de la solidarité en 2027.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797168857.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -415,25 +453,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/gouiri-le-retour-aux-sources" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E7F87FC2-B6F3-45F7-B4C9-8E16F3B345FD/NW_listB/ol-om-un-olympico-particulier-pour-l-iserois-amine-gouiri-1797105930.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 1. OL - OM : un Olympico particulier pour l'Isérois Amine Gouiri</span>
-      <span class="actus-texte">Élu joueur du mois de novembre en Ligue 1, le Nord-Isérois apparaît aujourd’hui comme le véritable fer de lance de l’attaque marseillaise. Il est très attendu ce dimanche à Lyon où il a été formé.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/12/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4598DDF1-1112-46E2-9284-BBE1678CB3D1/NW_listB/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux-1797106697.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -477,25 +496,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A62A7F9-A67F-4F33-8FB7-0D69E24EC41B/NW_listB/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles-1797154537.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Narcotrafic. Soupçonnés d'avoir torturé un dealer à Grenoble, des mercenaires colombiens, dont une ex-membre des Farc, interpellés</span>
       <span class="actus-texte">Six personnes recrutées en Colombie et soupçonnées d'avoir séquestré et torturé un homme à Grenoble, ont été interpellées par des policiers lyonnais révèle Le Parisien.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/six-blesses-dont-un-grave-dans-un-accident-de-la-route-impliquant-trois-voitures" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3E0F55-6E2D-41DD-BC17-7619EF630D0E/NW_listB/le-pronostic-vital-d-une-jeune-femme-de-20-ans-engage-apres-un-accident-de-la-route-impliquant-trois-voitures-1797164112.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Le pronostic vital d'une jeune femme de 20 ans engagé après un accident de la route impliquant trois voitures</span>
-      <span class="actus-texte">Un grave accident de la circulation impliquant trois voitures s'est produit ce samedi 12 décembre, place du Jeu de Paume, à Vienne.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
