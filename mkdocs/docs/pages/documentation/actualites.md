@@ -130,11 +130,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E9D50150-77B3-4D96-A529-51BC47AF4A27/NW_listB/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner-1797174179.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Santé mentale : la Fondation Boissel mise sur un jeu vidéo pour « se découvrir et se soigner »</span>
-      <span class="actus-texte">Basée à Bourgoin-Jallieu, La Fondation Boissel développe C’OK, une application gratuite associant jeu vidéo et intelligence artificielle, destinée à repérer précocement les troubles dépressifs et anxieux chez les 15-29 ans et à faciliter leur orientation vers un professionnel de santé.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-et-les-affiches-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats et les affiches du week-end</span>
+      <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -149,11 +149,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-et-les-affiches-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats et les affiches du week-end</span>
-      <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E9D50150-77B3-4D96-A529-51BC47AF4A27/NW_listB/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner-1797174179.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Santé mentale : la Fondation Boissel mise sur un jeu vidéo pour « se découvrir et se soigner »</span>
+      <span class="actus-texte">Basée à Bourgoin-Jallieu, La Fondation Boissel développe C’OK, une application gratuite associant jeu vidéo et intelligence artificielle, destinée à repérer précocement les troubles dépressifs et anxieux chez les 15-29 ans et à faciliter leur orientation vers un professionnel de santé.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
