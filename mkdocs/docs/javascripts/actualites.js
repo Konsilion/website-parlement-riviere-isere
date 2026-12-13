@@ -72,7 +72,7 @@
     var navBas = app.querySelector("#actus-pagination");
     var paginationActive = !!navBas;
     var pageCourante = 0;
-    var PAR_PAGE = 12;
+    var PAR_PAGE = 6;
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
