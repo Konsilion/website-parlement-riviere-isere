@@ -201,11 +201,17 @@
    l'intertitre est retiré par le JS et sa ligne remonte au premier niveau,
    sans indentation (demande CEO 13/12/2026, cas de « Le Parlement »). */
 .actus-dd--sources .actus-dd-opt--racine {
-    /* 5 px : la case à cocher d'une ligne de média est plus large que le
-       carré d'un titre de famille, et son écart au texte diffère. Cette
-       valeur mesurée (nom à 76 px comme le titre) recale le texte de la
-       ligne sur celui des titres de famille. */
-    padding-left: 5px;
+    /* 10 px : cale la CASE À COCHER de cette ligne sur celle des titres de
+       famille (mesuré : 56 px des deux côtés, base du menu à 46). Aligner les
+       cases est ce qui empêche de lire le titre de section comme un enfant de
+       cette ligne (demande CEO 13/12/2026). */
+    padding-left: 10px;
+}
+
+/* Espace avant la première section : la ligne sans intertitre et le titre
+   suivant ne doivent pas se coller, sinon le titre paraît subordonné. */
+.actus-dd--sources .actus-dd-opt--racine + .actus-dd-groupe {
+    margin-top: 14px !important;
 }
 
 /* Le menu s'élargit pour que « ÉTABLISSEMENTS PUBLICS » tienne sur une
@@ -583,7 +589,7 @@
     display: flex;
     align-items: center;
     gap: 6px;
-    margin-top: 12px;
+    margin-top: 8px;
     padding-top: 11px;
     border-top: 1px solid #eef2f7;
 }
