@@ -3,6 +3,12 @@
    les onglets, la colonne de gauche et le pied de page pour ne laisser
    que le contenu de l'application. Sans le paramètre, rien ne change.
 
+   Le bouton « Flux RSS » vit sur la ligne du titre (h1) sur le site : dans
+   l'iframe le titre est masqué, et le bouton tombait hors du cadre (mesuré à
+   y = -39 px). On le range donc dans la barre de filtres, juste après le
+   compteur des résultats (demande CEO 13/12/2026). C'est le même lien qui
+   change de place : aucune copie, aucun doublon à l'écran.
+
    La page annonce aussi sa hauteur au site qui la cadre (postMessage) :
    la page hôte ajuste la hauteur de l'iframe, ce qui supprime le double
    défilement (page + iframe). Sans écouteur en face, rien ne se passe. */
@@ -16,6 +22,27 @@
     } catch (e) {
         /* navigateur sans URLSearchParams : on ne fait rien */
     }
+
+    /* Ranger le bouton « Flux RSS » à droite du compteur. Fait AVANT le test
+       du cadre, pour qu'un ?embed=1 ouvert directement se voie aussi. */
+    function rangerBoutonRss() {
+        var bouton = document.querySelector(".actus-rss");
+        var barre = document.querySelector(".actus-bar");
+        if (!bouton || !barre || barre.contains(bouton)) {
+            return;
+        }
+        var compteur = barre.querySelector(".actus-compteur");
+        if (compteur) {
+            compteur.parentNode.insertBefore(bouton, compteur.nextSibling);
+        } else {
+            barre.appendChild(bouton);
+        }
+    }
+
+    if (embarque) {
+        rangerBoutonRss();
+    }
+
     if (!embarque || window.parent === window) {
         return;
     }

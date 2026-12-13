@@ -41,11 +41,15 @@
 
 
 /* Bouton icône seule : le libellé « Flux RSS » reste dans le HTML pour les
-   lecteurs d'écran (aria-label + title), mais ne s'affiche pas. */
-.md-typeset .actus-tete .actus-rss > span,
-.actus-tete .actus-rss > span {
+   lecteurs d'écran (aria-label + title), mais ne s'affiche pas. Le
+   sélecteur ne nomme plus `.actus-tete` : en mode embarqué le bouton est
+   déplacé dans la barre de filtres (voir plus bas), et le libellé
+   réapparaissait alors dans le rond de 40 px, débordant en colonne. */
+.md-typeset .actus-rss > span,
+.actus-rss > span {
     display: none;
 }
+
 
 
 /* --- Intro ------------------------------------------------------- */
@@ -325,6 +329,21 @@
     height: 16px;
     flex: none;
     color: #e8710a;
+}
+
+/* En mode embarqué (iframe du WordPress), embed.js sort ce bouton de
+   l'en-tête et le pose dans la barre de filtres, juste après le compteur :
+   le titre h1 n'existe pas dans le cadre, et le bouton posé dessus tombait
+   hors de l'iframe (mesuré à y = -39 px). Il y redevient un élément flex
+   ordinaire, sans flottement ni marge négative, et prend la HAUTEUR des
+   pilules de la barre (43,25 px mesurés) pour que le rond s'aligne sur
+   elles au lieu de flotter 3 px trop petit. */
+.actus-bar .actus-rss {
+    float: none;
+    margin: 0;
+    flex: none;
+    width: 43px;
+    height: 43px;
 }
 
 
