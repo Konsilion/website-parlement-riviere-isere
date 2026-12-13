@@ -379,8 +379,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/six-blesses-dont-un-grave-dans-un-accident-de-la-route-impliquant-trois-voitures" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E4EF23BA-6B19-4397-8328-07F4D6F4D7DE/NW_listB/six-blesses-dans-un-accident-de-la-route-impliquant-trois-voitures-une-jeune-femme-dans-un-etat-critique-1797157437.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Six blessés dans un accident de la route impliquant trois voitures : une jeune femme dans un état critique</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3E0F55-6E2D-41DD-BC17-7619EF630D0E/NW_listB/le-pronostic-vital-d-une-jeune-femme-de-20-ans-engage-apres-un-accident-de-la-route-impliquant-trois-voitures-1797164112.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Le pronostic vital d'une jeune femme de 20 ans engagé après un accident de la route impliquant trois voitures</span>
       <span class="actus-texte">Un grave accident de la circulation impliquant trois voitures s'est produit ce samedi 12 décembre, place du Jeu de Paume, à Vienne.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
@@ -472,11 +472,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/12/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/le-bctm-renverse-l-asvel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B80EE459-3F61-4B04-87C8-D7F8FE767452/NW_listB/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite-1797113319.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une voiture percute un poteau électrique : un blessé et des centaines de foyers privés d'électricité</span>
-      <span class="actus-texte">Une voiture s'est encastrée dans le poteau d'une ligne électrique de 20 000 volts, samedi 12 décembre peu après 19 heures, alors qu'elle circulait sur la RD1085 à la sortie de Champier, en direction de Bourgoin-Jallieu.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0ED6549-0DF3-44E0-8079-3DC5AEF62DA0/NW_listB/ca-fait-plaisir-de-gagner-a-domicile-le-bctm-renverse-l-asvel-1796578097.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Wonderligue. « Ça fait plaisir de gagner à domicile » : le BCTM renverse l’Asvel</span>
+      <span class="actus-texte">Malgré un début de match qui laissait craindre le pire, le BCTM a renversé la vapeur face à l’Asvel ce samedi et s’adjuge la première victoire du club en Wonderligue au Charlaix (65-54).</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -491,11 +491,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/12/la-montagne-c-est-mon-temple-inoxtag-a-lance-sa-marque-a-l-alpe-d-huez" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/12/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3D639490-91BE-4BE8-8261-293C51EB9BD0/NW_listB/la-montagne-c-est-comme-un-temple-pour-moi-inoxtag-lance-sa-marque-a-l-alpe-d-huez-1797117240.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Réseaux sociaux. « La montagne, c’est comme un temple pour moi » : Inoxtag a lancé sa marque à l’Alpe d’Huez</span>
-      <span class="actus-texte">Inès Benazzouz, alias Inoxtag, a lancé sa marque de vêtements ce samedi à l’Alpe d’Huez, à une heure de marche de la première télécabine. Pour apercevoir l’homme aux 20 millions de followers sur les réseaux sociaux, ils ont été nombreux à fournir un peu d’effort.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B80EE459-3F61-4B04-87C8-D7F8FE767452/NW_listB/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite-1797113319.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une voiture percute un poteau électrique : un blessé et des centaines de foyers privés d'électricité</span>
+      <span class="actus-texte">Une voiture s'est encastrée dans le poteau d'une ligne électrique de 20 000 volts, samedi 12 décembre peu après 19 heures, alors qu'elle circulait sur la RD1085 à la sortie de Champier, en direction de Bourgoin-Jallieu.</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
