@@ -171,7 +171,6 @@
                 bouton.appendChild(carre);
                 bouton.appendChild(libelle);
                 courante.nb = ajouterNb(bouton, "actus-famille-nb");
-                courante.medias = [];
                 courante.bouton = bouton;
                 el.appendChild(bouton);
 
@@ -192,9 +191,7 @@
                 pastille.className = "actus-pastille";
                 pastille.setAttribute("aria-hidden", "true");
                 el.insertBefore(pastille, champ);
-                if (courante) { courante.medias.push({ pastille: pastille }); }
-                compteursSource.push({ champ: champ, el: ajouterNb(el),
-                                       pastille: pastille, famille: courante });
+                compteursSource.push({ champ: champ, el: ajouterNb(el), pastille: pastille });
             }
         });
 
@@ -781,44 +778,34 @@
 
         /* Pastilles de volume, une par média. Deux règles (décisions CEO du
            13/12/2026). L'échelle part de ZÉRO et monte au plus gros média
-           COCHÉ de la section : décocher le plus gros fait donc remonter les
-           autres, recalculé à chaque clic. Une source décochée garde une
-           pastille éteinte à sa place : la ligne ne bouge pas, et son compte
-           entre parenthèses rappelle ce qu'elle apporterait si on la
-           recochait (les comptes sont calculés hors filtre de sources). */
-        familles.forEach(function (f) {
-            var haut = 0;
-            f.cases.forEach(function (c) {
-                if (!c.checked) { return; }
-                var v = comptesSource[c.value] || 0;
-                if (v > haut) { haut = v; }
-            });
-            f.cases.forEach(function (c, i) {
-                var media = f.medias[i];
-                if (!media) { return; }
-                var n = comptesSource[c.value] || 0;
-                if (!c.checked) {
-                    media.pastille.hidden = false;
-                    media.pastille.style.opacity = "0.3";
-                    media.pastille.style.width = "8px";
-                    media.pastille.style.height = "8px";
-                    media.pastille.style.marginRight = "4px";
-                    media.pastille.style.backgroundColor = "rgb(204, 229, 214)";
-                    media.pastille.title = n + (n > 1 ? " actualités" : " actualité")
-                        + " si vous recochez cette source";
-                    return;
-                }
-                media.pastille.style.opacity = "";
-                var niveau = haut > 0 ? Math.min(1, n / haut) : 0;
-                dessinerPastille(media.pastille, n, niveau);
-            });
-        });
-        /* Média hors de toute famille (menu sans intertitre) : pastille pleine
-           dès qu'il porte une carte, aucune comparaison possible. */
+           COCHÉ, TOUTES SECTIONS CONFONDUES : la pastille compare les types
+           de sources entre eux, pas à l'intérieur de leur famille, et
+           décocher le plus gros fait remonter tout le monde, recalculé à
+           chaque clic. Une source décochée garde une pastille éteinte à sa
+           place : la ligne ne bouge pas, et son compte entre parenthèses
+           rappelle ce qu'elle apporterait si on la recochait (les comptes
+           sont calculés hors filtre de sources). */
+        var haut = 0;
         compteursSource.forEach(function (c) {
-            if (c.famille) { return; }
+            if (!c.champ.checked) { return; }
+            var v = comptesSource[c.champ.value] || 0;
+            if (v > haut) { haut = v; }
+        });
+        compteursSource.forEach(function (c) {
             var n = comptesSource[c.champ.value] || 0;
-            dessinerPastille(c.pastille, c.champ.checked ? n : 0, n > 0 ? 1 : 0);
+            if (!c.champ.checked) {
+                c.pastille.hidden = false;
+                c.pastille.style.opacity = "0.3";
+                c.pastille.style.width = "8px";
+                c.pastille.style.height = "8px";
+                c.pastille.style.marginRight = "4px";
+                c.pastille.style.backgroundColor = "rgb(204, 229, 214)";
+                c.pastille.title = n + (n > 1 ? " actualités" : " actualité")
+                    + " si vous recochez cette source";
+                return;
+            }
+            c.pastille.style.opacity = "";
+            dessinerPastille(c.pastille, n, haut > 0 ? Math.min(1, n / haut) : 0);
         });
 
         /* Familles : compte et état du bouton « tout / rien ». */
