@@ -1,0 +1,309 @@
+/* ------------------------------------------------------------------
+   Page « Bibliothèque » — styles PROPRES à la bibliothèque.
+
+   Ce fichier ne porte QUE ce qui n'existe pas ailleurs. La barre de
+   filtres, les menus déroulants, la grille, les cartes, la pagination et
+   l'accordéon viennent de `actualites.css`, réutilisée telle quelle (la
+   racine de la page porte les classes `actus biblio`, ce qui fait hériter
+   les variables --actus-* et les styles .actus-*).
+
+   Ici : le champ de recherche de la barre, la pastille de type et sa
+   palette, la puce du menu « Type », le chemin de dossier en pied de
+   carte, l'indentation du menu « Dossier » et les deux paragraphes
+   d'état. Aucune variable --actus-* n'est redéfinie, aucun bloc .actus-*
+   n'est recopié : ce qui manque est complété par une règle .biblio-…
+   ------------------------------------------------------------------ */
+
+/* --- Champ de recherche dans la barre de filtres ---------------- */
+/* Largeur souple : il prend la place libre et ne descend jamais sous
+   220 px. La hauteur reprend celle des boutons de la barre
+   (.actus-dd-toggle : 10 px de rembourrage, texte 0,95 rem, ligne 1,
+   bordure 1 px), pour que les quatre contrôles s'alignent. */
+.biblio-champ {
+    display: flex;
+    flex: 1 1 240px;
+    min-width: 220px;
+}
+
+.md-typeset .biblio-recherche,
+.biblio-recherche {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    /* Même boîte que .actus-dd-toggle (0,95 rem, ligne 1, 10 px de
+       rembourrage, bordure 1 px) : les deux contrôles de la barre ont
+       exactement la même hauteur, sans valeur figée sur le thème. */
+    height: calc(0.95rem + 22px);
+    margin: 0;
+    padding: 0 16px;
+    font: inherit;
+    font-size: 0.95rem !important;
+    line-height: 1 !important;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 999px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .biblio-recherche::placeholder,
+.biblio-recherche::placeholder {
+    color: var(--actus-doux);
+    opacity: 1;
+}
+
+.md-typeset .biblio-recherche:hover,
+.biblio-recherche:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+}
+
+.md-typeset .biblio-recherche:focus,
+.biblio-recherche:focus {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+/* --- Pastille de type, en haut de carte ------------------------- */
+/* Couleurs par type : le fond, la bordure et le texte forment une
+   pastille discrète, lisible en clair (contraste du texte ≥ 4,5:1 sur
+   son fond). La teinte suit la médiathèque du Parlement (bleu Word pour
+   les rapports, gris pour les documents, orange pour les présentations,
+   violet pour l'audio) et se décline dans le même esprit. */
+.biblio-type {
+    align-self: flex-start;
+    display: inline-block;
+    flex: none;
+    max-width: 100%;
+    padding: 2px 9px 2px;
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    border: 1px solid #d9d9dc;
+    border-radius: 100px;
+    background: #f0f0f1;
+    color: #5a5a5e;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.biblio-type--rapport {
+    background: #e3ecf7;
+    border-color: #c3d3eb;
+    color: #2b579a;
+}
+
+.biblio-type--document {
+    background: #f0f0f1;
+    border-color: #d9d9dc;
+    color: #5a5a5e;
+}
+
+.biblio-type--page-web {
+    background: #e6f4f1;
+    border-color: #c2e2d9;
+    color: #1f6f5c;
+}
+
+.biblio-type--article-revue {
+    background: #e8f3e6;
+    border-color: #c8e0c2;
+    color: #2e6b2a;
+}
+
+.biblio-type--article-presse,
+.biblio-type--article-magazine {
+    background: #fdf1e3;
+    border-color: #f2d9b8;
+    color: #8a5a12;
+}
+
+.biblio-type--carte {
+    background: #e9eef8;
+    border-color: #cbd6ec;
+    color: #3b4f8a;
+}
+
+.biblio-type--presentation {
+    background: #fbeae3;
+    border-color: #f2c9bc;
+    /* #c2401f plafonnait à 4,44:1 sur ce fond : sous le seuil de 4,5:1.
+       #b93a1a reste l'orange PowerPoint et monte à 4,88:1. */
+    color: #b93a1a;
+}
+
+.biblio-type--texte-juridique {
+    background: #efe9f7;
+    border-color: #d8cbee;
+    color: #5b3a8e;
+}
+
+.biblio-type--audio {
+    background: #f1e9fb;
+    border-color: #dccaf4;
+    color: #6d28d9;
+}
+
+.biblio-type--lettre {
+    background: #f3f0ea;
+    border-color: #ddd5c7;
+    color: #6b5a3e;
+}
+
+.biblio-type--these {
+    background: #e7f1f8;
+    border-color: #c5dcee;
+    color: #1f5e8a;
+}
+
+.biblio-type--livre {
+    background: #f7eee9;
+    border-color: #e6cfc2;
+    color: #8a4b2a;
+}
+
+.biblio-type--newsletter {
+    background: #fbf6dd;
+    border-color: #e8dfa8;
+    color: #7a6a12;
+}
+
+.biblio-type--autre {
+    background: #f0f0f1;
+    border-color: #d9d9dc;
+    color: #5a5a5e;
+}
+
+/* Puce du menu « Type » : 10 px, de la couleur du texte de son type
+   (currentColor vient des règles `.biblio-type--<slug>` ci-dessus, que
+   la puce porte aussi). Cette règle est écrite APRÈS la palette : à
+   spécificité égale, c'est elle qui donne le rond plein. */
+.biblio-puce {
+    display: inline-block;
+    flex: none;
+    width: 10px;
+    height: 10px;
+    margin: 0;
+    border: 0;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* --- Pied de carte : chemin de dossier à gauche, année à droite -- */
+/* Scopé .biblio-card : la page Actualités garde son pied intact (date à
+   gauche, étiquette de sous-source à droite). */
+.biblio-card .actus-pied {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 10px;
+    /* Boutons de pied alignés en bas d'une rangée de hauteurs inégales. */
+    margin-top: auto;
+}
+
+.biblio-card .biblio-dossier {
+    flex: 1 1 auto;
+    min-width: 0;
+    font-size: 11.5px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.biblio-card .biblio-dossier::before {
+    content: "\25B8\00A0";
+    color: #b9c3cf;
+}
+
+.biblio-card .actus-date {
+    flex: none;
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+/* Carte sans URL : même corps, mais rien n'invite au clic. */
+.biblio-card-lien--sans {
+    cursor: default;
+}
+
+/* Résumé tronqué à TROIS LIGNES À L'AFFICHAGE seulement : le texte entier
+   reste dans le DOM (aucune coupe en JavaScript). */
+.biblio-card .actus-texte {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+    /* Le survol de la carte ne doit pas changer la coupe. */
+    max-height: none;
+}
+
+/* Une rangée de cartes garde des hauteurs égales (la grille étire ses
+   éléments) et la carte se remplit sans laisser de trou quand il n'y a
+   pas de résumé : le pied reste collé en bas. */
+.biblio-card {
+    height: 100%;
+}
+
+/* --- Menu « Dossier » : indentation par profondeur --------------- */
+.biblio-dd--dossiers .actus-dd-menu {
+    min-width: 290px;
+    max-width: calc(100vw - 40px);
+}
+
+.biblio-dd--dossiers .actus-dd-opt {
+    font-size: 0.86rem;
+}
+
+.biblio-opt-n1 {
+    padding-left: 24px;
+}
+
+.biblio-opt-n2 {
+    padding-left: 40px;
+}
+
+.biblio-dd--dossiers .biblio-opt-n1:hover,
+.biblio-dd--dossiers .biblio-opt-n2:hover {
+    background: #eef3fb;
+}
+
+/* Le compte d'un dossier reste lisible sur deux chiffres. */
+.biblio-dd--dossiers .actus-dd-nb {
+    flex: none;
+}
+
+/* --- Paragraphes d'état (aucun résultat, chargement en échec) ---- */
+.md-typeset .biblio-vide,
+.biblio-vide,
+.md-typeset .biblio-erreur,
+.biblio-erreur {
+    text-align: center;
+    font-size: 0.9rem !important;
+    line-height: 1.5 !important;
+    color: var(--actus-doux) !important;
+    margin: 24px 0 !important;
+}
+
+/* --- Téléphone : le champ de recherche passe au-dessus des menus - */
+@media screen and (max-width: 600px) {
+    .biblio-champ {
+        flex: 1 1 100%;
+        min-width: 0;
+        order: -1;
+    }
+
+    .md-typeset .biblio-recherche,
+    .biblio-recherche {
+        width: 100%;
+    }
+
+    .biblio-dd--dossiers .actus-dd-menu {
+        min-width: 0;
+        width: calc(100vw - 60px);
+    }
+}
