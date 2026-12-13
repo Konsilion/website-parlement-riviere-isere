@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/six-blesses-dont-un-grave-dans-un-accident-de-la-route-impliquant-trois-voitures" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C814F8AA-FE89-4D27-85B0-5ECC7E7583AA/NW_listB/six-blesses-dont-un-grave-dans-un-accident-de-la-route-impliquant-trois-voitures-1797145703.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Six blessés dont un grave dans un accident de la route impliquant trois voitures</span>
+      <span class="actus-texte">Un grave accident de la circulation impliquant trois voitures s'est produit ce samedi 12 décembre, place du Jeu de Paume, à Vienne.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/dans-les-coulisses-de-la-poste-pour-le-rush-des-fetes-de-fin-d-annee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A82EB18-9252-4CFC-ABAF-099279AE5C88/NW_listB/a-partir-du-black-friday-on-monte-a-2-600-colis-par-jour-dans-les-coulisses-de-la-poste-pour-le-rush-des-fetes-de-fin-d-annee-1797097615.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -363,25 +382,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74767410-5A5B-49D8-9050-4ED188390424/NW_listB/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere-1797114888.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Interview. L'Ardéchois Mathis Dumas, guide montagne d'Inoxtag : « Il est devenu presque un frère »</span>
       <span class="actus-texte">Présent à l'Alpe d'Huez pour le lancement de la marque de vêtements d'Inoxtag, l'Ardéchois Mathis Dumas, guide montagne du youtubeur, revient sur sa relation avec lui et son rapport aux sommets.</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/battu-d-un-rien-par-mont-de-marsan-le-cs-vienne-peut-garder-la-tete-haute" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B2043697-6C4D-4BD2-8DC8-6F9963DFBA4C/NW_listB/dans-le-jeu-on-a-ete-presents-battu-d-un-rien-par-mont-de-marsan-le-cs-vienne-peut-garder-la-tete-haute-1797115724.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Nationale. « Dans le jeu, on a été présents » : battu d’un rien par Mont-de-Marsan, le CS Vienne peut garder la tête haute</span>
-      <span class="actus-texte">Si le CS Vienne s’est incliné contre Mont-de-Marsan ce samedi (20-24), il a néanmoins retrouvé des couleurs, du caractère et de l’envie. Son point de bonus défensif mérité lui permet de ne plus être avant-dernier, juste avant la trêve.</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
