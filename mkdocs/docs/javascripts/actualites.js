@@ -122,6 +122,10 @@
         var cote = 8 + Math.round(4 * niveau);
         el.style.width = cote + "px";
         el.style.height = cote + "px";
+        /* Le nom de la famille doit rester sur la même colonne d'une ligne à
+           l'autre : la pastille occupe donc toujours 12 px, la marge comble
+           ce que sa taille variable laisse libre. */
+        el.style.marginRight = (12 - cote) + "px";
         el.style.backgroundColor = teintePastille(niveau);
         el.title = n + (n > 1 ? " actualités" : " actualité")
             + " dans la sélection affichée";
@@ -186,7 +190,61 @@
                 compteursSource.push({ champ: champ, el: ajouterNb(el) });
             }
         });
+
+        /* La largeur du menu se règle à l'ouverture (voir ajusterLargeurMenu),
+           pas ici : à cet instant les polices du thème ne sont pas encore
+           appliquées et la mesure serait fausse de plusieurs pixels. */
+        if (!familles.length) { return; }
     }());
+
+    /* Le menu doit tenir le titre de famille le plus long sur une seule ligne,
+       sans jamais dépasser l'écran. Mesuré à chaque ouverture : le temps que
+       les polices arrivent, une valeur posée au chargement vieillit mal. */
+    function ajusterLargeurMenu() {
+        if (!familles.length) { return; }
+        var etaitCache = menu.hidden;
+        menu.hidden = false;
+        /* La barre de défilement du menu mange une quinzaine de pixels de
+           contenu : sans la compter, le titre perd sa dernière syllabe et
+           repasse sur deux lignes. */
+        var barre = Math.max(0, menu.offsetWidth - menu.clientWidth);
+
+        var besoin = 0;
+        familles.forEach(function (f) {
+            var nom = f.bouton.querySelector(".actus-famille-nom");
+            /* Sonde hors flux, dans la typographie du bouton : la largeur du
+               titre ne se lit pas sur place, le bouton est étiré par le menu
+               et son texte libre de se replier. */
+            var sonde = document.createElement("span");
+            sonde.style.position = "absolute";
+            sonde.style.visibility = "hidden";
+            sonde.style.whiteSpace = "nowrap";
+            sonde.textContent = nom.textContent;
+            f.bouton.appendChild(sonde);
+            var largeurTexte = sonde.getBoundingClientRect().width;
+            f.bouton.removeChild(sonde);
+
+            var style = getComputedStyle(f.bouton);
+            var largeur = parseFloat(style.paddingLeft)
+                + parseFloat(style.paddingRight);
+            var enfants = 0;
+            Array.prototype.forEach.call(f.bouton.children, function (enfant) {
+                var part = (enfant === nom)
+                    ? largeurTexte
+                    : enfant.getBoundingClientRect().width;
+                largeur += part + (parseFloat(getComputedStyle(enfant).marginRight) || 0);
+                enfants += 1;
+            });
+            largeur += Math.max(0, enfants - 1)
+                * (parseFloat(style.columnGap || style.gap) || 0);
+            if (largeur > besoin) { besoin = largeur; }
+        });
+
+        menu.hidden = etaitCache;
+        var plafond = Math.max(240, window.innerWidth - 40);
+        menu.style.minWidth = Math.min(Math.ceil(besoin) + 12 + barre, plafond)
+            + "px";
+    }
 
 
     var CLE_LUS = "actus-lus.v1";
@@ -809,6 +867,7 @@
         e.preventDefault();
         var etat = !ouvert(ddSources);
         fermerAutres(ddSources);
+        if (etat) { ajusterLargeurMenu(); }
         ouvrir(ddSources, etat);
     });
 

@@ -184,6 +184,21 @@
     cursor: pointer;
 }
 
+/* Noms des médias (13/12/2026) : un cran sous le titre de sa famille, et
+   décalés pour que le nom s'aligne sous celui de la famille. Seul le menu
+   des sources est concerné, les cases du menu « Affichage » gardent leur
+   alignement. */
+.actus-dd--sources .actus-dd-opt {
+    font-size: 0.84rem;
+    padding-left: 26px;
+}
+
+/* Le menu s'élargit pour que « ÉTABLISSEMENTS PUBLICS » tienne sur une
+   ligne, sans jamais dépasser l'écran. */
+.actus-dd--sources .actus-dd-menu {
+    max-width: calc(100vw - 40px);
+}
+
 /* Titre de famille dans le menu « Sources » (Collectivités, Établissements
    publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
    il porte un bouton qui coche ou décoche d'un coup toute la famille, une
@@ -191,6 +206,7 @@
    entre parenthèses en fin de ligne. La marge est portée par le paragraphe,
    le rembourrage par le bouton, pour que le survol couvre toute la ligne. */
 .actus-dd-groupe {
+    display: flex;
     margin: 10px 0 2px !important;
     padding: 0 !important;
     font-size: 0.72rem !important;
@@ -211,14 +227,15 @@
     display: flex;
     align-items: center;
     gap: 7px;
-    width: 100%;
+    flex: 1 1 auto;
+    min-width: 0;
     margin: 0;
     padding: 5px 10px 4px;
     font: inherit;
-    font-size: 0.72rem;
+    font-size: 0.9rem;
     font-weight: 700;
     line-height: 1.3;
-    letter-spacing: 0.06em;
+    letter-spacing: 0.03em;
     text-transform: uppercase;
     text-align: left;
     color: var(--actus-texte);
@@ -297,16 +314,16 @@
 .actus-famille-nom {
     flex: 0 1 auto;
     min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    white-space: normal;
 }
 
-/* Le nombre entre parenthèses, toujours calé en fin de ligne. */
+/* Le nombre entre parenthèses, toujours calé en fin de ligne, en italique et
+   d'un demi-point plus petit que le texte de sa ligne (13/12/2026). */
 .actus-dd-nb {
     margin-left: auto;
     font-weight: 400;
-    font-size: 0.78rem;
+    font-size: 0.74rem;
+    font-style: italic;
     letter-spacing: 0;
     color: var(--actus-doux);
     font-variant-numeric: tabular-nums;
@@ -316,6 +333,8 @@
 .actus-famille-nb {
     margin-left: auto;
     font-weight: 700;
+    font-size: 0.78rem;
+    font-style: italic;
     letter-spacing: 0;
     color: var(--actus-doux);
     font-variant-numeric: tabular-nums;
