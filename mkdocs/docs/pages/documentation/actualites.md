@@ -39,7 +39,6 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="Communauté du Pays Voironnais" checked><span>Communauté du Pays Voironnais</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Département de l&#x27;Isère" checked><span>Département de l'Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Grenoble-Alpes Métropole" checked><span>Grenoble-Alpes Métropole</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" value="Saint-Marcellin Vercors Isère Communauté" checked><span>Saint-Marcellin Vercors Isère Communauté</span></label>
         <p class="actus-dd-groupe">Médias</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Le Dauphiné Libéré" checked><span>Le Dauphiné Libéré</span></label>
       </div>
@@ -65,7 +64,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">185</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">184</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -468,24 +467,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-11">
-    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Saint-Marcellin Vercors Isère Communauté</span>
-      <span class="actus-titre">Les permanences habitat-logement</span>
-      <span class="actus-texte">Saint-Marcellin Vercors Isère communauté finance des permanences (gratuites) relatives à l'habitat et au logement pour ses habitants. De l'information juridique en passant par la rénovation énergétique, l'adaptation de son logement, ou bien encore les projets de construction, les…</span>
-      <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/nouveaute-la-boutique-parc-arrive-chez-vous" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Parc naturel régional du Vercors</span>
@@ -614,7 +595,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Parution de la plaquette "Mon mandat pour l’eau - Faire de l’eau un atout pour l’avenir de ma commune"</span>
       <span class="actus-texte">Réalisée par les agences de l’eau, la plaquette « Mon mandat pour l’eau » accompagne les élus locaux dans leurs décisions tout au long du mandat. Conçue comme un mémo pratique et synthétique, elle met en lumière le rôle central de l’eau dans les politiques publiques locales et propose…</span>
@@ -872,7 +853,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-une-operation-de-curage-achevee-le-canal-damenee-remis-en-eau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261030_105050_Curage-canal-amenee-1024x498.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Lac de Paladru : une opération de curage achevée, le canal d’amenée remis en eau</span>
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a été remis en eau le 26 novembre. L’article Lac…</span>
@@ -1584,7 +1565,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/UTG_20200513_DR_MAS_CHARTREUSE_002-1024x511.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Torrent de l’Aiguille à Biviers : des travaux pour renforcer la protection contre les crues</span>
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion. Après une première intervention réalisée en septembre 2026, de nouveaux travaux sont…</span>
@@ -1639,7 +1620,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-17">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/A5_conf_debat_fred_laval_WEB_page-0001-722x1024.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Des rivières en mouvement : partez à la découverte du voyage des sédiments !</span>
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une conférence-débat L’article Des rivières en mouvement…</span>
@@ -1658,7 +1639,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://symbhi.fr/le-symbhi-inaugure-son-nouveau-siege/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/DJI_0692-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le SYMBHI inaugure son nouveau siège : un lieu pour travailler ensemble et préparer l’avenir</span>
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement de la structure, qui se dote d'un lieu de travail partagé, pensé pour favoriser…</span>
@@ -1749,7 +1730,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
       <span class="actus-texte">Afin d'accompagner au mieux les acteurs des territoires face aux défis de l'eau et du changement climatique, l’agence de l’eau produit et diffuse régulièrement des guides méthodologiques, fiches de retour d’expérience, notes techniques, livrets argumentaires et vidéos pédagogiques…</span>
@@ -1805,7 +1786,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_104248_233_1793353558076_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Pierre-Châtel : réunion publique pour projet d’aménagement de la jonche</span>
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la commune afin de protéger la route de la Preite contre les inondations et…</span>
@@ -1824,7 +1805,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/malentraz-la-digue-confortee-pour-mieux-proteger-le-hameau-des-faures/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_093856_212_1793349615417_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Malentraz : la digue confortée pour mieux protéger le hameau des Faures</span>
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face aux crues du torrent. L’article Malentraz…</span>
@@ -1967,7 +1948,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-29">
     <a class="actus-card-lien" href="https://symbhi.fr/isere-amont-curage-de-la-plage-de-depots-n-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
       <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles. L’article Isère Amont : curage de la plage de dépôts n° 2 est apparu en premier sur Symbhi .</span>
@@ -1986,7 +1967,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-des-travaux-de-curage-pour-preserver-lalimentation-en-eau-de-la-fure/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/dji_fly_20260930_115400_186_1790762070399_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Lac de Paladru : des travaux de curage pour préserver l’alimentation en eau de la Fure</span>
       <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue nécessaire par la baisse du niveau du lac et l’accumulation de sédiments, doit permettre…</span>
@@ -2095,7 +2076,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://symbhi.fr/au-fil-du-drac-succes-de-notre-semaine-de-sensibilisation/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
       <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès. L’article Au Fil du Drac : succès de notre…</span>
@@ -2253,7 +2234,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Réunion du comité de bassin Rhône-Méditerranée dans un contexte hydrologique dégradé</span>
       <span class="actus-texte">Le comité de bassin Rhône-Méditerranée s’est réuni, ce jeudi 8 octobre 2026, sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence d’Étienne GUYOT, préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur du bassin. L’assemblée…</span>
@@ -2290,7 +2271,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://symbhi.fr/schema-damenagement-de-la-romanche-ou-en-est-on/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2021/03/p1000773-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Schéma d’aménagement de la Romanche : où en est-on ?</span>
       <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire. L’article Schéma d’aménagement de la Romanche : où en est-on ? est apparu en…</span>
@@ -2828,7 +2809,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour la préservation des ressources en eau face au changement climatique</span>
       <span class="actus-texte">Catherine Lagneau, Présidente-Directrice générale du BRGM (Bureau de Recherches Géologiques et Minières) et Nicolas Mourlon, Directeur général de l’Agence de l’eau Rhône Méditerranée Corse ont signé le 9 juillet un accord cadre de partenariat qui se prolongera jusqu’à 2030. Forts…</span>
@@ -2901,7 +2882,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau et l'habitabilité des territoires</span>
       <span class="actus-texte">Réuni ce jour sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence de Etienne GUYOT, préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur du bassin, le comité de bassin Rhône-Méditerranée a examiné plusieurs dossiers…</span>
@@ -3032,7 +3013,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">L’agence de l’eau Rhône Méditerranée Corse dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
       <span class="actus-texte">L’agence de l’eau récompense tous les 2 ans les acteurs des territoires engagés dans la préservation de leurs milieux aquatiques en décernant la distinction "Rivière en bon état" aux cours d’eau des bassins Rhône-Méditerranée et de Corse. Vingt-deux cours d'eau rejoignent la centaine…</span>
@@ -3068,7 +3049,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Bilan à 2 ans du plan de bassin d’adaptation au changement climatique en Rhône-Méditerranée : changer de braquet et amplifier massivement l'action</span>
       <span class="actus-texte">Le changement climatique impacte fortement les ressources en eau et les milieux aquatiques, en particulier sur le bassin Rhône-Méditerranée qui couvre le quart sud-est de la France. Tous les territoires sont vulnérables, sans exception. Il faut agir plus vite et plus fort. C’est…</span>
@@ -3274,7 +3255,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-21">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150733/fr/julie-colomb-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150733/fr/julie-colomb-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Agence de l'eau Rhône Méditerranée Corse</span>
       <span class="actus-titre">Julie Colomb, nouvelle directrice de l’agence de l’eau à Montpellier</span>
       <span class="actus-texte">Julie Colomb, ingénieure en chef des ponts, des eaux et des forêts, est la nouvelle directrice de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Montpellier depuis le 16 mars dernier. Elle succède à Karine Bonacina, aujourd’hui directrice départementale adjointe des…</span>
