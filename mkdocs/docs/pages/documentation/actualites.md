@@ -130,6 +130,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/le-trail-du-lac-de-paladru-recherche-ses-benevoles-pour-l-edition-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B55299CA-CD32-46AB-B501-1B9E0F724F29/NW_listB/le-trail-du-lac-de-paladru-recherche-ses-benevoles-pour-l-edition-2027-1797169076.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Montferrat - Tour du lac de Paladru. Le Trail du lac de Paladru recherche ses bénévoles pour l'édition 2027</span>
+      <span class="actus-texte">La nouvelle association Entre terre &amp; lac de Montferrat, récemment créée, s’est réunie le jeudi 10 décembre. Elle lance un appel aux bonnes volontés pour participer à l’organisation du Trail du lac de Paladru, prévu du 16 au 18 avril 2027.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/apres-deux-ans-de-travaux-et-six-millions-d-euros-le-chu-grenoble-alpes-a-mis-en-service-14-nouveaux-blocs-operatoires" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/68B1CA8A-8E6E-4AA2-9AA9-9F35854FA874/NW_listB/apres-deux-ans-de-travaux-et-six-millions-d-euros-le-chu-grenoble-alpes-a-mis-en-service-14-nouveaux-blocs-operatoires-1797168694.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Santé. Après deux ans de travaux et six millions d’euros, le CHU Grenoble Alpes a mis en service 14 nouveaux blocs opératoires</span>
+      <span class="actus-texte">C’est l’une des étapes du vaste chantier de rénovation engagé au CHU Grenoble Alpes : depuis la fin de l’été, quatorze nouveaux blocs opératoires sont opérationnels au sein de l’hôpital Michallon. Un plateau qui permet des interventions complexes et le développement de traitements…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/notre-defense-n-est-pas-l-apanage-de-l-extreme-droite-commercants-a-grenoble-ils-contre-attaquent" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C732F174-45C9-427E-961F-F6A041AB1372/NW_listB/notre-defense-n-est-pas-l-apanage-de-l-extreme-droite-commercants-a-grenoble-ils-contre-attaquent-1797166530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -439,44 +477,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/990F8717-547F-48A9-9B30-621FB9A241D9/NW_listB/les-derbies-font-partie-de-l-adn-integrante-de-notre-sport-voiron-vinay-un-choc-au-sommet-1797098505.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Fédérale 2. « Les derbies font partie de l’ADN intégrante de notre sport » : Voiron - Vinay, un choc au sommet</span>
       <span class="actus-texte">Avant le derby et le choc de la 11e journée de la poule 3 de Fédérale 2 entre Voiron (2e , 36 points) et Vinay (3e , 34 points) ce dimanche (14h45), Maxime De Lajudie (SOV) et Abel Mandiangu Dibala (USV) ont été interrogés sur cette rencontre. Le premier espère, qu’à domicile, son…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/kevin-aymoz-s-affiche-avec-un-pin-s-lgbt-et-cree-la-polemique-en-chine" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2308FA70-A605-49BE-949F-686B3D8BA227/NW_listB/kevin-aymoz-s-affiche-avec-un-pin-s-lgbt-et-cree-la-polemique-en-chine-1797008509.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique. Kevin Aymoz s'affiche avec un pin's LGBT et crée la polémique en Chine</span>
-      <span class="actus-texte">Vendredi, il est allé chercher la médaille de bronze en finale du Grand Prix, à Chongqing en Chine.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/amazon-mondial-relay-chronopost-tous-les-transporteurs-dans-un-meme-local-pour-apporter-du-service" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E60188AC-A417-4D35-B6F0-EBEEA8188F42/NW_listB/amazon-mondial-relay-chronopost-tous-les-transporteurs-dans-un-meme-local-pour-apporter-du-service-1797103289.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Amazon, Mondial Relay, Chronopost... Tous les transporteurs dans un même local pour « apporter du service »</span>
-      <span class="actus-texte">Le local est ouvert sept jours sur sept et propose les consignes automatiques de tous les transporteurs du marché : au 72 avenue des Martyrs, au cœur de la Presqu’île de Grenoble, l’espace dédié à la réception et à l’envoi de colis ne désemplit pas.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
