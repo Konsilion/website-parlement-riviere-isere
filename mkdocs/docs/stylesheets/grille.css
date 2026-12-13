@@ -747,3 +747,19 @@
     font-size: 17px !important;
     line-height: 1.6 !important;
 }
+
+
+/* --- Contour des cartes : gris moyen (14/12/2026) --------------------
+   Demande CEO : « marque un peu plus le contour des cartes des applications,
+   par un gris moyen, pas forcément épais ». Le contour était en --actus-bord
+   (#e2e8f0), un gris bleuté si clair qu'il s'effaçait sur fond blanc : sur
+   l'écran il ne restait que l'ombre du survol pour dire où finissait la carte.
+   Retenu : #9aa5b2, un gris moyen franchement visible, un peu froid pour
+   rester dans la palette bleu-gris du site.
+   On garde 1 px : c'est la valeur du gris qui fait le trait, pas l'épaisseur.
+   Le survol bleu et son halo sont plus spécifiques, ils passent devant.
+   ------------------------------------------------------------------- */
+.md-typeset .actus-card,
+.actus-card {
+    border-color: #9aa5b2;
+}
