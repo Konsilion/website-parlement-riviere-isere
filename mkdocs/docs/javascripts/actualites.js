@@ -184,13 +184,14 @@
                     courante.cases.push(champ);
                     familleDe[champ.value] = courante.nom;
                 }
-                /* Pastille du média : posée juste après sa case, avant le nom.
-                   Le nom reste ainsi sur la même colonne d'une ligne à l'autre,
-                   et la pastille ne dépend plus du titre de la section. */
+                /* Pastille du média : posée À GAUCHE de sa case (décision CEO
+                   du 13/12/2026), le nom reste sur la même colonne d'une
+                   ligne à l'autre et la pastille ne dépend plus du titre de
+                   la section. */
                 var pastille = document.createElement("span");
                 pastille.className = "actus-pastille";
                 pastille.setAttribute("aria-hidden", "true");
-                el.insertBefore(pastille, champ.nextSibling);
+                el.insertBefore(pastille, champ);
                 if (courante) { courante.medias.push({ pastille: pastille }); }
                 compteursSource.push({ champ: champ, el: ajouterNb(el),
                                        pastille: pastille, famille: courante });
@@ -778,22 +779,38 @@
             poserNb(c.el, comptesSource[c.champ.value] || 0);
         });
 
-        /* Pastilles de volume, une par média. L'échelle part de ZÉRO (décision
-           CEO du 13/12/2026) et monte jusqu'au plus gros média de la
-           section : le maximum prend le vert soutenu, les autres sont
-           proportionnels, un média sans carte n'a pas de pastille. Bornes
-           recalculées à chaque filtre, la comparaison porte donc sur ce qui
-           est affiché. */
+        /* Pastilles de volume, une par média. Deux règles (décisions CEO du
+           13/12/2026). L'échelle part de ZÉRO et monte au plus gros média
+           COCHÉ de la section : décocher le plus gros fait donc remonter les
+           autres, recalculé à chaque clic. Une source décochée garde une
+           pastille éteinte à sa place : la ligne ne bouge pas, et son compte
+           entre parenthèses rappelle ce qu'elle apporterait si on la
+           recochait (les comptes sont calculés hors filtre de sources). */
         familles.forEach(function (f) {
             var haut = 0;
             f.cases.forEach(function (c) {
+                if (!c.checked) { return; }
                 var v = comptesSource[c.value] || 0;
                 if (v > haut) { haut = v; }
             });
             f.cases.forEach(function (c, i) {
+                var media = f.medias[i];
+                if (!media) { return; }
                 var n = comptesSource[c.value] || 0;
-                var niveau = haut > 0 ? n / haut : 0;
-                if (f.medias[i]) { dessinerPastille(f.medias[i].pastille, n, niveau); }
+                if (!c.checked) {
+                    media.pastille.hidden = false;
+                    media.pastille.style.opacity = "0.3";
+                    media.pastille.style.width = "8px";
+                    media.pastille.style.height = "8px";
+                    media.pastille.style.marginRight = "4px";
+                    media.pastille.style.backgroundColor = "rgb(204, 229, 214)";
+                    media.pastille.title = n + (n > 1 ? " actualités" : " actualité")
+                        + " si vous recochez cette source";
+                    return;
+                }
+                media.pastille.style.opacity = "";
+                var niveau = haut > 0 ? Math.min(1, n / haut) : 0;
+                dessinerPastille(media.pastille, n, niveau);
             });
         });
         /* Média hors de toute famille (menu sans intertitre) : pastille pleine
@@ -801,7 +818,7 @@
         compteursSource.forEach(function (c) {
             if (c.famille) { return; }
             var n = comptesSource[c.champ.value] || 0;
-            dessinerPastille(c.pastille, n, n > 0 ? 1 : 0);
+            dessinerPastille(c.pastille, c.champ.checked ? n : 0, n > 0 ? 1 : 0);
         });
 
         /* Familles : compte et état du bouton « tout / rien ». */
