@@ -133,9 +133,28 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9EB73D12-F53F-4463-BDB5-F699A4D32DF1/NW_listB/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage-1797187659.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Sans ça, je serais foutu » : le Noël de la rue, un moment de solidarité et de partage</span>
+      <span class="actus-texte">L’association Amici (Samu social) de Grenoble a organisé son traditionnel Noël de la rue, au jardin de ville, samedi 12 décembre. L’occasion pour les personnes en grande précarité et parfois sans domicile, de partager un moment convivial à l’heure des fêtes de fin d’année.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797181046.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797192447.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
       <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick, patronne du café Minouch, s’en explique.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -211,7 +230,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/je-ne-peux-pas-me-permettre-de-depenser-200-euros-dans-des-cadeaux-l-association-du-village-2-organise-un-noel-solidaire-a-echirolles" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/35E70896-1051-42BE-8237-192C5DB9A906/NW_listB/je-ne-peux-pas-me-permettre-de-depenser-200-euros-dans-des-cadeaux-l-association-du-village-2-organise-un-noel-solidaire-a-echirolles-1797185387.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/35E70896-1051-42BE-8237-192C5DB9A906/NW_listB/je-ne-peux-pas-me-permettre-de-depenser-200-euros-dans-des-cadeaux-l-association-du-village-2-organise-un-noel-solidaire-a-echirolles-1797192344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. « Je ne peux pas me permettre de dépenser 200 euros dans des cadeaux » : l’association du Village 2 organise un Noël solidaire à Échirolles</span>
       <span class="actus-texte">L’association solidaire du Village 2 a organisé, samedi 12 décembre, une journée de Noël à la maison des habitants Jacques-Prévert d’Échirolles. Une centaine de personnes se sont réunies afin de partager un couscous tunisien et de recevoir des présents offerts par la structure. Une…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -309,25 +328,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F2A65366-E5A6-4BEF-8873-75B4A3908FEC/NW_listB/7-laux-collet-marcieu-et-barioz-quel-hiver-pour-les-stations-du-gresivaudan-1797181747.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. 7 Laux, Collet, Marcieu et Barioz : quel hiver pour les stations du Grésivaudan ?</span>
       <span class="actus-texte">Créée en décembre 2025 en remplacement de la SEMLG, la Société publique locale (SPL) du Grésivaudan chapeaute les stations des 7 Laux, du Collet d’Allevard, du col de Marcieu et du Barioz (partie nordique), ainsi que leurs snacks et piscines. À l’orée d’une nouvelle saison hivernale…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/13/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C75ED06A-59B5-4B68-AFB0-4A585827F14E/NW_listB/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine-1797181778.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Moirans. Le groupe d’opposition célèbre la réouverture de la piscine</span>
-      <span class="actus-texte">Ce samedi 12 décembre à midi, le groupe minoritaire “Moirans, continuons ensemble” s’est réuni devant la piscine de Moirans pour marquer la réouverture de cet équipement entièrement réhabilité.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
