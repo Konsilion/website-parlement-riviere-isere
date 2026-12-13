@@ -197,6 +197,17 @@
     padding-left: 26px;
 }
 
+/* Une famille qui ne porte QU'UN média du même nom n'a pas d'intertitre :
+   l'intertitre est retiré par le JS et sa ligne remonte au premier niveau,
+   sans indentation (demande CEO 13/12/2026, cas de « Le Parlement »). */
+.actus-dd--sources .actus-dd-opt--racine {
+    /* 5 px : la case à cocher d'une ligne de média est plus large que le
+       carré d'un titre de famille, et son écart au texte diffère. Cette
+       valeur mesurée (nom à 76 px comme le titre) recale le texte de la
+       ligne sur celui des titres de famille. */
+    padding-left: 5px;
+}
+
 /* Le menu s'élargit pour que « ÉTABLISSEMENTS PUBLICS » tienne sur une
    ligne, sans jamais dépasser l'écran. */
 .actus-dd--sources .actus-dd-menu {

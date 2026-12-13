@@ -102,6 +102,33 @@
         el.textContent = "(" + n + ")";
     }
 
+    /* Une famille qui ne porte qu'UN média portant le même nom n'a pas
+       d'intertitre à afficher (« Le Parlement » sous « Le Parlement ») :
+       on retire le titre et sa ligne remonte au premier niveau, sans
+       indentation. Fait AVANT preparerFamilles, sinon le titre aurait déjà
+       été transformé en bouton de bascule. */
+    (function retirerFamillesRedondantes() {
+        var enfants = Array.prototype.slice.call(menu.children);
+        enfants.forEach(function (el, i) {
+            if (!el.classList.contains("actus-dd-groupe")) { return; }
+            var nom = el.textContent.replace(/\s+/g, " ").trim().toLowerCase();
+            var cases = [];
+            for (var j = i + 1; j < enfants.length; j += 1) {
+                if (enfants[j].classList.contains("actus-dd-groupe")) { break; }
+                if (enfants[j].querySelector
+                    && enfants[j].querySelector('input[type="checkbox"]')) {
+                    cases.push(enfants[j]);
+                }
+            }
+            if (cases.length !== 1) { return; }
+            var libelle = (cases[0].textContent || "")
+                .replace(/\s+/g, " ").trim().toLowerCase();
+            if (libelle !== nom) { return; }
+            el.remove();
+            cases[0].classList.add("actus-dd-opt--racine");
+        });
+    }());
+
     (function preparerFamilles() {
         var courante = null;
 
