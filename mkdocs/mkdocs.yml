@@ -12,11 +12,11 @@ nav:
         - Artistique : pages/commissions/artistique/index.md
         - Scientifique : pages/commissions/scientifique/index.md
 
+    - Bibliothèque : pages/documentation/bibliotheque.md
+
     - Documentation :
         - Actualités : pages/documentation/actualites.md
-        - pages/documentation/index.md
         - pages/documentation/liste_autres_collectifs.md
-        - pages/documentation/services_informationnels.md
     - Contact : pages/contact.md
 
 site_name: Parlement de la rivière Isère
