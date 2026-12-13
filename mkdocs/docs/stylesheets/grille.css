@@ -763,3 +763,20 @@
 .actus-card {
     border-color: #9aa5b2;
 }
+
+
+/* --- Tailles : filtres au niveau du texte, titres + 2 px (14/12/2026) ---
+   Demande CEO : « les filtres de la même taille que le texte du WordPress,
+   les titres juste 2 px plus gros que les descriptions ».
+   Repères de la vitrine : texte 17 px. Donc filtres 17 px et titres 19 px.
+   Avant : filtres 0.95rem (19 px) et titres 24 px, qui écrasaient le texte.
+   ------------------------------------------------------------------- */
+.md-typeset .actus-dd-toggle,
+.actus-dd-toggle {
+    font-size: 17px !important;
+    line-height: 1.25 !important;
+}
+
+.actus-card .actus-titre {
+    font-size: 19px !important;
+}
