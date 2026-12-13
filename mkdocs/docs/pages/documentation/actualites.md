@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/rugby-une-victoire-du-sov-au-pied-du-sapin" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC139BF-E41A-498D-BE91-B12A4F6A0717/NW_listB/rugby-une-victoire-du-sov-au-pied-du-sapin-1797183390.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Rugby : une victoire du SOV au pied du sapin</span>
+      <span class="actus-texte">À 10 jours de Noël, les rugbymen du SOV ont offert une jolie victoire à leurs supporters, ce dimanche à Géo-Martin. Le derby très attendu face à Vinay s’est soldé par une courte victoire 10 à 9.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BDBFD93-E4B5-47A7-B008-F102A46F2A8A/NW_listB/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives-1797182794.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -439,25 +458,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C732F174-45C9-427E-961F-F6A041AB1372/NW_listB/notre-defense-n-est-pas-l-apanage-de-l-extreme-droite-commercants-a-grenoble-ils-contre-attaquent-1797166530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Tribune. “Notre défense n’est pas l’apanage de l’extrême droite” : commerçants à Grenoble, ils contre-attaquent</span>
       <span class="actus-texte">Ils sont commerçants à Grenoble et assument “de rompre avec l’image conservatrice et libérale que l’on nous appose habituellement”. Un collectif signe une tribune incisive pour défendre les revendications des manifestants et pointe du doigt ce qui les met vraiment en danger.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/12/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4598DDF1-1112-46E2-9284-BBE1678CB3D1/NW_listB/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux-1797106697.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Ce service est une force pour nous et on continuera à le proposer » : point relais et locker, ce commerçant fait les deux</span>
-      <span class="actus-texte">Ethan Navarro et sa mère, gérants du petit commerce à Anthon, propose de multiples services dans le village. Entre ses activités d'épicerie, de tabac, de dépôt de pain et de restauration, la boutique est devenue un point relais de La Poste et de quatre autres acteurs de la livraison.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
