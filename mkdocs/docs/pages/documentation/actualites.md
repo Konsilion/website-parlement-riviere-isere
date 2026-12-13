@@ -339,11 +339,49 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/leader-le-fcbj-s-est-logiquement-impose-face-a-la-lanterne-rouge" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8A36343A-67AC-4316-8C16-5E76072363C7/NW_listB/le-fc-bourgoin-jallieu-a-tremble-mais-s-est-impose-face-a-la-lanterne-rouge-1797116014.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - National 2. Le FC Bourgoin-Jallieu a tremblé, mais s'est imposé face à la lanterne rouge</span>
+      <span class="actus-texte">Après deux matches sans victoire, Bourgoin-Jallieu a repris sa marche en avant samedi soir du côté de l’ASPTT Dijon. Un but inscrit avant la mi-temps par Ylan Étienne a suffi au bonheur des hommes de Fatsah Amghar (1-0). Les Berjalliens ont toutefois dû s’employer jusqu’au bout pour…</span>
+      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/12/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74767410-5A5B-49D8-9050-4ED188390424/NW_listB/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere-1797114888.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Interview. L'Ardéchois Mathis Dumas, guide montagne d'Inoxtag : « Il est devenu presque un frère »</span>
       <span class="actus-texte">Présent à l'Alpe d'Huez pour le lancement de la marque de vêtements d'Inoxtag, l'Ardéchois Mathis Dumas, guide montagne du youtubeur, revient sur sa relation avec lui et son rapport aux sommets.</span>
+      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/battu-d-un-rien-par-mont-de-marsan-le-cs-vienne-peut-garder-la-tete-haute" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B2043697-6C4D-4BD2-8DC8-6F9963DFBA4C/NW_listB/dans-le-jeu-on-a-ete-presents-battu-d-un-rien-par-mont-de-marsan-le-cs-vienne-peut-garder-la-tete-haute-1797115724.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Nationale. « Dans le jeu, on a été présents » : battu d’un rien par Mont-de-Marsan, le CS Vienne peut garder la tête haute</span>
+      <span class="actus-texte">Si le CS Vienne s’est incliné contre Mont-de-Marsan ce samedi (20-24), il a néanmoins retrouvé des couleurs, du caractère et de l’envie. Son point de bonus défensif mérité lui permet de ne plus être avant-dernier, juste avant la trêve.</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -415,49 +453,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/12/sortir-de-l-escalade-des-tensions-ouvrir-enfin-le-dialogue-les-parents-d-eleves-d-un-lycee-interpellent-l-education-nationale" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B910CF5D-4867-4494-841F-0CCC12A36522/NW_listB/sortir-de-l-escalade-des-tensions-ouvrir-enfin-le-dialogue-les-parents-d-eleves-d-un-lycee-interpellent-l-education-nationale-1797090426.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. “Sortir de l’escalade des tensions, ouvrir enfin le dialogue” : les parents d’élèves d'un lycée interpellent l’Éducation nationale</span>
-      <span class="actus-texte">Dans une lettre ouverte envoyée au Directeur académique des services de l’Éducation nationale en Isère, des parents d’élèves du lycée Pablo-Neruda à Saint-Martin-d’Hères s’inquiètent des violences qui touchent l’établissement et demandent des mesures pour rouvrir le dialogue et sortir…</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/12/je-prefere-que-l-on-paye-un-artiste-encore-quelques-resistants-a-l-ia-pour-les-affiches-des-marches-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/585589CC-2966-4685-BBFA-6648E88CFE66/NW_listB/je-prefere-que-l-on-paye-un-artiste-encore-quelques-resistants-a-l-ia-pour-les-affiches-des-marches-de-noel-1797114543.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Je préfère que l’on paye un artiste » : encore quelques résistants à l’IA pour les affiches des marchés de Noël</span>
       <span class="actus-texte">Des paysages (trop) améliorés, des chalets qui semblent parfaits et une profusion de feu d’artifice ! Les affiches 2026 des marchés de Noël ne sont pas toujours de bon goût. En cause : l’utilisation abusive de l’intelligence artificielle. Mais quelques mairies ou associations…</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/12/on-ne-veut-pas-casser-le-rythme-les-gilets-jaunes-toujours-mobilises" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A61B05D1-EC47-4EA7-89FE-C61DC4DEAE21/NW_listB/on-ne-veut-pas-casser-le-rythme-les-gilets-jaunes-toujours-mobilises-1797084574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « On ne veut pas casser le rythme » : les gilets jaunes toujours mobilisés</span>
-      <span class="actus-texte">L'acte 9 de la mobilisation des gilets jaunes, renforcés de nombreux lycéens et étudiants, vient de débuter.</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
