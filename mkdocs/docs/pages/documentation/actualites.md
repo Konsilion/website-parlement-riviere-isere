@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/de-l-aerien-aux-bornes-de-recharge-le-virage-electrique-d-annabel-treilhou" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64B6B50A-FFD2-4B06-B72B-3139C502C273/NW_listB/de-l-aerien-aux-bornes-de-recharge-le-virage-electrique-d-annabel-treilhou-1797184298.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Crémieu - Veyssilieu. De l’aérien aux bornes de recharge, le virage électrique d’Annabel Treilhou</span>
+      <span class="actus-texte">À 43 ans, Annabel Treilhou, native de Mâcon et installée à Veyssilieu, incarne l’art du rebond. Après avoir fait voyager des touristes puis rempli des avions de fret pendant 15 ans, elle a troqué le bureau contre les chantiers pour fonder Étincelle, sa société spécialisée dans…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/rugby-une-victoire-du-sov-au-pied-du-sapin" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC139BF-E41A-498D-BE91-B12A4F6A0717/NW_listB/rugby-une-victoire-du-sov-au-pied-du-sapin-1797183390.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -382,25 +401,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E9D50150-77B3-4D96-A529-51BC47AF4A27/NW_listB/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner-1797174179.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Santé mentale : la Fondation Boissel mise sur un jeu vidéo pour « se découvrir et se soigner »</span>
       <span class="actus-texte">Basée à Bourgoin-Jallieu, La Fondation Boissel développe C’OK, une application gratuite associant jeu vidéo et intelligence artificielle, destinée à repérer précocement les troubles dépressifs et anxieux chez les 15-29 ans et à faciliter leur orientation vers un professionnel de santé.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/avoir-de-bons-produits-ne-suffit-pas-grace-a-l-adie-ils-ont-pu-creer-leur-petite-entreprise" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8AD0371A-31C6-4FEA-A4B6-1EAC3EB93C5F/NW_listB/avoir-de-bons-produits-ne-suffit-pas-grace-a-l-adie-ils-ont-pu-creer-leur-petite-entreprise-1797172853.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne. « Avoir de bons produits ne suffit pas » : grâce à l’Adie, ils ont pu créer leur petite entreprise</span>
-      <span class="actus-texte">Qu’ils soient en reconversion professionnelle, au chômage ou en situation de handicap, ils ont fait appel à l’Association pour le droit à l’initiative économique (Adie) pour lancer ou développer leur activité. Rencontre avec des microentrepreneurs lors du marché de Noël organisé…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
