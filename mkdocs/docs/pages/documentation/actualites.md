@@ -130,6 +130,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BDBFD93-E4B5-47A7-B008-F102A46F2A8A/NW_listB/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives-1797182794.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Politique. Accords Écologistes - LFI : Génération Écologie Isère présentera des candidats aux législatives…</span>
+      <span class="actus-texte">Ce dimanche, l’accord de coalition annoncé avec La France insoumise par Les Écologistes de Marine Tondelier a été validé par 67 % d’adhérents des Verts.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/7-laux-collet-marcieu-et-barioz-quel-hiver-pour-les-stations-du-gresivaudan" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F2A65366-E5A6-4BEF-8873-75B4A3908FEC/NW_listB/7-laux-collet-marcieu-et-barioz-quel-hiver-pour-les-stations-du-gresivaudan-1797181747.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. 7 Laux, Collet, Marcieu et Barioz : quel hiver pour les stations du Grésivaudan ?</span>
+      <span class="actus-texte">Créée en décembre 2025 en remplacement de la SEMLG, la Société publique locale (SPL) du Grésivaudan chapeaute les stations des 7 Laux, du Collet d’Allevard, du col de Marcieu et du Barioz (partie nordique), ainsi que leurs snacks et piscines. À l’orée d’une nouvelle saison hivernale…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/13/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C75ED06A-59B5-4B68-AFB0-4A585827F14E/NW_listB/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine-1797181778.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -170,7 +208,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D41BE15-B399-46F7-ACB9-2FE9A857A68B/NW_listB/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents-1797177607.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D41BE15-B399-46F7-ACB9-2FE9A857A68B/NW_listB/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents-1797182347.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Précarité en hausse : les associations solidaires, inquiètes, serrent les dents</span>
       <span class="actus-texte">Comme vider la mer à la petite cuillère : malgré leur mobilisation, les associations voironnaises venant en aide aux plus démunis ne peuvent que déplorer la hausse de la précarité et s’inquiètent du devenir de la solidarité en 2027.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -344,44 +382,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8AD0371A-31C6-4FEA-A4B6-1EAC3EB93C5F/NW_listB/avoir-de-bons-produits-ne-suffit-pas-grace-a-l-adie-ils-ont-pu-creer-leur-petite-entreprise-1797172853.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vienne. « Avoir de bons produits ne suffit pas » : grâce à l’Adie, ils ont pu créer leur petite entreprise</span>
       <span class="actus-texte">Qu’ils soient en reconversion professionnelle, au chômage ou en situation de handicap, ils ont fait appel à l’Association pour le droit à l’initiative économique (Adie) pour lancer ou développer leur activité. Rencontre avec des microentrepreneurs lors du marché de Noël organisé…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/13/dechets-la-redevance-speciale-de-10-422-ne-fait-pas-recette-au-conseil-municipal" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6184E89-4666-43F1-978A-5BFA5A723132/NW_listB/dechets-la-redevance-speciale-de-10-422-ne-fait-pas-recette-au-conseil-municipal-1797171915.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Crêts-en-Belledonne. Déchets : la redevance spéciale de 10 422 € ne fait pas recette au conseil municipal</span>
-      <span class="actus-texte">La commune de Crêts-en-Belledonne devra s’acquitter de 10 422 € par an pour la collecte et le traitement des déchets non ménagers au titre de la redevance spéciale. Près de la moitié des élus se sont abstenus.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/13/desloges-dans-le-top-10-de-la-mass-start-libre-a-davos-coup-de-tonnerre-pour-klaebo-hors-du-top-15" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/84A082F6-F3EE-47CE-A3DB-D8A94484379C/NW_listB/desloges-dans-le-top-10-de-la-mass-start-libre-a-davos-carl-survole-la-course-feminine-1797161445.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Ski de fond - Coupe du monde. Desloges dans le top 10 de la mass start libre à Davos, Carl survole la course féminine</span>
-      <span class="actus-texte">Dernière course du week-end suisse à Davos ce dimanche avec la mass start libre (5 km). Le Canadien Antoine Cyr et l'Allemande Victoria Carl se sont imposés, tandis que Mathis Desloges réalise une bonne opération en prenant la 9e place.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
