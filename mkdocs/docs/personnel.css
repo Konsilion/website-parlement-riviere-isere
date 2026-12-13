@@ -278,9 +278,17 @@ body.ksln-embed .md-grid {
     max-width: none !important;
 }
 
+/* La page WordPress donne la LARGEUR : en mode embarqué, l'application occupe
+   l'iframe de bord à bord (demande CEO 14/12/2026, « le titre, la description
+   et les cartes sur la même largeur d'écran »). Avant, le contenu était bridé
+   à 1250 px et rentré de 0,8 rem : 64 px de retrait de chaque côté en grand
+   écran, donc des cartes visiblement plus étroites que le titre au-dessus.
+   Ici on ne garde AUCUNE marge horizontale : les cartes commencent exactement
+   sous le premier mot du titre. La respiration latérale vient de la page hôte
+   (rembourrage du thème et du bloc rangé Kadence), jamais de l'iframe. */
 body.ksln-embed .md-content {
-    margin: 0 auto !important;
-    max-width: 1250px;
+    margin: 0 !important;
+    max-width: none !important;
 }
 
 body.ksln-embed .md-content__inner {
@@ -291,7 +299,7 @@ body.ksln-embed .md-content__inner {
        titre n'est plus là : on remet la marge à zéro et on rend l'air
        nécessaire au-dessus du premier bloc. La mesure de hauteur faite par
        embed.js part des enfants, elle suit ce rembourrage. */
-    margin: 0 0.8rem !important;
+    margin: 0 !important;
     padding-top: 20px !important;
 }
 
