@@ -7,8 +7,7 @@
    racine de la page porte les classes `actus biblio`, ce qui fait hériter
    les variables --actus-* et les styles .actus-*).
 
-   Ici : le champ de recherche de la barre, la pastille de type et sa
-   palette, la puce du menu « Type », le chemin de dossier en pied de
+   Ici : le champ de recherche de la barre, la pastille de type, le pied de
    carte, l'indentation du menu « Dossier » et les deux paragraphes
    d'état. Aucune variable --actus-* n'est redéfinie, aucun bloc .actus-*
    n'est recopié : ce qui manque est complété par une règle .biblio-…
@@ -93,81 +92,10 @@
     text-overflow: ellipsis;
 }
 
-/* Palette des types : elle ne colore plus l'étiquette de carte, bleue
-   pour tous les types, mais les Puces du menu « Type » (chaque option
-   garde sa couleur et se repère d'un coup d'œil). Le sélecteur exige la
-   classe de la puce, sinon il repeindrait le texte de l'étiquette. */
-.biblio-puce.biblio-type--rapport {
-    color: #2b579a;
-}
-
-.biblio-puce.biblio-type--document {
-    color: #5a5a5e;
-}
-
-.biblio-puce.biblio-type--page-web {
-    color: #1f6f5c;
-}
-
-.biblio-puce.biblio-type--article-revue {
-    color: #2e6b2a;
-}
-
-.biblio-puce.biblio-type--article-presse,
-.biblio-puce.biblio-type--article-magazine {
-    color: #8a5a12;
-}
-
-.biblio-puce.biblio-type--carte {
-    color: #3b4f8a;
-}
-
-.biblio-puce.biblio-type--presentation {
-    /* #c2401f plafonnait à 4,44:1 sur fond clair : #b93a1a le remplace. */
-    color: #b93a1a;
-}
-
-.biblio-puce.biblio-type--texte-juridique {
-    color: #5b3a8e;
-}
-
-.biblio-puce.biblio-type--audio {
-    color: #6d28d9;
-}
-
-.biblio-puce.biblio-type--lettre {
-    color: #6b5a3e;
-}
-
-.biblio-puce.biblio-type--these {
-    color: #1f5e8a;
-}
-
-.biblio-puce.biblio-type--livre {
-    color: #8a4b2a;
-}
-
-.biblio-puce.biblio-type--newsletter {
-    color: #7a6a12;
-}
-
-.biblio-puce.biblio-type--autre {
-    color: #5a5a5e;
-}
-
-/* Puce du menu « Type » : 10 px, de la couleur de son type (règles
-   ci-dessus, que la puce porte aussi). Écrite APRÈS la palette : à
-   spécificité égale, c'est elle qui donne le rond plein. */
-.biblio-puce {
-    display: inline-block;
-    flex: none;
-    width: 10px;
-    height: 10px;
-    margin: 0;
-    border: 0;
-    border-radius: 50%;
-    background: currentColor;
-}
+/* Le menu « Type » n'affiche plus de puce de couleur (demande CEO
+   13/12/2026) : le libellé du type se lit seul, et l'étiquette de carte,
+   bleue pour tous les types, reste le seul repère coloré de la marque.
+   Ne pas réintroduire de .biblio-puce sans demande. */
 
 /* --- Pied de carte : auteurs à gauche, année à droite -------------- */
 /* Scopé .biblio-card : la page Actualités garde son pied intact (date à

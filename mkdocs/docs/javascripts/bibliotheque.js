@@ -69,6 +69,17 @@
     });
     etats.brancher(app);
 
+    /* Profil de lecture : les deux boutons qui enregistrent ces réglages
+       dans un fichier et les rechargent sur un autre appareil. Construits
+       par le socle commun (grille.js), dans l'accordéon de bas de page. */
+    G.profil({
+        racine: app.querySelector(".actus-info"),
+        cles: ["biblio-lus.v1", "biblio-masquees.v1", CLE_SEULS_LUS, CLE_AFFICHE],
+        application: "bibliotheque-parlement-isere",
+        version: 1,
+        prefixe: "profil-bibliotheque-parlement-isere-"
+    });
+
     var PAR_PAGE = 12;
     var pageCourante = 0;
 
@@ -258,8 +269,27 @@
     }
 
     /* --- Rendu ----------------------------------------------------- */
+    /* Une vue « masquées seules » qui ne trouve plus aucune carte masquée
+       (dernière carte démasquée, ou profil rechargé sans carte masquée)
+       retombe sur la vue normale AVANT de calculer la page : sinon la
+       grille resterait vide jusqu'au geste suivant. */
+    function verifierVueMasquees() {
+        if (!montrerMasquees) { return; }
+        var restantes = 0;
+        items.forEach(function (item) {
+            if (!passeTexte(item) || !passeDossiers(item) || !passeAnnees(item)
+                || !passeTypes(item)) { return; }
+            if (etats.masquees[item.cle] === true) { restantes += 1; }
+        });
+        if (restantes > 0) { return; }
+        montrerMasquees = false;
+        if (afficheMasquees) { afficheMasquees.checked = false; }
+        G.ecrireDrapeau(CLE_AFFICHE, false);
+    }
+
     function rendre() {
         if (!grille) { return; }
+        verifierVueMasquees();
         var visibles = itemsFiltres();
         var totalPages = Math.max(1, Math.ceil(visibles.length / PAR_PAGE));
         if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
@@ -314,11 +344,6 @@
             if (etats.masquees[item.cle] === true) { masquees += 1; }
         });
         if (afficheMasqueesLabel) { afficheMasqueesLabel.hidden = masquees === 0; }
-        if (afficheMasquees && masquees === 0 && afficheMasquees.checked) {
-            afficheMasquees.checked = false;
-            G.ecrireDrapeau(CLE_AFFICHE, false);
-            montrerMasquees = false;
-        }
         if (ddAffichage && ddAffichage.resume) {
             var mot = montrerMasquees ? "masquées seules"
                 : (seulsLus ? "lus seuls" : "non lus");
@@ -568,8 +593,6 @@
         types.forEach(function (t) {
             html += '<label class="actus-dd-opt">'
                 + '<input type="checkbox" value="' + G.echapper(t.slug) + '">'
-                + '<i class="biblio-puce biblio-type--' + G.echapper(t.slug)
-                + '" aria-hidden="true"></i>'
                 + "<span>" + G.echapper(t.label) + "</span>"
                 + '<em class="actus-dd-nb">(' + t.nb + ")</em></label>";
         });

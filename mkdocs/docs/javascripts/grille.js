@@ -266,6 +266,174 @@
         };
     }
 
+    /* --- Profil de lecture : sauvegarde et restauration --------------
+       Les réglages du visiteur (ce qui est lu, masqué, ses filtres) vivent
+       dans le localStorage du navigateur : le site est statique, il n'y a
+       ni compte ni serveur. Ces deux boutons en font un petit fichier
+       .json téléchargé, puis le rechargent sur un autre appareil. Aucune
+       donnée ne part vers le Parlement.
+
+       Le bloc est construit ICI, jamais dans le gabarit d'une application :
+       la page n'a pas à le porter, et une page déjà en ligne le reçoit dès
+       l'arrivée de ce fichier.
+
+       options : { racine: l'accordéon .actus-info de la page,
+                   cles: tableau des clés localStorage à sauver,
+                   application: nom d'application inscrit dans le fichier,
+                   version: numéro de format (à incrémenter s'il change),
+                   prefixe: début du nom du fichier téléchargé }
+       Sans accordéon dans la page, ne fait rien et renvoie null. */
+    function profil(options) {
+        var o = options || {};
+        var racine = o.racine;
+        if (!racine) { return null; }
+        var cles = o.cles || [];
+        var application = o.application || "parlement-isere";
+        var version = o.version || 1;
+        var prefixe = o.prefixe || "profil-lecture-parlement-isere-";
+
+        var zone = document.createElement("div");
+        zone.className = "actus-profil";
+
+        var note = document.createElement("p");
+        note.className = "actus-profil-note";
+        note.textContent = "Pour retrouver ces réglages sur un autre appareil,"
+            + " enregistrez-les dans un fichier, puis rechargez ce fichier là-bas.";
+
+        var btnSauver = document.createElement("button");
+        btnSauver.type = "button";
+        btnSauver.className = "actus-profil-btn";
+        btnSauver.textContent = "Enregistrer mes réglages";
+
+        var btnRestaurer = document.createElement("button");
+        btnRestaurer.type = "button";
+        btnRestaurer.className = "actus-profil-btn";
+        btnRestaurer.textContent = "Recharger un fichier";
+
+        var champ = document.createElement("input");
+        champ.type = "file";
+        champ.accept = ".json,application/json";
+        /* Masqué visuellement, mais PAS en display:none : certains
+           navigateurs refusent d'ouvrir le sélecteur sur un champ caché. */
+        champ.className = "actus-profil-champ";
+        champ.setAttribute("aria-hidden", "true");
+        champ.tabIndex = -1;
+
+        var message = document.createElement("p");
+        message.className = "actus-profil-message";
+        message.setAttribute("role", "status");
+        message.hidden = true;
+
+        zone.appendChild(btnSauver);
+        zone.appendChild(btnRestaurer);
+        zone.appendChild(champ);
+        racine.appendChild(note);
+        racine.appendChild(zone);
+        racine.appendChild(message);
+
+        function dire(texte) {
+            message.textContent = texte;
+            message.hidden = false;
+        }
+
+        btnSauver.addEventListener("click", function () {
+            var reglages = {};
+            cles.forEach(function (cle) {
+                var valeur = null;
+                try { valeur = window.localStorage.getItem(cle); } catch (e) {}
+                if (typeof valeur !== "string") { return; }
+                /* Les états (lus, masqués) sont des objets JSON : le fichier
+                   les garde lisibles, le rechargement les remet en texte. */
+                var ecrite = valeur;
+                if (valeur.charAt(0) === "{" || valeur.charAt(0) === "[") {
+                    try {
+                        var objet = JSON.parse(valeur);
+                        if (objet && typeof objet === "object") { ecrite = objet; }
+                    } catch (e) {}
+                }
+                reglages[cle] = ecrite;
+            });
+            var paquet = {
+                application: application,
+                version: version,
+                enregistre_le: new Date().toISOString(),
+                reglages: reglages
+            };
+            var blob = new Blob([JSON.stringify(paquet, null, 2)],
+                { type: "application/json" });
+            var url = URL.createObjectURL(blob);
+            var lien = document.createElement("a");
+            var jour = new Date();
+            var mois = ("0" + (jour.getMonth() + 1)).slice(-2);
+            var numero = ("0" + jour.getDate()).slice(-2);
+            lien.href = url;
+            lien.download = prefixe + jour.getFullYear() + "-" + mois
+                + "-" + numero + ".json";
+            document.body.appendChild(lien);
+            lien.click();
+            document.body.removeChild(lien);
+            window.setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+            dire("Fichier téléchargé. Gardez-le : il recharge vos réglages"
+                + " sur un autre appareil.");
+        });
+
+        btnRestaurer.addEventListener("click", function () {
+            champ.value = "";
+            champ.click();
+        });
+
+        champ.addEventListener("change", function () {
+            var fichier = champ.files && champ.files[0];
+            if (!fichier) { return; }
+            var lecteur = new FileReader();
+            lecteur.onload = function () {
+                var paquet = null;
+                try { paquet = JSON.parse(String(lecteur.result)); } catch (e) {}
+                var reglages = paquet && paquet.reglages;
+                if (!reglages || typeof reglages !== "object") {
+                    dire("Ce fichier n'est pas un profil de lecture du"
+                        + " Parlement. Vos réglages n'ont pas changé.");
+                    return;
+                }
+                /* Un fichier d'une AUTRE application n'a aucune de nos clés :
+                   le recharger effacerait les réglages en place, donc on
+                   refuse au lieu de tout vider. */
+                var reconnue = cles.some(function (cle) {
+                    return reglages[cle] !== undefined;
+                });
+                if (!reconnue) {
+                    dire("Ce fichier vient d'une autre page du site."
+                        + " Vos réglages n'ont pas changé.");
+                    return;
+                }
+                if (!window.confirm("Remplacer vos réglages actuels par ceux du"
+                        + " fichier ?")) { return; }
+                try {
+                    cles.forEach(function (cle) {
+                        var valeur = reglages[cle];
+                        if (valeur === undefined || valeur === null) {
+                            window.localStorage.removeItem(cle);
+                        } else if (typeof valeur === "string") {
+                            window.localStorage.setItem(cle, valeur);
+                        } else {
+                            window.localStorage.setItem(cle, JSON.stringify(valeur));
+                        }
+                    });
+                } catch (e) {
+                    dire("Votre navigateur a refusé d'enregistrer le fichier.");
+                    return;
+                }
+                window.location.reload();
+            };
+            lecteur.onerror = function () {
+                dire("Le fichier n'a pas pu être lu.");
+            };
+            lecteur.readAsText(fichier);
+        });
+
+        return { zone: zone, message: message };
+    }
+
     /* --- Pagination ---------------------------------------------- */
 
     /* Même dessin que les grilles Konnect : ‹ numéros ›, numéros tous jusqu'à
@@ -341,6 +509,7 @@
         lireDrapeau: lireDrapeau, ecrireDrapeau: ecrireDrapeau,
         menus: menus, decrire: decrire,
         boutonsEtat: boutonsEtat, etats: etats,
+        profil: profil,
         pagination: { html: htmlPagination, brancher: brancherPagination },
         remonter: remonter
     };

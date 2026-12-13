@@ -969,142 +969,19 @@
     /* --- Sauvegarde et restauration du profil de lecture ----------
        Le site est statique : le profil (articles lus, cartes masquées,
        filtres) vit dans le localStorage du navigateur. Ces deux boutons,
-       ajoutés ici pour ne pas toucher au gabarit de page, en font un
-       petit fichier .json téléchargé, puis rechargé ailleurs. Aucune
-       donnée ne part vers un serveur. */
+       construits par le socle commun (grille.js) dans l'accordéon de bas de
+       page, en font un petit fichier .json téléchargé, puis rechargé
+       ailleurs. Aucune donnée ne part vers un serveur. */
     var CLES_PROFIL = [CLE_LUS, CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS,
         CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_SOURCES, CLE_DATE];
-    var info = app.querySelector(".actus-info");
 
-    if (info) {
-        var zoneProfil = document.createElement("div");
-        zoneProfil.className = "actus-profil";
-
-        var noteProfil = document.createElement("p");
-        noteProfil.className = "actus-profil-note";
-        noteProfil.textContent = "Pour retrouver ces réglages sur un autre appareil,"
-            + " enregistrez-les dans un fichier, puis rechargez ce fichier là-bas.";
-
-        var btnSauver = document.createElement("button");
-        btnSauver.type = "button";
-        btnSauver.className = "actus-profil-btn";
-        btnSauver.textContent = "Enregistrer mes réglages";
-
-        var btnRestaurer = document.createElement("button");
-        btnRestaurer.type = "button";
-        btnRestaurer.className = "actus-profil-btn";
-        btnRestaurer.textContent = "Recharger un fichier";
-
-        var champFichier = document.createElement("input");
-        champFichier.type = "file";
-        champFichier.accept = ".json,application/json";
-        /* Masqué visuellement, mais PAS en display:none : certains
-           navigateurs refusent d'ouvrir le sélecteur sur un champ caché. */
-        champFichier.className = "actus-profil-champ";
-        champFichier.setAttribute("aria-hidden", "true");
-        champFichier.tabIndex = -1;
-
-        var messageProfil = document.createElement("p");
-        messageProfil.className = "actus-profil-message";
-        messageProfil.setAttribute("role", "status");
-        messageProfil.hidden = true;
-
-        zoneProfil.appendChild(btnSauver);
-        zoneProfil.appendChild(btnRestaurer);
-        zoneProfil.appendChild(champFichier);
-        info.appendChild(noteProfil);
-        info.appendChild(zoneProfil);
-        info.appendChild(messageProfil);
-
-        var direProfil = function (texte) {
-            messageProfil.textContent = texte;
-            messageProfil.hidden = false;
-        };
-
-        btnSauver.addEventListener("click", function () {
-            var reglages = {};
-            CLES_PROFIL.forEach(function (cle) {
-                var valeur = null;
-                try { valeur = window.localStorage.getItem(cle); } catch (e) {}
-                if (typeof valeur !== "string") { return; }
-                /* Les états d'articles sont des objets JSON : on les écrit
-                   lisibles dans le fichier (et on les remet en texte au
-                   rechargement). Les deux filtres restent de simples "0"/"1". */
-                var ecrite = valeur;
-                if (valeur.charAt(0) === "{" || valeur.charAt(0) === "[") {
-                    try {
-                        var objet = JSON.parse(valeur);
-                        if (objet && typeof objet === "object") { ecrite = objet; }
-                    } catch (e) {}
-                }
-                reglages[cle] = ecrite;
-            });
-            var paquet = {
-                application: "actualites-parlement-isere",
-                version: 1,
-                enregistre_le: new Date().toISOString(),
-                reglages: reglages
-            };
-            var blob = new Blob([JSON.stringify(paquet, null, 2)],
-                { type: "application/json" });
-            var url = URL.createObjectURL(blob);
-            var lien = document.createElement("a");
-            var jour = new Date();
-            var mois = ("0" + (jour.getMonth() + 1)).slice(-2);
-            var numero = ("0" + jour.getDate()).slice(-2);
-            lien.href = url;
-            lien.download = "profil-lecture-parlement-isere-"
-                + jour.getFullYear() + "-" + mois + "-" + numero + ".json";
-            document.body.appendChild(lien);
-            lien.click();
-            document.body.removeChild(lien);
-            window.setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
-            direProfil("Fichier téléchargé. Gardez-le : il recharge vos réglages"
-                + " sur un autre appareil.");
-        });
-
-        btnRestaurer.addEventListener("click", function () {
-            champFichier.value = "";
-            champFichier.click();
-        });
-
-        champFichier.addEventListener("change", function () {
-            var fichier = champFichier.files && champFichier.files[0];
-            if (!fichier) { return; }
-            var lecteur = new FileReader();
-            lecteur.onload = function () {
-                var paquet = null;
-                try { paquet = JSON.parse(String(lecteur.result)); } catch (e) {}
-                var reglages = paquet && paquet.reglages;
-                if (!reglages || typeof reglages !== "object") {
-                    direProfil("Ce fichier n'est pas un profil de lecture du"
-                        + " Parlement. Vos réglages n'ont pas changé.");
-                    return;
-                }
-                if (!window.confirm("Remplacer vos réglages actuels par ceux du"
-                        + " fichier ?")) { return; }
-                try {
-                    CLES_PROFIL.forEach(function (cle) {
-                        var valeur = reglages[cle];
-                        if (valeur === undefined || valeur === null) {
-                            window.localStorage.removeItem(cle);
-                        } else if (typeof valeur === "string") {
-                            window.localStorage.setItem(cle, valeur);
-                        } else {
-                            window.localStorage.setItem(cle, JSON.stringify(valeur));
-                        }
-                    });
-                } catch (e) {
-                    direProfil("Votre navigateur a refusé d'enregistrer le"
-                        + " fichier.");
-                    return;
-                }
-                window.location.reload();
-            };
-            lecteur.onerror = function () {
-                direProfil("Le fichier n'a pas pu être lu.");
-            };
-            lecteur.readAsText(fichier);
+    if (window.KslnGrille && window.KslnGrille.profil) {
+        window.KslnGrille.profil({
+            racine: app.querySelector(".actus-info"),
+            cles: CLES_PROFIL,
+            application: "actualites-parlement-isere",
+            version: 1,
+            prefixe: "profil-lecture-parlement-isere-"
         });
     }
 

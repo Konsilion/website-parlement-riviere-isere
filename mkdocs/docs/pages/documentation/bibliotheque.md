@@ -54,7 +54,8 @@ hide:
   <nav id="biblio-pagination" class="actus-pagination" aria-label="Pagination des documents"></nav>
 
   <details class="actus-info">
-    <summary>D'où viennent ces documents ?</summary>
-    <p>Cette bibliothèque reprend le dossier « Documentation partagée » de la bibliothèque Zotero du Parlement, tenue par le comité de pilotage. Chaque fiche garde son dossier d'origine, son type et son lien. Aucun fichier n'est copié sur ce site : les documents restent dans Zotero.</p>
+    <summary>Gérer votre profil de lecture</summary>
+    <p>Vos réglages (documents lus, cartes masquées, affichage choisi) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
+    <p>Ils ne suivent pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone a ses propres réglages. Et si vous effacez les données de votre navigateur, ils s'effacent aussi.</p>
   </details>
 </div>
