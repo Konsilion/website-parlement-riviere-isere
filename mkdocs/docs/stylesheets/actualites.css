@@ -511,12 +511,19 @@
 
 .md-typeset .actus-card,
 .actus-card {
+    --actus-pad: 20px;
+    --actus-haut: 18px;
+    position: relative;
+    /* Conteneur de requête : `cqw` donne la largeur utile de la carte, ce qui
+       permet de calculer la hauteur de la vignette (16/9) pour poser le badge
+       au tiers inférieur de l'image, en CSS seul. */
+    container-type: inline-size;
     display: flex;
     flex-direction: column;
     background: #fff;
     border: 1px solid var(--actus-bord);
     border-radius: 14px;
-    padding: 18px 20px 12px;
+    padding: var(--actus-haut) var(--actus-pad) 12px;
     color: inherit;
     transition: border-color 0.18s ease, box-shadow 0.18s ease;
 }
@@ -531,6 +538,10 @@
 
 /* Le lien couvre le corps de la carte : tag, titre, résumé, date. */
 .actus-card-lien {
+    /* Hauteur de la vignette (largeur de carte + marges négatives, ratio 16/9).
+       Déclarée ici et non sur la carte : `cqw` se lit sur le conteneur
+       ANCÊTRE, donc pas sur l'élément qui porte `container-type`. */
+    --actus-h-img: calc((100cqw + 2 * var(--actus-pad)) * 9 / 16);
     display: flex;
     flex-direction: column;
     gap: 10px;
@@ -748,30 +759,65 @@
     font-weight: 600;
 }
 
+/* Badge de source : rectangle bleu collé au bord GAUCHE de la carte
+   (demande CEO 13/12/2026). Quand la carte porte une vignette, il est POSÉ
+   SUR l'image, au tiers inférieur de sa hauteur, avec un liseré blanc sur
+   ses bords haut, droit et bas. Sans image il reste dans le flux, sous le
+   haut de carte. Tout est calculé en CSS : le générateur ne change pas. */
 .actus-tag {
     align-self: flex-start;
-    font-size: 0.7rem;
+    max-width: calc(100% + var(--actus-pad));
+    margin-left: calc(-1 * var(--actus-pad));
+    font-size: 0.66rem;
     font-weight: 700;
     letter-spacing: 0.05em;
+    line-height: 1.25;
     text-transform: uppercase;
-    color: #0b4387;
-    background: #eaf1fa;
-    border-radius: 999px;
-    padding: 4px 10px;
-}
-
-.actus-tag--parlement {
     color: #fff;
-    background: #0b4387;
+    background: var(--actus-bleu);
+    border-radius: 0;
+    /* Pas de liseré à gauche : ce bord est collé au filet de la carte. */
+    border: 0 solid #fff;
+    border-width: 2px 2px 2px 0;
+    /* Texte calé sur la colonne du titre (marge intérieure gauche). */
+    padding: 3px 14px 4px var(--actus-pad);
 }
 
-.actus-tag.src-1 { color: #14603c; background: #e7f4ec; }
-.actus-tag.src-2 { color: #8a4a00; background: #fdf0e2; }
-.actus-tag.src-3 { color: #5b2a86; background: #f2ebfa; }
-.actus-tag.src-4 { color: #0d5f66; background: #e4f4f5; }
-.actus-tag.src-5 { color: #97202a; background: #fbeaec; }
-.actus-tag.src-6 { color: #4a4a0f; background: #f3f3e2; }
-.actus-tag.src-7 { color: #1b3a8a; background: #e9edfa; }
+/* Avec une vignette : le badge quitte le flux et vient sur l'image. */
+.actus-card-lien:has(.actus-vignette) .actus-tag {
+    position: absolute;
+    left: 0;
+    top: calc(var(--actus-h-img) * 2 / 3);
+    margin-left: 0;
+    z-index: 2;
+}
+
+/* Fondu blanc sur le bas de la vignette : transparent à hauteur du badge,
+   blanc plein au bas de l'image (demande CEO 13/12/2026). */
+.actus-card-lien:has(.actus-vignette)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(var(--actus-h-img) * 2 / 3);
+    width: calc(100cqw + 2 * var(--actus-pad));
+    height: calc(var(--actus-h-img) / 3 + 1px);
+    background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.82) 78%,
+                #fff 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Toutes les sources portent le même bleu, y compris Le Parlement. */
+.actus-tag--parlement,
+.actus-tag.src-1,
+.actus-tag.src-2,
+.actus-tag.src-3,
+.actus-tag.src-4,
+.actus-tag.src-5,
+.actus-tag.src-6,
+.actus-tag.src-7 { background: var(--actus-bleu); }
 
 /* Étiquette de sous-source (colonne « Tag » du classeur) : posée à DROITE,
    sur la même ligne que la date. Purement indicative, elle ne filtre rien.
@@ -801,15 +847,23 @@
     padding-top: 6px;
 }
 
-/* Vignette du flux, entre le badge de source et le titre. Absente quand le
-   flux n'expose pas d'image : aucune réserve de place, aucune icône cassée
-   (`onerror` retire l'image si le site d'origine refuse le lien). */
+/* Vignette du flux, EN TÊTE de carte (elle passe devant le badge de source
+   par `order: -1`, la carte étant une colonne flex). Depuis le 13/12/2026
+   elle touche les bordures : pleine largeur, collée au haut du cadre, coins
+   du haut suivant l'arrondi de la carte et COINS DU BAS DROITS. Absente
+   quand le flux n'expose pas d'image : aucune réserve de place, aucune
+   icône cassée (`onerror` retire l'image si le site refuse le lien). */
 .actus-card .actus-vignette {
     display: block;
-    width: 100%;
+    order: -1;
+    width: calc(100% + 2 * var(--actus-pad));
+    /* Material impose `max-width: 100%` aux images : sans cette ligne, la
+       vignette reste à la largeur de la colonne de texte. */
+    max-width: none;
     aspect-ratio: 16 / 9;
     object-fit: cover;
-    border-radius: 9px;
+    margin: calc(-1 * var(--actus-haut)) 0 0 calc(-1 * var(--actus-pad));
+    border-radius: 13px 13px 0 0;
     background: #eef2f7;
 }
 
