@@ -44,6 +44,9 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="Saint-Marcellin Vercors Isère Communauté" checked><span>Saint-Marcellin Vercors Isère Communauté</span></label>
         <p class="actus-dd-groupe">Médias</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Le Dauphiné Libéré" checked><span>Le Dauphiné Libéré</span></label>
+        <p class="actus-dd-groupe">Associations</p>
+        <label class="actus-dd-opt"><input type="checkbox" value="FNE Isère" checked><span>FNE Isère</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="FNE Savoie" checked><span>FNE Savoie</span></label>
       </div>
     </div>
     <div class="actus-dd actus-dd--date">
@@ -67,7 +70,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">188</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">236</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -130,8 +133,27 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/13/decheterie-un-service-d-aide-pour-les-personnes-en-difficulte" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B0873FA2-1E51-4B7A-A6B0-30E4593F05DC/NW_listB/decheterie-un-service-d-aide-pour-les-personnes-en-difficulte-1797184819.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Marcellin Vercors Isère. Déchèterie : un service d’aide pour les personnes en difficulté</span>
+      <span class="actus-texte">La communauté de communes Saint-Marcellin Vercors Isère propose un service gratuit d’aide au déchargement à la déchèterie de Saint-Sauveur. Destiné aux personnes rencontrant des difficultés physiques permanentes ou temporaires, ce dispositif facilite le dépôt des déchets lourds ou…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/de-l-aerien-aux-bornes-de-recharge-le-virage-electrique-d-annabel-treilhou" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64B6B50A-FFD2-4B06-B72B-3139C502C273/NW_listB/de-l-aerien-aux-bornes-de-recharge-le-virage-electrique-d-annabel-treilhou-1797184298.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Crémieu - Veyssilieu. De l’aérien aux bornes de recharge, le virage électrique d’Annabel Treilhou</span>
       <span class="actus-texte">À 43 ans, Annabel Treilhou, native de Mâcon et installée à Veyssilieu, incarne l’art du rebond. Après avoir fait voyager des touristes puis rempli des avions de fret pendant 15 ans, elle a troqué le bureau contre les chantiers pour fonder Étincelle, sa société spécialisée dans…</span>
@@ -150,7 +172,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/rugby-une-victoire-du-sov-au-pied-du-sapin" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC139BF-E41A-498D-BE91-B12A4F6A0717/NW_listB/rugby-une-victoire-du-sov-au-pied-du-sapin-1797183390.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Rugby : une victoire du SOV au pied du sapin</span>
       <span class="actus-texte">À 10 jours de Noël, les rugbymen du SOV ont offert une jolie victoire à leurs supporters, ce dimanche à Géo-Martin. Le derby très attendu face à Vinay s’est soldé par une courte victoire 10 à 9.</span>
@@ -169,7 +191,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BDBFD93-E4B5-47A7-B008-F102A46F2A8A/NW_listB/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives-1797182794.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Politique. Accords Écologistes - LFI : Génération Écologie Isère présentera des candidats aux législatives…</span>
       <span class="actus-texte">Ce dimanche, l’accord de coalition annoncé avec La France insoumise par Les Écologistes de Marine Tondelier a été validé par 67 % d’adhérents des Verts.</span>
@@ -188,7 +210,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/7-laux-collet-marcieu-et-barioz-quel-hiver-pour-les-stations-du-gresivaudan" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F2A65366-E5A6-4BEF-8873-75B4A3908FEC/NW_listB/7-laux-collet-marcieu-et-barioz-quel-hiver-pour-les-stations-du-gresivaudan-1797181747.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. 7 Laux, Collet, Marcieu et Barioz : quel hiver pour les stations du Grésivaudan ?</span>
       <span class="actus-texte">Créée en décembre 2025 en remplacement de la SEMLG, la Société publique locale (SPL) du Grésivaudan chapeaute les stations des 7 Laux, du Collet d’Allevard, du col de Marcieu et du Barioz (partie nordique), ainsi que leurs snacks et piscines. À l’orée d’une nouvelle saison hivernale…</span>
@@ -207,7 +229,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/13/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C75ED06A-59B5-4B68-AFB0-4A585827F14E/NW_listB/le-groupe-d-opposition-celebre-la-reouverture-de-la-piscine-1797181778.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Moirans. Le groupe d’opposition célèbre la réouverture de la piscine</span>
       <span class="actus-texte">Ce samedi 12 décembre à midi, le groupe minoritaire “Moirans, continuons ensemble” s’est réuni devant la piscine de Moirans pour marquer la réouverture de cet équipement entièrement réhabilité.</span>
@@ -226,7 +248,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/un-quinquagenaire-grievement-blesse-a-l-arme-blanche-sa-compagne-en-garde-a-vue" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24725BEB-D0CC-4A4B-AEA5-3305DCC14265/NW_listB/un-quinquagenaire-grievement-blesse-a-l-arme-blanche-sa-compagne-en-garde-a-vue-1797180882.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Un quinquagénaire grièvement blessé à l’arme blanche, sa compagne en garde à vue</span>
       <span class="actus-texte">Un homme de 51 ans a été grièvement blessé à l’arme blanche ce dimanche à Voiron. Sa compagne a été placée en garde à vue.</span>
@@ -245,7 +267,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D41BE15-B399-46F7-ACB9-2FE9A857A68B/NW_listB/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents-1797182347.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Précarité en hausse : les associations solidaires, inquiètes, serrent les dents</span>
       <span class="actus-texte">Comme vider la mer à la petite cuillère : malgré leur mobilisation, les associations voironnaises venant en aide aux plus démunis ne peuvent que déplorer la hausse de la précarité et s’inquiètent du devenir de la solidarité en 2027.</span>
@@ -264,7 +286,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797168857.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">CHU Grenoble Alpes. Rénovation de l'hôpital Michallon : nouveau parking, bâtiment de 7 niveaux... Ce qui est prévu jusqu'en 2035</span>
       <span class="actus-texte">C’est un projet immobilier colossal qu’a lancé, en 2023, le CHU Grenoble Alpes. Pour rénover le site Michallon, construit en 1972, et dont le bâtiment de 161 000 m² ne répondait plus aux normes de sécurité incendie, de confort patient, à l’évolution des modes de prise en charge, un…</span>
@@ -283,7 +305,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/ctp-environnement-continue-son-developpement-et-va-recruter" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6C42AEEF-C752-453B-8934-C0A315DF4FBF/NW_listB/on-a-un-marche-en-croissance-ctp-environnement-continue-son-developpement-et-va-recruter-1797175374.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Saint-Quentin-Fallavier. « On a un marché en croissance » : CTP Environnement continue son développement et va recruter</span>
       <span class="actus-texte">Entreprise française présente à l’international, CTP Environnement possède une base logistique à Saint-Quentin-Fallavier. Ouverte à l’été 2025, elle reçoit et entretient de nombreuses machines servant au traitement des effluents industriels.</span>
@@ -302,7 +324,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/premiere-reussie-pour-dulac" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CFB2DD0E-C471-4162-81E2-394B96461B4B/NW_listB/une-polemique-eclate-pour-une-histoire-de-tenue-une-equipe-refusee-lors-de-la-premiere-journee-de-la-ligue-m1-1797178147.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Sport-boules. Une polémique éclate pour une histoire de tenue : une équipe refusée lors de la première journée de la Ligue M1</span>
       <span class="actus-texte">La plus grande sensation de cette première journée disputée sur les jeux du boulodrome Tharabie à Saint-Quentin-Fallavier n’aura peut-être pas été la superbe performance des locaux emmenés par Sébastien Dulac.</span>
@@ -321,7 +343,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/mario-superman-et-un-dinosaure-3-000-coureurs-pour-la-14e-voironnaise" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C9F477A5-83A8-4640-B8BA-6F183E37CC64/NW_listB/mario-superman-et-un-dinosaure-3-000-coureurs-pour-la-14e-voironnaise-1797163201.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">En images. Mario, Superman, et... un dinosaure : 3 000 coureurs pour la 14e Voironnaise</span>
       <span class="actus-texte">Ce samedi 12 décembre, la Voironnaise a attiré plus de 3 000 coureurs et de nombreux spectateurs dans les rues du centre-ville de Voiron. Cette éditon, marquée par un format de course allongé à 10 km, s'est une nouvelle fois déroulée dans une ambiance festive.</span>
@@ -340,8 +362,8 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/13/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/822242BA-0B4B-4783-81B7-937AFD334608/NW_listB/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema-1797175961.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/822242BA-0B4B-4783-81B7-937AFD334608/NW_listB/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema-1797185365.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La Tour-du-Pin. Rafael Lorenzo, projectionniste et assistant de direction à Équinoxe : « Les gens à La Tour-du-Pin tiennent vraiment à ce cinéma »</span>
       <span class="actus-texte">Il est arrivé à La Tour-du-Pin, il y a un an tout juste. « En pleine vague d’Avatar 3 et de Zootopie 2. » L’un de ces deux films fait d’ailleurs partie des plus gros succès de 2026 à Équinoxe. Rafael Lorenzo, projectionniste et assistant de direction de la salle gérée par la société…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -359,7 +381,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB0ECFF-7160-40B8-9A8F-773A00190485/NW_listB/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser-1797175112.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Deux tonnes de poudre d’argent dérobées : jusqu’à quatre ans de prison et 1,2 million d'euros à rembourser</span>
       <span class="actus-texte">En juin 2022, à Moirans, un commando avait ligoté l’agent de sécurité d’un site de la société Schneider avant de dérober deux tonnes de poudre d’argent ainsi que des déchets d’argent et 110 kg de carbone pour un préjudice de 1,7 million d’euros. Quatre hommes ont été condamnés pour…</span>
@@ -378,7 +400,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-le-rcav-repart-de-l-avant-le-csbj-battu-dans-le-nord-les-resultats-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby. Le SO Chambéry confirme, le RCAV repart de l'avant, le CSBJ battu dans le Nord... Les résultats du week-end</span>
       <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
@@ -396,27 +418,8 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E9D50150-77B3-4D96-A529-51BC47AF4A27/NW_listB/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner-1797174179.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Santé mentale : la Fondation Boissel mise sur un jeu vidéo pour « se découvrir et se soigner »</span>
-      <span class="actus-texte">Basée à Bourgoin-Jallieu, La Fondation Boissel développe C’OK, une application gratuite associant jeu vidéo et intelligence artificielle, destinée à repérer précocement les troubles dépressifs et anxieux chez les 15-29 ans et à faciliter leur orientation vers un professionnel de santé.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797169595.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « C’était très violent » : une femme de 79 ans agressée en pleine rue à Vienne samedi après-midi</span>
       <span class="actus-texte">L’individu a essayé de lui arracher un collier puis son téléphone, et l’a traînée par terre devant de nombreux témoins. Il a rapidement été interpellé par la police.</span>
@@ -435,7 +438,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/apres-deux-ans-de-travaux-et-six-millions-d-euros-le-chu-grenoble-alpes-a-mis-en-service-14-nouveaux-blocs-operatoires" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/68B1CA8A-8E6E-4AA2-9AA9-9F35854FA874/NW_listB/apres-deux-ans-de-travaux-et-six-millions-d-euros-le-chu-grenoble-alpes-a-mis-en-service-14-nouveaux-blocs-operatoires-1797168694.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Santé. Après deux ans de travaux et six millions d’euros, le CHU Grenoble Alpes a mis en service 14 nouveaux blocs opératoires</span>
       <span class="actus-texte">C’est l’une des étapes du vaste chantier de rénovation engagé au CHU Grenoble Alpes : depuis la fin de l’été, quatorze nouveaux blocs opératoires sont opérationnels au sein de l’hôpital Michallon. Un plateau qui permet des interventions complexes et le développement de traitements…</span>
@@ -454,7 +457,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/notre-defense-n-est-pas-l-apanage-de-l-extreme-droite-commercants-a-grenoble-ils-contre-attaquent" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C732F174-45C9-427E-961F-F6A041AB1372/NW_listB/notre-defense-n-est-pas-l-apanage-de-l-extreme-droite-commercants-a-grenoble-ils-contre-attaquent-1797166530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Tribune. “Notre défense n’est pas l’apanage de l’extrême droite” : commerçants à Grenoble, ils contre-attaquent</span>
       <span class="actus-texte">Ils sont commerçants à Grenoble et assument “de rompre avec l’image conservatrice et libérale que l’on nous appose habituellement”. Un collectif signe une tribune incisive pour défendre les revendications des manifestants et pointe du doigt ce qui les met vraiment en danger.</span>
@@ -473,7 +476,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797154928.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Société. 36 personnes enterrées sous X en Isère : quelle est cette association qui tente de leur rendre un nom ?</span>
       <span class="actus-texte">En Isère, ils sont treize enquêteurs bénévoles au sein de l’ARPD, association Assistance et recherche de personnes disparues, à assister les familles de proches disparus. Un travail de longue haleine, rigoureux, qui passe notamment par le recensement de toutes les personnes enterrées…</span>
@@ -492,7 +495,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A62A7F9-A67F-4F33-8FB7-0D69E24EC41B/NW_listB/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles-1797154537.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Narcotrafic. Soupçonnés d'avoir torturé un dealer à Grenoble, des mercenaires colombiens, dont une ex-membre des Farc, interpellés</span>
       <span class="actus-texte">Six personnes recrutées en Colombie et soupçonnées d'avoir séquestré et torturé un homme à Grenoble, ont été interpellées par des policiers lyonnais révèle Le Parisien.</span>
@@ -530,7 +533,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
+      <span class="actus-tag src-1">Saint-Marcellin Vercors Isère Communauté</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les permanences habitat-logement</span>
       <span class="actus-texte">Saint-Marcellin Vercors Isère communauté finance des permanences (gratuites) relatives à l'habitat et au logement pour ses habitants. De l'information juridique en passant par la rénovation énergétique, l'adaptation de son logement, ou bien encore les projets de construction, les…</span>
@@ -549,7 +552,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/nouveaute-la-boutique-parc-arrive-chez-vous" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Nouveauté : la Boutique du Parc arrive chez vous !</span>
       <span class="actus-texte">Nouveauté : la Boutique du Parc arrive chez vous ! s_collavet ven, 11/12/2026 - 11:34 Texte Bonne nouvelle pour les amoureux du massif : plus besoin d'attendre votre prochaine escapade dans le Vercors pour vous faire plaisir ! Notre toute nouvelle e-boutique vient d'ouvrir ses portes…</span>
@@ -643,7 +646,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/radio-murmures-la-radio-qui-chuchote-loreille-des-arbres" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Radio Murmures, la radio qui chuchote à l'oreille des arbres</span>
       <span class="actus-texte">Radio Murmures, la radio qui chuchote à l'oreille des arbres r_bruyere mer, 09/12/2026 - 17:10 Texte Durant les vacances de la Toussaint 2026, les jeunes d’ Activ’Ados ont exploré le patrimoine végétal et fruitier du Vercors. Au fil de la semaine, ils et elles sont parti·es à la…</span>
@@ -698,9 +701,66 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-12-09">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/publications/savoie/le-herisspoil-n10/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/sasun-bughdaryan-krncaqkk8te-unsplashoran-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le HERISS’POIL N°10</span>
+      <span class="actus-texte">caresse la nature en SAVOIE</span>
+      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-09">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/24-heures-au-rythme-du-vivant/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/06/img_20260606_123336425_hdr-890x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">24 heures au rythme du vivant</span>
+      <span class="actus-texte">Découvrez un événement phare de FNE Isère : les 24h Naturalistes !</span>
+      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-09">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/bilan-du-40e-festival-du-film-nature-environnement/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/img_4485-1200x675.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bilan du 40e festival du Film Nature &amp; Environnement</span>
+      <span class="actus-texte">Un 50e anniversaire sous le signe de la réussite avec plus de 1500 spectatrices et spectateurs sur 8 séances thématiques !</span>
+      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/737/45-reconversion-de-friche-industrielle-la-metropole-lance-un-appel-aux-entreprises-pour-fabricalpe.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/2d/737_833_060470VisiteGrandAlpe-ClaraGoubaultAlpesMetropole-13.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Reconversion de friche industrielle : la Métropole lance un appel aux entreprises pour FabricAlpe</span>
       <span class="actus-texte">Sur le site de l'ancienne usine Allibert, au sud de Grenoble, la Métropole pilote FabricAlpe, un projet de reconversion industrielle de 10 hectares. Un appel à manifestation d'intérêt vient d'être lancé pour y accueillir de nouvelles entreprises.</span>
@@ -795,7 +855,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-07">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/735/45-destinations-neige-des-bus-pour-monter-en-station.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/de/735_501_056105Chamechaude-LaraBalaisGrenobleAlpesMetropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">"Destinations neige" : des bus pour monter en station</span>
       <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
@@ -814,7 +874,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-07">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/725/45-marches-de-noel-des-communes-de-la-metropole-quand-et-ou.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/bf/725_932_056019MarchedenoelClaix-LaraBalaisGrenobleAlpesMetropole-11.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Marchés de Noël des communes de la métropole : quand et où ?</span>
       <span class="actus-texte">Ho Ho Ho ! Retrouvez ici tous les jours et horaires des marchés de Noël des communes de Grenoble Alpes Métropole.</span>
@@ -946,7 +1006,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-une-operation-de-curage-achevee-le-canal-damenee-remis-en-eau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261030_105050_Curage-canal-amenee-1024x498.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Lac de Paladru : une opération de curage achevée, le canal d’amenée remis en eau</span>
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a été remis en eau le 26 novembre</span>
@@ -1040,7 +1100,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/736/45-prix-icapital-la-metropole-de-grenoble-passe-le-relais-a-valence.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/39/736_972_IMG_1774.jpeg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Prix iCapital : la Métropole de Grenoble passe le relais à Valence</span>
       <span class="actus-texte">Le Conseil européen de l'innovation a désigné la ville espagnole Capitale européenne de l'innovation 2027. Elle succède à la Métropole de Grenoble.</span>
@@ -1152,6 +1212,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sortie-nature-le-monde-des-petites-chouettes-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/banniere-site-sortie-pcm1.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation « Les petites chouettes de montagne »</span>
+      <span class="actus-texte">samedi 27 mars 2027 - 15h à 21h Corrençon-en-Vercors - A l'occasion d'une après-midi théorique et d'une sortie crépusculaire, nous découvrirons la Chevechette d'Europe et la Chouette de Tengmalm, ces deux petites chouettes très discrètes. Nous tendrons l'oreille afin d’avoir la chance…</span>
+      <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/notre-offre/isere/formations-naturalistes-2027/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/banniere-formations-nature-2027-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formations naturalistes 2027 !</span>
+      <span class="actus-texte">Envie d’aiguiser votre regard sur la nature ? Envie de mieux connaître des espèces fascinantes et parfois méconnues ? Que vous souhaitiez débuter en naturalisme, approfondir vos connaissances ou vous perfectionner, FNE Isère vous propose un catalogue de formations pour 2027 ! Oiseaux…</span>
+      <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/campagne-de-subventions-2027/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">CC du Massif du Vercors</span>
@@ -1170,12 +1268,50 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/retour-sur-la-premiere-journee-de-chantier-en-faveur-des-bourdons-menaces/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/img_20261110_104430618_hdr-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Retour sur la première journée de chantier en faveur des bourdons menacés !</span>
+      <span class="actus-texte">Le mardi 10 novembre 2026, 3 chantiers organisés par FNE Isère ont eu lieu sur 3 fermes du Sappey-en-Chartreuse. L’objectif ? Planter des haies et des plantes aromatiques pour favoriser les pollinisateurs sauvages, particulièrement les bourdons.</span>
+      <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/733/45-heures-creuses-heures-pleines-ce-qui-change-au-1er-decembre-2026.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/3a/733_700_facture-eco-info-energie-Isere.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Heures creuses, heures pleines : ce qui change au 1er décembre 2026</span>
       <span class="actus-texte">Depuis un an, le dispositif heures pleines / heures creuses évolue pour s’adapter au changement des modes de vie et à l’essor des énergies renouvelables. La nouvelle phase du déploiement intègre une saisonnalité des heures creuses, en fonction du pic de production solaire.</span>
+      <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-au-protocole-cimae/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-formation-cimae.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation au protocole CIMaE</span>
+      <span class="actus-texte">jeudi 04 février 2027 - 18h30 - 21h - Maison de la nature Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus « Nature culture » : donner des clés pour acquérir une posture respectueuse du vivant et révéler les…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1303,6 +1439,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-27">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-les-carnivores-des-alpes-3/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les carnivores des Alpes » – Sortie terrain</span>
+      <span class="actus-texte">samedi 22 mai 2027 - 9h - 16h Belledonne - Les carnivores des Alpes nous fascinent autant qu'ils sont méconnus du grand public. FNE Isère, en collaboration avec l'Observatoire des Carnivores Alpins (OCA), vous propose une formation au cœur du monde des carnivores alpins.</span>
+      <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-27">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-les-carnivores-des-alpes-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les carnivores des Alpes » – Soirée théorie</span>
+      <span class="actus-texte">mardi 18 mai 2027 - 18h à 21h - Maison de la Nature et de l'Environnement Grenoble - Les carnivores des Alpes nous fascinent autant qu'ils sont méconnus du grand public. FNE Isère, en collaboration avec l'Observatoire des Carnivores Alpins (OCA), vous propose une formation au cœur du…</span>
+      <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/27/navette-oisans-hiver-2026-2027/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de l'Oisans</span>
@@ -1321,9 +1495,28 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-26">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/ripisylves-de-la-vareze-un-milieu-de-vie-aux-habitants-emblematiques/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/20260227_104747-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ripisylves de la Varèze, un milieu de vie aux habitants emblématiques</span>
+      <span class="actus-texte">FNE Isère a arpenté les berges de la Varèze pour découvrir leurs richesses. L’intérêt écologique de ces milieux mobilise la fédération pour une protection forte. Afin de mieux les connaître, nous avons évalué leur biodiversité et leur connectivité.</span>
+      <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/728/45-transports-et-parkings-gratuits-animations-pour-les-fetes-priorite-au-commerce-de-proximite.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/ed/728_792_Marche-de-noel-Neo-BZEZNIK-Grenoble-Alpes-Metropole-9-1-.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Transports et parkings gratuits, animations : pour les fêtes, priorité au commerce de proximité</span>
       <span class="actus-texte">À l'approche des fêtes, la Métropole, la Ville de Grenoble et le Smmag se mobilisent pour soutenir les commerces de proximité : stationnement gratuit, transports en accès libre, animations pour toute la famille et aides aux commerçants...</span>
@@ -1342,7 +1535,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/724/45-poubelles-les-jours-et-horaires-de-collecte-changent-dans-plusieurs-communes.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/4c/724_565_018637_collecte_rurale_dechets-1-.JPG" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Poubelles : les jours et horaires de collecte changent dans plusieurs communes</span>
       <span class="actus-texte">À partir du lundi 30 novembre, afin d’optimiser les tournées de collecte des déchets, les jours et horaires de ramassage des poubelles sont modifiés dans 21 communes.</span>
@@ -1417,7 +1610,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/730/45-transition-ecologique-la-metropole-realise-un-double-inedit-en-france.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/d7/730_222_042818PoleR-GrenobleAlpesMetropoleLucasFrangella7.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Transition écologique : la Métropole réalise un doublé inédit en France</span>
       <span class="actus-texte">Déjà labellisée par l'Ademe 5 étoiles climat-air-énergie, la Métropole de Grenoble a obtenu le label 5 étoiles économie circulaire. Elle devient la première en France à cumuler les deux distinctions.</span>
@@ -1436,7 +1629,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/723/45-combattre-le-masculinisme-pour-faire-reculer-les-violences-faites-aux-femmes.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/cc/723_073_1200x800-actu-siteGAM.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Combattre le masculinisme pour faire reculer les violences faites aux femmes</span>
       <span class="actus-texte">La lutte contre le masculinisme est mise en lumière à l'occasion de la journée internationale de lutte contre les violences faites aux femmes.</span>
@@ -1455,7 +1648,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-23">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/727/45-semaine-de-l-industrie-quand-des-collegiens-decouvrent-le-monde-de-l-entreprise.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/0d/727_536_Visite-CERG-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Semaine de l'industrie : quand des collégiens découvrent le monde de l'entreprise</span>
       <span class="actus-texte">À Pont-de-Claix, une trentaine d'élèves ont découvert les coulisses de l'entreprise CERG, un centre d'études spécialisé en mécanique des fluides, dans le cadre de la Semaine de l'industrie.</span>
@@ -1569,7 +1762,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/le-musee-de-la-prehistoire-vercors-inaugure-son-nouveau-parcours-de-visite" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite</span>
       <span class="actus-texte">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite r_bruyere ven, 20/11/2026 - 10:43 Texte Samedi 14 novembre 2026, de nombreux élus et partenaires se sont réunis pour inaugurer officiellement le nouveau parcours du musée de la Préhistoire du Vercors , en…</span>
@@ -1586,9 +1779,28 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-20">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/devenez_referent_sentinelles/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/ba894b00980c8ae5c4925098df8f7b2edb3095b395c84271ad-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Devenez référent.e Sentinelles de la nature de la métropole grenobloise !</span>
+      <span class="actus-texte">mardi 08 décembre 2026 - 18h à 19h30 - Maison de la Nature et de l'Environnement Grenoble - Vous vous intéressez aux actions de FNE Isère ? Vous souhaitez aller plus loin en nous aidant à traiter les atteintes à l’environnement ? Rejoignez notre groupe de référent.e.s Sentinelles…</span>
+      <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/experienciel-astronomes-Vercors" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Experien'Ciel, des astronomes dans le Vercors</span>
       <span class="actus-texte">Experien'Ciel, des astronomes dans le Vercors r_bruyere ven, 20/11/2026 - 09:18 Texte Dans le cadre de sa Réserve internationale de ciel étoilé , le Parc du Vercors souhaite sensibiliser le plus grand nombre aux richesses du ciel et de l’environnement nocturne. C'est dans cet objectif…</span>
@@ -1607,7 +1819,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/sencabaner-giono-FIFMA-20261204" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre</span>
       <span class="actus-texte">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre r_bruyere jeu, 19/11/2026 - 18:47 Texte S’encabaner avec Giono , suite et fin de la saison 2026 au Festival International d’Autrans ! Rendez-vous le vendredi 4 décembre à 20h , salle Choranche, à l’Escandille…</span>
@@ -1626,7 +1838,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/tetentaires-cabanes-et-abris" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris !</span>
       <span class="actus-texte">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris ! r_bruyere jeu, 19/11/2026 - 18:32 Texte En 2025, le Parc et la compagnie Tête en terre , accompagnés par la Direction régionale des affaires culturelles (DRAC) Auvergne-Rhône-Alpes, débutaient un projet de création…</span>
@@ -1645,7 +1857,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-reproduction-des-grands-rapaces-ca-commence" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La reproduction des grands rapaces, ça commence !</span>
       <span class="actus-texte">La reproduction des grands rapaces, ça commence ! r_bruyere jeu, 19/11/2026 - 18:19 Texte Avec ses nombreuses parois rocheuses, le Vercors accueille plusieurs espèces dites « rupestres », dont le cycle de vie dépend étroitement des falaises . C’est notamment le cas du Gypaète barbu et…</span>
@@ -1664,7 +1876,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/formation-collectivites-Lizmap" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Consultation du cadastre | Formation des collectivités</span>
       <span class="actus-texte">Consultation du cadastre | Formation des collectivités r_bruyere jeu, 19/11/2026 - 17:57 Texte Consultation du cadastre : place à l'outil libre Lizmap ! Durant les mois d'octobre et de novembre, le Parc a organisé six sessions de formation consacrées à son nouvel outil de consultation…</span>
@@ -1681,9 +1893,104 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-initiation-a-lornithologie-oiseaux-forestiers-3-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-formation-ornitho.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation « Les oiseaux forestiers – Initiation à l’ornithologie »</span>
+      <span class="actus-texte">lundi 08 mars 2027 - 18h30 à 21h30 - MNEI Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus « Nature culture » : donner des clés pour acquérir une posture respectueuse du vivant et révéler les liens entre les…</span>
+      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-reconnaissance-odonates-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-formation-odonates.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation « Reconnaissance des libellules »</span>
+      <span class="actus-texte">lundi 31 mai 2027 - 18h30 à 21h30 - Maison de la Nature et de l'Environnement Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus « Nature culture » : donner des clés pour acquérir une posture respectueuse du…</span>
+      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-herpeto-seance-theorique-reptiles/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-site-web-formation-herpeto.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation herpéto – Séance théorique reptiles</span>
+      <span class="actus-texte">mardi 11 mai 2027 - 18h30-21h30 - MNEI Grenoble - Le département de l’Isère, du fait de la diversité de ses habitats et de ses climats, abrite un grand nombre d’espèces de reptiles et d’amphibiens. Souvent crainte, l’herpétofaune joue pourtant un rôle important dans les écosystèmes…</span>
+      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-herpeto-seance-theorique-amphibien/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-site-web-formation-herpeto.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Formation herpéto – Séance théorique amphibiens</span>
+      <span class="actus-texte">mardi 02 mars 2027 - 18h30-21h30 - MNEI Grenoble - Le département de l’Isère, du fait de la diversité de ses habitats et de ses climats, abrite un grand nombre d’espèces de reptiles et d’amphibiens. Souvent crainte, l’herpétofaune joue pourtant un rôle important dans les écosystèmes…</span>
+      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/bienvenue-aux-nouvelles-recrues-5/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/copie-de-nouvelles-recrues-20241.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bienvenue aux nouvelles recrues !</span>
+      <span class="actus-texte">Découvrez les portraits de Lucas Teillot, Philia Jost et Sébastien Vales, volontaires en service civique pour nous aider sur la diffusion d'une culture nature, l'animation des Sentinelles de la Nature et l’animation autour de la thématique de l’eau, ainsi qu'Antoine Thiot, en…</span>
+      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/UTG_20200513_DR_MAS_CHARTREUSE_002-1024x511.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Torrent de l’Aiguille à Biviers : des travaux pour renforcer la protection contre les crues</span>
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion. Après une première intervention réalisée en septembre 2026, de nouveaux travaux sont…</span>
@@ -1719,6 +2026,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-18">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/technolac-chautagne-maurienne-qui-veut-un-data-center/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/images.jpeg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Technolac, Chautagne, Maurienne : qui veut un Data Center ?</span>
+      <span class="actus-texte">Président de CGLE (Chambéry Grand Lac Economie), Luc Berthoud confirme les informations recueillies par FNE Savoie. Oui il y a bien eu des contacts entre deux porteurs de projets juste avant l’été 2026. Selon lui c’était à la demande de rendez-vous par ces porteurs de projet qu’il a…</span>
+      <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-18">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/le-7-cemebre-cest-apero-buches/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
@@ -1740,7 +2066,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-17">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/A5_conf_debat_fred_laval_WEB_page-0001-722x1024.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Des rivières en mouvement : partez à la découverte du voyage des sédiments !</span>
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une conférence-débat</span>
@@ -1759,7 +2085,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://symbhi.fr/le-symbhi-inaugure-son-nouveau-siege/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/DJI_0692-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le SYMBHI inaugure son nouveau siège : un lieu pour travailler ensemble et préparer l’avenir</span>
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement de la structure, qui se dote d'un lieu de travail partagé, pensé pour favoriser…</span>
@@ -1778,7 +2104,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-15">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/715/45-ici-le-parking-est-presque-gratuit.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/69/715_764_12P-R-Seyssins-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Ici, le parking est (presque) gratuit !</span>
       <span class="actus-texte">Garer sa voiture en ville sans se ruiner, ça existe... à condition de finir le trajet en tram ou en bus. L'option la plus économique, c'est de stationner dans les P+R. Mode d’emploi.</span>
@@ -1852,6 +2178,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-10">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-jeux/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/banniere-site.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Soirée jeux !</span>
+      <span class="actus-texte">mercredi 06 janvier 2027 - 18h30 à 20h30 - Maison de la Nature GRENOBLE - 🎲 Une soirée pour passer un moment convivial en jouant ! Découvrez un aperçu des jeux qui vous seront proposés pour cette soirée ci-dessous.🎲</span>
+      <span class="actus-pied"><span class="actus-date">10 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
@@ -1892,7 +2237,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-08">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/719/45-a-lire-un-nouveau-metropole-mag-et-son-supplement-grenoble-vue-de-l-etranger.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/46/719_226_Illustration-Article-MM26-Neo-BZEZNIK-Grenoble-Alpes-Metropole-5.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">À lire : un nouveau Métropole Mag et son supplément "Grenoble vue de l'étranger"</span>
       <span class="actus-texte">Un nouveau numéro du Métropole Mag est en cours de distribution dans vos boîtes aux lettres.</span>
@@ -1911,7 +2256,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_104248_233_1793353558076_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Pierre-Châtel : réunion publique pour projet d’aménagement de la jonche</span>
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la commune afin de protéger la route de la Preite contre les inondations et…</span>
@@ -1930,7 +2275,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/malentraz-la-digue-confortee-pour-mieux-proteger-le-hameau-des-faures/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_093856_212_1793349615417_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Malentraz : la digue confortée pour mieux protéger le hameau des Faures</span>
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face aux crues du torrent</span>
@@ -2023,6 +2368,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-04">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/revision-allegee-n3-du-plui-de-grand-lac-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/hugo-coulbouee-rea4ygogyke-unsplash-900x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Révision allégée n°3 du PLUi de Grand Lac</span>
+      <span class="actus-texte">Contribution de FNE Savoie</span>
+      <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-04">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/changement-climatique-confusion-du-local-a-linternational/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/hannah-domsic-2_gjeve_cby-unsplash-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Changement climatique : confusion du local à l’international</span>
+      <span class="actus-texte">Relayées et parfois « revisitées » par la plate-forme holidu, spécialiste de la location, les données fournies par une autre plate-forme, world weather online, ont été largement reprises et extrapolées par certains médias. Selon elles les villes alpines telles Annecy, Chambéry et…</span>
+      <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-11-03">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/soir%C3%A9e-jeux-le-2011/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">CC du Massif du Vercors</span>
@@ -2078,9 +2461,47 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sortie_nature_ffne26/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026-1.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Sur les traces de la faune des Alpes</span>
+      <span class="actus-texte">dimanche 29 novembre 2026 - 10h - 15h Secteur Chamrousse - Et si la montagne vous racontait les secrets de ses habitants les plus discrets ? Dans le cadre du Festival du Film Nature &amp; Environnement, FNE Isère vous propose une sortie nature sur les traces de la faune des Alpes encadrée…</span>
+      <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/c-helene-taunay-1200x800-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">EVENEMENT COMPLET – Journée interassociative – Gestion quantitative de l’eau et aménagement en montagne</span>
+      <span class="actus-texte">lundi 30 novembre 2026 - 9h15 à 17h - Maison de la nature et de l'environnement GRENOBLE - Notre fédération souhaite rassembler les réseaux eau, montagne et aménagement du territoire, de FNE AURA, de ses fédérations départementales et de ses associations fédérées. Cette journée vise…</span>
+      <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-29">
     <a class="actus-card-lien" href="https://symbhi.fr/isere-amont-curage-de-la-plage-de-depots-n-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
       <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles</span>
@@ -2099,11 +2520,68 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-des-travaux-de-curage-pour-preserver-lalimentation-en-eau-de-la-fure/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/dji_fly_20260930_115400_186_1790762070399_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Lac de Paladru : des travaux de curage pour préserver l’alimentation en eau de la Fure</span>
       <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue nécessaire par la baisse du niveau du lac et l’accumulation de sédiments, doit permettre…</span>
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-28">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/saint-sorlin-darves-alerte-sur-des-betons-fibres-pas-du-tout-inertes/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/photo-beton-fibre-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Sorlin d’Arves : alerte sur des bétons fibrés pas du tout inertes</span>
+      <span class="actus-texte">Durant le mois d’août 2026, des citoyens habitants de St Sorlin d’Arves en Savoie signalent à l’association Vivre et Agir en Maurienne -association adhérente à FNE Savoie- et à Jean-François Coulomme, député France Insoumise de la 4ème circonscription de Savoie, une pollution aux…</span>
+      <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-28">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/les-enquetes-publiques-et-consultations-en-cours/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/03/debby-hudson-vir-kkzl2eg-unsplash-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les enquêtes publiques et consultations en cours</span>
+      <span class="actus-texte">Aidez-nous à faire entendre la voix de la nature dans les enquêtes publiques et consultations proches de chez vous.</span>
+      <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-27">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/sous-les-etoiles/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/pollution-lumineuse.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Sous les étoiles</span>
+      <span class="actus-texte">Le 10 octobre dernier s’est tenu l’événement national « Le Jour De La Nuit ». Cet événement, porté par l’association Agir pour l’environnement, rassemble des centaines d’acteurs sur tout le territoire français et vise à sensibiliser à la pollution lumineuse et à la biodiversité…</span>
+      <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -2135,9 +2613,47 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-27">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/faune-sauvage/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/pexels-nicky-8451212_edited-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Que serait la nature sans les loups ?</span>
+      <span class="actus-texte">mardi 24 novembre 2026 - De 19h à 21h - AQCV CHAMBÉRY - Conférence</span>
+      <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-27">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/recherche-lynx/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/04/european-lynx-snowy-forest-winter-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">A LA RECHERCHE DU LYNX BOREAL</span>
+      <span class="actus-texte">samedi 14 novembre 2026 - De 20h à 22h - Salle des fêtes ST JEAN D'ARVEY - Projection-conférence</span>
+      <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/journee-technique-natura-2000-lus-la-croix-haute" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Journée technique Natura 2000 à Lus-la-Croix-Haute</span>
       <span class="actus-texte">Journée technique Natura 2000 à Lus-la-Croix-Haute r_bruyere lun, 26/10/2026 - 16:45 Texte Le 24 septembre 2026 s’est tenue la première journée technique de terrain du réseau Natura 2000 Auvergne-Rhône-Alpes dans le secteur Drôme-Isère-Rhône. L’équipe Natura 2000 du Parc naturel…</span>
@@ -2154,9 +2670,47 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-26">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/projet-de-veloroute-via-maurienne/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/snap-wander-q06s28o8uu0-unsplash-1200x676.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Projet de véloroute « Via Maurienne »</span>
+      <span class="actus-texte">Enquête publique</span>
+      <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-26">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/chantier-participatif-en-chartreuse-des-plantations-pour-les-bourdons/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/img_20260603_093512026_hdr-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Chantier participatif en Chartreuse : des plantations pour les bourdons !</span>
+      <span class="actus-texte">mardi 10 novembre 2026 - 9h-17h Le Sappey en Chartreuse - Envie de participer de façon concrète pour préserver les pollinisateurs en Chartreuse ? Rejoignez-nous pour une journée de chantier participatif au Sappey-en-Chartreuse. Au programme : plantations et échanges autour de la…</span>
+      <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/resultat-concours-des-prairies-fleuries" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Résultat du concours des Prairies fleuries</span>
       <span class="actus-texte">Résultat du concours des Prairies fleuries r_bruyere lun, 26/10/2026 - 11:49 Texte Un grand bravo à Éric, Aurélien et Romane Bernard-Guelle du GAEC de Cybèle (Montaud), lauréats du concours local des Prairies fleuries 2026 dans la catégorie pâturage exclusif. Portrait d'agriculteur…</span>
@@ -2212,7 +2766,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://symbhi.fr/au-fil-du-drac-succes-de-notre-semaine-de-sensibilisation/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
       <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès</span>
@@ -2235,6 +2789,101 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Inauguration du transport à la demande solidaire</span>
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-21">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-loup/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2024/11/jannik-selz-d_4emweesxu-unsplash-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">LOUP : biologie, écologie, les bases pour comprendre…. la bestiole !</span>
+      <span class="actus-texte">vendredi 13 novembre 2026 - De 19h à 21h - Salle polyvalente Vérel-Pragondran - Conférence</span>
+      <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-douverture-du-40e-festival-du-film-nature-environnement-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</span>
+      <span class="actus-texte">dimanche 29 novembre 2026 - 16h30 - 18h30 - Cinéma-Théâtre Le Jeu de Paume Vizille - Septième et dernière soirée de ce festival sur le thème MONTAGNE ALPES, avec la projection de "2000 jours au paradis", un voyage au cœur du massif du Grand Paradis aux côtés de la famille Lapied.</span>
+      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/festival-film-nature-environnement-soiree-28-novembre/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">40e Festival du Film Nature &amp; Environnement : Soirée du 28 novembre</span>
+      <span class="actus-texte">samedi 28 novembre 2026 - 20h30 - 23h15 - Cinéma Le Club Grenoble - Sixième soirée de ce festival sur le thème de la "FRAGILITÉ". Ce soir, le naturalisme est à l'honneur avec trois projections traitant respectivement du Pic noir, du Castor d'Europe et des Libellules.</span>
+      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/festival-film-nature-environnement-aprem-28-novembre/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">40e Festival du Film Nature &amp; Environnement : Après-midi du 28 novembre</span>
+      <span class="actus-texte">samedi 28 novembre 2026 - 14h30 - 16h30 - Cinéma Le Club Grenoble - Deux projections dans l'après-midi du 28 novembre, sur le thème "EN QUÊTE" ! Au programme : des voyages, de l'émerveillement, et peut-être de belles rencontres...</span>
+      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/festival-film-nature-environnement-soiree-27-novembre-2-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">40e Festival du Film Nature &amp; Environnement : Soirée du 27 novembre</span>
+      <span class="actus-texte">vendredi 27 novembre 2026 - 20h30 - 23h15 - Cinéma Le Club Grenoble - Cinquième soirée de ce festival sur le thème de l'EQUILIBRE, où les trois projections permettront de s'interroger sur la conciliation entre les enjeux de protection de la biodiversité et nos modes de vie actuels.</span>
+      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -2338,12 +2987,88 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-14">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2024/04/gorgessierroz-14-900x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Gorges du Sierroz</span>
+      <span class="actus-texte">dimanche 01 novembre 2026 - De 14h à 16h Grésy-sur-Aix - sortie nature</span>
+      <span class="actus-pied"><span class="actus-date">14 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-12">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/les-d%C3%A9ch%C3%A8teries-changent-dhoraires-douverture/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les déchèteries changent d'horaires d'ouverture</span>
       <span class="actus-pied"><span class="actus-date">12 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/solideo-alpes-2030/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/01/douglas-schneiders-xnsmql-kyk-unsplash-673x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Solideo Alpes 2030</span>
+      <span class="actus-texte">Ouvrages olympiques</span>
+      <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/enquete-publique-installations-classees-modane/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2023/04/jonny-caspari-carriere-unsplash-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Enquête publique installations classées MODANE</span>
+      <span class="actus-texte">ARRÊTÉ PRÉFECTORAL DU 05 AOUT 2026 ICPE 2026.065</span>
+      <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/collectif-lynx-loup-2-2-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2024/11/jannik-selz-d_4emweesxu-unsplash-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">COLLECTIF LYNX / LOUP</span>
+      <span class="actus-texte">mardi 17 novembre 2026 - De 18h à 20h - Salle Raoul Villot LA MOTTE SERVOLEX - Réunion</span>
+      <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -2415,7 +3140,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://symbhi.fr/schema-damenagement-de-la-romanche-ou-en-est-on/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2021/03/p1000773-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Schéma d’aménagement de la Romanche : où en est-on ?</span>
       <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire</span>
@@ -2489,6 +3214,63 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/09/affiche20261124-849x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Sous les lampadaires !</span>
+      <span class="actus-texte">mardi 24 novembre 2026 - 18h - Quai Verdun CHAMBERY - Sortie sur le terrain</span>
+      <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/la-pollution-lumineuse-et-le-lac-du-bourget/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2024/09/portcharpignat_lbdl_n-2-1200x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La pollution lumineuse et le lac du Bourget : un bon exemple</span>
+      <span class="actus-texte">mardi 27 octobre 2026 - De 18h à 19h - Port de Charpignat Le Bourget du Lac - Sortie nocturne</span>
+      <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/eaux-traitees-des-stations-depuration-la-renovation-de-la-galerie-devacuation-pas-neutre-pour-la-sante-du-lac-du-bourget/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/09/35df13e6-a38d-4e58-aa8d-d367e7210b43-1200x540.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Eaux traitées des stations d’épuration : la rénovation de la galerie d’évacuation pas neutre pour la santé du lac du Bourget</span>
+      <span class="actus-texte">Le camping du Bourget-du-Lac, en bord de la Leysse et du lac a été fermé depuis dimanche soir 27 septembre. Le lendemain lundi, 200 mètres en amont, la Leysse commençait à mousser. La grande lessive d’automne ? Non, c’est la première conséquence visible des travaux prévus jusque fin…</span>
+      <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-29">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/29/journee-nationale-de-la-resilience-actions-en-oisans/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de l'Oisans</span>
@@ -2545,6 +3327,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-23">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/09/markus-spiske-izyjzbwxfya-unsplash-1200x800.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">FNE Savoie appelle à rejoindre la marche du 26 septembre pour le climat, le vivant, la paix et la justice sociale</span>
+      <span class="actus-texte">Après l’été que nous venons de vivre, il est plus que jamais temps d’agir. FNE Savoie sera présente à Chambéry : venez toutes et tous nous rejoindre, seuls ou en famille !</span>
+      <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-09-23">
     <a class="actus-card-lien" href="https://www.arlysere.fr/ateliers-numeriques-septembre-et-decembre-2026-sur-le-territoire/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
@@ -2552,6 +3353,120 @@ hide:
       <span class="actus-titre">Ateliers numériques | Septembre- décembre sur le territoire</span>
       <span class="actus-texte">Venez participer à nos ateliers numériques ! Ils sont ouverts à l'ensemble des habitants de notre territoire. Inscrivez-vous !</span>
       <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-22">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/microcentrale-hydroelectrique-sur-le-reclard-aval/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2024/03/img20230707135939-675x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Microcentrale hydroélectrique sur le Reclard aval</span>
+      <span class="actus-texte">CHAMPAGNY EN VANOISE et LE PLANAY</span>
+      <span class="actus-pied"><span class="actus-date">22 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-17">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/bonne-nouvelle-a-aix-les-bains/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/07/photo1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bonne nouvelle à Aix-les-Bains !</span>
+      <span class="actus-texte">Est-ce la pétition (qui a obtenu autour de 5500 signatures) ? La canicule ? La présence des oiseaux ? L’action de certains élus réticents au projet d’agrandissement du parking compromettant la vie de 6 platanes et 2 magnolias au cœur de la ville ? Ou encore le fait que leur abattage…</span>
+      <span class="actus-pied"><span class="actus-date">17 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-16">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/projet-dune-unite-de-pompage-turbinage-du-mont-du-chat-un-dossier-tres-electrique/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/09/20250625_105522-1200x540.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Projet d’une unité de pompage-turbinage du Mont-du-Chat : un dossier très électrique !</span>
+      <span class="actus-texte">Une Station de Transfert d’Energie par Pompage (STEP), au doux nom de BatChaO, est en projet sur la montagne du Mont-du-Chat au-dessus du Bourget-du-Lac.</span>
+      <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-16">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/apero-benevoles-4-2-2-2-2-2-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2023/10/shane-rounce-dnkonxqti3c-unsplash-795x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Apéro bénévoles</span>
+      <span class="actus-texte">lundi 21 septembre 2026 - A 18h30 - Local FNE Savoie CHAMBERY - Venez découvrir les actions de FNE Savoie et échangez avec nous sur vos motivations, vous trouverez sûrement une mission qui vous plaît pour vous investir concrètement à nos côtés !</span>
+      <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-14">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/webinaire-presentation-du-livret-eau-et-neige-artificielle-2/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/09/plaquette-neige-artificielle-.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Webinaire – Présentation du livret « Eau et Neige artificielle »</span>
+      <span class="actus-texte">jeudi 15 octobre 2026 - 18h à 19H30 En ligne - Découvrez notre nouveau livret sur la gestion quantitative de l'eau et la neige artificielle et échangeons sur les enjeux environnementaux que soulève la neige artificielle dans un contexte de changement climatique.</span>
+      <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-14">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/projet-de-microcentrale-electrique-sur-le-torrent-du-bugeon-portee-par-la-sem-des-demoiselles/" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">FNE Savoie</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2025/01/img20230707135852-675x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Projet de microcentrale électrique sur le torrent du Bugeon portée par la SEM des Demoiselles</span>
+      <span class="actus-texte">Commune de St François Longchamp</span>
+      <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
