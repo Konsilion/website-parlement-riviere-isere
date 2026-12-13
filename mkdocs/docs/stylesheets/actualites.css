@@ -839,7 +839,8 @@
    masquerait.
    ------------------------------------------------------------------ */
 .actus-card .actus-vignette--defaut {
-    object-fit: contain;
+    /* Le cadrage `contain` vient de la règle générale de la vignette. Ici on
+       ajoute seulement l'air autour du logo et le fond du panneau. */
     background: #eef2f7;
     padding: 22px 26px;
     box-sizing: border-box;
@@ -917,7 +918,12 @@
        vignette reste à la largeur de la colonne de texte. */
     max-width: none;
     aspect-ratio: 16 / 9;
-    object-fit: cover;
+    /* L'image est vue EN ENTIÈRE dans le cadre, jamais rognée (demande CEO
+       13/12/2026 au soir : « la hauteur reste comme ça, mais l'image dedans
+       est pleine »). Un portrait garde donc des bandes du fond clair, au lieu
+       d'être coupé en haut et en bas. Ne pas remettre `cover` ici : c'est ce
+       réglage qui rognait les logos et les photos. */
+    object-fit: contain;
     margin: calc(-1 * var(--actus-haut)) 0 0 calc(-1 * var(--actus-pad));
     border-radius: 13px 13px 0 0;
     background: #eef2f7;
@@ -1391,7 +1397,9 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     width: 100%;
     height: 100%;
     max-width: none;
-    object-fit: cover;
+    /* Même règle que sur la page Actualités : l'image entière, jamais
+       rognée (demande CEO 13/12/2026 au soir). */
+    object-fit: contain;
     margin: 0 !important;
 }
 
