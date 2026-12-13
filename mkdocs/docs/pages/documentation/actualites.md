@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797168857.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">CHU Grenoble Alpes. Rénovation de l'hôpital Michallon : nouveau parking, bâtiment de 7 niveaux... Ce qui est prévu jusqu'en 2035</span>
+      <span class="actus-texte">C’est un projet immobilier colossal qu’a lancé, en 2023, le CHU Grenoble Alpes. Pour rénover le site Michallon, construit en 1972, et dont le bâtiment de 161 000 m² ne répondait plus aux normes de sécurité incendie, de confort patient, à l’évolution des modes de prise en charge, un…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/ctp-environnement-continue-son-developpement-et-va-recruter" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6C42AEEF-C752-453B-8934-C0A315DF4FBF/NW_listB/on-a-un-marche-en-croissance-ctp-environnement-continue-son-developpement-et-va-recruter-1797175374.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -420,25 +439,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4598DDF1-1112-46E2-9284-BBE1678CB3D1/NW_listB/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux-1797106697.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Ce service est une force pour nous et on continuera à le proposer » : point relais et locker, ce commerçant fait les deux</span>
       <span class="actus-texte">Ethan Navarro et sa mère, gérants du petit commerce à Anthon, propose de multiples services dans le village. Entre ses activités d'épicerie, de tabac, de dépôt de pain et de restauration, la boutique est devenue un point relais de La Poste et de quatre autres acteurs de la livraison.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/un-adolescent-de-17-ans-suspecte-d-avoir-vole-un-telephone-sous-la-menace-d-un-couteau" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C3899FDA-F5FD-43CE-86C0-FA06D9B2F7BF/NW_listB/un-adolescent-de-17-ans-suspecte-d-avoir-vole-un-telephone-sous-la-menace-d-un-couteau-1797157498.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Un adolescent de 17 ans suspecté d’avoir volé un téléphone sous la menace d’un couteau</span>
-      <span class="actus-texte">Samedi 12 décembre, vers 20 heures, un homme d’une vingtaine d’années a appelé la police.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
