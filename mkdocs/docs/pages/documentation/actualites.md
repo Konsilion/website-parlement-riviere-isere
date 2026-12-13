@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/12/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4598DDF1-1112-46E2-9284-BBE1678CB3D1/NW_listB/ce-service-est-une-force-pour-nous-et-on-continuera-a-le-proposer-point-relais-et-locker-ce-commercant-fait-les-deux-1797106697.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Ce service est une force pour nous et on continuera à le proposer » : point relais et locker, ce commerçant fait les deux</span>
+      <span class="actus-texte">Ethan Navarro et sa mère, gérants du petit commerce à Anthon, propose de multiples services dans le village. Entre ses activités d'épicerie, de tabac, de dépôt de pain et de restauration, la boutique est devenue un point relais de La Poste et de quatre autres acteurs de la livraison.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/un-adolescent-de-17-ans-suspecte-d-avoir-vole-un-telephone-sous-la-menace-d-un-couteau" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C3899FDA-F5FD-43CE-86C0-FA06D9B2F7BF/NW_listB/un-adolescent-de-17-ans-suspecte-d-avoir-vole-un-telephone-sous-la-menace-d-un-couteau-1797157498.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -151,7 +170,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/08/29/le-classement-des-etoiles-2026-2027-du-fcg-ca-part-tres-fort" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1046BFAC-0724-4C7A-B352-7557C82A1B6C/NW_listB/le-classement-des-etoiles-2026-2027-du-fcg-sam-davies-se-rapproche-du-leader-1796511632.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AB8AD19C-16D1-4466-AF49-AE4C2DA6D13B/NW_listB/le-classement-des-etoiles-2026-2027-du-fcg-sam-davies-se-rapproche-du-leader-1797157866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. Le classement des étoiles 2026-2027 du FCG : Sam Davies se rapproche du leader</span>
       <span class="actus-texte">C'est reparti pour une saison de Pro D2. La huitième de suite des rugbymen grenoblois dans l'antichambre de l'élite. Lors de chaque match de Pro D2 en cette saison 2026-2027, les journalistes du Dauphiné Libéré ont attribué une, deux ou trois étoiles à des joueurs du FC Grenoble…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -415,6 +434,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/le-bctm-renverse-l-asvel" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0ED6549-0DF3-44E0-8079-3DC5AEF62DA0/NW_listB/ca-fait-plaisir-de-gagner-a-domicile-le-bctm-renverse-l-asvel-1796578097.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Wonderligue. « Ça fait plaisir de gagner à domicile » : le BCTM renverse l’Asvel</span>
+      <span class="actus-texte">Malgré un début de match qui laissait craindre le pire, le BCTM a renversé la vapeur face à l’Asvel ce samedi et s’adjuge la première victoire du club en Wonderligue au Charlaix (65-54).</span>
+      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32D29B00-6603-403A-9866-943EC30C88E6/NW_listB/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac-1797117718.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Élite 1 féminine. Trois renforts et des choses à se faire pardonner : les Amazones du FCG vont défier Blagnac</span>
+      <span class="actus-texte">Une semaine de pause de pause et ça repart. Les Amazones du FCG (7es, 10 pts) se rendent à Blagnac (6e, 13 pts) avec l’ambition de mieux faire contre un concurrent direct (à 13 heures).</span>
+      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/12/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B80EE459-3F61-4B04-87C8-D7F8FE767452/NW_listB/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite-1797113319.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -434,68 +491,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/12/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74767410-5A5B-49D8-9050-4ED188390424/NW_listB/l-ardechois-mathis-dumas-guide-montagne-d-inoxtag-il-est-devenu-presque-un-frere-1797114888.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Interview. L'Ardéchois Mathis Dumas, guide montagne d'Inoxtag : « Il est devenu presque un frère »</span>
-      <span class="actus-texte">Présent à l'Alpe d'Huez pour le lancement de la marque de vêtements d'Inoxtag, l'Ardéchois Mathis Dumas, guide montagne du youtubeur, revient sur sa relation avec lui et son rapport aux sommets.</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/12/la-montagne-c-est-mon-temple-inoxtag-a-lance-sa-marque-a-l-alpe-d-huez" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3D639490-91BE-4BE8-8261-293C51EB9BD0/NW_listB/la-montagne-c-est-comme-un-temple-pour-moi-inoxtag-lance-sa-marque-a-l-alpe-d-huez-1797117240.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Réseaux sociaux. « La montagne, c’est comme un temple pour moi » : Inoxtag a lancé sa marque à l’Alpe d’Huez</span>
       <span class="actus-texte">Inès Benazzouz, alias Inoxtag, a lancé sa marque de vêtements ce samedi à l’Alpe d’Huez, à une heure de marche de la première télécabine. Pour apercevoir l’homme aux 20 millions de followers sur les réseaux sociaux, ils ont été nombreux à fournir un peu d’effort.</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/12/gilets-jaunes-lyceens-et-etudiants-acte-ix-alerter-et-convaincre-avant-les-elections" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3B27F81D-C8D8-489E-8608-EE57D0C30400/NW_listB/gilets-jaunes-lyceens-et-etudiants-acte-ix-alerter-et-convaincre-avant-les-elections-1797114693.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Gilets jaunes, lycéens et étudiants, acte IX : « Alerter et convaincre, avant les élections »</span>
-      <span class="actus-texte">Ils ont failli « faire un break » avant la grande manif prévue le 19 décembre. Mais finalement, les gilets jaunes avaient bien déposé un préavis pour ce samedi. Et ils étaient quelques centaines de manifestants à se retrouver, entre gare et Anneau de vitesse, pour défendre « le droit…</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/12/je-prefere-que-l-on-paye-un-artiste-encore-quelques-resistants-a-l-ia-pour-les-affiches-des-marches-de-noel" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/585589CC-2966-4685-BBFA-6648E88CFE66/NW_listB/je-prefere-que-l-on-paye-un-artiste-encore-quelques-resistants-a-l-ia-pour-les-affiches-des-marches-de-noel-1797114543.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Je préfère que l’on paye un artiste » : encore quelques résistants à l’IA pour les affiches des marchés de Noël</span>
-      <span class="actus-texte">Des paysages (trop) améliorés, des chalets qui semblent parfaits et une profusion de feu d’artifice ! Les affiches 2026 des marchés de Noël ne sont pas toujours de bon goût. En cause : l’utilisation abusive de l’intelligence artificielle. Mais quelques mairies ou associations…</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
