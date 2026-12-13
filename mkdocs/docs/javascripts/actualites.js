@@ -124,10 +124,10 @@
         var cote = 8 + Math.round(4 * niveau);
         el.style.width = cote + "px";
         el.style.height = cote + "px";
-        /* Le nom de la famille doit rester sur la même colonne d'une ligne à
-           l'autre : la pastille occupe donc toujours 12 px, la marge comble
-           ce que sa taille variable laisse libre. */
-        el.style.marginRight = (12 - cote) + "px";
+        /* Plus de marge de réservation : la pastille est tenue par son
+           emplacement de largeur fixe (.actus-pastille-slot), posée après
+           le nombre. */
+        el.style.marginRight = "";
         el.style.backgroundColor = teintePastille(niveau);
         el.title = n + (n > 1 ? " actualités" : " actualité")
             + " dans la sélection affichée";
@@ -183,15 +183,20 @@
                     courante.cases.push(champ);
                     familleDe[champ.value] = courante.nom;
                 }
-                /* Pastille du média : posée À GAUCHE de sa case (décision CEO
-                   du 13/12/2026), le nom reste sur la même colonne d'une
-                   ligne à l'autre et la pastille ne dépend plus du titre de
-                   la section. */
+                /* Pastille du média : posée À DROITE de son nombre (demande
+                   CEO du 13/12/2026), le nombre restant calé en fin de ligne.
+                   Elle vit dans un emplacement de largeur FIXE : les nombres
+                   restent donc sur la même colonne d'une ligne à l'autre,
+                   même quand la pastille grossit, maigrit ou disparaît. */
                 var pastille = document.createElement("span");
                 pastille.className = "actus-pastille";
                 pastille.setAttribute("aria-hidden", "true");
-                el.insertBefore(pastille, champ);
-                compteursSource.push({ champ: champ, el: ajouterNb(el), pastille: pastille });
+                var emplacement = document.createElement("span");
+                emplacement.className = "actus-pastille-slot";
+                emplacement.appendChild(pastille);
+                var compte = ajouterNb(el);
+                el.appendChild(emplacement);
+                compteursSource.push({ champ: champ, el: compte, pastille: pastille });
             }
         });
 
@@ -805,7 +810,7 @@
                 c.pastille.style.opacity = "0.3";
                 c.pastille.style.width = "8px";
                 c.pastille.style.height = "8px";
-                c.pastille.style.marginRight = "4px";
+                c.pastille.style.marginRight = "";
                 c.pastille.style.backgroundColor = "rgb(204, 229, 214)";
                 c.pastille.title = n + (n > 1 ? " actualités" : " actualité")
                     + " si vous recochez cette source";

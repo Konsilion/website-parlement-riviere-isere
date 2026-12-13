@@ -307,7 +307,17 @@
 /* Pastille verte du volume d'un média : sa taille et sa teinte sont posées
    par le JS (8 à 12 px, du vert clair au vert soutenu). Échelle UNIQUE pour
    tous les types de sources, de zéro au plus gros média coché. Le survol
-   annonce le nombre exact de cartes du média dans la sélection affichée. */
+   annonce le nombre exact de cartes du média dans la sélection affichée.
+   Depuis le 13/12/2026 elle se pose À DROITE du nombre, dans un emplacement
+   de largeur fixe : les nombres restent alignés d'une ligne à l'autre. */
+.actus-pastille-slot {
+    flex: 0 0 auto;
+    width: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
 .actus-pastille {
     flex: 0 0 auto;
     width: 10px;
@@ -328,7 +338,7 @@
 .actus-dd-nb {
     margin-left: auto;
     font-weight: 400;
-    font-size: 0.74rem;
+    font-size: 0.66rem;
     font-style: italic;
     letter-spacing: 0;
     color: var(--actus-doux);
@@ -339,7 +349,7 @@
 .actus-famille-nb {
     margin-left: auto;
     font-weight: 700;
-    font-size: 0.78rem;
+    font-size: 0.70rem;
     font-style: italic;
     letter-spacing: 0;
     color: var(--actus-doux);
