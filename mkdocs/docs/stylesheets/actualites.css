@@ -6,13 +6,18 @@
    ------------------------------------------------------------------ */
 
 .actus {
+    /* Deux bleus : --actus-bleu pour les TEXTES, liserés et focus,
+       --actus-bleu-fond pour les FONDS pleins (badge, page active).
+       Le mode sombre les sépare, le clair les confond. */
     --actus-bleu: #0b4387;
+    --actus-bleu-fond: #0b4387;
     --actus-bord: #e2e8f0;
     --actus-titre: #12263f;
     --actus-texte: #596571;
     --actus-doux: #8b95a3;
     /* Rouge brun clair du bouton « masquer » (croix en bas de carte). */
     --actus-brun: #a45a3c;
+    --actus-brun-fond: #a45a3c;
     margin-bottom: 40px;
     /* Rapproche le bloc du titre : l'espace sous le h1 était trop grand. */
     margin-top: -36px;
@@ -181,7 +186,7 @@
 }
 
 .actus-dd-opt input {
-    accent-color: var(--actus-bleu);
+    accent-color: var(--actus-bleu-fond);
     width: 15px;
     height: 15px;
     margin: 0;
@@ -288,8 +293,8 @@
 }
 
 .actus-famille--toutes .actus-famille-case {
-    background: var(--actus-bleu);
-    border-color: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
 }
 
 .actus-famille--toutes .actus-famille-case::after {
@@ -315,7 +320,7 @@
     left: 2px;
     right: 2px;
     height: 2px;
-    background: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
     border-radius: 1px;
 }
 
@@ -438,7 +443,7 @@
 }
 
 .actus-masque input {
-    accent-color: var(--actus-bleu);
+    accent-color: var(--actus-bleu-fond);
     width: 15px;
     height: 15px;
     margin: 0;
@@ -643,7 +648,7 @@
 }
 
 .actus-switch.actif .actus-switch-piste {
-    background: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
 }
 
 .actus-switch.actif:hover .actus-switch-piste {
@@ -720,8 +725,8 @@
 .md-typeset .actus-masquer.actif,
 .actus-masquer.actif {
     color: #fff;
-    background: var(--actus-brun);
-    border-color: var(--actus-brun);
+    background: var(--actus-brun-fond);
+    border-color: var(--actus-brun-fond);
     font-weight: 600;
 }
 
@@ -771,8 +776,8 @@
 
 .actus-etat.actif {
     color: #fff;
-    background: var(--actus-bleu);
-    border-color: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
     font-weight: 600;
 }
 
@@ -791,7 +796,7 @@
     line-height: 1.25;
     text-transform: uppercase;
     color: #fff;
-    background: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
     border-radius: 0;
     /* Pas de liseré à gauche : ce bord est collé au filet de la carte. */
     border: 0 solid #fff;
@@ -834,7 +839,7 @@
 .actus-tag.src-4,
 .actus-tag.src-5,
 .actus-tag.src-6,
-.actus-tag.src-7 { background: var(--actus-bleu); }
+.actus-tag.src-7 { background: var(--actus-bleu-fond); }
 
 /* Étiquette de sous-source (colonne « Tag » du classeur) : posée à DROITE,
    sur la même ligne que la date. Purement indicative, elle ne filtre rien.
@@ -970,8 +975,8 @@
 }
 
 .actus-page-num.active {
-    background: var(--actus-bleu);
-    border-color: var(--actus-bleu);
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
     color: #fff;
     cursor: default;
 }
@@ -1090,4 +1095,166 @@
     white-space: nowrap;
     border: 0;
     opacity: 0;
+}
+
+/* ------------------------------------------------------------------
+   Mode sombre (13/12/2026).
+   Le thème Material pose data-md-color-scheme="slate" sur <body> quand
+   le visiteur bascule le bouton de l'en-tête (ou selon la préférence de
+   son système). On retourne les couleurs écrites en dur dans ce fichier,
+   composant par composant : aucune structure ne change, seule la palette.
+   ------------------------------------------------------------------ */
+body[data-md-color-scheme="slate"] .actus {
+    --actus-bord: #2b3644;
+    --actus-titre: #e9eef5;
+    --actus-texte: #b9c4d0;
+    --actus-doux: #8d99a8;
+    /* Accents et fonds pleins se séparent : bleu clair pour les textes et
+       les liserés, bleu de marque pour les aplats qui portent du blanc. */
+    --actus-bleu: #6ba7f2;
+    --actus-bleu-fond: #14539f;
+    --actus-brun: #e6a184;
+    --actus-brun-fond: #7a422a;
+}
+
+/* --- Textes ------------------------------------------------------- */
+body[data-md-color-scheme="slate"] .actus-intro {
+    color: #c2ccd8 !important;
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .actus-info p,
+body[data-md-color-scheme="slate"] .actus-info p,
+body[data-md-color-scheme="slate"] .md-typeset .actus-profil-note,
+body[data-md-color-scheme="slate"] .actus-profil-note,
+body[data-md-color-scheme="slate"] .md-typeset .actus-profil-message,
+body[data-md-color-scheme="slate"] .actus-profil-message {
+    color: #b9c4d0 !important;
+}
+
+/* --- Surfaces qui étaient blanches -------------------------------- */
+body[data-md-color-scheme="slate"] .actus-dd-toggle,
+body[data-md-color-scheme="slate"] .actus-dd-menu,
+body[data-md-color-scheme="slate"] .md-typeset .actus-rss,
+body[data-md-color-scheme="slate"] .actus-rss,
+body[data-md-color-scheme="slate"] .md-typeset .actus-card,
+body[data-md-color-scheme="slate"] .actus-card,
+body[data-md-color-scheme="slate"] .actus-card .actus-sous-tag,
+body[data-md-color-scheme="slate"] .md-typeset .actus-profil-btn,
+body[data-md-color-scheme="slate"] .actus-profil-btn {
+    background: #17202b;
+}
+
+body[data-md-color-scheme="slate"] .actus-famille-case {
+    background: #17202b;
+    border-color: #4a5666;
+}
+
+body[data-md-color-scheme="slate"] .actus-famille--toutes .actus-famille-case {
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+}
+
+body[data-md-color-scheme="slate"] .actus-famille--partielle .actus-famille-case {
+    border-color: var(--actus-bleu);
+}
+
+/* --- Survols qui étaient bleu très pâle --------------------------- */
+body[data-md-color-scheme="slate"] .actus-dd-all:hover,
+body[data-md-color-scheme="slate"] .actus-dd-opt:hover,
+body[data-md-color-scheme="slate"] .actus-famille:hover,
+body[data-md-color-scheme="slate"] .actus-dd-date:hover,
+body[data-md-color-scheme="slate"] .md-typeset .actus-rss:hover,
+body[data-md-color-scheme="slate"] .actus-rss:hover,
+body[data-md-color-scheme="slate"] .md-typeset .actus-profil-btn:hover,
+body[data-md-color-scheme="slate"] .actus-profil-btn:hover {
+    background: #1f2a37;
+}
+
+body[data-md-color-scheme="slate"] .actus-dd-date.actif {
+    background: #1c3557;
+}
+
+/* --- Accordéon d'information -------------------------------------- */
+body[data-md-color-scheme="slate"] .md-typeset .actus-info,
+body[data-md-color-scheme="slate"] .actus-info {
+    background: #16202c;
+    border-color: #27313d;
+}
+
+body[data-md-color-scheme="slate"] .actus-info[open] > summary,
+body[data-md-color-scheme="slate"] .actus-etats {
+    border-color: #27313d;
+}
+
+/* --- Liserés bleus des survols et des états actifs ---------------- */
+body[data-md-color-scheme="slate"] .actus-dd-toggle:hover,
+body[data-md-color-scheme="slate"] .actus-rss:hover,
+body[data-md-color-scheme="slate"] .actus-profil-btn:hover,
+body[data-md-color-scheme="slate"] .actus-profil-btn {
+    border-color: rgba(107, 167, 242, 0.5);
+}
+
+body[data-md-color-scheme="slate"] .actus-dd-toggle[aria-expanded="true"],
+body[data-md-color-scheme="slate"] .actus-dd-toggle.actif {
+    border-color: rgba(107, 167, 242, 0.65);
+    box-shadow: 0 0 0 1px rgba(107, 167, 242, 0.3);
+}
+
+body[data-md-color-scheme="slate"] .md-typeset .actus-card:hover,
+body[data-md-color-scheme="slate"] .actus-card:hover {
+    border-color: rgba(107, 167, 242, 0.55);
+    box-shadow: 0 0 0 1px rgba(107, 167, 242, 0.35),
+                0 4px 14px -2px rgba(0, 0, 0, 0.55),
+                0 0 18px rgba(107, 167, 242, 0.18);
+}
+
+/* --- Interrupteur « lu / non lu » --------------------------------- */
+body[data-md-color-scheme="slate"] .actus-switch-piste {
+    background: #3a4657;
+}
+
+body[data-md-color-scheme="slate"] .actus-switch:hover .actus-switch-piste {
+    background: #47556a;
+}
+
+body[data-md-color-scheme="slate"] .actus-switch.actif:hover .actus-switch-piste {
+    background: #1b63b8;
+}
+
+/* --- Bouton « masquer la carte » ---------------------------------- */
+body[data-md-color-scheme="slate"] .md-typeset .actus-masquer,
+body[data-md-color-scheme="slate"] .actus-masquer {
+    background: #2a1d16;
+    border-color: #4a352a;
+}
+
+body[data-md-color-scheme="slate"] .actus-masquer:hover {
+    background: #3a2a20;
+    border-color: #5c4133;
+}
+
+body[data-md-color-scheme="slate"] .actus-masquer.actif:hover {
+    background: #96543a;
+    border-color: #96543a;
+}
+
+/* --- Étiquette de sous-source ------------------------------------- */
+body[data-md-color-scheme="slate"] .actus-card .actus-sous-tag {
+    border-color: #3d5c80;
+}
+
+/* --- Vignette et fondu de bas d'image ----------------------------- */
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette {
+    background: #223040;
+}
+
+body[data-md-color-scheme="slate"] .actus-tag {
+    border-color: #17202b;
+}
+
+body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after {
+    background: linear-gradient(to bottom,
+                rgba(23, 32, 43, 0) 0%,
+                rgba(23, 32, 43, 0.82) 78%,
+                #17202b 100%);
 }

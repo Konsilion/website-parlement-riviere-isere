@@ -1,7 +1,27 @@
 :root > * {
     --md-primary-fg-color: #0b4387 !important;
     --md-tabs-bg-color: rgba(245, 245, 245, 1) !important;
+    --md-tabs-fg-color: #000000 !important;
     --md-typeset-color: #323232 !important;
+    /* Couleurs propres au site, déclinées en mode sombre plus bas. */
+    --ksln-titre: #0b4387;
+    --ksln-sourd: #808080;
+    --ksln-filets: #cccccc;
+    --ksln-secondaire-fond: #ffffff;
+}
+
+/* Mode sombre : le thème Material pose data-md-color-scheme="slate" sur
+   <body> quand le visiteur bascule le bouton de l'en-tête (ou selon la
+   préférence de son système). On retourne seulement les couleurs écrites
+   en dur ici : le bleu de marque de l'en-tête ne change pas. */
+body[data-md-color-scheme="slate"] {
+    --md-tabs-bg-color: #101720 !important;
+    --md-tabs-fg-color: #e7edf5 !important;
+    --md-typeset-color: #d8dfe8 !important;
+    --ksln-titre: #86b3ee;
+    --ksln-sourd: #a9b4c1;
+    --ksln-filets: #37424f;
+    --ksln-secondaire-fond: #182230;
 }
 
 .md-header__source, .md-nav__source {display: none}
@@ -12,7 +32,7 @@
 
 .md-tabs {
     background-color: var(--md-tabs-bg-color);
-    color: black;
+    color: var(--md-tabs-fg-color);
 }
 
 .md-tabs__item--active .md-tabs__link {
@@ -29,10 +49,17 @@
 	margin-top: 5px !important;
 }
 
-.md-button--secondary {background-color: white;}
+/* Bouton secondaire : fond plein en clair, transparent cerclé en sombre
+   (Material pose alors un texte clair, le texte bleu foncé serait illisible). */
+.md-button--secondary {background-color: var(--ksln-secondaire-fond);}
+
+body[data-md-color-scheme="slate"] .md-button--secondary {
+    color: var(--ksln-titre) !important;
+    border-color: rgba(134, 179, 238, 0.45) !important;
+}
 
 h1 {
-    color: var(--md-primary-fg-color) !important;
+    color: var(--ksln-titre) !important;
     font-family: 'Roboto';
     font-weight: 700 !important;
     margin-bottom: 50px !important;
@@ -42,7 +69,7 @@ h1 {
 
 
 h2 {
-    color: var(--md-primary-fg-color) !important;
+    color: var(--ksln-titre) !important;
     font-family: 'Roboto'; 
     font-weight: 550 !important;
     font-size: 1.9em !important;
@@ -52,7 +79,7 @@ h2 {
 }
 
 h3 {
-    color: grey !important;
+    color: var(--ksln-sourd) !important;
     font-family: 'Roboto'; 
     font-weight: 300 !important;
     padding-bottom: 15px;
@@ -81,7 +108,7 @@ article p, article li {
 
 @media only screen and (min-width: 1220px) {
 	.md-sidebar.md-sidebar--primary > * {
-		border-right: 1px solid #CCC;
+		border-right: 1px solid var(--ksln-filets);
 	}    
 }
 
@@ -103,7 +130,7 @@ article p, article li {
 
 .md-sidebar--secondary .md-nav__title {
     font-size: 20px;
-    color: var(--md-primary-fg-color);
+    color: var(--ksln-titre);
     padding: 0px !important;
 }
 
@@ -120,7 +147,7 @@ article p, article li {
 
 
 .md-sidebar--secondary .md-nav__list {
-    border-left: 1px solid #CCC;
+    border-left: 1px solid var(--ksln-filets);
 }
 
 

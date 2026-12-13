@@ -42,8 +42,23 @@ theme:
       - navigation.tabs.sticky
     language: fr
     palette:
-        primary: blue grey
-        accent: blue
+        # Deux schémas déclarés : Material affiche alors le bouton de bascule
+        # clair / sombre dans l'en-tête. La préférence du visiteur est mémorisée
+        # dans son navigateur ; par défaut on suit le réglage du système.
+        - media: "(prefers-color-scheme: light)"
+          scheme: default
+          primary: blue grey
+          accent: blue
+          toggle:
+              icon: material/weather-night
+              name: Passer en mode sombre
+        - media: "(prefers-color-scheme: dark)"
+          scheme: slate
+          primary: blue grey
+          accent: blue
+          toggle:
+              icon: material/weather-sunny
+              name: Passer en mode clair
     logo: https://github.com/Konsilion/website-parlement-riviere-isere/blob/master/mkdocs/media/logo-blanc-flaticon-PRI.png?raw=true
     favicon: https://github.com/Konsilion/website-parlement-riviere-isere/blob/master/mkdocs/media/logo-parlement-isere.png?raw=true
     
@@ -74,10 +89,10 @@ markdown_extensions:
 
 
 extra_css:
-  - personnel.css
-  - stylesheets/actualites.css?v=20261213x
+  - personnel.css?v=20261213y
+  - stylesheets/actualites.css?v=20261213y
 
 extra_javascript:
-  - javascripts/actualites.js?v=20261213x
+  - javascripts/actualites.js?v=20261213y
 
 copyright: Un site web développé avec ❤ par Nicolas Brémond pour le Collectif du Parlement de la rivière Isère. Made with <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank">Material for MkDocs Insiders</a>
