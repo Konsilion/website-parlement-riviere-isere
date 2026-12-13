@@ -64,15 +64,13 @@
     box-shadow: 0 0 0 1px var(--actus-bleu);
 }
 
-/* --- Étiquette de type, entre le titre et la description --------- */
+/* --- Étiquette de type, en haut de carte ------------------------ */
 /* Même objet que l'étiquette de source des cartes d'Actualités
    (.actus-tag) : un pavé bleu plein, à angles droits, collé au bord
    gauche de la carte, cerné de blanc en haut, à droite et en bas, texte
    blanc en capitales. Pas de liseré à gauche : ce bord touche le filet
    de la carte. Les marges négatives annulent le rembourrage de la
-   carte, sinon le pavé flotte au lieu de tenir au cadre. Sa place est
-   sous le titre depuis le 13/12/2026 (demande CEO) : elle coiffait
-   auparavant le haut de la carte. */
+   carte, sinon le pavé flotte au lieu de tenir au cadre. */
 .biblio-type {
     align-self: flex-start;
     display: inline-block;

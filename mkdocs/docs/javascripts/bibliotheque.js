@@ -215,13 +215,10 @@
     }
 
     function carteHtml(item) {
-        /* Étiquette de TYPE (pavé bleu marine) : ENTRE le titre et la
-           description depuis le 13/12/2026 (demande CEO) ; elle coiffait
-           auparavant le haut de la carte. */
-        var corps = '<span class="actus-titre">' + G.echapper(item.titre) + "</span>"
-            + '<span class="biblio-type biblio-type--'
+        var corps = '<span class="biblio-type biblio-type--'
             + G.echapper(item.type_slug) + '">' + G.echapper(item.type_label)
             + "</span>"
+            + '<span class="actus-titre">' + G.echapper(item.titre) + "</span>"
             /* Résumé gardé ENTIER : la troncature à trois lignes est purement
                visuelle (CSS), jamais faite en JavaScript. */
             + (item.resume
