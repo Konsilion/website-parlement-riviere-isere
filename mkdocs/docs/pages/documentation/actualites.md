@@ -130,6 +130,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/que-doit-changer-le-gf38-pour-s-en-sortir" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/861F7659-8920-4327-83A5-55AD58723562/NW_listB/toujours-dernier-que-doit-changer-le-gf38-pour-s-en-sortir-1797155492.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. Toujours dernier, que doit changer le GF38 pour s’en sortir ?</span>
+      <span class="actus-texte">La première partie de saison du club alpin s’est achevée par une défaite, la dixième de l’exercice, au Red Star samedi (0-1). Elle se termine sur un constat d’échec et oblige l’ensemble du club à revoir sa copie pour éviter la relégation.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797154928.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Société. 36 personnes enterrées sous X en Isère : quelle est cette association qui tente de leur rendre un nom</span>
+      <span class="actus-texte">En Isère, ils sont treize enquêteurs bénévoles au sein de l’ARPD, association Assistance et recherche de personnes disparues, à assister les familles de proches disparus. Un travail de longue haleine, rigoureux, qui passe notamment par le recensement de toutes les personnes enterrées…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/on-s-est-offert-une-finale-le-fcg-remporte-le-derby-face-au-vrdr-et-jouera-sa-qualification-a-oyonnax" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EA1F0825-9BFB-4149-A2DC-7CCC4A07D68F/NW_listB/on-s-est-offert-une-finale-le-fcg-remporte-le-derby-face-au-vrdr-et-jouera-sa-qualification-a-oyonnax-1797154583.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -325,44 +363,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0ED6549-0DF3-44E0-8079-3DC5AEF62DA0/NW_listB/ca-fait-plaisir-de-gagner-a-domicile-le-bctm-renverse-l-asvel-1796578097.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Basket-ball - Wonderligue. « Ça fait plaisir de gagner à domicile » : le BCTM renverse l’Asvel</span>
       <span class="actus-texte">Malgré un début de match qui laissait craindre le pire, le BCTM a renversé la vapeur face à l’Asvel ce samedi et s’adjuge la première victoire du club en Wonderligue au Charlaix (65-54).</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32D29B00-6603-403A-9866-943EC30C88E6/NW_listB/trois-renforts-et-des-choses-a-se-faire-pardonner-les-amazones-du-fcg-vont-defier-blagnac-1797117718.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Élite 1 féminine. Trois renforts et des choses à se faire pardonner : les Amazones du FCG vont défier Blagnac</span>
-      <span class="actus-texte">Une semaine de pause de pause et ça repart. Les Amazones du FCG (7es, 10 pts) se rendent à Blagnac (6e, 13 pts) avec l’ambition de mieux faire contre un concurrent direct (à 13 heures).</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/quelques-frayeurs-mais-un-nouveau-succes-avant-la-treve-la-bievre-ne-s-arrete-plus" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AB7652C6-0F47-4939-906D-8FA4B15E026E/NW_listB/quelques-frayeurs-mais-un-nouveau-succes-avant-la-treve-la-bievre-ne-s-arrete-plus-1797117701.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Fédérale 1. Quelques frayeurs, mais un nouveau succès avant la trêve : la Bièvre ne s’arrête plus</span>
-      <span class="actus-texte">Pour refermer son année 2026, Bièvre Saint-Geoirs a maîtrisé les velléités de Saint-Malo (24-17), malgré quelques frayeurs inutiles. Les Mandrinois passeront la trêve à la 8e place.</span>
       <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
