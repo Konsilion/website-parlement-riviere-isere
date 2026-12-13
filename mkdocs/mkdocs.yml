@@ -42,23 +42,13 @@ theme:
       - navigation.tabs.sticky
     language: fr
     palette:
-        # Deux schémas déclarés : Material affiche alors le bouton de bascule
-        # clair / sombre dans l'en-tête. La préférence du visiteur est mémorisée
-        # dans son navigateur ; par défaut on suit le réglage du système.
-        - media: "(prefers-color-scheme: light)"
-          scheme: default
+        # Un seul schéma : pas de bascule clair / sombre. Le mode sombre a été
+        # retiré le 13/12/2026 (demande CEO) : dans l'iframe de la page
+        # Actualités du WordPress, un contenu qui passait en sombre sur une
+        # page claire créait de la confusion.
+        - scheme: default
           primary: blue grey
           accent: blue
-          toggle:
-              icon: material/weather-night
-              name: Passer en mode sombre
-        - media: "(prefers-color-scheme: dark)"
-          scheme: slate
-          primary: blue grey
-          accent: blue
-          toggle:
-              icon: material/weather-sunny
-              name: Passer en mode clair
     logo: https://github.com/Konsilion/website-parlement-riviere-isere/blob/master/mkdocs/media/logo-blanc-flaticon-PRI.png?raw=true
     favicon: https://github.com/Konsilion/website-parlement-riviere-isere/blob/master/mkdocs/media/logo-parlement-isere.png?raw=true
     
@@ -89,12 +79,12 @@ markdown_extensions:
 
 
 extra_css:
-  - personnel.css?v=20261213zd
-  - stylesheets/actualites.css?v=20261213zd
+  - personnel.css?v=20261213zf
+  - stylesheets/actualites.css?v=20261213zf
 
 extra_javascript:
-  - javascripts/actualites.js?v=20261213zd
-  - javascripts/actus-accueil.js?v=20261213zd
-  - javascripts/embed.js?v=20261213ze
+  - javascripts/actualites.js?v=20261213zf
+  - javascripts/actus-accueil.js?v=20261213zf
+  - javascripts/embed.js?v=20261213zf
 
 copyright: Un site web développé avec ❤ par Nicolas Brémond pour le Collectif du Parlement de la rivière Isère. Made with <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank">Material for MkDocs Insiders</a>

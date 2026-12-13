@@ -20,13 +20,42 @@
         return;
     }
 
+    /* Hauteur du CONTENU, jamais celle du document.
+       Dans une iframe déjà plus haute que son contenu, documentElement
+       .scrollHeight renvoie la hauteur de l'iframe elle-même : la valeur ne
+       peut plus diminuer, et le cadre garde un grand blanc après le dernier
+       élément (le visiteur défile dans du vide avant le pied de page).
+       On mesure donc le bas du dernier élément affiché, plus les marges
+       basses du conteneur. */
+    function hauteur() {
+        var zone = document.querySelector(".md-content__inner");
+        if (!zone) {
+            return 0;
+        }
+        var bas = 0;
+        var enfants = zone.children;
+        for (var i = 0; i < enfants.length; i++) {
+            var enfant = enfants[i];
+            if (!enfant.getClientRects().length) {
+                continue;
+            }
+            var rect = enfant.getBoundingClientRect();
+            if (rect.height > 0 && rect.bottom > bas) {
+                bas = rect.bottom;
+            }
+        }
+        if (!bas) {
+            return 0;
+        }
+        var style = window.getComputedStyle(zone);
+        bas += (parseFloat(style.paddingBottom) || 0) + (parseFloat(style.marginBottom) || 0);
+        return Math.ceil(bas + window.pageYOffset);
+    }
+
     var derniere = 0;
     function annoncer() {
-        var h = Math.max(
-            document.body ? document.body.scrollHeight : 0,
-            document.documentElement ? document.documentElement.scrollHeight : 0
-        );
-        if (h > 0 && Math.abs(h - derniere) >= 8) {
+        var h = hauteur();
+        if (h >= 300 && Math.abs(h - derniere) >= 4) {
             derniere = h;
             window.parent.postMessage({ type: "ksln-embed-height", height: h }, "*");
         }
@@ -37,6 +66,10 @@
     document.addEventListener("DOMContentLoaded", annoncer);
     if (window.ResizeObserver && document.body) {
         new ResizeObserver(annoncer).observe(document.body);
+        var zone = document.querySelector(".md-content__inner");
+        if (zone) {
+            new ResizeObserver(annoncer).observe(zone);
+        }
     }
     /* filet : images et cartes qui arrivent après le chargement */
     var essais = 0;
