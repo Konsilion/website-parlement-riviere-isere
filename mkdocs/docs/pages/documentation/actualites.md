@@ -232,7 +232,7 @@ hide:
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC139BF-E41A-498D-BE91-B12A4F6A0717/NW_listB/rugby-une-victoire-du-sov-au-pied-du-sapin-1797183390.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Rugby : une victoire du SOV au pied du sapin</span>
-      <span class="actus-texte">À 10 jours de Noël, les rugbymen du SOV ont offert une jolie victoire à leurs supporters, ce dimanche à Géo-Martin. Le derby très attendu face à Vinay s’est soldé par une courte victoire 10 à 9.</span>
+      <span class="actus-texte">À 10 jours de Noël, les rugbymen du SOV ont offert une jolie victoire à leurs supporters, ce dimanche à Géo-Martin. Le derby très attendu face à Vinay s’est soldé par une courte victoire 10-9.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -420,7 +420,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797169595.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797187497.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « C’était très violent » : une femme de 79 ans agressée en pleine rue à Vienne samedi après-midi</span>
       <span class="actus-texte">L’individu a essayé de lui arracher un collier puis son téléphone, et l’a traînée par terre devant de nombreux témoins. Il a rapidement été interpellé par la police.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
