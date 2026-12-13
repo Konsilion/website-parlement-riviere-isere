@@ -54,6 +54,18 @@
         catch (e) { return (href || "").split("#")[0]; }
     }
 
+    /* Une image du site Actualités s'écrit parfois en chemin relatif
+       (/media/logo-parlement-isere.png, /media/sources/…). Ce chemin n'a de
+       sens que sur parlement-isere.org : le carrousel est aussi lu depuis le
+       WordPress de la vitrine, autre domaine, et l'image y était demandée à
+       vitrine.parlement-isere.org/media/… (404), donc le cadre disparaissait.
+       On résout donc toute adresse relative contre la page Actualités. */
+    function absolu(adresse) {
+        if (!adresse) { return ""; }
+        if (/^(https?:)?\/\//i.test(adresse) || /^data:/i.test(adresse)) { return adresse; }
+        try { return new URL(adresse, pageUrl).href; } catch (e) { return adresse; }
+    }
+
     /* Une carte retenue = sa source est active (préférence du visiteur,
        sinon le défaut), elle tombe dans la période choisie et elle n'a pas
        été masquée depuis la page Actualités.
@@ -107,7 +119,7 @@
         a.setAttribute("role", "listitem");
 
         var vignette = carte.querySelector(".actus-vignette");
-        var adresse = vignette ? (vignette.getAttribute("src") || "") : "";
+        var adresse = absolu(vignette ? (vignette.getAttribute("src") || "") : "");
         if (adresse) {
             var cadre = element("span", "actus-accueil-vignette");
             /* Visuel de remplacement (logo du média) : l'image doit être vue
@@ -126,7 +138,7 @@
             /* Une image refusée par le site source ne laisse pas de trou : on
                tente d'abord le visuel du média (data-defaut, posé par le
                générateur), et seulement s'il échoue aussi on retire le cadre. */
-            var secours = vignette.getAttribute("data-defaut");
+            var secours = absolu(vignette.getAttribute("data-defaut"));
             img.onerror = function () {
                 if (secours && img.getAttribute("src") !== secours) {
                     cadre.className += " actus-accueil-vignette--defaut";
