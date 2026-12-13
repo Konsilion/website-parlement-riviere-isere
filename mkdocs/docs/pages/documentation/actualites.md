@@ -39,6 +39,7 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="Communauté du Pays Voironnais" checked><span>Communauté du Pays Voironnais</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Département de l&#x27;Isère" checked><span>Département de l'Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Grenoble-Alpes Métropole" checked><span>Grenoble-Alpes Métropole</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="Saint-Marcellin Vercors Isère Communauté" checked><span>Saint-Marcellin Vercors Isère Communauté</span></label>
         <p class="actus-dd-groupe">Médias</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Le Dauphiné Libéré" checked><span>Le Dauphiné Libéré</span></label>
       </div>
@@ -64,7 +65,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">184</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">185</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -467,6 +468,24 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-11">
+    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
+      <span class="actus-tag src-6">Saint-Marcellin Vercors Isère Communauté</span>
+      <span class="actus-titre">Les permanences habitat-logement</span>
+      <span class="actus-texte">Saint-Marcellin Vercors Isère communauté finance des permanences (gratuites) relatives à l'habitat et au logement pour ses habitants. De l'information juridique en passant par la rénovation énergétique, l'adaptation de son logement, ou bien encore les projets de construction, les…</span>
+      <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/nouveaute-la-boutique-parc-arrive-chez-vous" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Parc naturel régional du Vercors</span>
@@ -851,7 +870,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-une-operation-de-curage-achevee-le-canal-damenee-remis-en-eau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261030_105050_Curage-canal-amenee-1024x498.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Lac de Paladru : une opération de curage achevée, le canal d’amenée remis en eau</span>
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a été remis en eau le 26 novembre</span>
@@ -1561,7 +1580,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/UTG_20200513_DR_MAS_CHARTREUSE_002-1024x511.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Torrent de l’Aiguille à Biviers : des travaux pour renforcer la protection contre les crues</span>
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion. Après une première intervention réalisée en septembre 2026, de nouveaux travaux sont…</span>
@@ -1616,7 +1635,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-17">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/A5_conf_debat_fred_laval_WEB_page-0001-722x1024.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Des rivières en mouvement : partez à la découverte du voyage des sédiments !</span>
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une conférence-débat</span>
@@ -1635,7 +1654,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://symbhi.fr/le-symbhi-inaugure-son-nouveau-siege/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/DJI_0692-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le SYMBHI inaugure son nouveau siège : un lieu pour travailler ensemble et préparer l’avenir</span>
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement de la structure, qui se dote d'un lieu de travail partagé, pensé pour favoriser…</span>
@@ -1782,7 +1801,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_104248_233_1793353558076_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Pierre-Châtel : réunion publique pour projet d’aménagement de la jonche</span>
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la commune afin de protéger la route de la Preite contre les inondations et…</span>
@@ -1801,7 +1820,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/malentraz-la-digue-confortee-pour-mieux-proteger-le-hameau-des-faures/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_093856_212_1793349615417_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Malentraz : la digue confortée pour mieux protéger le hameau des Faures</span>
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face aux crues du torrent</span>
@@ -1944,7 +1963,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-29">
     <a class="actus-card-lien" href="https://symbhi.fr/isere-amont-curage-de-la-plage-de-depots-n-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
       <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles</span>
@@ -1963,7 +1982,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-des-travaux-de-curage-pour-preserver-lalimentation-en-eau-de-la-fure/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/dji_fly_20260930_115400_186_1790762070399_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Lac de Paladru : des travaux de curage pour préserver l’alimentation en eau de la Fure</span>
       <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue nécessaire par la baisse du niveau du lac et l’accumulation de sédiments, doit permettre…</span>
@@ -2072,7 +2091,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://symbhi.fr/au-fil-du-drac-succes-de-notre-semaine-de-sensibilisation/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
       <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès</span>
@@ -2266,7 +2285,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://symbhi.fr/schema-damenagement-de-la-romanche-ou-en-est-on/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2021/03/p1000773-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Schéma d’aménagement de la Romanche : où en est-on ?</span>
       <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire</span>
