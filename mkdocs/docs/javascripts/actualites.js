@@ -450,10 +450,17 @@
             function (bouton) {
                 var valeur = bouton.getAttribute("data-date") || "";
                 var actif = valeur === dateFiltre;
+                var nb = comptesDate[valeur] || 0;
                 bouton.classList.toggle("actif", actif);
                 bouton.setAttribute("aria-pressed", actif ? "true" : "false");
-                poserNb(bouton.querySelector(".actus-dd-nb"),
-                    comptesDate[valeur] || 0);
+                poserNb(bouton.querySelector(".actus-dd-nb"), nb);
+                /* Une date à (0) ne s'affiche pas dans le menu (demande CEO
+                   13/12/2026), la ligne n'apporterait aucun article. Deux
+                   exceptions : « Toutes les dates » reste toujours là, c'est
+                   la remise à zéro, et la période ACTIVE reste visible même
+                   à 0, sinon le visiteur ne voit plus quel filtre vide sa
+                   page et ne sait plus quoi décocher. */
+                bouton.hidden = nb === 0 && !actif && valeur !== "";
             });
         if (ddDate.resume) {
             ddDate.resume.textContent = libellesDate[dateFiltre] || dateFiltre;

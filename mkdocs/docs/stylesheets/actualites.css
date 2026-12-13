@@ -125,7 +125,11 @@
 
 .actus-dd-menu {
     position: absolute;
-    z-index: 20;
+    /* Sous le bandeau de navigation : le thème Material donne au bandeau
+       .md-header un z-index de 4. Un menu à 20 flottait donc PAR-DESSUS
+       quand on défilait la page. 3 garde le menu au-dessus des cartes et
+       en dessous du bandeau (demande CEO 13/12/2026). */
+    z-index: 3;
     top: calc(100% + 8px);
     left: 0;
     min-width: 272px;
@@ -383,6 +387,13 @@
     background: #e8f0fb;
     color: var(--actus-bleu);
     font-weight: 600;
+}
+
+/* Une date sans article est masquée par le JS (demande CEO 13/12/2026).
+   Le bouton porte un display explicite, qui l'emporterait sur le
+   display:none de l'attribut hidden : la règle est donc écrite ici. */
+.actus-dd-date[hidden] {
+    display: none;
 }
 
 /* Menu « Affichage » : les deux cases qui règlent ce que la page montre
