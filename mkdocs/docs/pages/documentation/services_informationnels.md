@@ -71,7 +71,7 @@ hide:
             <b>Sispea</b></h3>
             Diffuser la connaissance du petit cycle de l'eau, de la tarification de l'eau et plus généralement des performances des collectivités organisatrices.
             <hr>
-            <a class="md-button md-button--primary" href="https://apic-vigicruesflash.fr/" target="_blank">Lien</a>
+            <a class="md-button md-button--primary" href="https://www.services.eaufrance.fr/sispea/" target="_blank">Lien</a>
         </div>
     </div>
 
