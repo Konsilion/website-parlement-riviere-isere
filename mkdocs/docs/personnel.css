@@ -291,3 +291,12 @@ body.ksln-embed .md-content__inner {
 body.ksln-embed .md-content__inner::before {
     display: none !important;
 }
+
+/* Titre et descriptif de la page : ils sont portés par la page WORDPRESS qui
+   cadre l'application, jamais par l'iframe (demande CEO 13/12/2026). Le
+   bandeau de filtres commence donc la page embarquée. Le titre reste en
+   place hors mode embarqué, où le site ne se suffit pas à lui-même. */
+body.ksln-embed .md-content__inner > h1,
+body.ksln-embed .md-content__inner > .md-typeset > h1:first-child {
+    display: none !important;
+}

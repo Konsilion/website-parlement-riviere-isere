@@ -23,9 +23,6 @@
     margin-top: -36px;
 }
 
-.actus [hidden] {
-    display: none !important;
-}
 
 /* --- En-tête : abonnement au flux, sur la ligne du titre --------- */
 .actus-tete::after {
@@ -34,6 +31,7 @@
     clear: both;
 }
 
+
 .md-typeset .actus-tete .actus-rss,
 .actus-tete .actus-rss {
     float: right;
@@ -41,12 +39,14 @@
     margin: -59px 0 14px 18px;
 }
 
+
 /* Bouton icône seule : le libellé « Flux RSS » reste dans le HTML pour les
    lecteurs d'écran (aria-label + title), mais ne s'affiche pas. */
 .md-typeset .actus-tete .actus-rss > span,
 .actus-tete .actus-rss > span {
     display: none;
 }
+
 
 /* --- Intro ------------------------------------------------------- */
 .md-typeset .actus-intro,
@@ -58,140 +58,6 @@
     margin: 0 0 28px !important;
 }
 
-/* --- Barre : filtre des sources + compteur ----------------------- */
-.actus-bar {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    flex-wrap: wrap;
-    margin: 0 0 26px;
-}
-
-.actus-dd {
-    position: relative;
-}
-
-.actus-dd-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font: inherit;
-    font-size: 0.95rem;
-    line-height: 1;
-    color: var(--actus-titre);
-    background: #fff;
-    border: 1px solid var(--actus-bord);
-    border-radius: 999px;
-    padding: 10px 16px;
-    cursor: pointer;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.actus-dd-toggle:hover {
-    border-color: rgba(11, 67, 135, 0.45);
-}
-
-.actus-dd-toggle:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 2px;
-}
-
-.actus-dd-toggle[aria-expanded="true"] {
-    border-color: rgba(11, 67, 135, 0.55);
-    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.25);
-}
-
-.actus-dd-toggle.actif {
-    border-color: rgba(11, 67, 135, 0.55);
-    color: var(--actus-bleu);
-    font-weight: 600;
-}
-
-.actus-dd-resume {
-    font-size: 0.85rem;
-    color: var(--actus-doux);
-}
-
-.actus-dd-toggle.actif .actus-dd-resume {
-    color: var(--actus-bleu);
-    font-weight: 600;
-}
-
-.actus-dd-chevron {
-    width: 10px;
-    height: 10px;
-    margin-top: 1px;
-    transition: transform 0.15s ease;
-}
-
-.actus-dd-toggle[aria-expanded="true"] .actus-dd-chevron {
-    transform: rotate(180deg);
-}
-
-.actus-dd-menu {
-    position: absolute;
-    /* Sous le bandeau de navigation : le thème Material donne au bandeau
-       .md-header un z-index de 4. Un menu à 20 flottait donc PAR-DESSUS
-       quand on défilait la page. 3 garde le menu au-dessus des cartes et
-       en dessous du bandeau (demande CEO 13/12/2026). */
-    z-index: 3;
-    top: calc(100% + 8px);
-    left: 0;
-    min-width: 272px;
-    max-height: 60vh;
-    overflow-y: auto;
-    background: #fff;
-    border: 1px solid var(--actus-bord);
-    border-radius: 14px;
-    padding: 6px;
-    box-shadow: 0 12px 30px -12px rgba(16, 38, 68, 0.35);
-}
-
-.actus-dd-all {
-    display: block;
-    width: 100%;
-    text-align: left;
-    font: inherit;
-    font-size: 0.82rem;
-    font-weight: 600;
-    letter-spacing: 0.02em;
-    color: var(--actus-bleu);
-    background: none;
-    border: 0;
-    border-bottom: 1px solid var(--actus-bord);
-    border-radius: 8px 8px 0 0;
-    padding: 8px 10px 9px;
-    margin-bottom: 2px;
-    cursor: pointer;
-}
-
-.actus-dd-all:hover {
-    background: #f4f7fc;
-}
-
-.actus-dd-opt {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 0.92rem;
-    line-height: 1.35;
-    color: var(--actus-titre);
-    border-radius: 8px;
-    padding: 7px 10px;
-    cursor: pointer;
-}
-
-.actus-dd-opt:hover {
-    background: #f4f7fc;
-}
-
-.actus-dd-opt input {
-    accent-color: var(--actus-bleu-fond);
-    width: 15px;
-    height: 15px;
-    margin: 0;
-    cursor: pointer;
-}
 
 /* Noms des médias (13/12/2026) : un cran sous le titre de sa famille, et
    décalés pour que le nom s'aligne sous celui de la famille. Seul le menu
@@ -201,6 +67,7 @@
     font-size: 0.84rem;
     padding-left: 26px;
 }
+
 
 /* Une famille qui ne porte QU'UN média du même nom n'a pas d'intertitre :
    l'intertitre est retiré par le JS et sa ligne remonte au premier niveau,
@@ -213,17 +80,20 @@
     padding-left: 10px;
 }
 
+
 /* Espace avant la première section : la ligne sans intertitre et le titre
    suivant ne doivent pas se coller, sinon le titre paraît subordonné. */
 .actus-dd--sources .actus-dd-opt--racine + .actus-dd-groupe {
     margin-top: 14px !important;
 }
 
+
 /* Le menu s'élargit pour que « ÉTABLISSEMENTS PUBLICS » tienne sur une
    ligne, sans jamais dépasser l'écran. */
 .actus-dd--sources .actus-dd-menu {
     max-width: calc(100vw - 40px);
 }
+
 
 /* Titre de famille dans le menu « Sources » (Collectivités, Établissements
    publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
@@ -244,9 +114,11 @@
     line-height: 1.3 !important;
 }
 
+
 .actus-dd-groupe:first-of-type {
     margin-top: 4px !important;
 }
+
 
 .actus-famille {
     display: flex;
@@ -270,15 +142,18 @@
     cursor: pointer;
 }
 
+
 .actus-famille:hover {
     background: #f4f7fc;
     color: var(--actus-titre);
 }
 
+
 .actus-famille:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: -2px;
 }
+
 
 /* Case d'état de la famille : cochée (tout affiché), barre (une partie),
    vide (rien d'affiché). Elle annonce ce que le clic va faire ou défaire. */
@@ -292,10 +167,12 @@
     border-radius: 4px;
 }
 
+
 .actus-famille--toutes .actus-famille-case {
     background: var(--actus-bleu-fond);
     border-color: var(--actus-bleu-fond);
 }
+
 
 .actus-famille--toutes .actus-famille-case::after {
     content: "";
@@ -309,9 +186,11 @@
     transform: rotate(45deg);
 }
 
+
 .actus-famille--partielle .actus-famille-case {
     border-color: var(--actus-bleu);
 }
+
 
 .actus-famille--partielle .actus-famille-case::after {
     content: "";
@@ -324,11 +203,13 @@
     border-radius: 1px;
 }
 
+
 .actus-famille-nom {
     flex: 0 1 auto;
     min-width: 0;
     white-space: normal;
 }
+
 
 /* Le nombre entre parenthèses de chaque média, toujours calé en fin de ligne,
    en italique et d'un demi-point plus petit que le texte de sa ligne
@@ -344,11 +225,13 @@
     white-space: nowrap;
 }
 
+
 /* Menu « Date » : un choix unique, dessiné comme une liste de boutons. Le
    mois est décalé sous son année pour montrer la hiérarchie. */
 .actus-dd--date .actus-dd-menu {
     min-width: 216px;
 }
+
 
 .actus-dd-date {
     display: flex;
@@ -367,25 +250,30 @@
     cursor: pointer;
 }
 
+
 .actus-dd-date:hover {
     background: #f4f7fc;
 }
+
 
 .actus-dd-date--an {
     font-weight: 600;
     margin-top: 6px;
 }
 
+
 .actus-dd-date--mois {
     padding-left: 24px;
     color: var(--actus-texte);
 }
+
 
 .actus-dd-date.actif {
     background: #e8f0fb;
     color: var(--actus-bleu);
     font-weight: 600;
 }
+
 
 /* Une date sans article est masquée par le JS (demande CEO 13/12/2026).
    Le bouton porte un display explicite, qui l'emporterait sur le
@@ -394,94 +282,6 @@
     display: none;
 }
 
-/* Menu « Affichage » : les deux cases qui règlent ce que la page montre
-   (articles lus, cartes masquées). */
-.actus-dd--affichage .actus-dd-menu {
-    min-width: 236px;
-}
-
-.actus-dd--affichage .actus-dd-opt span {
-    white-space: nowrap;
-}
-
-.md-typeset .actus-compteur,
-.actus-compteur {
-    margin: 0 0 0 auto !important;
-    font-size: 0.85rem !important;
-    line-height: 1.2 !important;
-    color: var(--actus-doux) !important;
-}
-
-.actus-compteur .actus-compteur-non-lus {
-    color: var(--actus-bleu) !important;
-    font-weight: 600;
-}
-
-/* --- Case des lus (« Afficher les lus », cochée par défaut dans le
-       gabarit courant ; l'ancien « Masquer les lus » la révélait dès
-       qu'un article était lu) ---------------------------------------- */
-.actus-masque[hidden] {
-    display: none !important;
-}
-
-.actus-masque {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.85rem;
-    line-height: 1.2;
-    color: var(--actus-titre);
-    cursor: pointer;
-    white-space: nowrap;
-}
-
-.md-typeset .actus-masque span,
-.actus-masque span {
-    font-size: 0.85rem !important;
-    line-height: 1.2 !important;
-    color: inherit !important;
-}
-
-.actus-masque input {
-    accent-color: var(--actus-bleu-fond);
-    width: 15px;
-    height: 15px;
-    margin: 0;
-    cursor: pointer;
-}
-
-/* --- Accordéon d'information (fermé par défaut) ------------------ */
-.md-typeset .actus-info,
-.actus-info {
-    max-width: 44em;
-    margin: 28px 0 0;
-    padding: 0 16px 2px;
-    background: #f4f8fd;
-    border: 1px solid #d7e3f3;
-    border-radius: 12px;
-}
-
-.actus-info > summary {
-    cursor: pointer;
-    padding: 12px 0;
-    font-size: 0.88rem;
-    line-height: 1.35;
-    font-weight: 600;
-    color: var(--actus-bleu);
-}
-
-.actus-info[open] > summary {
-    border-bottom: 1px solid #d7e3f3;
-    margin-bottom: 12px;
-}
-
-.md-typeset .actus-info p,
-.actus-info p {
-    margin: 0 0 12px !important;
-    font-size: 0.9rem !important;
-    line-height: 1.55 !important;
-    color: #4a5867 !important;
-}
 
 /* --- Abonnement au flux RSS (bouton icône, 40 × 40) --------------- */
 .md-typeset .actus-rss,
@@ -505,6 +305,7 @@
                 background-color 0.15s ease;
 }
 
+
 .md-typeset .actus-rss:hover,
 .actus-rss:hover {
     border-color: rgba(11, 67, 135, 0.45);
@@ -512,10 +313,12 @@
     box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.18);
 }
 
+
 .actus-rss:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: 2px;
 }
+
 
 .actus-rss-ico {
     width: 16px;
@@ -524,268 +327,6 @@
     color: #e8710a;
 }
 
-/* --- Grille de cartes -------------------------------------------- */
-/* Trois colonnes au maximum. La largeur minimale de colonne vaut le tiers de
-   la grille dès que celui-ci dépasse 290 px : au-delà, on reste à 3 colonnes
-   au lieu d'en ajouter une quatrième sur les grands écrans. En dessous, la
-   largeur repasse à 290 px et auto-fill redescend à 2 colonnes (≤ 930 px de
-   grille), puis 1 (≤ 600 px de page, media query plus bas). */
-.actus-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill,
-        minmax(max(290px, calc((100% - 2 * 20px) / 3)), 1fr));
-    gap: 20px;
-}
-
-.md-typeset .actus-card,
-.actus-card {
-    --actus-pad: 20px;
-    --actus-haut: 18px;
-    position: relative;
-    /* Conteneur de requête : `cqw` donne la largeur utile de la carte, ce qui
-       permet de calculer la hauteur de la vignette (16/9) pour poser le badge
-       au tiers inférieur de l'image, en CSS seul. */
-    container-type: inline-size;
-    display: flex;
-    flex-direction: column;
-    background: #fff;
-    border: 1px solid var(--actus-bord);
-    border-radius: 14px;
-    padding: var(--actus-haut) var(--actus-pad) 12px;
-    color: inherit;
-    transition: border-color 0.18s ease, box-shadow 0.18s ease;
-}
-
-.md-typeset .actus-card:hover,
-.actus-card:hover {
-    border-color: rgba(11, 67, 135, 0.45);
-    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.35),
-                0 4px 14px -2px rgba(11, 67, 135, 0.25),
-                0 0 18px rgba(11, 67, 135, 0.22);
-}
-
-/* Le lien couvre le corps de la carte : tag, titre, résumé, date. */
-.actus-card-lien {
-    /* Hauteur de la vignette (largeur de carte + marges négatives, ratio 16/9).
-       Déclarée ici et non sur la carte : `cqw` se lit sur le conteneur
-       ANCÊTRE, donc pas sur l'élément qui porte `container-type`. */
-    --actus-h-img: calc((100cqw + 2 * var(--actus-pad)) * 9 / 16);
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    flex: 1;
-    text-decoration: none !important;
-    color: inherit;
-    transition: opacity 0.18s ease;
-}
-
-.actus-card-lien:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 4px;
-    border-radius: 8px;
-}
-
-/* Carte lue : légèrement estompée, le survol la ravive. */
-.md-typeset .actus-card.est-lu .actus-card-lien,
-.actus-card.est-lu .actus-card-lien {
-    opacity: 0.55;
-}
-
-.actus-card.est-lu:hover .actus-card-lien {
-    opacity: 0.9;
-}
-
-/* --- Interrupteur « non lu » / « lu » ----------------------------- */
-.actus-etats {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin-top: 8px;
-    padding-top: 11px;
-    border-top: 1px solid #eef2f7;
-}
-
-.md-typeset .actus-switch,
-.actus-switch {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font: inherit;
-    background: none;
-    border: 0;
-    padding: 2px 0;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-}
-
-.actus-switch-piste {
-    position: relative;
-    display: block;
-    flex: none;
-    width: 38px;
-    height: 22px;
-    border-radius: 999px;
-    background: #ccd6e2;
-    transition: background-color 0.18s ease;
-}
-
-.actus-switch-bouton {
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: #fff;
-    box-shadow: 0 1px 3px rgba(16, 35, 60, 0.35);
-    transition: transform 0.18s ease;
-}
-
-.md-typeset .actus-switch-mot,
-.actus-switch-mot {
-    font-size: 0.78rem !important;
-    line-height: 1 !important;
-    color: var(--actus-doux) !important;
-    white-space: nowrap;
-}
-
-.actus-switch:hover .actus-switch-piste {
-    background: #b9c6d5;
-}
-
-.actus-switch.actif .actus-switch-piste {
-    background: var(--actus-bleu-fond);
-}
-
-.actus-switch.actif:hover .actus-switch-piste {
-    background: #093a76;
-}
-
-.actus-switch.actif .actus-switch-bouton {
-    transform: translateX(16px);
-}
-
-.md-typeset .actus-switch.actif .actus-switch-mot,
-.actus-switch.actif .actus-switch-mot {
-    color: var(--actus-bleu) !important;
-    font-weight: 600;
-}
-
-.actus-switch:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 3px;
-    border-radius: 999px;
-}
-
-/* --- Bouton « masquer la carte » : une croix, rouge brun clair,
-       calée en bas à droite de chaque carte ------------------------- */
-.actus-etats .actus-masquer {
-    margin-left: auto;
-}
-
-.md-typeset .actus-masquer,
-.actus-masquer {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font: inherit;
-    font-size: 0.75rem;
-    line-height: 1;
-    color: var(--actus-brun);
-    background: #fbf1ec;
-    border: 1px solid #ecd5cb;
-    border-radius: 999px;
-    padding: 5px 10px 5px 7px;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-    transition: background-color 0.15s ease, border-color 0.15s ease,
-                color 0.15s ease;
-}
-
-.actus-masquer:hover {
-    background: #f6e3db;
-    border-color: #dfbcaa;
-}
-
-.actus-masquer:focus-visible {
-    outline: 2px solid var(--actus-brun);
-    outline-offset: 2px;
-}
-
-.md-typeset .actus-masquer .actus-masquer-mot,
-.actus-masquer .actus-masquer-mot {
-    font-size: 0.75rem !important;
-    line-height: 1 !important;
-    color: inherit !important;
-    white-space: nowrap;
-}
-
-.actus-masquer-croix {
-    width: 12px;
-    height: 12px;
-    flex: none;
-}
-
-/* Carte marquée comme masquée (visible seulement via « Afficher les
-   masquées ») : le bouton passe en plein. */
-.md-typeset .actus-masquer.actif,
-.actus-masquer.actif {
-    color: #fff;
-    background: var(--actus-brun-fond);
-    border-color: var(--actus-brun-fond);
-    font-weight: 600;
-}
-
-.actus-masquer.actif:hover {
-    background: #8c4a2f;
-    border-color: #8c4a2f;
-}
-
-/* Case « Afficher les masquées » : même famille de couleur que la croix. */
-.actus-masque--afficher input {
-    accent-color: var(--actus-brun);
-}
-
-/* --- Compatibilité : anciennes pastilles « à lire / lu » ---------- */
-.actus-etat {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font: inherit;
-    font-size: 0.75rem;
-    line-height: 1;
-    color: var(--actus-doux);
-    background: none;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 5px 10px 5px 8px;
-    cursor: pointer;
-    transition: color 0.15s ease, background-color 0.15s ease,
-                border-color 0.15s ease;
-}
-
-.actus-etat svg {
-    width: 13px;
-    height: 13px;
-    flex: none;
-}
-
-.actus-etat:hover {
-    color: var(--actus-bleu);
-    border-color: var(--actus-bord);
-}
-
-.actus-etat:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 1px;
-}
-
-.actus-etat.actif {
-    color: #fff;
-    background: var(--actus-bleu-fond);
-    border-color: var(--actus-bleu-fond);
-    font-weight: 600;
-}
 
 /* Badge de source : rectangle bleu collé au bord GAUCHE de la carte
    (demande CEO 13/12/2026). Quand la carte porte une vignette, il est POSÉ
@@ -811,6 +352,7 @@
     padding: 3px 14px 4px var(--actus-pad);
 }
 
+
 /* Avec une vignette : le badge quitte le flux et vient sur l'image. */
 .actus-card-lien:has(.actus-vignette) .actus-tag {
     position: absolute;
@@ -819,6 +361,7 @@
     margin-left: 0;
     z-index: 2;
 }
+
 
 /* Fondu blanc sur le bas de la vignette : transparent à hauteur du badge,
    blanc plein au bas de l'image (demande CEO 13/12/2026). */
@@ -837,6 +380,7 @@
     z-index: 1;
 }
 
+
 /* ------------------------------------------------------------------
    Visuel de remplacement (colonne F du classeur) : quand l'article n'a pas
    de photo, la carte affiche le logo du média ou sa bannière. L'image est
@@ -852,16 +396,19 @@
     box-sizing: border-box;
 }
 
+
 /* Logo blanc ou très clair : panneau bleu foncé (mot « sombre » dans la
    colonne F du classeur). */
 .actus-card .actus-vignette--defaut.actus-vignette--sombre {
     background: #12263f;
 }
 
+
 /* Pas de fondu sur un panneau : il sert à dissoudre une photo dans la carte. */
 .actus-card-lien:has(.actus-vignette--defaut)::after {
     display: none;
 }
+
 
 /* Le badge reprend sa place dans le flux, sous le visuel. */
 .actus-card-lien:has(.actus-vignette--defaut) .actus-tag {
@@ -872,6 +419,7 @@
     margin: 12px 0 8px calc(-1 * var(--actus-pad));
 }
 
+
 /* Toutes les sources portent le même bleu, y compris Le Parlement. */
 .actus-tag--parlement,
 .actus-tag.src-1,
@@ -881,6 +429,7 @@
 .actus-tag.src-5,
 .actus-tag.src-6,
 .actus-tag.src-7 { background: var(--actus-bleu-fond); }
+
 
 /* Étiquette de sous-source (colonne « Tag » du classeur) : posée à DROITE,
    sur la même ligne que la date. Purement indicative, elle ne filtre rien.
@@ -900,15 +449,6 @@
     white-space: nowrap;
 }
 
-/* Ligne de pied de carte : date à gauche, étiquette de sous-source à droite. */
-.actus-card .actus-pied {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    margin-top: auto;
-    padding-top: 6px;
-}
 
 /* Vignette du flux, EN TÊTE de carte (elle passe devant le badge de source
    par `order: -1`, la carte étant une colonne flex). Depuis le 13/12/2026
@@ -935,109 +475,6 @@
     background: #eef2f7;
 }
 
-/* Titre EN ENTIER (demande CEO 13/12/2026) : plus aucune troncature à 3 lignes. */
-.actus-card .actus-titre {
-    font-size: 1.06rem !important;
-    line-height: 1.4 !important;
-    font-weight: 600;
-    color: var(--actus-titre);
-    display: block;
-    overflow: visible;
-}
-
-/* Résumé entier lui aussi : le générateur le coupe déjà à 336 caractères. */
-.actus-card .actus-texte {
-    font-size: 0.92rem !important;
-    line-height: 1.55 !important;
-    color: var(--actus-texte);
-    display: block;
-    overflow: visible;
-}
-
-.actus-card .actus-date {
-    margin-top: 0;
-    padding-top: 0;
-    font-size: 0.78rem !important;
-    line-height: 1.3 !important;
-    color: var(--actus-doux);
-}
-
-.md-typeset .actus-vide,
-.actus-vide {
-    font-size: 0.95rem !important;
-    color: var(--actus-doux) !important;
-    margin: 10px 0 0 !important;
-}
-
-/* --- Pagination des cartes (calque des grilles Konnect) ----------
-   Même mécanique et même dessin que la médiathèque : barre ‹ numéros ›
-   sous la grille, 6 cartes par page. */
-.actus-pagination {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.35rem;
-    margin-top: 1.5rem;
-}
-
-.actus-pagination:empty {
-    display: none;
-}
-
-/* Barre du haut (13/12/2026, demande CEO) : même dessin que celle du bas,
-   mais collée à la grille par une marge BASSE et non haute. */
-.actus-pagination#actus-pagination-top {
-    margin-top: 0.15rem;
-    margin-bottom: 1.1rem;
-}
-
-.actus-page-btn,
-.actus-page-num {
-    min-width: 2.1rem;
-    margin: 0;
-    padding: 0.35rem 0.6rem;
-    font-family: inherit;
-    font-size: 0.85rem;
-    line-height: 1.2;
-    color: var(--actus-titre);
-    background: transparent;
-    border: 1px solid var(--actus-bord);
-    border-radius: 4px;
-    cursor: pointer;
-    box-shadow: none;
-    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
-}
-
-.actus-page-btn:hover:not(:disabled),
-.actus-page-num:hover:not(.active) {
-    border-color: var(--actus-bleu);
-    color: var(--actus-bleu);
-}
-
-.actus-page-btn:disabled {
-    opacity: 0.4;
-    cursor: default;
-}
-
-.actus-page-num.active {
-    background: var(--actus-bleu-fond);
-    border-color: var(--actus-bleu-fond);
-    color: #fff;
-    cursor: default;
-}
-
-.actus-page-btn:focus-visible,
-.actus-page-num:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 2px;
-}
-
-.actus-page-ellipse {
-    padding: 0 0.15rem;
-    font-size: 0.85rem;
-    color: var(--actus-doux);
-}
 
 @media screen and (max-width: 600px) {
     .md-typeset .actus-intro,
@@ -1045,13 +482,7 @@
         font-size: 17px !important;
     }
 
-    .actus-grid {
-        grid-template-columns: 1fr;
-    }
 
-    .actus-compteur {
-        margin-left: 0 !important;
-    }
 
     .md-typeset .actus-tete .actus-rss,
     .actus-tete .actus-rss {
@@ -1060,6 +491,7 @@
         margin: -59px 0 14px 16px;
     }
 }
+
 
 /* Écrans très étroits (≤ 350 px) : le bouton ne tient plus sur la ligne
    du titre sans le recouvrir, il repasse juste sous le titre. */
@@ -1070,6 +502,7 @@
     }
 }
 
+
 /* --- Profil de lecture : enregistrer / recharger un fichier ------- */
 .md-typeset .actus-profil-note,
 .actus-profil-note {
@@ -1079,12 +512,14 @@
     color: #4a5867 !important;
 }
 
+
 .actus-profil {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
     margin: 0 0 14px;
 }
+
 
 .md-typeset .actus-profil-btn,
 .actus-profil-btn {
@@ -1103,16 +538,19 @@
     transition: background 0.15s, border-color 0.15s;
 }
 
+
 .md-typeset .actus-profil-btn:hover,
 .actus-profil-btn:hover {
     background: #e8f1fb;
     border-color: var(--actus-bleu);
 }
 
+
 .actus-profil-btn:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: 2px;
 }
+
 
 .md-typeset .actus-profil-message,
 .actus-profil-message {
@@ -1122,12 +560,14 @@
     color: #4a5867 !important;
 }
 
+
 /* Deux boutons pleine largeur quand la place manque (téléphone). */
 @media screen and (max-width: 480px) {
     .actus-profil-btn {
         flex: 1 1 100%;
     }
 }
+
 
 /* Champ de fichier invisible mais cliquable (voir actualites.js). */
 .actus-profil-champ {
@@ -1142,6 +582,7 @@
     border: 0;
     opacity: 0;
 }
+
 
 /* ------------------------------------------------------------------
    Mode sombre (13/12/2026).
@@ -1163,10 +604,12 @@ body[data-md-color-scheme="slate"] .actus {
     --actus-brun-fond: #7a422a;
 }
 
+
 /* --- Textes ------------------------------------------------------- */
 body[data-md-color-scheme="slate"] .actus-intro {
     color: #c2ccd8 !important;
 }
+
 
 body[data-md-color-scheme="slate"] .md-typeset .actus-info p,
 body[data-md-color-scheme="slate"] .actus-info p,
@@ -1176,6 +619,7 @@ body[data-md-color-scheme="slate"] .md-typeset .actus-profil-message,
 body[data-md-color-scheme="slate"] .actus-profil-message {
     color: #b9c4d0 !important;
 }
+
 
 /* --- Surfaces qui étaient blanches -------------------------------- */
 body[data-md-color-scheme="slate"] .actus-dd-toggle,
@@ -1190,19 +634,23 @@ body[data-md-color-scheme="slate"] .actus-profil-btn {
     background: #17202b;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-famille-case {
     background: #17202b;
     border-color: #4a5666;
 }
+
 
 body[data-md-color-scheme="slate"] .actus-famille--toutes .actus-famille-case {
     background: var(--actus-bleu-fond);
     border-color: var(--actus-bleu-fond);
 }
 
+
 body[data-md-color-scheme="slate"] .actus-famille--partielle .actus-famille-case {
     border-color: var(--actus-bleu);
 }
+
 
 /* --- Survols qui étaient bleu très pâle --------------------------- */
 body[data-md-color-scheme="slate"] .actus-dd-all:hover,
@@ -1216,9 +664,11 @@ body[data-md-color-scheme="slate"] .actus-profil-btn:hover {
     background: #1f2a37;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-dd-date.actif {
     background: #1c3557;
 }
+
 
 /* --- Accordéon d'information -------------------------------------- */
 body[data-md-color-scheme="slate"] .md-typeset .actus-info,
@@ -1227,10 +677,12 @@ body[data-md-color-scheme="slate"] .actus-info {
     border-color: #27313d;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-info[open] > summary,
 body[data-md-color-scheme="slate"] .actus-etats {
     border-color: #27313d;
 }
+
 
 /* --- Liserés bleus des survols et des états actifs ---------------- */
 body[data-md-color-scheme="slate"] .actus-dd-toggle:hover,
@@ -1240,11 +692,13 @@ body[data-md-color-scheme="slate"] .actus-profil-btn {
     border-color: rgba(107, 167, 242, 0.5);
 }
 
+
 body[data-md-color-scheme="slate"] .actus-dd-toggle[aria-expanded="true"],
 body[data-md-color-scheme="slate"] .actus-dd-toggle.actif {
     border-color: rgba(107, 167, 242, 0.65);
     box-shadow: 0 0 0 1px rgba(107, 167, 242, 0.3);
 }
+
 
 body[data-md-color-scheme="slate"] .md-typeset .actus-card:hover,
 body[data-md-color-scheme="slate"] .actus-card:hover {
@@ -1254,18 +708,22 @@ body[data-md-color-scheme="slate"] .actus-card:hover {
                 0 0 18px rgba(107, 167, 242, 0.18);
 }
 
+
 /* --- Interrupteur « lu / non lu » --------------------------------- */
 body[data-md-color-scheme="slate"] .actus-switch-piste {
     background: #3a4657;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-switch:hover .actus-switch-piste {
     background: #47556a;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-switch.actif:hover .actus-switch-piste {
     background: #1b63b8;
 }
+
 
 /* --- Bouton « masquer la carte » ---------------------------------- */
 body[data-md-color-scheme="slate"] .md-typeset .actus-masquer,
@@ -1274,29 +732,35 @@ body[data-md-color-scheme="slate"] .actus-masquer {
     border-color: #4a352a;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-masquer:hover {
     background: #3a2a20;
     border-color: #5c4133;
 }
+
 
 body[data-md-color-scheme="slate"] .actus-masquer.actif:hover {
     background: #96543a;
     border-color: #96543a;
 }
 
+
 /* --- Étiquette de sous-source ------------------------------------- */
 body[data-md-color-scheme="slate"] .actus-card .actus-sous-tag {
     border-color: #3d5c80;
 }
+
 
 /* --- Vignette et fondu de bas d'image ----------------------------- */
 body[data-md-color-scheme="slate"] .actus-card .actus-vignette {
     background: #223040;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-tag {
     border-color: #17202b;
 }
+
 
 body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after {
     background: linear-gradient(to bottom,
@@ -1304,6 +768,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
                 rgba(23, 32, 43, 0.82) 78%,
                 #17202b 100%);
 }
+
 
 /* ------------------------------------------------------------------
    Carrousel de la page d'accueil (13/12/2026).
@@ -1324,7 +789,9 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     margin: 6px 0 0;
 }
 
+
 .actus-accueil [hidden] { display: none !important; }
+
 
 /* Attente et message d'absence, remplacés par le JS. */
 .md-typeset .actus-accueil-vide,
@@ -1334,6 +801,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     line-height: 1.5 !important;
     color: var(--aa-doux) !important;
 }
+
 
 /* Rail : une ligne, défilement horizontal natif (le doigt et la molette
    fonctionnent sans JavaScript), barre de défilement masquée. */
@@ -1354,13 +822,16 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     outline: none;
 }
 
+
 .actus-accueil-rail::-webkit-scrollbar { display: none; }
+
 
 .actus-accueil-rail:focus-visible {
     outline: 2px solid var(--aa-bleu);
     outline-offset: 3px;
     border-radius: 13px;
 }
+
 
 /* Trois cartes par vue sur ordinateur, deux sur tablette, une sur
    téléphone. */
@@ -1379,16 +850,19 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     transition: border-color 0.18s, box-shadow 0.18s;
 }
 
+
 .actus-accueil-carte:hover,
 .actus-accueil-carte:focus-visible {
     border-color: var(--aa-bleu);
     box-shadow: 0 6px 18px rgba(11, 67, 135, 0.13);
 }
 
+
 .actus-accueil-carte:focus-visible {
     outline: 2px solid var(--aa-bleu);
     outline-offset: 2px;
 }
+
 
 .actus-accueil-vignette {
     display: block;
@@ -1397,6 +871,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     overflow: hidden;
     background: #eef2f7;
 }
+
 
 .actus-accueil-vignette img {
     display: block;
@@ -1409,6 +884,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     margin: 0 !important;
 }
 
+
 .actus-accueil-corps {
     display: flex;
     flex-direction: column;
@@ -1416,6 +892,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     padding: 14px 18px 16px;
     flex: 1 1 auto;
 }
+
 
 .actus-accueil-source {
     font-size: 0.62rem;
@@ -1425,6 +902,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     color: var(--aa-bleu);
 }
 
+
 .actus-accueil-titre {
     font-size: 0.95rem;
     line-height: 1.35;
@@ -1432,12 +910,14 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     color: var(--aa-titre);
 }
 
+
 .actus-accueil-date {
     margin-top: auto;
     padding-top: 6px;
     font-size: 0.72rem;
     color: var(--aa-doux);
 }
+
 
 /* Flèches : discrètes, posées sur la première et la dernière carte. */
 .actus-accueil-fleche {
@@ -1462,15 +942,18 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     z-index: 2;
 }
 
+
 .actus-accueil-fleche:hover {
     background: #fff;
     border-color: var(--aa-bleu);
 }
 
+
 .actus-accueil-fleche:focus-visible {
     outline: 2px solid var(--aa-bleu);
     outline-offset: 2px;
 }
+
 
 .actus-accueil-fleche:disabled {
     opacity: 0.35;
@@ -1478,8 +961,11 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     pointer-events: none;
 }
 
+
 .actus-accueil-fleche--prec { left: 4px; }
+
 .actus-accueil-fleche--suiv { right: 4px; }
+
 
 /* Bouton « Plus d'actualités », centré sous le carrousel. */
 .md-typeset .actus-accueil-plus,
@@ -1489,13 +975,16 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     text-align: center;
 }
 
+
 .actus-accueil-plus .md-button {
     margin: 0 auto !important;
 }
 
+
 @media screen and (max-width: 960px) {
     .actus-accueil-carte { flex: 0 0 calc((100% - 18px) / 2); }
 }
+
 
 @media screen and (max-width: 640px) {
     .actus-accueil-carte { flex: 0 0 100%; }
@@ -1503,6 +992,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     .actus-accueil-fleche { display: none; }
     .actus-accueil-rail { padding: 2px 0 6px; }
 }
+
 
 /* Mode sombre : la page d'accueil impose pour l'instant un fond clair,
    ces règles gardent le bloc lisible si ce fond change. */
@@ -1514,19 +1004,23 @@ body[data-md-color-scheme="slate"] .actus-accueil {
     --aa-fond: #17202b;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-accueil-fleche {
     background: rgba(23, 32, 43, 0.94);
     color: #9dc0f0;
 }
+
 
 body[data-md-color-scheme="slate"] .actus-accueil-fleche:hover {
     background: #17202b;
     border-color: #9dc0f0;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-accueil-vignette {
     background: #223040;
 }
+
 
 /* --- Visuel de remplacement ------------------------------------- */
 /* Le panneau reste CLAIR en mode sombre : les logos des médias sont dessinés
@@ -1535,14 +1029,17 @@ body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut {
     background: #eef2f7;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut.actus-vignette--sombre {
     background: #12263f;
 }
+
 
 /* Carrousel d'accueil : même traitement du visuel de remplacement. */
 .actus-accueil-vignette--defaut {
     background: #eef2f7;
 }
+
 
 .actus-accueil-vignette--defaut img {
     object-fit: contain;
@@ -1550,14 +1047,18 @@ body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut.actus-vig
     box-sizing: border-box;
 }
 
+
 .actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
     background: #12263f;
 }
+
 
 body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut {
     background: #eef2f7;
 }
 
+
 body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
     background: #12263f;
 }
+

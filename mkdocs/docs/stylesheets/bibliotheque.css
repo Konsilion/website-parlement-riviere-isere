@@ -289,6 +289,45 @@
     margin: 24px 0 !important;
 }
 
+/* --- Signet : le dossier Zotero de PREMIER NIVEAU, en haut de carte ---
+   Un bandeau plein cadre, collé aux trois bords du haut, qui annonce la
+   racine de l'arbre où le document est rangé (« Etudes & Rapports »,
+   « Gestion de l'eau », « Parlement de la rivière Isère »). Le pied de carte
+   ne montre que les deux derniers niveaux : sans ce bandeau, la racine
+   restait invisible. Marges négatives = annulation du rembourrage de la
+   carte, sinon le bandeau flotte au lieu de tenir au cadre. */
+.biblio-card {
+    position: relative;
+}
+
+.biblio-signet {
+    display: flex;
+    align-items: center;
+    margin: calc(-1 * var(--actus-haut)) calc(-1 * var(--actus-pad)) 12px;
+    padding: 7px 20px 6px;
+    background: #eaf1fa;
+    border-bottom: 1px solid #d7e6ff;
+    border-radius: 13px 13px 0 0;
+    color: var(--actus-bleu);
+    font-size: 0.7rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* La pointe du signet, à droite : le repère visuel d'un marque-page. */
+.biblio-signet::after {
+    content: "";
+    margin-left: auto;
+    padding-left: 12px;
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 8px solid #b9cbe4;
+}
+
 /* --- Téléphone : le champ de recherche passe au-dessus des menus - */
 @media screen and (max-width: 600px) {
     .biblio-champ {
@@ -305,5 +344,12 @@
     .biblio-dd--dossiers .actus-dd-menu {
         min-width: 0;
         width: calc(100vw - 60px);
+    }
+
+    .biblio-signet {
+        font-size: 0.66rem;
+        padding: 6px 16px 5px;
+        margin-left: calc(-1 * var(--actus-pad));
+        margin-right: calc(-1 * var(--actus-pad));
     }
 }

@@ -1,0 +1,718 @@
+/* ------------------------------------------------------------------
+   grille.css — socle commun des applications en cartes du site.
+   ------------------------------------------------------------------
+   Porte ce que TOUTES les applications partagent : les variables de
+   couleur (--actus-*), la barre de filtres et ses menus déroulants, la
+   grille plafonnée à trois colonnes, la carte et son pied, l'interrupteur
+   « non lu / lu », la croix « masquer », les cases du menu « Affichage »,
+   le compteur, l'accordéon d'information, la pagination et l'état vide.
+   Ces règles viennent d'actualites.css, déplacées à l'identique : aucun
+   style n'a changé, seule la place du fichier change.
+
+   Consommateurs : la page Actualités (actualites.css ne garde que ce qui
+   lui est propre : bouton RSS, badge de source, vignettes, fondu, menus des
+   sources et des dates, profil de lecture, carrousel d'accueil) et la page
+   Bibliothèque (bibliotheque.css ne garde que le sien : champ de recherche,
+   badge de type, chemin de dossier, arbre des dossiers). Une application
+   nouvelle se branche dessus sans recopier une ligne : même balisage
+   (classes .actus-*), même comportement (javascripts/grille.js).
+
+   PIÈGE : ne jamais redéfinir ailleurs une règle présente ici — deux
+   définitions d'un même sélecteur divergent en silence. Le bloc « mode
+   sombre » (body[data-md-color-scheme="slate"]) est resté dans
+   actualites.css : inerte depuis le retrait du mode sombre (13/12/2026),
+   il ne sert que de mémoire de la palette.
+   ------------------------------------------------------------------ */
+
+
+.actus [hidden] {
+    display: none !important;
+}
+
+
+/* --- Barre : filtre des sources + compteur ----------------------- */
+.actus-bar {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin: 0 0 26px;
+}
+
+
+.actus-dd {
+    position: relative;
+}
+
+
+.actus-dd-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font: inherit;
+    font-size: 0.95rem;
+    line-height: 1;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 999px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+
+.actus-dd-toggle:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+}
+
+
+.actus-dd-toggle:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+
+.actus-dd-toggle[aria-expanded="true"] {
+    border-color: rgba(11, 67, 135, 0.55);
+    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.25);
+}
+
+
+.actus-dd-toggle.actif {
+    border-color: rgba(11, 67, 135, 0.55);
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+
+.actus-dd-resume {
+    font-size: 0.85rem;
+    color: var(--actus-doux);
+}
+
+
+.actus-dd-toggle.actif .actus-dd-resume {
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+
+.actus-dd-chevron {
+    width: 10px;
+    height: 10px;
+    margin-top: 1px;
+    transition: transform 0.15s ease;
+}
+
+
+.actus-dd-toggle[aria-expanded="true"] .actus-dd-chevron {
+    transform: rotate(180deg);
+}
+
+
+.actus-dd-menu {
+    position: absolute;
+    /* Sous le bandeau de navigation : le thème Material donne au bandeau
+       .md-header un z-index de 4. Un menu à 20 flottait donc PAR-DESSUS
+       quand on défilait la page. 3 garde le menu au-dessus des cartes et
+       en dessous du bandeau (demande CEO 13/12/2026). */
+    z-index: 3;
+    top: calc(100% + 8px);
+    left: 0;
+    min-width: 272px;
+    max-height: 60vh;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 12px 30px -12px rgba(16, 38, 68, 0.35);
+}
+
+
+.actus-dd-all {
+    display: block;
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--actus-bleu);
+    background: none;
+    border: 0;
+    border-bottom: 1px solid var(--actus-bord);
+    border-radius: 8px 8px 0 0;
+    padding: 8px 10px 9px;
+    margin-bottom: 2px;
+    cursor: pointer;
+}
+
+
+.actus-dd-all:hover {
+    background: #f4f7fc;
+}
+
+
+.actus-dd-opt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.92rem;
+    line-height: 1.35;
+    color: var(--actus-titre);
+    border-radius: 8px;
+    padding: 7px 10px;
+    cursor: pointer;
+}
+
+
+.actus-dd-opt:hover {
+    background: #f4f7fc;
+}
+
+
+.actus-dd-opt input {
+    accent-color: var(--actus-bleu-fond);
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+/* Menu « Affichage » : les deux cases qui règlent ce que la page montre
+   (articles lus, cartes masquées). */
+.actus-dd--affichage .actus-dd-menu {
+    min-width: 236px;
+}
+
+
+.actus-dd--affichage .actus-dd-opt span {
+    white-space: nowrap;
+}
+
+
+.md-typeset .actus-compteur,
+.actus-compteur {
+    margin: 0 0 0 auto !important;
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    color: var(--actus-doux) !important;
+}
+
+
+.actus-compteur .actus-compteur-non-lus {
+    color: var(--actus-bleu) !important;
+    font-weight: 600;
+}
+
+
+/* --- Case des lus (« Afficher les lus », cochée par défaut dans le
+       gabarit courant ; l'ancien « Masquer les lus » la révélait dès
+       qu'un article était lu) ---------------------------------------- */
+.actus-masque[hidden] {
+    display: none !important;
+}
+
+
+.actus-masque {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    color: var(--actus-titre);
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+
+.md-typeset .actus-masque span,
+.actus-masque span {
+    font-size: 0.85rem !important;
+    line-height: 1.2 !important;
+    color: inherit !important;
+}
+
+
+.actus-masque input {
+    accent-color: var(--actus-bleu-fond);
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+/* --- Accordéon d'information (fermé par défaut) ------------------ */
+.md-typeset .actus-info,
+.actus-info {
+    max-width: 44em;
+    margin: 28px 0 0;
+    padding: 0 16px 2px;
+    background: #f4f8fd;
+    border: 1px solid #d7e3f3;
+    border-radius: 12px;
+}
+
+
+.actus-info > summary {
+    cursor: pointer;
+    padding: 12px 0;
+    font-size: 0.88rem;
+    line-height: 1.35;
+    font-weight: 600;
+    color: var(--actus-bleu);
+}
+
+
+.actus-info[open] > summary {
+    border-bottom: 1px solid #d7e3f3;
+    margin-bottom: 12px;
+}
+
+
+.md-typeset .actus-info p,
+.actus-info p {
+    margin: 0 0 12px !important;
+    font-size: 0.9rem !important;
+    line-height: 1.55 !important;
+    color: #4a5867 !important;
+}
+
+
+/* --- Grille de cartes -------------------------------------------- */
+/* Trois colonnes au maximum. La largeur minimale de colonne vaut le tiers de
+   la grille dès que celui-ci dépasse 290 px : au-delà, on reste à 3 colonnes
+   au lieu d'en ajouter une quatrième sur les grands écrans. En dessous, la
+   largeur repasse à 290 px et auto-fill redescend à 2 colonnes (≤ 930 px de
+   grille), puis 1 (≤ 600 px de page, media query plus bas). */
+.actus-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill,
+        minmax(max(290px, calc((100% - 2 * 20px) / 3)), 1fr));
+    gap: 20px;
+}
+
+
+.md-typeset .actus-card,
+.actus-card {
+    --actus-pad: 20px;
+    --actus-haut: 18px;
+    position: relative;
+    /* Conteneur de requête : `cqw` donne la largeur utile de la carte, ce qui
+       permet de calculer la hauteur de la vignette (16/9) pour poser le badge
+       au tiers inférieur de l'image, en CSS seul. */
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 14px;
+    padding: var(--actus-haut) var(--actus-pad) 12px;
+    color: inherit;
+    transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+
+.md-typeset .actus-card:hover,
+.actus-card:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.35),
+                0 4px 14px -2px rgba(11, 67, 135, 0.25),
+                0 0 18px rgba(11, 67, 135, 0.22);
+}
+
+
+/* Le lien couvre le corps de la carte : tag, titre, résumé, date. */
+.actus-card-lien {
+    /* Hauteur de la vignette (largeur de carte + marges négatives, ratio 16/9).
+       Déclarée ici et non sur la carte : `cqw` se lit sur le conteneur
+       ANCÊTRE, donc pas sur l'élément qui porte `container-type`. */
+    --actus-h-img: calc((100cqw + 2 * var(--actus-pad)) * 9 / 16);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    flex: 1;
+    text-decoration: none !important;
+    color: inherit;
+    transition: opacity 0.18s ease;
+}
+
+
+.actus-card-lien:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 4px;
+    border-radius: 8px;
+}
+
+
+/* Carte lue : légèrement estompée, le survol la ravive. */
+.md-typeset .actus-card.est-lu .actus-card-lien,
+.actus-card.est-lu .actus-card-lien {
+    opacity: 0.55;
+}
+
+
+.actus-card.est-lu:hover .actus-card-lien {
+    opacity: 0.9;
+}
+
+
+/* --- Interrupteur « non lu » / « lu » ----------------------------- */
+.actus-etats {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+    padding-top: 11px;
+    border-top: 1px solid #eef2f7;
+}
+
+
+.md-typeset .actus-switch,
+.actus-switch {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font: inherit;
+    background: none;
+    border: 0;
+    padding: 2px 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+.actus-switch-piste {
+    position: relative;
+    display: block;
+    flex: none;
+    width: 38px;
+    height: 22px;
+    border-radius: 999px;
+    background: #ccd6e2;
+    transition: background-color 0.18s ease;
+}
+
+
+.actus-switch-bouton {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(16, 35, 60, 0.35);
+    transition: transform 0.18s ease;
+}
+
+
+.md-typeset .actus-switch-mot,
+.actus-switch-mot {
+    font-size: 0.78rem !important;
+    line-height: 1 !important;
+    color: var(--actus-doux) !important;
+    white-space: nowrap;
+}
+
+
+.actus-switch:hover .actus-switch-piste {
+    background: #b9c6d5;
+}
+
+
+.actus-switch.actif .actus-switch-piste {
+    background: var(--actus-bleu-fond);
+}
+
+
+.actus-switch.actif:hover .actus-switch-piste {
+    background: #093a76;
+}
+
+
+.actus-switch.actif .actus-switch-bouton {
+    transform: translateX(16px);
+}
+
+
+.md-typeset .actus-switch.actif .actus-switch-mot,
+.actus-switch.actif .actus-switch-mot {
+    color: var(--actus-bleu) !important;
+    font-weight: 600;
+}
+
+
+.actus-switch:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 3px;
+    border-radius: 999px;
+}
+
+
+/* --- Bouton « masquer la carte » : une croix, rouge brun clair,
+       calée en bas à droite de chaque carte ------------------------- */
+.actus-etats .actus-masquer {
+    margin-left: auto;
+}
+
+
+.md-typeset .actus-masquer,
+.actus-masquer {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--actus-brun);
+    background: #fbf1ec;
+    border: 1px solid #ecd5cb;
+    border-radius: 999px;
+    padding: 5px 10px 5px 7px;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    transition: background-color 0.15s ease, border-color 0.15s ease,
+                color 0.15s ease;
+}
+
+
+.actus-masquer:hover {
+    background: #f6e3db;
+    border-color: #dfbcaa;
+}
+
+
+.actus-masquer:focus-visible {
+    outline: 2px solid var(--actus-brun);
+    outline-offset: 2px;
+}
+
+
+.md-typeset .actus-masquer .actus-masquer-mot,
+.actus-masquer .actus-masquer-mot {
+    font-size: 0.75rem !important;
+    line-height: 1 !important;
+    color: inherit !important;
+    white-space: nowrap;
+}
+
+
+.actus-masquer-croix {
+    width: 12px;
+    height: 12px;
+    flex: none;
+}
+
+
+/* Carte marquée comme masquée (visible seulement via « Afficher les
+   masquées ») : le bouton passe en plein. */
+.md-typeset .actus-masquer.actif,
+.actus-masquer.actif {
+    color: #fff;
+    background: var(--actus-brun-fond);
+    border-color: var(--actus-brun-fond);
+    font-weight: 600;
+}
+
+
+.actus-masquer.actif:hover {
+    background: #8c4a2f;
+    border-color: #8c4a2f;
+}
+
+
+/* Case « Afficher les masquées » : même famille de couleur que la croix. */
+.actus-masque--afficher input {
+    accent-color: var(--actus-brun);
+}
+
+
+/* --- Compatibilité : anciennes pastilles « à lire / lu » ---------- */
+.actus-etat {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font: inherit;
+    font-size: 0.75rem;
+    line-height: 1;
+    color: var(--actus-doux);
+    background: none;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 5px 10px 5px 8px;
+    cursor: pointer;
+    transition: color 0.15s ease, background-color 0.15s ease,
+                border-color 0.15s ease;
+}
+
+
+.actus-etat svg {
+    width: 13px;
+    height: 13px;
+    flex: none;
+}
+
+
+.actus-etat:hover {
+    color: var(--actus-bleu);
+    border-color: var(--actus-bord);
+}
+
+
+.actus-etat:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 1px;
+}
+
+
+.actus-etat.actif {
+    color: #fff;
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+    font-weight: 600;
+}
+
+
+/* Ligne de pied de carte : date à gauche, étiquette de sous-source à droite. */
+.actus-card .actus-pied {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 6px;
+}
+
+
+/* Titre EN ENTIER (demande CEO 13/12/2026) : plus aucune troncature à 3 lignes. */
+.actus-card .actus-titre {
+    font-size: 1.06rem !important;
+    line-height: 1.4 !important;
+    font-weight: 600;
+    color: var(--actus-titre);
+    display: block;
+    overflow: visible;
+}
+
+
+/* Résumé entier lui aussi : le générateur le coupe déjà à 336 caractères. */
+.actus-card .actus-texte {
+    font-size: 0.92rem !important;
+    line-height: 1.55 !important;
+    color: var(--actus-texte);
+    display: block;
+    overflow: visible;
+}
+
+
+.actus-card .actus-date {
+    margin-top: 0;
+    padding-top: 0;
+    font-size: 0.78rem !important;
+    line-height: 1.3 !important;
+    color: var(--actus-doux);
+}
+
+
+.md-typeset .actus-vide,
+.actus-vide {
+    font-size: 0.95rem !important;
+    color: var(--actus-doux) !important;
+    margin: 10px 0 0 !important;
+}
+
+
+/* --- Pagination des cartes (calque des grilles Konnect) ----------
+   Même mécanique et même dessin que la médiathèque : barre ‹ numéros ›
+   sous la grille, 6 cartes par page. */
+.actus-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    margin-top: 1.5rem;
+}
+
+
+.actus-pagination:empty {
+    display: none;
+}
+
+
+/* Barre du haut (13/12/2026, demande CEO) : même dessin que celle du bas,
+   mais collée à la grille par une marge BASSE et non haute. */
+.actus-pagination#actus-pagination-top {
+    margin-top: 0.15rem;
+    margin-bottom: 1.1rem;
+}
+
+
+.actus-page-btn,
+.actus-page-num {
+    min-width: 2.1rem;
+    margin: 0;
+    padding: 0.35rem 0.6rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    line-height: 1.2;
+    color: var(--actus-titre);
+    background: transparent;
+    border: 1px solid var(--actus-bord);
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: none;
+    transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+
+.actus-page-btn:hover:not(:disabled),
+.actus-page-num:hover:not(.active) {
+    border-color: var(--actus-bleu);
+    color: var(--actus-bleu);
+}
+
+
+.actus-page-btn:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+
+.actus-page-num.active {
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+    color: #fff;
+    cursor: default;
+}
+
+
+.actus-page-btn:focus-visible,
+.actus-page-num:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+
+.actus-page-ellipse {
+    padding: 0 0.15rem;
+    font-size: 0.85rem;
+    color: var(--actus-doux);
+}
+
+/* Même bascule que la media query d'actualites.css : une colonne sous 600 px. */
+@media screen and (max-width: 600px) {
+
+    .actus-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .actus-compteur {
+        margin-left: 0 !important;
+    }
+}

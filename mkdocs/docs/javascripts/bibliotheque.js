@@ -1,10 +1,16 @@
-/* Page « Bibliothèque » : recherche, menus « Dossier », « Année » et « Type »,
-   tri et pagination des documents du dossier Zotero « Documentation partagée ».
-   Calque de la page « Actualités » : mêmes gestes, mêmes classes de barre de
-   filtres, de cartes et de pagination (actualites.css est réutilisée telle
-   quelle), plus trente lignes de styles propres dans bibliotheque.css.
+/* Page « Bibliothèque » : les documents du dossier Zotero « Documentation
+   partagée » en cartes, avec recherche, filtres Dossier / Année / Type,
+   interrupteur « non lu / lu », croix « masquer », pagination.
+
+   Ce fichier ne porte QUE ce qui est propre à la bibliothèque : le chargement
+   des données, les filtres, le balisage des cartes. Tout le reste vient du
+   socle commun des applications (javascripts/grille.js) et de ses styles
+   (stylesheets/grille.css, classes .actus-*) : mêmes menus déroulants, même
+   interrupteur, même croix, même pagination que la page Actualités. Une
+   application nouvelle (les Ateliers) se branche sur les mêmes fichiers.
+
    Les données sont un fichier statique (../data/bibliotheque.json) : aucune
-   requête à un serveur, aucun état dans le navigateur.
+   requête à Zotero depuis le navigateur, aucune clé d'API.
    Sans #biblio-app dans la page, ce script ne fait rien. */
 (function () {
     "use strict";
@@ -26,23 +32,42 @@
     var recherche = app.querySelector("#biblio-recherche");
     var compteurNb = app.querySelector(".biblio-compteur-nb");
     var compteurMot = app.querySelector(".biblio-compteur-mot");
+    var compteurLus = app.querySelector(".actus-compteur-non-lus");
+    var nonLusNb = app.querySelector(".biblio-non-lus-nb");
+    var nonLusMot = app.querySelector(".biblio-non-lus-mot");
 
-    function decrire(racine) {
-        if (!racine) { return null; }
-        return {
-            racine: racine,
-            toggle: racine.querySelector(".actus-dd-toggle"),
-            menu: racine.querySelector(".actus-dd-menu"),
-            resume: racine.querySelector(".actus-dd-resume")
-        };
+    var G = window.KslnGrille;
+    if (!G) {
+        if (grille) {
+            grille.innerHTML = '<p class="biblio-erreur">Le socle des '
+                + "applications (grille.js) n'a pas pu être chargé.</p>";
+        }
+        return;
     }
 
-    var ddDossiers = decrire(app.querySelector(".biblio-dd--dossiers"));
-    var ddAnnees = decrire(app.querySelector(".biblio-dd--annee"));
-    var ddTypes = decrire(app.querySelector(".biblio-dd--type"));
-    var dds = [ddDossiers, ddAnnees, ddTypes].filter(function (d) {
-        return !!d && !!d.toggle && !!d.menu;
+    var ddDossiers = G.decrire(app.querySelector(".biblio-dd--dossiers"));
+    var ddAnnees = G.decrire(app.querySelector(".biblio-dd--annee"));
+    var ddTypes = G.decrire(app.querySelector(".biblio-dd--type"));
+    var ddAffichage = G.decrire(app.querySelector(".biblio-dd--affichage"));
+    var menus = G.menus([ddDossiers, ddAnnees, ddTypes, ddAffichage]);
+
+    /* Mémoire du visiteur. Une clé par application et par état : la
+       bibliothèque ne partage pas ses « lus » avec les actualités, et
+       changer le sens d'une case impose une nouvelle clé. */
+    var CLE_SEULS_LUS = "biblio-lus-seuls.v1";
+    var CLE_AFFICHE = "biblio-masquees-seules.v1";
+
+    var afficheMasquees = app.querySelector(".actus-afficher-masquees");
+    var afficheMasqueesLabel = app.querySelector(".actus-masque--afficher");
+    var caseLus = app.querySelector(".actus-masque-lus");
+
+    var etats = G.etats({
+        cleLus: "biblio-lus.v1",
+        cleMasquees: "biblio-masquees.v1",
+        cleDe: function (carte) { return carte.getAttribute("data-cle"); },
+        surChangement: function () { rendre(); }
     });
+    etats.brancher(app);
 
     var PAR_PAGE = 12;
     var pageCourante = 0;
@@ -57,17 +82,11 @@
     var choisisAnnees = {};
     var choisisTypes = {};
     var filtreTexte = "";
+    var seulsLus = false;
+    var montrerMasquees = false;
     var minuteur = null;
 
     /* --- Outils de texte ------------------------------------------ */
-    function echapper(v) {
-        return String(v === null || v === undefined ? "" : v)
-            .replace(/&/g, "&amp;")
-            .replace(/</g, "&lt;")
-            .replace(/>/g, "&gt;")
-            .replace(/"/g, "&quot;")
-            .replace(/'/g, "&#39;");
-    }
 
     /* Recherche insensible à la casse et aux accents : minuscules, ligatures
        décomposées (œ → oe), apostrophes typographiques ramenées à droite,
@@ -95,45 +114,6 @@
         }
         return liste;
     }
-
-    /* --- Menus déroulants : ouverture, fermeture, Échap ------------ */
-    function estOuvert(d) {
-        return d.toggle.getAttribute("aria-expanded") === "true";
-    }
-
-    function ouvrir(d, etat) {
-        d.toggle.setAttribute("aria-expanded", etat ? "true" : "false");
-        d.menu.hidden = !etat;
-    }
-
-    function fermerAutres(garde) {
-        dds.forEach(function (d) { if (d !== garde) { ouvrir(d, false); } });
-    }
-
-    dds.forEach(function (d) {
-        d.toggle.addEventListener("click", function (e) {
-            e.preventDefault();
-            var etat = !estOuvert(d);
-            fermerAutres(d);
-            ouvrir(d, etat);
-        });
-    });
-
-    document.addEventListener("click", function (e) {
-        dds.forEach(function (d) {
-            if (estOuvert(d) && !d.racine.contains(e.target)) { ouvrir(d, false); }
-        });
-    });
-
-    document.addEventListener("keydown", function (e) {
-        if (e.key !== "Escape") { return; }
-        dds.forEach(function (d) {
-            if (estOuvert(d)) {
-                ouvrir(d, false);
-                d.toggle.focus();
-            }
-        });
-    });
 
     /* --- Filtres --------------------------------------------------- */
     function passeDossiers(item) {
@@ -169,10 +149,21 @@
         return (item.cherchable || "").indexOf(filtreTexte) !== -1;
     }
 
+    /* La vue du menu « Affichage » : mêmes règles que la page Actualités.
+       Décochée, la case des lus ne montre que les non lus ; cochée, que les
+       lus. « Afficher les masquées » est une vue EXCLUSIVE. */
+    function passeVue(item) {
+        var masquee = etats.masquees[item.cle] === true;
+        var lu = etats.lus[item.cle] === true;
+        if (montrerMasquees) { return masquee; }
+        if (masquee) { return false; }
+        return seulsLus ? lu : !lu;
+    }
+
     function itemsFiltres() {
         return items.filter(function (item) {
             return passeTexte(item) && passeDossiers(item)
-                && passeAnnees(item) && passeTypes(item);
+                && passeAnnees(item) && passeTypes(item) && passeVue(item);
         });
     }
 
@@ -181,6 +172,17 @@
         var chemin = item.dossier_chemin;
         if (chemin && chemin.length) { return chemin.join(" \u203a "); }
         return item.dossier || "";
+    }
+
+    /* Le bandeau du HAUT de carte porte le dossier de PREMIER NIVEAU, la
+       racine de l'arbre Zotero où le document est rangé : c'est lui qui
+       manquait, le pied de carte n'annonçant que les deux derniers. */
+    function dossierPremierNiveau(item) {
+        var chemin = item.dossier_chemin;
+        if (chemin && chemin.length) { return chemin[0]; }
+        var brut = item.dossier || "";
+        if (!brut) { return ""; }
+        return brut.split(/\s*\u203a\s*/)[0];
     }
 
     /* Deux derniers niveaux seulement : « Département de l'Isère › Livrets
@@ -207,107 +209,133 @@
 
     function carteHtml(item) {
         var corps = '<span class="biblio-type biblio-type--'
-            + echapper(item.type_slug) + '">' + echapper(item.type_label)
+            + G.echapper(item.type_slug) + '">' + G.echapper(item.type_label)
             + "</span>"
-            + '<span class="actus-titre">' + echapper(item.titre) + "</span>"
+            + '<span class="actus-titre">' + G.echapper(item.titre) + "</span>"
             /* Résumé gardé ENTIER : la troncature à trois lignes est purement
                visuelle (CSS), jamais faite en JavaScript. */
             + (item.resume
-                ? '<span class="actus-texte">' + echapper(item.resume) + "</span>"
+                ? '<span class="actus-texte">' + G.echapper(item.resume) + "</span>"
                 : "")
             + '<span class="actus-pied">'
             + '<span class="biblio-dossier" title="'
-            + echapper(cheminComplet(item)) + '">'
-            + echapper(cheminCourt(item)) + "</span>"
-            + '<span class="actus-date">' + echapper(dateAffichee(item))
+            + G.echapper(cheminComplet(item)) + '">'
+            + G.echapper(cheminCourt(item)) + "</span>"
+            + '<span class="actus-date">' + G.echapper(dateAffichee(item))
             + "</span></span>";
 
         /* Sans URL : pas de lien, carte non cliquable. Même bloc, en div. */
         if (item.lien) {
-            corps = '<a class="actus-card-lien" href="' + echapper(item.lien)
+            corps = '<a class="actus-card-lien" href="' + G.echapper(item.lien)
                 + '" target="_blank" rel="noopener">' + corps + "</a>";
         } else {
             corps = '<div class="actus-card-lien biblio-card-lien--sans">'
                 + corps + "</div>";
         }
 
+        var premier = dossierPremierNiveau(item);
         return '<article class="actus-card biblio-card" data-type="'
-            + echapper(item.type_slug) + '">' + corps + "</article>";
+            + G.echapper(item.type_slug) + '" data-cle="' + G.echapper(item.cle) + '">'
+            + (premier
+                ? '<span class="biblio-signet">' + G.echapper(premier) + "</span>"
+                : "")
+            + corps
+            + G.boutonsEtat()
+            + "</article>";
     }
 
-    /* --- Pagination ------------------------------------------------ */
-    function remonter() {
-        var ancre = app.querySelector(".actus-bar") || app;
-        var entete = document.querySelector(".md-header");
-        var marge = (entete ? entete.getBoundingClientRect().height : 76) + 8;
-        var y = ancre.getBoundingClientRect().top + window.pageYOffset - marge;
-        window.scrollTo(0, Math.max(0, y));
+    function cartesDansLaGrille() {
+        return Array.prototype.slice.call(grille.querySelectorAll(".actus-card"));
+    }
+
+    /* --- Rendu ----------------------------------------------------- */
+    function rendre() {
+        if (!grille) { return; }
+        var visibles = itemsFiltres();
+        var totalPages = Math.max(1, Math.ceil(visibles.length / PAR_PAGE));
+        if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
+        if (pageCourante < 0) { pageCourante = 0; }
+
+        var debut = pageCourante * PAR_PAGE;
+        var surPage = visibles.slice(debut, debut + PAR_PAGE);
+
+        /* Les cartes des autres pages sont RETIRÉES du DOM, pas masquées :
+           la grille ne contient que la douzaine affichée. Les états (lu,
+           masquée) sont redessinés après coup : ils vivent dans la mémoire
+           du navigateur, pas dans le HTML. */
+        var html = "";
+        surPage.forEach(function (item) { html += carteHtml(item); });
+        grille.innerHTML = html;
+        etats.dessinerTout(cartesDansLaGrille());
+
+        if (vide) { vide.hidden = visibles.length !== 0; }
+        if (compteurNb) { compteurNb.textContent = String(visibles.length); }
+        if (compteurMot) {
+            compteurMot.textContent = visibles.length === 1
+                ? "document" : "documents";
+        }
+
+        majCompteurLus(visibles);
+        rendrePagination(totalPages);
+        majResumes();
+        majComptesAnnees();
+        majAffichage();
+    }
+
+    function majCompteurLus(visibles) {
+        if (!compteurLus || !nonLusNb) { return; }
+        var nonLus = 0;
+        visibles.forEach(function (item) {
+            if (etats.lus[item.cle] !== true) { nonLus += 1; }
+        });
+        nonLusNb.textContent = String(nonLus);
+        if (nonLusMot) {
+            nonLusMot.textContent = nonLus === 1 ? "non lu" : "non lus";
+        }
+        compteurLus.hidden = nonLus === 0 || nonLus === visibles.length;
+    }
+
+    /* « Afficher les masquées » n'existe que si la croix a servi : la case et
+       sa ligne restent masquées tant qu'aucun document n'est masqué. */
+    function majAffichage() {
+        var masquees = 0;
+        items.forEach(function (item) {
+            if (!passeTexte(item) || !passeDossiers(item) || !passeAnnees(item)
+                || !passeTypes(item)) { return; }
+            if (etats.masquees[item.cle] === true) { masquees += 1; }
+        });
+        if (afficheMasqueesLabel) { afficheMasqueesLabel.hidden = masquees === 0; }
+        if (afficheMasquees && masquees === 0 && afficheMasquees.checked) {
+            afficheMasquees.checked = false;
+            G.ecrireDrapeau(CLE_AFFICHE, false);
+            montrerMasquees = false;
+        }
+        if (ddAffichage && ddAffichage.resume) {
+            var mot = montrerMasquees ? "masquées seules"
+                : (seulsLus ? "lus seuls" : "non lus");
+            ddAffichage.resume.textContent = mot;
+            ddAffichage.toggle.classList.toggle("actif", montrerMasquees || seulsLus);
+        }
     }
 
     function rendrePagination(totalPages) {
         if (!pagination) { return; }
-        if (totalPages <= 1) {
-            pagination.innerHTML = "";
-            return;
-        }
-
-        var html = '<button type="button" class="actus-page-btn" data-page="prev"'
-            + (pageCourante === 0 ? " disabled" : "")
-            + ' aria-label="Page précédente">\u2039</button>';
-
-        /* Tous les numéros jusqu'à 6 pages, sinon une fenêtre
-           [première, dernière, courante ± 1] avec des « … ». */
-        if (totalPages <= 6) {
-            for (var i = 0; i < totalPages; i += 1) {
-                html += '<button type="button" class="actus-page-num'
-                    + (i === pageCourante ? " active" : "")
-                    + '" data-page="' + i + '">' + (i + 1) + "</button>";
-            }
-        } else {
-            var gardees = {};
-            [0, totalPages - 1, pageCourante, pageCourante - 1, pageCourante + 1]
-                .forEach(function (p) {
-                    if (p >= 0 && p < totalPages) { gardees[p] = true; }
-                });
-            var dernier = -1;
-            for (var j = 0; j < totalPages; j += 1) {
-                if (gardees[j]) {
-                    html += '<button type="button" class="actus-page-num'
-                        + (j === pageCourante ? " active" : "")
-                        + '" data-page="' + j + '">' + (j + 1) + "</button>";
-                    dernier = j;
-                } else if (dernier !== -2) {
-                    html += '<span class="actus-page-ellipse">\u2026</span>';
-                    dernier = -2;
-                }
-            }
-        }
-
-        html += '<button type="button" class="actus-page-btn" data-page="next"'
-            + (pageCourante >= totalPages - 1 ? " disabled" : "")
-            + ' aria-label="Page suivante">\u203a</button>';
-
-        pagination.innerHTML = html;
+        pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
     }
 
     if (pagination) {
-        pagination.addEventListener("click", function (e) {
-            var bouton = e.target.closest ? e.target.closest("button[data-page]") : null;
-            if (!bouton) { return; }
-            var cible = bouton.getAttribute("data-page");
-            var avant = pageCourante;
-            if (cible === "prev") {
-                pageCourante = Math.max(0, pageCourante - 1);
-            } else if (cible === "next") {
-                pageCourante = pageCourante + 1;
-            } else {
-                pageCourante = parseInt(cible, 10) || 0;
-            }
-            if (pageCourante !== avant) {
-                rendre();
-                remonter();
+        G.pagination.brancher(pagination, {
+            page: function () { return pageCourante; },
+            aller: function (n) { pageCourante = n; rendre(); },
+            remonter: function () {
+                G.remonter(app.querySelector(".actus-bar") || app);
             }
         });
+    }
+
+    function changerFiltre() {
+        pageCourante = 0;
+        rendre();
     }
 
     /* --- Résumés de la barre et comptes des années ------------------ */
@@ -377,40 +405,6 @@
             });
     }
 
-    /* --- Rendu ----------------------------------------------------- */
-    function rendre() {
-        if (!grille) { return; }
-        var visibles = itemsFiltres();
-        var totalPages = Math.max(1, Math.ceil(visibles.length / PAR_PAGE));
-        if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
-        if (pageCourante < 0) { pageCourante = 0; }
-
-        var debut = pageCourante * PAR_PAGE;
-        var surPage = visibles.slice(debut, debut + PAR_PAGE);
-
-        /* Les cartes des autres pages sont RETIRÉES du DOM, pas masquées :
-           la grille ne contient que la douzaine affichée. */
-        var html = "";
-        surPage.forEach(function (item) { html += carteHtml(item); });
-        grille.innerHTML = html;
-
-        if (vide) { vide.hidden = visibles.length !== 0; }
-        if (compteurNb) { compteurNb.textContent = String(visibles.length); }
-        if (compteurMot) {
-            compteurMot.textContent = visibles.length === 1
-                ? "document" : "documents";
-        }
-
-        rendrePagination(totalPages);
-        majResumes();
-        majComptesAnnees();
-    }
-
-    function changerFiltre() {
-        pageCourante = 0;
-        rendre();
-    }
-
     /* --- Menu « Dossier » ------------------------------------------ */
     function descendants(id) {
         var liste = [];
@@ -468,8 +462,8 @@
             var nb = (d.enfants && d.enfants.length) ? d.items_total : d.items;
             var niveau = Math.min(2, Math.max(0, d.profondeur || 0));
             html += '<label class="actus-dd-opt biblio-opt-n' + niveau + '">'
-                + '<input type="checkbox" value="' + echapper(d.id) + '">'
-                + '<span>' + echapper(d.nom) + "</span>"
+                + '<input type="checkbox" value="' + G.echapper(d.id) + '">'
+                + '<span>' + G.echapper(d.nom) + "</span>"
                 + '<em class="actus-dd-nb">(' + (nb || 0) + ")</em></label>";
         });
         ddDossiers.menu.innerHTML = html;
@@ -564,10 +558,10 @@
         var html = "";
         types.forEach(function (t) {
             html += '<label class="actus-dd-opt">'
-                + '<input type="checkbox" value="' + echapper(t.slug) + '">'
-                + '<i class="biblio-puce biblio-type--' + echapper(t.slug)
+                + '<input type="checkbox" value="' + G.echapper(t.slug) + '">'
+                + '<i class="biblio-puce biblio-type--' + G.echapper(t.slug)
                 + '" aria-hidden="true"></i>'
-                + "<span>" + echapper(t.label) + "</span>"
+                + "<span>" + G.echapper(t.label) + "</span>"
                 + '<em class="actus-dd-nb">(' + t.nb + ")</em></label>";
         });
         ddTypes.menu.innerHTML = html;
@@ -584,6 +578,27 @@
                     changerFiltre();
                 });
             });
+    }
+
+    /* --- Menu « Affichage » : lus et masquées ----------------------- */
+    if (caseLus) {
+        seulsLus = G.lireDrapeau(CLE_SEULS_LUS, false);
+        caseLus.checked = seulsLus;
+        caseLus.addEventListener("change", function () {
+            seulsLus = caseLus.checked;
+            G.ecrireDrapeau(CLE_SEULS_LUS, seulsLus);
+            changerFiltre();
+        });
+    }
+
+    if (afficheMasquees) {
+        montrerMasquees = G.lireDrapeau(CLE_AFFICHE, false);
+        afficheMasquees.checked = montrerMasquees;
+        afficheMasquees.addEventListener("change", function () {
+            montrerMasquees = afficheMasquees.checked;
+            G.ecrireDrapeau(CLE_AFFICHE, montrerMasquees);
+            changerFiltre();
+        });
     }
 
     /* --- Recherche ------------------------------------------------- */
@@ -634,6 +649,14 @@
             ].join(" "));
         });
         items.sort(trier);
+
+        /* Purge : un document retiré du dossier Zotero ne laisse pas de trace
+           dans la mémoire du visiteur. */
+        var vivants = {};
+        items.forEach(function (item) {
+            if (item.cle) { vivants[item.cle] = true; }
+        });
+        etats.purger(vivants);
 
         var vues = {};
         annees = [];
