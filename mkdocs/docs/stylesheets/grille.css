@@ -328,10 +328,11 @@
 
 /* Le lien couvre le corps de la carte : tag, titre, résumé, date. */
 .actus-card-lien {
-    /* Hauteur de la vignette (largeur de carte + marges négatives, ratio 16/9).
+    /* Hauteur de la vignette (largeur de carte + marges négatives, ratio 20/9
+       depuis le 14/12/2026 : 16/9 ramené à 80 %).
        Déclarée ici et non sur la carte : `cqw` se lit sur le conteneur
        ANCÊTRE, donc pas sur l'élément qui porte `container-type`. */
-    --actus-h-img: calc((100cqw + 2 * var(--actus-pad)) * 9 / 16);
+    --actus-h-img: calc((100cqw + 2 * var(--actus-pad)) * 9 / 20);
     display: flex;
     flex-direction: column;
     gap: 10px;

@@ -463,7 +463,12 @@
     /* Material impose `max-width: 100%` aux images : sans cette ligne, la
        vignette reste à la largeur de la colonne de texte. */
     max-width: none;
-    aspect-ratio: 16 / 9;
+    /* Cadre 20/9 depuis le 14/12/2026 (demande CEO : « réduire la hauteur
+       des images de 20 % ») : 16/9 ramené à 80 %, soit 9/20 de la largeur.
+       La vignette reste pleine largeur et `contain` continue d'afficher
+       l'image entière. La position du badge et du fondu suit par
+       --actus-h-img dans grille.css : les deux valeurs vont ensemble. */
+    aspect-ratio: 20 / 9;
     /* L'image est vue EN ENTIÈRE dans le cadre, jamais rognée (demande CEO
        13/12/2026 au soir : « la hauteur reste comme ça, mais l'image dedans
        est pleine »). Un portrait garde donc des bandes du fond clair, au lieu
