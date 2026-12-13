@@ -169,7 +169,7 @@
     background: currentColor;
 }
 
-/* --- Pied de carte : chemin de dossier à gauche, année à droite -- */
+/* --- Pied de carte : auteurs à gauche, année à droite -------------- */
 /* Scopé .biblio-card : la page Actualités garde son pied intact (date à
    gauche, étiquette de sous-source à droite). */
 .biblio-card .actus-pied {
@@ -181,20 +181,17 @@
     margin-top: auto;
 }
 
-.biblio-card .biblio-dossier {
+/* Auteurs : même taille de police que l'année (demande CEO 13/12/2026),
+   même gris. La liste entière reste dans l'attribut title. */
+.biblio-card .biblio-authors {
     flex: 1 1 auto;
     min-width: 0;
-    font-size: 11.5px !important;
-    line-height: 1.4 !important;
+    font-size: 0.78rem !important;
+    line-height: 1.3 !important;
     color: var(--actus-doux);
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
-}
-
-.biblio-card .biblio-dossier::before {
-    content: "\25B8\00A0";
-    color: #b9c3cf;
 }
 
 .biblio-card .actus-date {

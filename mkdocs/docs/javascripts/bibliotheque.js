@@ -185,19 +185,26 @@
         return brut.split(/\s*\u203a\s*/)[0];
     }
 
-    /* Deux derniers niveaux seulement : « Département de l'Isère › Livrets
-       méthodologiques ». Le chemin entier reste dans l'attribut title. */
-    function cheminCourt(item) {
-        var chemin = item.dossier_chemin;
-        if (chemin && chemin.length) {
-            return (chemin.length > 2
-                ? chemin.slice(chemin.length - 2)
-                : chemin).join(" \u203a ");
-        }
-        var brut = item.dossier || "";
+    /* Auteurs du pied de carte. Un seul auteur s'écrit en entier, plusieurs
+       se résument au premier suivi de « et al. » (demande CEO 13/12/2026).
+       Aucun auteur renseigné dans Zotero : le champ n'existe pas, la date
+       reste seule dans le pied. */
+    function auteursCourts(item) {
+        var brut = (item.auteurs || "").replace(/\s+/g, " ").trim();
         if (!brut) { return ""; }
-        var parts = brut.split(/\s*\u203a\s*/);
-        return (parts.length > 2 ? parts.slice(parts.length - 2) : parts).join(" \u203a ");
+        var noms = brut.split(/\s*[;,]\s*/).filter(function (nom) {
+            return nom.length > 0;
+        });
+        if (noms.length < 2) { return brut; }
+        return noms[0] + " et al.";
+    }
+
+    function auteursHtml(item) {
+        var brut = (item.auteurs || "").replace(/\s+/g, " ").trim();
+        if (!brut) { return ""; }
+        /* title = la liste entière, le texte reste court dans la carte. */
+        return '<span class="biblio-authors" title="' + G.echapper(brut) + '">'
+            + G.echapper(auteursCourts(item)) + "</span>";
     }
 
     function dateAffichee(item) {
@@ -218,9 +225,7 @@
                 ? '<span class="actus-texte">' + G.echapper(item.resume) + "</span>"
                 : "")
             + '<span class="actus-pied">'
-            + '<span class="biblio-dossier" title="'
-            + G.echapper(cheminComplet(item)) + '">'
-            + G.echapper(cheminCourt(item)) + "</span>"
+            + auteursHtml(item)
             + '<span class="actus-date">' + G.echapper(dateAffichee(item))
             + "</span></span>";
 
@@ -236,8 +241,12 @@
         var premier = dossierPremierNiveau(item);
         return '<article class="actus-card biblio-card" data-type="'
             + G.echapper(item.type_slug) + '" data-cle="' + G.echapper(item.cle) + '">'
+            /* Le chemin complet vit dans le title du signet : le pied de carte
+               n'annonce plus le dossier, l'information reste au survol. */
             + (premier
-                ? '<span class="biblio-signet">' + G.echapper(premier) + "</span>"
+                ? '<span class="biblio-signet" title="'
+                    + G.echapper(cheminComplet(item)) + '">'
+                    + G.echapper(premier) + "</span>"
                 : "")
             + corps
             + G.boutonsEtat()
