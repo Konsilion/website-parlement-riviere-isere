@@ -130,6 +130,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/mario-superman-et-un-dinosaure-3-000-coureurs-pour-la-14e-voironnaise" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C9F477A5-83A8-4640-B8BA-6F183E37CC64/NW_listB/mario-superman-et-un-dinosaure-3-000-coureurs-pour-la-14e-voironnaise-1797163201.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">En images. Mario, Superman, et... un dinosaure : 3 000 coureurs pour la 14e Voironnaise</span>
+      <span class="actus-texte">Ce samedi 12 décembre, la Voironnaise a attiré plus de 3 000 coureurs et de nombreux spectateurs dans les rues du centre-ville de Voiron. Cette éditon, marquée par un format de course allongé à 10 km, s'est une nouvelle fois déroulée dans une ambiance festive.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/13/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/822242BA-0B4B-4783-81B7-937AFD334608/NW_listB/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema-1797175961.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -420,25 +439,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797154928.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Société. 36 personnes enterrées sous X en Isère : quelle est cette association qui tente de leur rendre un nom ?</span>
       <span class="actus-texte">En Isère, ils sont treize enquêteurs bénévoles au sein de l’ARPD, association Assistance et recherche de personnes disparues, à assister les familles de proches disparus. Un travail de longue haleine, rigoureux, qui passe notamment par le recensement de toutes les personnes enterrées…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2BAB5B7-AFF3-4029-A957-0EDA3B26F099/NW_listB/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref-1797109269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 2. Les matches nuls spectaculaires du FC Annecy et de l'ASSE, le GF38 n'y arrive toujours pas... La 15e journée en bref</span>
-      <span class="actus-texte">En attendant le déplacement de Montpellier à Sochaux, lundi soir (20h45), retrouvez toutes les feuilles de match de la 15e journée de Ligue 2.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
