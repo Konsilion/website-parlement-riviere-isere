@@ -130,10 +130,48 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/13/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/822242BA-0B4B-4783-81B7-937AFD334608/NW_listB/rafael-lorenzo-projectionniste-et-assistant-de-direction-a-equinoxe-les-gens-a-la-tour-du-pin-tiennent-vraiment-a-ce-cinema-1797175961.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La Tour-du-Pin. Rafael Lorenzo, projectionniste et assistant de direction à Équinoxe : « Les gens à La Tour-du-Pin tiennent vraiment à ce cinéma »</span>
+      <span class="actus-texte">Il est arrivé à La Tour-du-Pin, il y a un an tout juste. « En pleine vague d’Avatar 3 et de Zootopie 2. » L’un de ces deux films fait d’ailleurs partie des plus gros succès de 2026 à Équinoxe. Rafael Lorenzo, projectionniste et assistant de direction de la salle gérée par la société…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB0ECFF-7160-40B8-9A8F-773A00190485/NW_listB/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser-1797175112.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Deux tonnes de poudre d’argent dérobées : jusqu’à quatre ans de prison et 1,2 million d'euros à rembourser</span>
+      <span class="actus-texte">En juin 2022, à Moirans, un commando avait ligoté l’agent de sécurité d’un site de la société Schneider avant de dérober deux tonnes de poudre d’argent ainsi que des déchets d’argent et 110 kg de carbone pour un préjudice de 1,7 million d’euros. Quatre hommes ont été condamnés pour…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-et-les-affiches-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats et les affiches du week-end</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats du week-end</span>
       <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
@@ -415,49 +453,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/que-doit-changer-le-gf38-pour-s-en-sortir" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/861F7659-8920-4327-83A5-55AD58723562/NW_listB/toujours-dernier-que-doit-changer-le-gf38-pour-s-en-sortir-1797155492.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 2. Toujours dernier, que doit changer le GF38 pour s’en sortir ?</span>
-      <span class="actus-texte">La première partie de saison du club alpin s’est achevée par une défaite, la dixième de l’exercice, au Red Star samedi (0-1). Elle se termine sur un constat d’échec et oblige l’ensemble du club à revoir sa copie pour éviter la relégation.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A62A7F9-A67F-4F33-8FB7-0D69E24EC41B/NW_listB/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles-1797154537.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Narcotrafic. Soupçonnés d'avoir torturé un dealer à Grenoble, des mercenaires colombiens, dont une ex-membre des Farc, interpellés</span>
       <span class="actus-texte">Six personnes recrutées en Colombie et soupçonnées d'avoir séquestré et torturé un homme à Grenoble, ont été interpellées par des policiers lyonnais révèle Le Parisien.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/science-et-technologie/2026/12/13/la-recherche-grenobloise-contribue-a-proteger-la-terre-des-asteroides" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BF53BE06-C43F-461F-9EEE-DC0D38B9133A/NW_listB/a-l-uga-des-chercheurs-ont-concu-un-satellite-pour-observer-l-interieur-des-asteroides-1797114544.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. À l'UGA, des chercheurs ont conçu un satellite pour observer l'intérieur des astéroïdes</span>
-      <span class="actus-texte">Une technologie développée à l’Université Grenoble Alpes permet d’explorer l’intérieur d’un astéroïde afin de mieux anticiper les risques d’impact sur Terre. Une contribution majeure à la mission européenne Hera.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
