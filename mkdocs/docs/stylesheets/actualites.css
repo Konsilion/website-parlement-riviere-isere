@@ -185,21 +185,140 @@
 }
 
 /* Titre de famille dans le menu « Sources » (Collectivités, Établissements
-   publics, Médias). Ce n'est pas une case à cocher : un simple intertitre,
-   plus petit et en capitales espacées, qui range les médias. */
+   publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
+   il porte un bouton qui coche ou décoche d'un coup toute la famille, une
+   pastille verte dont la densité suit le nombre de cartes, et le compte
+   entre parenthèses en fin de ligne. La marge est portée par le paragraphe,
+   le rembourrage par le bouton, pour que le survol couvre toute la ligne. */
 .actus-dd-groupe {
     margin: 10px 0 2px !important;
-    padding: 4px 10px 0;
+    padding: 0 !important;
     font-size: 0.72rem !important;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
     color: var(--actus-texte);
     line-height: 1.3 !important;
+    --actus-vert-clair: #cbe5d6;
+    --actus-vert: #1a6e3f;
 }
 
 .actus-dd-groupe:first-of-type {
     margin-top: 4px !important;
+}
+
+.actus-famille {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    margin: 0;
+    padding: 5px 10px 4px;
+    font: inherit;
+    font-size: 0.72rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.actus-famille:hover {
+    background: #f4f7fc;
+    color: var(--actus-titre);
+}
+
+.actus-famille:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+/* Case d'état de la famille : cochée (tout affiché), barre (une partie),
+   vide (rien d'affiché). Elle annonce ce que le clic va faire ou défaire. */
+.actus-famille-case {
+    position: relative;
+    flex: 0 0 auto;
+    width: 13px;
+    height: 13px;
+    background: #fff;
+    border: 1.5px solid #b9c3d1;
+    border-radius: 4px;
+}
+
+.actus-famille--toutes .actus-famille-case {
+    background: var(--actus-bleu);
+    border-color: var(--actus-bleu);
+}
+
+.actus-famille--toutes .actus-famille-case::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 4px;
+    height: 7px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.actus-famille--partielle .actus-famille-case {
+    border-color: var(--actus-bleu);
+}
+
+.actus-famille--partielle .actus-famille-case::after {
+    content: "";
+    position: absolute;
+    top: 4.5px;
+    left: 2px;
+    right: 2px;
+    height: 2px;
+    background: var(--actus-bleu);
+    border-radius: 1px;
+}
+
+/* Pastille verte du volume : sa taille et sa teinte sont posées par le JS
+   (8 à 12 px, du vert clair au vert soutenu). Le survol annonce le nombre
+   exact de cartes de la famille dans la sélection affichée. */
+.actus-pastille {
+    flex: 0 0 auto;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--actus-vert, #1a6e3f);
+    box-shadow: 0 0 0 2px rgba(26, 110, 63, 0.1);
+}
+
+.actus-famille-nom {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Le nombre entre parenthèses, toujours calé en fin de ligne. */
+.actus-dd-nb {
+    margin-left: auto;
+    font-weight: 400;
+    font-size: 0.78rem;
+    letter-spacing: 0;
+    color: var(--actus-doux);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.actus-famille-nb {
+    margin-left: auto;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: var(--actus-doux);
+    font-variant-numeric: tabular-nums;
 }
 
 /* Menu « Date » : un choix unique, dessiné comme une liste de boutons. Le
@@ -209,7 +328,9 @@
 }
 
 .actus-dd-date {
-    display: block;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
     width: 100%;
     text-align: left;
     font: inherit;

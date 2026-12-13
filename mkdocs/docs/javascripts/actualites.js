@@ -51,6 +51,13 @@
     var masqueLusLabel = app.querySelector(".actus-masque");
     var afficheMasquees = app.querySelector(".actus-afficher-masquees");
     var afficheMasqueesLabel = app.querySelector(".actus-masque--afficher");
+    /* Comptes des deux cases du menu « Affichage » (13/12/2026). La case des
+       lus vit dans un simple label « actus-dd-opt » sur le gabarit courant :
+       on la retrouve par son champ, sinon par l'ancienne classe. */
+    var labelLus = app.querySelector(".actus-masque")
+        || (masqueLus && masqueLus.closest ? masqueLus.closest("label") : null);
+    var nbLusEl = labelLus ? ajouterNb(labelLus) : null;
+    var nbMasqueesEl = afficheMasqueesLabel ? ajouterNb(afficheMasqueesLabel) : null;
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!toggle || !menu || !cartes.length) { return; }
@@ -68,6 +75,119 @@
     var PAR_PAGE = 12;
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
+
+    /* --- Familles, compteurs et pastilles des menus (13/12/2026) ---
+       Le menu « Sources » range les médias sous un intertitre de famille.
+       Cet intertitre devient un bouton : il coche ou décoche d'un coup tous
+       les médias de la famille, porte une pastille verte dont la densité
+       suit le nombre de cartes, et le compte entre parenthèses en fin de
+       ligne. Tout se construit ici, jamais dans le gabarit : la page est
+       réécrite toutes les 15 min par le cron et ne doit pas écraser ces
+       contrôles. */
+    var familleDe = {};
+    var familles = [];
+    var compteursSource = [];
+    var comptesSource = {};
+    var comptesFamille = {};
+
+    function ajouterNb(parent, classe) {
+        var nb = document.createElement("span");
+        nb.className = classe || "actus-dd-nb";
+        parent.appendChild(nb);
+        return nb;
+    }
+
+    /* Nombre entre parenthèses en fin de ligne, dans chaque menu. */
+    function poserNb(el, n) {
+        if (!el) { return; }
+        el.textContent = "(" + n + ")";
+    }
+
+    /* Vert d'autant plus soutenu que la famille porte de cartes, et pastille
+       un peu plus large : le volume se lit sans compter. */
+    function teintePastille(niveau) {
+        var clair = [204, 229, 214];
+        var fonce = [26, 110, 63];
+        var composantes = [];
+        for (var i = 0; i < 3; i += 1) {
+            composantes.push(Math.round(clair[i] + (fonce[i] - clair[i]) * niveau));
+        }
+        return "rgb(" + composantes.join(", ") + ")";
+    }
+
+    function dessinerPastille(el, n, niveau) {
+        if (!el) { return; }
+        el.hidden = n === 0;
+        if (n === 0) { return; }
+        var cote = 8 + Math.round(4 * niveau);
+        el.style.width = cote + "px";
+        el.style.height = cote + "px";
+        el.style.backgroundColor = teintePastille(niveau);
+        el.title = n + (n > 1 ? " actualités" : " actualité")
+            + " dans la sélection affichée";
+    }
+
+    (function preparerFamilles() {
+        var courante = null;
+
+        function activerFamille(famille) {
+            famille.bouton.addEventListener("click", function () {
+                /* Tout est coché = on décoche la famille entière, sinon on
+                   la coche entière. Un seul geste, jamais de mélange. */
+                var toutes = famille.cases.every(function (c) { return c.checked; });
+                famille.cases.forEach(function (c) { c.checked = !toutes; });
+                ecrireSourcesEcartees();
+                changerFiltre();
+            });
+        }
+
+        Array.prototype.forEach.call(menu.children, function (el) {
+            if (el.classList.contains("actus-dd-all")) { return; }
+            if (el.classList.contains("actus-dd-groupe")) {
+                var nom = el.textContent.replace(/\s+/g, " ").trim();
+                courante = { nom: nom, cases: [], entete: el };
+                familles.push(courante);
+
+                el.textContent = "";
+                var bouton = document.createElement("button");
+                bouton.type = "button";
+                bouton.className = "actus-famille";
+                bouton.setAttribute("aria-pressed", "true");
+
+                var carre = document.createElement("span");
+                carre.className = "actus-famille-case";
+                carre.setAttribute("aria-hidden", "true");
+
+                var pastille = document.createElement("span");
+                pastille.className = "actus-pastille";
+                pastille.setAttribute("aria-hidden", "true");
+
+                var libelle = document.createElement("span");
+                libelle.className = "actus-famille-nom";
+                libelle.textContent = nom;
+
+                bouton.appendChild(carre);
+                bouton.appendChild(pastille);
+                bouton.appendChild(libelle);
+                courante.nb = ajouterNb(bouton, "actus-famille-nb");
+                courante.pastille = pastille;
+                courante.bouton = bouton;
+                el.appendChild(bouton);
+
+                activerFamille(courante);
+                return;
+            }
+            var champ = el.querySelector ? el.querySelector('input[type="checkbox"]') : null;
+            if (champ) {
+                if (courante) {
+                    courante.cases.push(champ);
+                    familleDe[champ.value] = courante.nom;
+                }
+                compteursSource.push({ champ: champ, el: ajouterNb(el) });
+            }
+        });
+    }());
+
 
     var CLE_LUS = "actus-lus.v1";
     var CLE_MASQUE = "actus-masquer-lus.v1";
@@ -216,6 +336,7 @@
 
     var dateFiltre = lireDate();
     var libellesDate = { "": "Toutes" };
+    var comptesDate = {};
 
     /* Menu construit à partir des dates RÉELLEMENT présentes sur les cartes,
        une année puis ses mois, du plus récent au plus ancien. Un mois vide
@@ -234,16 +355,18 @@
         });
         var liste = Object.keys(annees).sort().reverse();
         var html = '<button type="button" class="actus-dd-date" data-date="">'
-            + 'Toutes les dates</button>';
+            + '<span>Toutes les dates</span><span class="actus-dd-nb"></span></button>';
         liste.forEach(function (an) {
             libellesDate[an] = an;
             html += '<button type="button" class="actus-dd-date actus-dd-date--an"'
-                + ' data-date="' + an + '">Année ' + an + "</button>";
+                + ' data-date="' + an + '"><span>Année ' + an + '</span>'
+                + '<span class="actus-dd-nb"></span></button>';
             Object.keys(annees[an]).sort().reverse().forEach(function (mo) {
                 var libelle = (MOIS_COURTS[parseInt(mo, 10) - 1] || mo) + " " + an;
                 libellesDate[an + "-" + mo] = libelle;
                 html += '<button type="button" class="actus-dd-date actus-dd-date--mois"'
-                    + ' data-date="' + an + "-" + mo + '">' + libelle + "</button>";
+                    + ' data-date="' + an + "-" + mo + '"><span>' + libelle + '</span>'
+                    + '<span class="actus-dd-nb"></span></button>';
             });
         });
         zone.innerHTML = html;
@@ -267,6 +390,8 @@
                 var actif = valeur === dateFiltre;
                 bouton.classList.toggle("actif", actif);
                 bouton.setAttribute("aria-pressed", actif ? "true" : "false");
+                poserNb(bouton.querySelector(".actus-dd-nb"),
+                    comptesDate[valeur] || 0);
             });
         if (ddDate.resume) {
             ddDate.resume.textContent = libellesDate[dateFiltre] || dateFiltre;
@@ -497,24 +622,63 @@
         var visibles = [];
         var nonLus = 0;
 
+        /* Comptes des menus, refaits à chaque passage : chaque ligne annonce
+           ce qu'elle apporterait, en appliquant toutes les dimensions SAUF
+           celle qu'elle compte. Une source décochée garde donc son compte,
+           une date hors période aussi, et une famille annonce son volume
+           réel dans la sélection affichée. */
+        comptesSource = {};
+        comptesFamille = {};
+        comptesDate = {};
+        var compteLus = 0;
+        var compteMasquees = 0;
+
         cartes.forEach(function (carte) {
-            var parSource = actives[carte.getAttribute("data-source")] === true;
-            /* Période : la valeur mémorisée est un préfixe de la date ISO de
-               la carte (« 2026 » pour l'année, « 2026-12 » pour le mois). */
+            var source = carte.getAttribute("data-source") || "";
             var jour = carte.getAttribute("data-jour") || "";
-            var parDate = dateFiltre === "" || jour.indexOf(dateFiltre) === 0;
             var lu = estLu(carte);
             var masquee = estMasquee(carte);
+            var parSource = actives[source] === true;
+            /* Période : la valeur mémorisée est un préfixe de la date ISO de
+               la carte (« 2026 » pour l'année, « 2026-12 » pour le mois). */
+            var parDate = dateFiltre === "" || jour.indexOf(dateFiltre) === 0;
             var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
                                        : !(masquerLusActif && lu);
             /* Vue « masquées seules » : exclusive, et l'état de lecture n'y
                intervient pas (une carte masquée reste visible même lue). */
             if (montrerMasquees) { parLecture = true; }
-            if (parSource && parDate && parLecture
-                    && (montrerMasquees ? masquee : !masquee)) {
+            /* Ce que la carte doit passer quelle que soit sa source : la
+               période et la vue (lecture et masquage). */
+            var parVue = montrerMasquees ? masquee : (!masquee && parLecture);
+
+            if (parSource && parDate && parVue) {
                 visibles.push(carte);
                 if (!lu) { nonLus += 1; }
             }
+
+            /* Compte d'un média et de sa famille : hors filtre de sources. */
+            if (parDate && parVue) {
+                comptesSource[source] = (comptesSource[source] || 0) + 1;
+                var famille = familleDe[source];
+                if (famille) {
+                    comptesFamille[famille] = (comptesFamille[famille] || 0) + 1;
+                }
+            }
+            /* Comptes du menu « Date » : hors filtre de date. */
+            if (parSource && parVue) {
+                comptesDate[""] = (comptesDate[""] || 0) + 1;
+                if (jour.length >= 7) {
+                    comptesDate[jour.slice(0, 4)] =
+                        (comptesDate[jour.slice(0, 4)] || 0) + 1;
+                    comptesDate[jour.slice(0, 7)] =
+                        (comptesDate[jour.slice(0, 7)] || 0) + 1;
+                }
+            }
+            /* Menu « Affichage » : ce que chaque case montrerait. La case des
+               lus ignore le filtre de lecture en cours, la case des masquées
+               ignore le filtre de lecture (sa vue l'annule). */
+            if (parSource && parDate && lu && !masquee) { compteLus += 1; }
+            if (parSource && parDate && masquee) { compteMasquees += 1; }
         });
 
         /* La tranche se calcule sur les cartes visibles APRÈS filtres, et la
@@ -544,6 +708,37 @@
             compteurLus.hidden = nonLus === 0 || nb === nonLus;
         }
         if (vide) { vide.hidden = nb !== 0; }
+
+        /* Les nombres entre parenthèses, média par média. */
+        compteursSource.forEach(function (c) {
+            poserNb(c.el, comptesSource[c.champ.value] || 0);
+        });
+
+        /* Familles : compte, pastille (densité relative à la famille la plus
+           fournie, pour que l'écart se voie même quand tout est petit) et
+           état du bouton « tout / rien ». */
+        var plusFournie = 0;
+        familles.forEach(function (f) {
+            var n = comptesFamille[f.nom] || 0;
+            if (n > plusFournie) { plusFournie = n; }
+        });
+        familles.forEach(function (f) {
+            var n = comptesFamille[f.nom] || 0;
+            poserNb(f.nb, n);
+            dessinerPastille(f.pastille, n, plusFournie ? n / plusFournie : 0);
+            var cochees = f.cases.filter(function (c) { return c.checked; }).length;
+            var toutes = cochees > 0 && cochees === f.cases.length;
+            var aucune = cochees === 0;
+            f.bouton.classList.toggle("actus-famille--toutes", toutes);
+            f.bouton.classList.toggle("actus-famille--aucune", aucune);
+            f.bouton.classList.toggle("actus-famille--partielle", !toutes && !aucune);
+            f.bouton.setAttribute("aria-pressed", toutes ? "true" : "false");
+            f.bouton.title = (toutes ? "Masquer" : "Afficher")
+                + " toute la catégorie " + f.nom;
+        });
+
+        poserNb(nbLusEl, compteLus);
+        poserNb(nbMasqueesEl, compteMasquees);
 
         var coches = cases.filter(function (c) { return c.checked; }).length;
         var tous = coches === total;
