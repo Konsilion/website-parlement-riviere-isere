@@ -490,13 +490,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-12">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/12/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite" target="_blank" rel="noopener">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/12/les-derbies-font-partie-de-l-adn-integrante-de-notre-sport" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B80EE459-3F61-4B04-87C8-D7F8FE767452/NW_listB/une-voiture-percute-un-poteau-electrique-un-blesse-et-des-centaines-de-foyers-prives-d-electricite-1797113319.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une voiture percute un poteau électrique : un blessé et des centaines de foyers privés d'électricité</span>
-      <span class="actus-texte">Une voiture s'est encastrée dans le poteau d'une ligne électrique de 20 000 volts, samedi 12 décembre peu après 19 heures, alors qu'elle circulait sur la RD1085 à la sortie de Champier, en direction de Bourgoin-Jallieu.</span>
-      <span class="actus-pied"><span class="actus-date">12 décembre 2026</span></span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/990F8717-547F-48A9-9B30-621FB9A241D9/NW_listB/les-derbies-font-partie-de-l-adn-integrante-de-notre-sport-voiron-vinay-un-choc-au-sommet-1797098505.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Fédérale 2. « Les derbies font partie de l’ADN intégrante de notre sport » : Voiron - Vinay, un choc au sommet</span>
+      <span class="actus-texte">Avant le derby et le choc de la 11e journée de la poule 3 de Fédérale 2 entre Voiron (2e , 36 points) et Vinay (3e , 34 points) ce dimanche (14h45), Maxime De Lajudie (SOV) et Abel Mandiangu Dibala (USV) ont été interrogés sur cette rencontre. Le premier espère, qu’à domicile, son…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
