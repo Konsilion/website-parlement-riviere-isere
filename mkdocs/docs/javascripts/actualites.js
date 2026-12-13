@@ -76,20 +76,18 @@
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
-    /* --- Familles, compteurs et pastilles des menus (13/12/2026) ---
+    /* --- Familles et compteurs des menus (13/12/2026) ---
        Le menu « Sources » range les médias sous un intertitre de famille.
        Cet intertitre devient un bouton : il coche ou décoche d'un coup tous
-       les médias de la famille, et porte le compte entre parenthèses en fin
-       de ligne. Chaque MÉDIA porte sa propre pastille verte de volume, dont
-       la teinte se calcule dans sa section (min et max de la famille) :
-       décision CEO du 13/12/2026, la pastille quitte le titre de section.
+       les médias de la famille. Il ne porte AUCUN nombre (décision CEO du
+       13/12/2026 au soir : la ligne de section reste nue), seul chaque MÉDIA
+       affiche son compte entre parenthèses. La pastille verte de volume a
+       été retirée le même soir, jugée trop lourde.
        Tout se construit ici, jamais dans le gabarit : la page est réécrite
        toutes les 15 min par le cron et ne doit pas écraser ces contrôles. */
-    var familleDe = {};
     var familles = [];
     var compteursSource = [];
     var comptesSource = {};
-    var comptesFamille = {};
 
     function ajouterNb(parent, classe) {
         var nb = document.createElement("span");
@@ -102,35 +100,6 @@
     function poserNb(el, n) {
         if (!el) { return; }
         el.textContent = "(" + n + ")";
-    }
-
-    /* Vert d'autant plus soutenu que le média porte de cartes, et pastille
-       un peu plus large : le volume se lit sans compter. Le niveau est
-       calculé média par média, dans les bornes de sa section. */
-    function teintePastille(niveau) {
-        var clair = [204, 229, 214];
-        var fonce = [26, 110, 63];
-        var composantes = [];
-        for (var i = 0; i < 3; i += 1) {
-            composantes.push(Math.round(clair[i] + (fonce[i] - clair[i]) * niveau));
-        }
-        return "rgb(" + composantes.join(", ") + ")";
-    }
-
-    function dessinerPastille(el, n, niveau) {
-        if (!el) { return; }
-        el.hidden = n === 0;
-        if (n === 0) { return; }
-        var cote = 8 + Math.round(4 * niveau);
-        el.style.width = cote + "px";
-        el.style.height = cote + "px";
-        /* Plus de marge de réservation : la pastille est tenue par son
-           emplacement de largeur fixe (.actus-pastille-slot), posée après
-           le nombre. */
-        el.style.marginRight = "";
-        el.style.backgroundColor = teintePastille(niveau);
-        el.title = n + (n > 1 ? " actualités" : " actualité")
-            + " dans la sélection affichée";
     }
 
     (function preparerFamilles() {
@@ -170,7 +139,6 @@
 
                 bouton.appendChild(carre);
                 bouton.appendChild(libelle);
-                courante.nb = ajouterNb(bouton, "actus-famille-nb");
                 courante.bouton = bouton;
                 el.appendChild(bouton);
 
@@ -181,22 +149,10 @@
             if (champ) {
                 if (courante) {
                     courante.cases.push(champ);
-                    familleDe[champ.value] = courante.nom;
                 }
-                /* Pastille du média : posée À DROITE de son nombre (demande
-                   CEO du 13/12/2026), le nombre restant calé en fin de ligne.
-                   Elle vit dans un emplacement de largeur FIXE : les nombres
-                   restent donc sur la même colonne d'une ligne à l'autre,
-                   même quand la pastille grossit, maigrit ou disparaît. */
-                var pastille = document.createElement("span");
-                pastille.className = "actus-pastille";
-                pastille.setAttribute("aria-hidden", "true");
-                var emplacement = document.createElement("span");
-                emplacement.className = "actus-pastille-slot";
-                emplacement.appendChild(pastille);
+                /* Compte du média, calé en fin de ligne. */
                 var compte = ajouterNb(el);
-                el.appendChild(emplacement);
-                compteursSource.push({ champ: champ, el: compte, pastille: pastille });
+                compteursSource.push({ champ: champ, el: compte });
             }
         });
 
@@ -699,10 +655,9 @@
         /* Comptes des menus, refaits à chaque passage : chaque ligne annonce
            ce qu'elle apporterait, en appliquant toutes les dimensions SAUF
            celle qu'elle compte. Une source décochée garde donc son compte,
-           une date hors période aussi, et une famille annonce son volume
-           réel dans la sélection affichée. */
+           une date hors période aussi. Les lignes de section, elles, ne
+           portent aucun nombre (décision CEO du 13/12/2026). */
         comptesSource = {};
-        comptesFamille = {};
         comptesDate = {};
         var compteLus = 0;
         var compteMasquees = 0;
@@ -730,13 +685,9 @@
                 if (!lu) { nonLus += 1; }
             }
 
-            /* Compte d'un média et de sa famille : hors filtre de sources. */
+            /* Compte d'un média : hors filtre de sources. */
             if (parDate && parVue) {
                 comptesSource[source] = (comptesSource[source] || 0) + 1;
-                var famille = familleDe[source];
-                if (famille) {
-                    comptesFamille[famille] = (comptesFamille[famille] || 0) + 1;
-                }
             }
             /* Comptes du menu « Date » : hors filtre de date. */
             if (parSource && parVue) {
@@ -783,47 +734,16 @@
         }
         if (vide) { vide.hidden = nb !== 0; }
 
-        /* Les nombres entre parenthèses, média par média. */
+        /* Les nombres entre parenthèses, média par média (les lignes de
+           section n'en portent aucun). Les comptes sont calculés hors filtre
+           de sources : une source décochée rappelle ainsi ce qu'elle
+           apporterait si on la recochait. */
         compteursSource.forEach(function (c) {
             poserNb(c.el, comptesSource[c.champ.value] || 0);
         });
 
-        /* Pastilles de volume, une par média. Deux règles (décisions CEO du
-           13/12/2026). L'échelle part de ZÉRO et monte au plus gros média
-           COCHÉ, TOUTES SECTIONS CONFONDUES : la pastille compare les types
-           de sources entre eux, pas à l'intérieur de leur famille, et
-           décocher le plus gros fait remonter tout le monde, recalculé à
-           chaque clic. Une source décochée garde une pastille éteinte à sa
-           place : la ligne ne bouge pas, et son compte entre parenthèses
-           rappelle ce qu'elle apporterait si on la recochait (les comptes
-           sont calculés hors filtre de sources). */
-        var haut = 0;
-        compteursSource.forEach(function (c) {
-            if (!c.champ.checked) { return; }
-            var v = comptesSource[c.champ.value] || 0;
-            if (v > haut) { haut = v; }
-        });
-        compteursSource.forEach(function (c) {
-            var n = comptesSource[c.champ.value] || 0;
-            if (!c.champ.checked) {
-                c.pastille.hidden = false;
-                c.pastille.style.opacity = "0.3";
-                c.pastille.style.width = "8px";
-                c.pastille.style.height = "8px";
-                c.pastille.style.marginRight = "";
-                c.pastille.style.backgroundColor = "rgb(204, 229, 214)";
-                c.pastille.title = n + (n > 1 ? " actualités" : " actualité")
-                    + " si vous recochez cette source";
-                return;
-            }
-            c.pastille.style.opacity = "";
-            dessinerPastille(c.pastille, n, haut > 0 ? Math.min(1, n / haut) : 0);
-        });
-
-        /* Familles : compte et état du bouton « tout / rien ». */
+        /* Familles : état du bouton « tout / rien ». */
         familles.forEach(function (f) {
-            var n = comptesFamille[f.nom] || 0;
-            poserNb(f.nb, n);
             var cochees = f.cases.filter(function (c) { return c.checked; }).length;
             var toutes = cochees > 0 && cochees === f.cases.length;
             var aucune = cochees === 0;

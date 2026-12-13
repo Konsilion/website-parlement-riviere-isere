@@ -205,11 +205,11 @@
 
 /* Titre de famille dans le menu « Sources » (Collectivités, Établissements
    publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
-   il porte un bouton qui coche ou décoche d'un coup toute la famille, et le
-   compte entre parenthèses en fin de ligne. La pastille de volume est passée
-   sur chaque MÉDIA (demande CEO du 13/12/2026). La marge est portée par le
-   paragraphe, le rembourrage par le bouton, pour que le survol couvre toute
-   la ligne. */
+   il porte un bouton qui coche ou décoche d'un coup toute la famille. Il ne
+   porte AUCUN nombre (décision CEO du 13/12/2026) et la pastille verte de
+   volume a été retirée le même soir : la ligne de section reste nue, seuls
+   les médias affichent leur compte. La marge est portée par le paragraphe,
+   le rembourrage par le bouton, pour que le survol couvre toute la ligne. */
 .actus-dd-groupe {
     display: flex;
     margin: 10px 0 2px !important;
@@ -220,8 +220,6 @@
     text-transform: uppercase;
     color: var(--actus-texte);
     line-height: 1.3 !important;
-    --actus-vert-clair: #cbe5d6;
-    --actus-vert: #1a6e3f;
 }
 
 .actus-dd-groupe:first-of-type {
@@ -304,37 +302,15 @@
     border-radius: 1px;
 }
 
-/* Pastille verte du volume d'un média : sa taille et sa teinte sont posées
-   par le JS (8 à 12 px, du vert clair au vert soutenu). Échelle UNIQUE pour
-   tous les types de sources, de zéro au plus gros média coché. Le survol
-   annonce le nombre exact de cartes du média dans la sélection affichée.
-   Depuis le 13/12/2026 elle se pose À DROITE du nombre, dans un emplacement
-   de largeur fixe : les nombres restent alignés d'une ligne à l'autre. */
-.actus-pastille-slot {
-    flex: 0 0 auto;
-    width: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-}
-
-.actus-pastille {
-    flex: 0 0 auto;
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--actus-vert, #1a6e3f);
-    box-shadow: 0 0 0 2px rgba(26, 110, 63, 0.1);
-}
-
 .actus-famille-nom {
     flex: 0 1 auto;
     min-width: 0;
     white-space: normal;
 }
 
-/* Le nombre entre parenthèses, toujours calé en fin de ligne, en italique et
-   d'un demi-point plus petit que le texte de sa ligne (13/12/2026). */
+/* Le nombre entre parenthèses de chaque média, toujours calé en fin de ligne,
+   en italique et d'un demi-point plus petit que le texte de sa ligne
+   (13/12/2026). Les lignes de section n'en portent pas. */
 .actus-dd-nb {
     margin-left: auto;
     font-weight: 400;
@@ -344,16 +320,6 @@
     color: var(--actus-doux);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
-}
-
-.actus-famille-nb {
-    margin-left: auto;
-    font-weight: 700;
-    font-size: 0.70rem;
-    font-style: italic;
-    letter-spacing: 0;
-    color: var(--actus-doux);
-    font-variant-numeric: tabular-nums;
 }
 
 /* Menu « Date » : un choix unique, dessiné comme une liste de boutons. Le
