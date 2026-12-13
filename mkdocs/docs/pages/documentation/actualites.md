@@ -130,6 +130,63 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E9D50150-77B3-4D96-A529-51BC47AF4A27/NW_listB/sante-mentale-la-fondation-boissel-mise-sur-un-jeu-video-pour-se-decouvrir-et-se-soigner-1797174179.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Santé mentale : la Fondation Boissel mise sur un jeu vidéo pour « se découvrir et se soigner »</span>
+      <span class="actus-texte">Basée à Bourgoin-Jallieu, La Fondation Boissel développe C’OK, une application gratuite associant jeu vidéo et intelligence artificielle, destinée à repérer précocement les troubles dépressifs et anxieux chez les 15-29 ans et à faciliter leur orientation vers un professionnel de santé.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-et-les-affiches-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats et les affiches du week-end</span>
+      <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/avoir-de-bons-produits-ne-suffit-pas-grace-a-l-adie-ils-ont-pu-creer-leur-petite-entreprise" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8AD0371A-31C6-4FEA-A4B6-1EAC3EB93C5F/NW_listB/avoir-de-bons-produits-ne-suffit-pas-grace-a-l-adie-ils-ont-pu-creer-leur-petite-entreprise-1797172853.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne. « Avoir de bons produits ne suffit pas » : grâce à l’Adie, ils ont pu créer leur petite entreprise</span>
+      <span class="actus-texte">Qu’ils soient en reconversion professionnelle, au chômage ou en situation de handicap, ils ont fait appel à l’Association pour le droit à l’initiative économique (Adie) pour lancer ou développer leur activité. Rencontre avec des microentrepreneurs lors du marché de Noël organisé…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/13/dechets-la-redevance-speciale-de-10-422-ne-fait-pas-recette-au-conseil-municipal" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6184E89-4666-43F1-978A-5BFA5A723132/NW_listB/dechets-la-redevance-speciale-de-10-422-ne-fait-pas-recette-au-conseil-municipal-1797171915.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -377,68 +434,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/on-s-est-offert-une-finale-le-fcg-remporte-le-derby-face-au-vrdr-et-jouera-sa-qualification-a-oyonnax" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EA1F0825-9BFB-4149-A2DC-7CCC4A07D68F/NW_listB/on-s-est-offert-une-finale-le-fcg-remporte-le-derby-face-au-vrdr-et-jouera-sa-qualification-a-oyonnax-1797154583.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Reichel Espoirs Élite. « On s’est offert une finale » : le FCG remporte le derby face au VRDR et jouera sa qualification à Oyonnax</span>
-      <span class="actus-texte">Après quatre défaites de suite, l’équipe Reichel Espoirs du FC Grenoble s’est relancée, samedi dans le derby face à Valence Romans (38-19). Malgré un bonus offensif échappé, les Isérois joueront leur qualification en championnat de France dans une semaine face aux Oyonnaxiens.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A62A7F9-A67F-4F33-8FB7-0D69E24EC41B/NW_listB/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles-1797154537.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Narcotrafic. Soupçonnés d'avoir torturé un dealer à Grenoble, des mercenaires colombiens, dont une ex-membre des Farc, interpellés</span>
       <span class="actus-texte">Six personnes recrutées en Colombie et soupçonnées d'avoir séquestré et torturé un homme à Grenoble, ont été interpellées par des policiers lyonnais révèle Le Parisien.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/fcg-sur-quelle-chaine-suivre-le-deplacement-a-dax" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5364A298-187A-4EB6-B810-E93BCAF07E1A/NW_listB/fcg-sur-quelle-chaine-suivre-le-deplacement-a-dax-1797030733.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. FCG : sur quelle chaîne suivre le déplacement à Dax ?</span>
-      <span class="actus-texte">Vainqueur de Nevers à domicile, le FCG se rend ce jeudi (21h) à Dax pour le compte de la 15e journée de Pro D2.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-un-derby-voiron-vinay-le-csbj-battu-dans-le-nord-les-resultats-et-les-affiches-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Le SO Chambéry confirme, un derby Voiron - Vinay, le CSBJ battu dans le Nord... Les résultats et les affiches du week-end</span>
-      <span class="actus-texte">Les championnats de rugby se poursuivent ce week-end de l'Élite 1 féminine jusqu'à la Fédérale 3, avec des matches en retard. Retrouvez toutes les affiches de nos équipes régionales.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
