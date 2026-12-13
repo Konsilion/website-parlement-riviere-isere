@@ -507,7 +507,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/12/10/fermetures-des-decheteries-les-deux-alpes-et-livet/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Fermetures des déchèteries Les Deux Alpes et Livet</span>
-      <span class="actus-texte">L’article Fermetures des déchèteries Les Deux Alpes et Livet est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -801,7 +800,6 @@ hide:
       <span class="actus-tag src-2">EPTB Isère</span>
       <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2026/12/expo_isere.webp" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Une exposition sur la rivière Isère s’ouvre à Grenoble</span>
-      <span class="actus-texte">L’article Une exposition sur la rivière Isère s’ouvre à Grenoble est apparu en premier sur EPTB Isère .</span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -856,7 +854,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261030_105050_Curage-canal-amenee-1024x498.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Lac de Paladru : une opération de curage achevée, le canal d’amenée remis en eau</span>
-      <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a été remis en eau le 26 novembre. L’article Lac…</span>
+      <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont également été nettoyées et le canal a été remis en eau le 26 novembre</span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1127,7 +1125,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/mure-enquete-publique-projet-de-revision-plan-local-durbanisme/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">La Mure – enquête publique – projet de révision du Plan local d’urbanisme</span>
-      <span class="actus-texte">Une enquête publique concernant le projet de révision du Plan local d’urbanisme (PLU) de La Mure se déroulera du 15 décembre 2026 au 16 janvier 2027. Retrouvez toutes les informations sur le site de... Cet article La Mure – enquête publique – projet de révision du Plan local…</span>
+      <span class="actus-texte">Une enquête publique concernant le projet de révision du Plan local d’urbanisme (PLU) de La Mure se déroulera du 15 décembre 2026 au 16 janvier 2027. Retrouvez toutes les informations sur le site de…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1199,7 +1197,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/27/navette-oisans-hiver-2026-2027/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Navette OISANS hiver 2026-2027</span>
-      <span class="actus-texte">L’article Navette OISANS hiver 2026-2027 est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1292,7 +1289,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/25/truc-pousser-ensemble-la-chansonnette/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">TRUC : pousser ensemble la chansonnette</span>
-      <span class="actus-texte">L’article TRUC : pousser ensemble la chansonnette est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1441,7 +1437,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/actu-ram/tabula-spectacle-de-fin-dannee/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">TABULA Spectacle de fin d’année</span>
-      <span class="actus-texte">Chaque année, le Relais Petite Enfance de la Communauté de Communes de la Matheysine propose un spectacle de fin d’année destiné aux familles et aux assistantes maternelles, pour partager un moment convivial autour de... Cet article TABULA Spectacle de fin d’année est apparu en…</span>
+      <span class="actus-texte">Chaque année, le Relais Petite Enfance de la Communauté de Communes de la Matheysine propose un spectacle de fin d’année destiné aux familles et aux assistantes maternelles, pour partager un moment convivial autour de…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1586,7 +1582,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/atelier-danse-parentenfant/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">Atelier danse parent/enfant</span>
-      <span class="actus-texte">Des activités à partager entre parents et enfants, pour vivre des moments privilégiés et ludiques : c’est l’idée de ces ateliers danse, animés par un danseur professionnel. Mercredi 9 décembre : de 9h à 10h... Cet article Atelier danse parent/enfant est apparu en premier sur…</span>
+      <span class="actus-texte">Des activités à partager entre parents et enfants, pour vivre des moments privilégiés et ludiques : c’est l’idée de ces ateliers danse, animés par un danseur professionnel. Mercredi 9 décembre : de 9h à 10h…</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1623,7 +1619,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/A5_conf_debat_fred_laval_WEB_page-0001-722x1024.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Des rivières en mouvement : partez à la découverte du voyage des sédiments !</span>
-      <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une conférence-débat L’article Des rivières en mouvement…</span>
+      <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre à Bourg d'oisans pour une conférence-débat</span>
       <span class="actus-pied"><span class="actus-date">17 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1808,7 +1804,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_093856_212_1793349615417_photo_optimized-1024x576.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Malentraz : la digue confortée pour mieux protéger le hameau des Faures</span>
-      <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face aux crues du torrent. L’article Malentraz…</span>
+      <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le rôle protecteur de cet ouvrage face aux crues du torrent</span>
       <span class="actus-pied"><span class="actus-date">6 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1826,7 +1822,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/procedure-inscription-dechetteries/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">Procédure inscription déchetteries</span>
-      <span class="actus-texte">À partir du 1er janvier 2027, l’accès aux déchetteries de la Communauté de Communes de la Matheysine sera conditionné à une inscription obligatoire sur le site internet dédié. Vous pouvez des à présent vous inscrire. Calendrier à... Cet article Procédure inscription déchetteries est…</span>
+      <span class="actus-texte">À partir du 1er janvier 2027, l’accès aux déchetteries de la Communauté de Communes de la Matheysine sera conditionné à une inscription obligatoire sur le site internet dédié. Vous pouvez des à présent vous inscrire. Calendrier à…</span>
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1844,7 +1840,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/appel-a-projet-residence-actions/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">Appel à Projet résidence-actions 2027-2029</span>
-      <span class="actus-texte">La Communauté de Communes de la Matheysine lance un nouvel appel à candidature pour la nouvelle résidence-actions d’éducation artistique et culturelle 2027-2029 (Culture scientifique Technique et industrielle &amp; Spectacle vivant) Vous trouverez ci-joint toutes... Cet article Appel à…</span>
+      <span class="actus-texte">La Communauté de Communes de la Matheysine lance un nouvel appel à candidature pour la nouvelle résidence-actions d’éducation artistique et culturelle 2027-2029 (Culture scientifique Technique et industrielle &amp; Spectacle vivant) Vous trouverez ci-joint toutes…</span>
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1862,7 +1858,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/inscription-vehicule-dechetteries-nouvelles-permanences/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">Inscription véhicule déchetteries : nouvelles permanences</span>
-      <span class="actus-texte">Sans internet, ni smartphone, ni ordinateur… … ou juste besoin d’aide pour inscrire votre véhicule, venez rencontrer l’ambassadrice. En 2026, des permanences sont organisées dans les déchetteries pendant leurs horaires d’ouverture : 7 décembre... Cet article Inscription véhicule…</span>
+      <span class="actus-texte">Sans internet, ni smartphone, ni ordinateur… … ou juste besoin d’aide pour inscrire votre véhicule, venez rencontrer l’ambassadrice. En 2026, des permanences sont organisées dans les déchetteries pendant leurs horaires d’ouverture : 7 décembre…</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1880,7 +1876,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/nouveaute/faq-modernisation-dechetteries/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">FAQ — Modernisation des déchetteries</span>
-      <span class="actus-texte">Les déchetteries du territoire se modernisent. À partir de 2027, l’accès se fera via un système de lecture de plaque d’immatriculation. Pour utiliser les déchetteries, vous pourrez inscrire votre véhicule dès le 1ᵉʳ septembre.... Cet article FAQ — Modernisation des déchetteries est…</span>
+      <span class="actus-texte">Les déchetteries du territoire se modernisent. À partir de 2027, l’accès se fera via un système de lecture de plaque d’immatriculation. Pour utiliser les déchetteries, vous pourrez inscrire votre véhicule dès le 1ᵉʳ septembre…</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1951,7 +1947,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
-      <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles. L’article Isère Amont : curage de la plage de dépôts n° 2 est apparu en premier sur Symbhi .</span>
+      <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles</span>
       <span class="actus-pied"><span class="actus-date">29 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2079,7 +2075,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
-      <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès. L’article Au Fil du Drac : succès de notre…</span>
+      <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette semaine qui a rencontré un réel succès</span>
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2131,7 +2127,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/controle-dechetterie/creation-de-compte-acces-dechetterie/" target="_blank" rel="noopener">
       <span class="actus-tag src-5">CC de la Matheysine</span>
       <span class="actus-titre">Création de compte accès déchetterie</span>
-      <span class="actus-texte">Cet article Création de compte accès déchetterie est apparu en premier sur Communauté de Communes de la Matheysine - Site officiel .</span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2274,7 +2269,7 @@ hide:
       <span class="actus-tag src-6">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2021/03/p1000773-1024x768.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Schéma d’aménagement de la Romanche : où en est-on ?</span>
-      <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire. L’article Schéma d’aménagement de la Romanche : où en est-on ? est apparu en…</span>
+      <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2348,7 +2343,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/29/journee-nationale-de-la-resilience-actions-en-oisans/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Journée nationale de la résilience : actions en Oisans</span>
-      <span class="actus-texte">L’article Journée nationale de la résilience : actions en Oisans est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">29 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2441,7 +2435,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/09/atelier-facturation-electronique/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Atelier facturation électronique</span>
-      <span class="actus-texte">L’article Atelier facturation électronique est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">9 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2515,7 +2508,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/03/grandir-en-oisans-2/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Grandir en Oisans</span>
-      <span class="actus-texte">L’article Grandir en Oisans est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">3 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2551,7 +2543,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/26/conference-logement-a-livet-et-gavet/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Conférence logement à Livet-et-Gavet</span>
-      <span class="actus-texte">L’article Conférence logement à Livet-et-Gavet est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2701,7 +2692,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/06/ateliers-lego/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Ateliers LEGO</span>
-      <span class="actus-texte">L’article Ateliers LEGO est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">6 août 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2738,7 +2728,6 @@ hide:
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale-en-oisans/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">CC de l'Oisans</span>
       <span class="actus-titre">Rencontres de l’Économie Territoriale en Oisans</span>
-      <span class="actus-texte">L’article Rencontres de l’Économie Territoriale en Oisans est apparu en premier sur CC Oisans .</span>
       <span class="actus-pied"><span class="actus-date">29 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2776,7 +2765,7 @@ hide:
       <span class="actus-tag src-2">EPTB Isère</span>
       <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2026/07/comite_syndical_EPTB_isere_juil_26-scaled.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Christophe Revil, élu Président de l’EPTB Isère</span>
-      <span class="actus-texte">Réuni pour la première fois dans sa nouvelle composition, le comité syndical de l'EPTB Isère s'est tenu ce lundi 16 juillet 2026. L’article Christophe Revil, élu Président de l’EPTB Isère est apparu en premier sur EPTB Isère .</span>
+      <span class="actus-texte">Réuni pour la première fois dans sa nouvelle composition, le comité syndical de l'EPTB Isère s'est tenu ce lundi 16 juillet 2026</span>
       <span class="actus-pied"><span class="actus-date">23 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2980,7 +2969,6 @@ hide:
       <span class="actus-tag src-2">EPTB Isère</span>
       <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2026/06/fiche_vigilance.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Situation de sécheresse sur le bassin versant de l’Isère</span>
-      <span class="actus-texte">L’article Situation de sécheresse sur le bassin versant de l’Isère est apparu en premier sur EPTB Isère .</span>
       <span class="actus-pied"><span class="actus-date">29 juin 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -3184,7 +3172,7 @@ hide:
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-premiere-etude-portee-par-leptb-isere-pour-une-vision-globale-et-partagee-de-la-ressource-en-eau/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
       <span class="actus-titre">Une première étude portée par l’EPTB Isère, pour une vision globale et partagée de la ressource en eau</span>
-      <span class="actus-texte">Le 27 janvier 2026 s’est tenue, à Barraux (38), la première réunion du comité de suivi de l’étude sur la ressource en eau à l’échelle du bassin versant de l’Isère, portée par l’EPTB. L’article Une première étude portée par l’EPTB Isère, pour une vision globale et partagée de la…</span>
+      <span class="actus-texte">Le 27 janvier 2026 s’est tenue, à Barraux (38), la première réunion du comité de suivi de l’étude sur la ressource en eau à l’échelle du bassin versant de l’Isère, portée par l’EPTB</span>
       <span class="actus-pied"><span class="actus-date">5 mai 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -3352,7 +3340,7 @@ hide:
       <span class="actus-tag src-2">EPTB Isère</span>
       <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2025/11/IMG_4174-scaled.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Premier comité de concertation réuni par l’Etablissement Public Territorial du Bassin versant de l’Isère</span>
-      <span class="actus-texte">Le 12 novembre 2025, le tout premier comité de concertation du bassin versant de l’Isère s’est réuni dans l’hémicycle du Département de l’Isère. Cette rencontre a rassemblé plus d’une trentaine de structures issues des quatre départements concernés. L’article Premier comité de…</span>
+      <span class="actus-texte">Le 12 novembre 2025, le tout premier comité de concertation du bassin versant de l’Isère s’est réuni dans l’hémicycle du Département de l’Isère. Cette rencontre a rassemblé plus d’une trentaine de structures issues des quatre départements concernés</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2025</span></span>
     </a>
     <div class="actus-etats">
@@ -3371,7 +3359,7 @@ hide:
       <span class="actus-tag src-2">EPTB Isère</span>
       <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2025/07/20250710_165343-1024x778.jpg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Signature de l’accord-cadre entre l’EPTB Isère et l’Agence de l’eau Rhône Méditerranée Corse</span>
-      <span class="actus-texte">Le jeudi 10 juillet à Grand-Aigueblanche, l’EPTB Isère (Établissement Public Territorial du bassin versant de l’Isère) et l’Agence de l’eau Rhône Méditerranée Corse ont officialisé la signature d’un accord-cadre pour la période 2025-2030 L’article Signature de l’accord-cadre entre…</span>
+      <span class="actus-texte">Le jeudi 10 juillet à Grand-Aigueblanche, l’EPTB Isère (Établissement Public Territorial du bassin versant de l’Isère) et l’Agence de l’eau Rhône Méditerranée Corse ont officialisé la signature d’un accord-cadre pour la période 2025-2030</span>
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
     <div class="actus-etats">
@@ -3389,7 +3377,7 @@ hide:
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/conseil-syndical-du-2-juillet-2025/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
       <span class="actus-titre">Conseil Syndical du 2 juillet 2025</span>
-      <span class="actus-texte">Présentation du comité syndical de l’EPTB Isère du 2 juillet 2025 L’article Conseil Syndical du 2 juillet 2025 est apparu en premier sur EPTB Isère .</span>
+      <span class="actus-texte">Présentation du comité syndical de l’EPTB Isère du 2 juillet 2025</span>
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
     <div class="actus-etats">
@@ -3426,7 +3414,7 @@ hide:
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/conseil-syndical-du-26-mars-2025/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
       <span class="actus-titre">Conseil Syndical du 26 mars 2025</span>
-      <span class="actus-texte">Réuni le 26 mars 2025, le comité syndical de l’EPTB Isère a adopté une série de décisions structurantes pour l’année à venir. L’article Conseil Syndical du 26 mars 2025 est apparu en premier sur EPTB Isère .</span>
+      <span class="actus-texte">Réuni le 26 mars 2025, le comité syndical de l’EPTB Isère a adopté une série de décisions structurantes pour l’année à venir</span>
       <span class="actus-pied"><span class="actus-date">12 mai 2025</span></span>
     </a>
     <div class="actus-etats">
@@ -3444,7 +3432,6 @@ hide:
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/installation-de-leptb-isere-le-21-janvier-2025/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
       <span class="actus-titre">Installation de l’EPTB Isère le 21 janvier 2025</span>
-      <span class="actus-texte">L’article Installation de l’EPTB Isère le 21 janvier 2025 est apparu en premier sur EPTB Isère .</span>
       <span class="actus-pied"><span class="actus-date">2 février 2025</span></span>
     </a>
     <div class="actus-etats">
