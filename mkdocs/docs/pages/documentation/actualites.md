@@ -23,8 +23,8 @@ hide:
       </button>
       <div class="actus-dd-menu" id="actus-dd-menu" hidden>
         <button type="button" class="actus-dd-all">Tout afficher</button>
-        <p class="actus-dd-groupe">Le Parlement</p>
-        <label class="actus-dd-opt"><input type="checkbox" value="Le Parlement" checked><span>Le Parlement</span></label>
+        <p class="actus-dd-groupe">Parlement de la rivière Isère</p>
+        <label class="actus-dd-opt"><input type="checkbox" value="Parlement de la rivière Isère" checked><span>Parlement de la rivière Isère</span></label>
         <p class="actus-dd-groupe">Établissements publics</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Agence de l&#x27;eau Rhône Méditerranée Corse" checked><span>Agence de l'eau Rhône Méditerranée Corse</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="EPTB Isère" checked><span>EPTB Isère</span></label>
@@ -72,9 +72,9 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
-  <div class="actus-card" data-source="Le Parlement" data-jour="2026-12-13">
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/actualites/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Le Parlement</span>
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <span class="actus-titre">Une veille de l'eau et de la rivière sur le site</span>
       <span class="actus-texte">La page Actualités rassemble les publications de seize sources du bassin de l'Isère, de l'Agence de l'eau aux collectivités, en passant par le SYMBHI et le Parc du Vercors. Chaque visiteur choisit ses sources et sa période. Le fil existe aussi en abonnement.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -90,9 +90,9 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Parlement" data-jour="2026-03-21">
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-03-21">
     <a class="actus-card-lien" href="https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Le Parlement</span>
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <span class="actus-titre">La déambulation au bord de l'Isère en vidéo</span>
       <span class="actus-texte">Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif, entre enquête, écoute et attention au vivant.</span>
       <span class="actus-pied"><span class="actus-date">21 mars 2026</span></span>
@@ -108,9 +108,9 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Parlement" data-jour="2025-03-22">
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2025-03-22">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/sessions/deuxieme_session/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Le Parlement</span>
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <span class="actus-titre">La Déclaration des droits de la rivière Isère</span>
       <span class="actus-texte">Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste le socle de la démarche. Ce même jour, les premiers Gardiens se sont engagés.</span>
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span></span>
