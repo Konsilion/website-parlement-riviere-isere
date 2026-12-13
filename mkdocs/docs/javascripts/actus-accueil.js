@@ -110,13 +110,35 @@
         var adresse = vignette ? (vignette.getAttribute("src") || "") : "";
         if (adresse) {
             var cadre = element("span", "actus-accueil-vignette");
+            /* Visuel de remplacement (logo du média) : l'image doit être vue
+               en entier, et parfois sur un panneau sombre. Les classes sont
+               recopiées depuis la carte de la page Actualités. */
+            if (vignette.classList.contains("actus-vignette--defaut")) {
+                cadre.className += " actus-accueil-vignette--defaut";
+                if (vignette.classList.contains("actus-vignette--sombre")) {
+                    cadre.className += " actus-accueil-vignette--sombre";
+                }
+            }
             var img = document.createElement("img");
-            img.src = adresse;
             img.alt = "";
             img.loading = "lazy";
             img.setAttribute("referrerpolicy", "no-referrer");
-            /* Une image refusée par le site source ne laisse pas de trou. */
-            img.onerror = function () { cadre.parentNode.removeChild(cadre); };
+            /* Une image refusée par le site source ne laisse pas de trou : on
+               tente d'abord le visuel du média (data-defaut, posé par le
+               générateur), et seulement s'il échoue aussi on retire le cadre. */
+            var secours = vignette.getAttribute("data-defaut");
+            img.onerror = function () {
+                if (secours && img.getAttribute("src") !== secours) {
+                    cadre.className += " actus-accueil-vignette--defaut";
+                    if (vignette.getAttribute("data-sombre")) {
+                        cadre.className += " actus-accueil-vignette--sombre";
+                    }
+                    img.src = secours;
+                    return;
+                }
+                if (cadre.parentNode) { cadre.parentNode.removeChild(cadre); }
+            };
+            img.src = adresse;
             cadre.appendChild(img);
             a.appendChild(cadre);
         }

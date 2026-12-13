@@ -831,6 +831,40 @@
     z-index: 1;
 }
 
+/* ------------------------------------------------------------------
+   Visuel de remplacement (colonne F du classeur) : quand l'article n'a pas
+   de photo, la carte affiche le logo du média ou sa bannière. L'image est
+   alors cadrée EN ENTIER sur un panneau, jamais rognée, et le badge de
+   source revient dans le flux sous le visuel : posé sur un logo, il le
+   masquerait.
+   ------------------------------------------------------------------ */
+.actus-card .actus-vignette--defaut {
+    object-fit: contain;
+    background: #eef2f7;
+    padding: 22px 26px;
+    box-sizing: border-box;
+}
+
+/* Logo blanc ou très clair : panneau bleu foncé (mot « sombre » dans la
+   colonne F du classeur). */
+.actus-card .actus-vignette--defaut.actus-vignette--sombre {
+    background: #12263f;
+}
+
+/* Pas de fondu sur un panneau : il sert à dissoudre une photo dans la carte. */
+.actus-card-lien:has(.actus-vignette--defaut)::after {
+    display: none;
+}
+
+/* Le badge reprend sa place dans le flux, sous le visuel. */
+.actus-card-lien:has(.actus-vignette--defaut) .actus-tag {
+    position: static;
+    left: auto;
+    top: auto;
+    z-index: auto;
+    margin: 12px 0 8px calc(-1 * var(--actus-pad));
+}
+
 /* Toutes les sources portent le même bleu, y compris Le Parlement. */
 .actus-tag--parlement,
 .actus-tag.src-1,
@@ -1478,4 +1512,38 @@ body[data-md-color-scheme="slate"] .actus-accueil-fleche:hover {
 
 body[data-md-color-scheme="slate"] .actus-accueil-vignette {
     background: #223040;
+}
+
+/* --- Visuel de remplacement ------------------------------------- */
+/* Le panneau reste CLAIR en mode sombre : les logos des médias sont dessinés
+   pour un fond clair, et un panneau bleu nuit les rendrait invisibles. */
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut {
+    background: #eef2f7;
+}
+
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut.actus-vignette--sombre {
+    background: #12263f;
+}
+
+/* Carrousel d'accueil : même traitement du visuel de remplacement. */
+.actus-accueil-vignette--defaut {
+    background: #eef2f7;
+}
+
+.actus-accueil-vignette--defaut img {
+    object-fit: contain;
+    padding: 20px 22px;
+    box-sizing: border-box;
+}
+
+.actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
+    background: #12263f;
+}
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut {
+    background: #eef2f7;
+}
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
+    background: #12263f;
 }
