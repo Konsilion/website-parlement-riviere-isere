@@ -778,29 +778,21 @@
             poserNb(c.el, comptesSource[c.champ.value] || 0);
         });
 
-        /* Pastilles de volume, une par média. La teinte se lit DANS la
-           section : le plus petit média de la famille prend le vert le plus
-           clair, le plus gros le vert le plus soutenu. Bornes recalculées à
-           chaque filtre, la comparaison porte donc sur ce qui est affiché. */
+        /* Pastilles de volume, une par média. L'échelle part de ZÉRO (décision
+           CEO du 13/12/2026) et monte jusqu'au plus gros média de la
+           section : le maximum prend le vert soutenu, les autres sont
+           proportionnels, un média sans carte n'a pas de pastille. Bornes
+           recalculées à chaque filtre, la comparaison porte donc sur ce qui
+           est affiché. */
         familles.forEach(function (f) {
-            var volumes = f.cases.map(function (c) {
-                return comptesSource[c.value] || 0;
-            });
-            var bas = null;
             var haut = 0;
-            volumes.forEach(function (n) {
-                if (n > 0 && (bas === null || n < bas)) { bas = n; }
-                if (n > haut) { haut = n; }
+            f.cases.forEach(function (c) {
+                var v = comptesSource[c.value] || 0;
+                if (v > haut) { haut = v; }
             });
-            if (bas === null) { bas = 0; }
             f.cases.forEach(function (c, i) {
-                var n = volumes[i];
-                var niveau = 0;
-                if (n > 0) {
-                    /* Famille où tous les médias pèsent pareil : tout au vert
-                       soutenu, il n'y a pas de plus petit à éclaircir. */
-                    niveau = (haut === bas) ? 1 : (n - bas) / (haut - bas);
-                }
+                var n = comptesSource[c.value] || 0;
+                var niveau = haut > 0 ? n / haut : 0;
                 if (f.medias[i]) { dessinerPastille(f.medias[i].pastille, n, niveau); }
             });
         });

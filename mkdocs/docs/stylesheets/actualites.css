@@ -301,10 +301,9 @@
 }
 
 /* Pastille verte du volume d'un média : sa taille et sa teinte sont posées
-   par le JS (8 à 12 px, du vert clair au vert soutenu), dans les bornes de
-   sa SECTION — le plus petit média de la famille en clair, le plus gros en
-   soutenu. Le survol annonce le nombre exact de cartes du média dans la
-   sélection affichée. */
+   par le JS (8 à 12 px, du vert clair au vert soutenu). Échelle propre à
+   chaque SECTION, de zéro au plus gros média de la famille. Le survol
+   annonce le nombre exact de cartes du média dans la sélection affichée. */
 .actus-pastille {
     flex: 0 0 auto;
     width: 10px;
