@@ -525,9 +525,15 @@
 }
 
 /* --- Grille de cartes -------------------------------------------- */
+/* Trois colonnes au maximum. La largeur minimale de colonne vaut le tiers de
+   la grille dès que celui-ci dépasse 290 px : au-delà, on reste à 3 colonnes
+   au lieu d'en ajouter une quatrième sur les grands écrans. En dessous, la
+   largeur repasse à 290 px et auto-fill redescend à 2 colonnes (≤ 930 px de
+   grille), puis 1 (≤ 600 px de page, media query plus bas). */
 .actus-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    grid-template-columns: repeat(auto-fill,
+        minmax(max(290px, calc((100% - 2 * 20px) / 3)), 1fr));
     gap: 20px;
 }
 
