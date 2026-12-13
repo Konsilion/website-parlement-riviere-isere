@@ -133,6 +133,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797181046.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
+      <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick, patronne du café Minouch, s’en explique.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/il-y-a-cinq-rendez-vous-chaque-annee-dans-la-region-pres-de-120-sportifs-reunis-au-hall-cassan-pour-du-basket-fauteuil" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/30091A7D-879A-458F-8915-BC80F08B5915/NW_listB/il-y-a-cinq-rendez-vous-chaque-annee-dans-la-region-pres-de-120-sportifs-reunis-au-hall-cassan-pour-du-basket-fauteuil-1797187212.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. « Il y a cinq rendez-vous chaque année dans la région » : près de 120 sportifs réunis au hall Cassan pour du basket fauteuil</span>
+      <span class="actus-texte">Le CSBJ handisport organisait ce dimanche 13 décembre un tournoi régional de basket fauteuil. Plus d’une centaine de sportifs en situation de handicap étaient réunis pour la journée, enchaînant les matchs dans cette discipline qui demande beaucoup de compétences.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/11/un-derby-voiron-vinay-le-csbj-pour-enchainer-la-fete-a-la-maison-pour-le-so-chambery-les-affiches-du-week-end" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ADADBCAB-4F70-4F2F-A48E-86B0062CFF58/NW_listB/le-so-chambery-confirme-le-rcav-repart-de-l-avant-le-csbj-battu-dans-le-nord-les-resultats-du-week-end-1796383727.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,49 +361,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D41BE15-B399-46F7-ACB9-2FE9A857A68B/NW_listB/precarite-en-hausse-les-associations-solidaires-inquietes-serrent-les-dents-1797182347.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Précarité en hausse : les associations solidaires, inquiètes, serrent les dents</span>
-      <span class="actus-texte">Comme vider la mer à la petite cuillère : malgré leur mobilisation, les associations voironnaises venant en aide aux plus démunis ne peuvent que déplorer la hausse de la précarité et s’inquiètent du devenir de la solidarité en 2027.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/13/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB24AFC2-3562-4312-AA3B-04A5E69677C0/NW_listB/renovation-de-l-hopital-michallon-nouveau-parking-batiment-de-7-niveaux-ce-qui-est-prevu-jusqu-en-2035-1797168857.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">CHU Grenoble Alpes. Rénovation de l'hôpital Michallon : nouveau parking, bâtiment de 7 niveaux... Ce qui est prévu jusqu'en 2035</span>
       <span class="actus-texte">C’est un projet immobilier colossal qu’a lancé, en 2023, le CHU Grenoble Alpes. Pour rénover le site Michallon, construit en 1972, et dont le bâtiment de 161 000 m² ne répondait plus aux normes de sécurité incendie, de confort patient, à l’évolution des modes de prise en charge, un…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/ctp-environnement-continue-son-developpement-et-va-recruter" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6C42AEEF-C752-453B-8934-C0A315DF4FBF/NW_listB/on-a-un-marche-en-croissance-ctp-environnement-continue-son-developpement-et-va-recruter-1797175374.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Quentin-Fallavier. « On a un marché en croissance » : CTP Environnement continue son développement et va recruter</span>
-      <span class="actus-texte">Entreprise française présente à l’international, CTP Environnement possède une base logistique à Saint-Quentin-Fallavier. Ouverte à l’été 2025, elle reçoit et entretient de nombreuses machines servant au traitement des effluents industriels.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -477,7 +477,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797154928.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797187723.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Société. 36 personnes enterrées sous X en Isère : quelle est cette association qui tente de leur rendre un nom ?</span>
       <span class="actus-texte">En Isère, ils sont treize enquêteurs bénévoles au sein de l’ARPD, association Assistance et recherche de personnes disparues, à assister les familles de proches disparus. Un travail de longue haleine, rigoureux, qui passe notamment par le recensement de toutes les personnes enterrées…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
