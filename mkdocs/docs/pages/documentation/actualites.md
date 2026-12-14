@@ -550,6 +550,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/13/tcl-nouvelle-greve-dans-les-metros-ce-lundi-des-perturbations-perlees-jusqu-a-la-fin-de-l-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6E7C9E83-F663-4B95-BAC5-454704F05D90/NW_listB/tcl-nouvelle-greve-dans-les-metros-ce-lundi-des-perturbations-perlees-jusqu-a-la-fin-de-l-annee-1797191176.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Lyon. TCL : nouvelle grève dans les métros ce lundi, des perturbations perlées jusqu’à la fin de l’année ?</span>
+      <span class="actus-texte">Le mouvement social se poursuit pour une partie des agents de RATP Dev Lyon. Métros et funiculaires seront perturbés à certains moments de la journée ce lundi 14 décembre et peut-être au-delà.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://symbhi.fr/a-tullins-la-digue-de-lisere-va-faire-lobjet-de-travaux-de-confortement/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
@@ -594,25 +613,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/929C2A1D-4046-4B4D-AEB4-2A56BF21F222/NW_listB/gangrene-par-le-narcotrafic-il-avait-ete-ferme-il-y-a-deux-ans-le-carrare-a-rouvert-mais-les-coproprietaires-restent-dans-l-impasse-1797191924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Échirolles. Gangrené par le narcotrafic, il avait été fermé il y a deux ans : Le Carrare a rouvert, mais les copropriétaires restent dans l’impasse</span>
       <span class="actus-texte">Environ 30 % des 82 logements de cette résidence fermée il y a deux ans sont à nouveau habités. Mais entre les 9 000 € mensuels de frais de sécurité, les impayés, le trafic qui subsiste et l’incertitude…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/ils-enquetent-sur-les-personnes-enterrees-sous-x-de-bourgoin-jallieu-a-reventin-vaugris-entre-pistes-et-impasse" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/31AFD2D8-5388-4E96-BB22-AA1711A3FBD1/NW_listB/ils-enquetent-sur-les-personnes-enterrees-sous-x-de-bourgoin-jallieu-a-reventin-vaugris-entre-pistes-et-impasse-1797187722.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Ils “enquêtent” sur les personnes enterrées sous X : de Bourgoin-Jallieu à Reventin-Vaugris, entre pistes et impasse</span>
-      <span class="actus-texte">L'association Assistance et recherche de personnes disparues (ARPD) dispose de 13 “enquêteurs” bénévoles en Isère. Ces derniers tentent de mettre un nom sur les différentes sépultures anonymes dans le…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
