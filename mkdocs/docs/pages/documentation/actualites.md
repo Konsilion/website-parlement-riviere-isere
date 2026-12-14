@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/09/01/les-stats-du-fcg-pour-la-saison-2026-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-callandret-se-hisse-aux-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Les stats du FCG pour la saison 2026-2027 : Callandret se hisse aux sommets</span>
+      <span class="actus-texte">Le FC Grenoble dispute sa huitième saison consécutive en Pro D2. Après chacune des trente journées de championnat, nous vous proposons un focus sur les marqueurs, l'indiscipline et les temps de jeu des…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/14/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/70F31804-37A3-466C-870F-91A9B3C3D11B/NW_listB/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir-1776354099.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F3EA0BA-8A2C-43C8-BF4B-E75A41EE4DE9/NW_listB/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans-1797245416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Annecy. Consacré aux sports de montagne, ce Conseil s’est réuni pour la première fois depuis 14 ans</span>
       <span class="actus-texte">Il n’avait jamais été réuni depuis 2012. Le Conseil supérieur des sports de montagne a tenu une séance plénière le 11 décembre à Annecy. Une manière de relancer cette instance à l’aune des Jeux olympiques…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/coldplay-vivaldi-hans-zimmer-ou-queen-les-concerts-a-la-bougie-arrivent-a-vienne" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DA5CFB91-A3C7-4B12-B667-399D01FC7F28/NW_listB/coldplay-vivaldi-hans-zimmer-ou-queen-les-concerts-a-la-bougie-arrivent-a-vienne-1797244154.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Coldplay, Vivaldi, Hans Zimmer ou Queen : les concerts à la bougie arrivent à Vienne</span>
-      <span class="actus-texte">C’est une nouveauté à Vienne.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
