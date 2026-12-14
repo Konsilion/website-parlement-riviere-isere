@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-une-collision-fait-quatre-blesses-une-voiture-a-echoue-a-cheval-sur-une-glissiere-en-beton" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7FFBBE41-8FF0-4B59-8E10-9808F69C0F17/NW_listB/une-collision-fait-quatre-blesses-une-voiture-a-echoue-a-cheval-sur-une-glissiere-en-beton-1797281322.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une collision fait quatre blessés : une voiture a échoué à cheval sur une glissière en béton</span>
+      <span class="actus-texte">L’accident s’est produit à 13 heures, lundi 14 décembre, sur la RD 1006.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/222DF54A-03ED-4B99-BE57-4D7DB44F0E2E/NW_listB/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour-1797280129.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -154,8 +173,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes au sans-abri</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-aux-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes aux sans-abri</span>
       <span class="actus-texte">Ce lundi, au restaurant Ici Grenoble, près d’une centaine de personnes en situation de précarité ont partagé un repas de Noël offert bénévolement par les équipes de l’établissement et l’association Accueil…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
@@ -213,7 +232,7 @@ hide:
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
-      <span class="actus-texte">Ce lundi après-midi, les sapeurs-pompiers de La Mure sont intervenus pour secourir une jument âgée de 34 ans, coincée dans des arbustes, dans un pré situé à proximité du centre-ville, en bordure de…</span>
+      <span class="actus-texte">Selon un proche de son propriétaire présent sur place, la vétérinaire pense que l’animal a probablement fait un malaise. Compte tenu de son âge et du traumatisme subi, elle pourrait malheureusement être…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -461,25 +480,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A91A3890-0782-484D-BD93-31AC3AADD458/NW_listB/plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique-1797265417.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Plus de 25 millions d’euros pour doter l’hôpital de Saint-Marcellin d’un nouveau plateau technique</span>
       <span class="actus-texte">Un nouveau plateau technique favorisant l’installation d’une IRM et permettant une hausse du nombre de consultations annuelles doit voir le jour, d’ici la fin de la décennie, à l’hôpital de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D94AB5C7-E84F-4949-A719-C0E7AC10FB2C/NW_listB/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu-1797266062.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Un accident fait quatre blessés dont deux graves à Cessieu</span>
-      <span class="actus-texte">Depuis 13 heures, lundi 14 décembre, la RD1006 est fermée à la circulation à hauteur de la commune de Cessieu.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
