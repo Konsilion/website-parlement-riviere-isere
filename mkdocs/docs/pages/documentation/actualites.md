@@ -133,6 +133,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/14/isere-plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A91A3890-0782-484D-BD93-31AC3AADD458/NW_listB/plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique-1797265417.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Plus de 25 millions d’euros pour doter l’hôpital de Saint-Marcellin d’un nouveau plateau technique</span>
+      <span class="actus-texte">Un nouveau plateau technique favorisant l’installation d’une IRM et permettant une hausse du nombre de consultations annuelles doit voir le jour, d’ici la fin de la décennie, à l’hôpital de…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-la-perte-du-pouvoir-d-achat-ne-va-pas-dans-le-sens-de-la-cause-animale-l-abandon-des-animaux-un-phenomene-qui-depasse-la-periode-des-fetes" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6D356BF-3E38-449A-9CCF-DA3F6F19A6BC/NW_listB/la-perte-du-pouvoir-d-achat-ne-va-pas-dans-le-sens-de-la-cause-animale-l-abandon-des-animaux-un-phenomene-qui-depasse-la-periode-des-fetes-1689237565.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « La perte du pouvoir d’achat ne va pas dans le sens de la cause animale » : l’abandon des animaux, un phénomène qui dépasse la période des fêtes</span>
+      <span class="actus-texte">Chaque année, le nombre d’animaux abandonnés est revu à la hausse.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/09/01/les-stats-du-fcg-pour-la-saison-2026-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-callandret-se-hisse-aux-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -439,7 +477,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA924F9-EDC2-4D90-84B1-C1191DD2DFFB/NW_listB/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec-1797247153.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA924F9-EDC2-4D90-84B1-C1191DD2DFFB/NW_listB/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec-1797265020.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bernin. Intelligence artificielle : « Produire » et « continuer d’innover », les deux défis de Soitec</span>
       <span class="actus-texte">Directeur général de Soitec depuis avril dernier, Laurent Rémont doit mener une réorganisation de l’entreprise iséroise spécialisée dans la production de matériaux semi-conducteurs pour répondre aux…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -461,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/53A8BA10-263A-4407-A0CA-5A5D48D3F5DF/NW_listB/fier-d-avoir-pu-porter-le-maillot-une-ancienne-pepite-du-fcg-debute-chez-les-pros-a-17-ans-avec-pau-1797198133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - coupe d’Europe. « Fier d’avoir pu porter le maillot » : une ancienne pépite du FCG débute chez les pros à 17 ans avec Pau</span>
       <span class="actus-texte">Formé à Voiron puis au FC Grenoble, Gaël Totele (pas encore 18 ans) a disputé son premier match professionnel, ce week-end avec le Section Paloise, en Champions Cup.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/saint-hilaire-du-rosier-un-octogenaire-legerement-brule-dans-l-incendie-de-sa-maison" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40FE56A5-1803-4BEA-92C1-AB17C6B05EDC/NW_listB/saint-hilaire-du-rosier-un-octogenaire-legerement-brule-dans-l-incendie-de-sa-maison-1797246345.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Saint-Hilaire-du-Rosier : un octogénaire légèrement brûlé dans l'incendie de sa maison</span>
-      <span class="actus-texte">Un incendie s'est déclaré, dans des circonstances indéterminées, peu après 10 heures ce lundi 14 décembre, dans une maison située dans le quartier de la gare à Saint-Hilaire-du-Rosier.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/17E0EB0C-C6D3-488E-B622-2F524A342CEC/NW_listB/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis-1797246476.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ils vivent dans un complexe industriel désaffecté : un an après la fermeture des Aciéries, l’avenir reste flou à Bonpertuis</span>
       <span class="actus-texte">Il y a plus d’un an, la lumière s’est éteinte dans leur quartier de Bonpertuis. Placées en liquidation judiciaire, les Aciéries étaient au centre de tout : de l’éclairage au déneigement des voiries. Pour…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F3EA0BA-8A2C-43C8-BF4B-E75A41EE4DE9/NW_listB/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans-1797245416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Annecy. Consacré aux sports de montagne, ce Conseil s’est réuni pour la première fois depuis 14 ans</span>
-      <span class="actus-texte">Il n’avait jamais été réuni depuis 2012. Le Conseil supérieur des sports de montagne a tenu une séance plénière le 11 décembre à Annecy. Une manière de relancer cette instance à l’aune des Jeux olympiques…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
