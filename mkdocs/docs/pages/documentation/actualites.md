@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/interpelle-apres-un-refus-d-obtemperer-et-une-course-poursuite-avec-la-police" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/697F29ED-71C6-4CCF-ABCA-4FE189FD524F/NW_listB/interpelle-apres-un-refus-d-obtemperer-et-une-course-poursuite-avec-la-police-1797241107.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Interpellé après un refus d’obtempérer et une course-poursuite avec la police</span>
+      <span class="actus-texte">Le suspect, âgé de 26 ans, était au volant d’une voiture volée qui avait servi à commettre plusieurs délits dans l’agglomération.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2023/07/24/comment-choisir-ses-lunettes-ou-son-masque-de-ski" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3514DA19-8149-4AC8-89C2-DCD98D83831D/NW_listB/au-ski-porter-de-simples-lunettes-de-soleil-ne-suffit-pas-toujours-voici-comment-bien-proteger-ses-yeux-sur-les-pistes-1689673884.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -157,6 +176,25 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/55BB96ED-D3FC-49D6-B0BE-9AD68733AB01/NW_listB/il-avait-oublie-pres-de-5-kilos-de-drogue-dans-un-airbnb-1797239970.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. Il avait oublié près de 5 kilos de drogue dans un Airbnb</span>
       <span class="actus-texte">C’est parce qu’il était menacé par le jeune homme de 17 ans qui disait vouloir récupérer un sac contenant une grosse somme d’argent dans le logement qu’il avait loué la veille, que le service de…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-reunion-de-cloture-de-latlas-de-la-biodiversite-communale-ndeg2" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">La réunion de clôture de l’Atlas de la biodiversité communale n°2</span>
+      <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC2. Ce temps d’échange convivial…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -475,28 +513,9 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/bis-repetita-pour-bassin-de-crussol-encore-vainqueur-du-match-rejoue-contre-saint-marcellin" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89448823-0AC4-4370-B681-65EFA0DED5CD/NW_listB/bis-repetita-pour-bassin-de-crussol-encore-vainqueur-du-match-rejoue-contre-saint-marcellin-1797203326.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Fédérale 3. Bis repetita pour Bassin de Crussol, encore vainqueur du match rejoué contre Saint-Marcellin</span>
-      <span class="actus-texte">Lors de ce match de la 6e journée de Fédérale 3, que les deux équipes ont dû rejouer ce dimanche à la suite d’un malheureux imbroglio, le Bassin de Crussol s’est de nouveau imposé (36-33) face à…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797192447.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797241011.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
       <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
@@ -2722,25 +2741,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/img_20260603_093512026_hdr-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Chantier participatif en Chartreuse : des plantations pour les bourdons !</span>
       <span class="actus-texte">mardi 10 novembre 2026 - 9h-17h Le Sappey en Chartreuse - Envie de participer de façon concrète pour préserver les pollinisateurs en Chartreuse ? Rejoignez-nous pour une journée de chantier participatif au…</span>
-      <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-10-26">
-    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/resultat-concours-des-prairies-fleuries" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Résultat du concours des Prairies fleuries</span>
-      <span class="actus-texte">Résultat du concours des Prairies fleuries r_bruyere lun, 26/10/2026 - 11:49 Texte Un grand bravo à Éric, Aurélien et Romane Bernard-Guelle du GAEC de Cybèle (Montaud), lauréats du concours local des…</span>
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
