@@ -132,6 +132,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/cet-hiver-montez-en-station-sans-prendre-le-volant/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Cet hiver, montez en station sans prendre le volant !</span>
+      <span class="actus-texte">Se rendre en station l’esprit léger, sans se soucier de l’état des routes ni des problèmes de stationnement à l’arrivée, c’est possible du 19 décembre au 11 avril avec les lignes Destinations Neige à…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/apres-eric-piolle-laurence-ruffin-soutiendra-t-elle-a-son-tour-jean-luc-melenchon" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24120CA9-1F86-4B71-86A0-CCBC3526B6CB/NW_listB/apres-eric-piolle-laurence-ruffin-soutiendra-t-elle-a-son-tour-jean-luc-melenchon-1797252589.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Présidentielle 2027. Après Éric Piolle, Laurence Ruffin soutiendra-t-elle à son tour Jean-Luc Mélenchon ?</span>
+      <span class="actus-texte">Après l’accord entre Les Écologistes et La France insoumise pour la présidentielle et les législatives, et alors que son premier adjoint a annoncé ce week-end soutenir Jean-Luc Mélenchon, la maire de…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/motions-de-censure-votre-depute-a-t-il-vote-pour-renverser-le-gouvernement-de-sebastien-lecornu" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -537,25 +575,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BC7D3D12-CE4A-4C65-B6FB-8962B6BEAE1B/NW_listB/pour-cet-elu-cgt-les-francais-ne-sont-pas-representes-par-les-candidats-1797178216.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Corentin, 29 ans. Pour cet élu CGT, « les Français ne sont pas représentés » par les candidats</span>
       <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, étape en Isère, dans l’agglomération roussillonnaise, là où se trouve la plus grande plateforme chimique de France. Corentin Maillet y travaille…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/14/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1EB78E97-2989-4B01-A001-8989FA10F9B2/NW_listB/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe-1797191719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Snowboardcross - Coupe du monde. « C’est de plus en plus dans ma tête » : victorieuse à Cervinia, Julia Nirani-Pereira « rêve » d'un gros globe</span>
-      <span class="actus-texte">Victorieuse ce dimanche à Cervinia (Italie), Julia Nirani-Pereira a décroché son premier maillot jaune de leader de la Coupe du monde. Comme Aidan Chollet, vainqueur la veille, la Française a fait du gros…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1462,25 +1481,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-30">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/le-12-decembre-decouvrez-les-metiers-du-sport/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">le 12 décembre, découvrez les métiers du sport !</span>
-      <span class="actus-texte">Que vous soyez un actif, un jeune en réflexion sur votre orientation ou tout simplement curieux d’en savoir plus sur les métiers du sport, c’est la date à ne pas manquer ! Avec le soutien du Pays…</span>
-      <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.arlysere.fr/thermokit/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
@@ -1715,6 +1715,25 @@ hide:
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/cc/723_073_1200x800-actu-siteGAM.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Combattre le masculinisme pour faire reculer les violences faites aux femmes</span>
       <span class="actus-texte">La lutte contre le masculinisme est mise en lumière à l'occasion de la journée internationale de lutte contre les violences faites aux femmes.</span>
+      <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-24">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/le-12-decembre-decouvrez-les-metiers-du-sport/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">le 12 décembre, découvrez les métiers du sport !</span>
+      <span class="actus-texte">Que vous soyez un actif, un jeune en réflexion sur votre orientation ou tout simplement curieux d’en savoir plus sur les métiers du sport, c’est la date à ne pas manquer ! Avec le soutien du Pays…</span>
       <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2267,25 +2286,6 @@ hide:
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
       <span class="actus-texte">Afin d'accompagner au mieux les acteurs des territoires face aux défis de l'eau et du changement climatique, l’agence de l’eau produit et diffuse régulièrement des guides méthodologiques, fiches de retour…</span>
       <span class="actus-pied"><span class="actus-date">9 novembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-09">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/participez-a-la-serd-du-20-au-28-novembre/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Participez à la SERD du 21 au 29 novembre</span>
-      <span class="actus-texte">Cette année, la Semaine Européenne de la Réduction des Déchets (SERD 2026), vous invite repenser habitudes, à questionner nos besoins réels et à imaginer des modes de production plus responsables. Le Pays…</span>
-      <span class="actus-pied"><span class="actus-date">9 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
