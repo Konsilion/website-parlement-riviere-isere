@@ -137,7 +137,7 @@ hide:
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797281708.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Deux morts dont un conducteur de 17 ans : l’adolescent était titulaire du permis de conduire depuis quelques jours seulement</span>
-      <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin deux journées. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
+      <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin de journée. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
