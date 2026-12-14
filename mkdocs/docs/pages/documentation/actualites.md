@@ -70,7 +70,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">228</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">236</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -120,6 +120,63 @@ hide:
       <span class="actus-titre">La Déclaration des droits de la rivière Isère</span>
       <span class="actus-texte">Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</span>
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/21E8D294-260B-4DBF-A449-2A1FFB1DA8E8/NW_listB/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu-1797256328.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un accident fait quatre blessés dont deux graves à Cessieu</span>
+      <span class="actus-texte">Depuis 13 heures, lundi 14 décembre, la RD1006 est fermée à la circulation à hauteur de la commune de Cessieu.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-voiron-le-kiwanis-un-nouveau-club-au-service-des-enfants-du-territoire" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41459F7F-4BC1-4EA7-BFB4-35FC2D4EBA47/NW_listB/kiwanis-voiron-chartreuse-un-nouveau-club-au-service-des-enfants-du-territoire-1797256126.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Kiwanis Voiron-Chartreuse, un nouveau club au service des enfants du territoire</span>
+      <span class="actus-texte">Le Voironnais Jean-Pierre Marcou a entrepris la création du club Kiwanis Voiron-Chartreuse, qui sera officialisée lorsqu’il atteindra les 15 membres. Une association à visée humanitaire qui souhaite…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/je-voulais-m-en-sortir-percute-par-une-voiture-en-2013-alan-massoubre-revit-malgre-la-douleur" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/83A85CAB-1DCF-4283-97D8-11BD99116AD7/NW_listB/je-voulais-m-en-sortir-percute-par-une-voiture-en-2013-alan-massoubre-revit-malgre-la-douleur-1797256457.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Je voulais m’en sortir » : percuté par une voiture en 2013, Alan Massoubre revit malgré la douleur</span>
+      <span class="actus-texte">Retrouvé gravement blessé sur une chaussée de la RD 17 à la sortie de Villages-du-Lac-de-Paladru dans la nuit du 14 au 15 décembre 2013, Alan Massoubre retrace son parcours depuis cet accident. Désormais…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -531,25 +588,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/le-retour-du-derby-de-la-boue-et-un-match-verrouille-voiron-et-vinay-ont-regale-les-puristes-du-rugby" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/93F0299F-2A7F-44A3-9612-1804FB0B04F4/NW_listB/le-retour-du-derby-de-la-boue-et-un-match-verrouille-voiron-et-vinay-ont-regale-les-puristes-du-rugby-1797188101.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">En images. Le retour du derby, de la boue et un match verrouillé : Voiron et Vinay ont régalé les puristes du rugby</span>
-      <span class="actus-texte">Après une saison séparés, le SO Voiron et l'US Vinay (de retour après un passage en Fédérale 1) ont profité de ce dernier week-end de rugby avant les Fêtes pour se retrouver, en Fédérale 2. Devant une…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.arlysere.fr/osez-la-cohabitation-intergenerationnelle-solidaire/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
@@ -575,44 +613,6 @@ hide:
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/plan_aerien_tullins.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">À Tullins, la digue de l’Isère va faire l’objet de travaux de confortement</span>
       <span class="actus-texte">Un diagnostic réalisé sur la digue rive droite de l’Isère, à Tullins, a mis en évidence une fragilisation du talus à la suite de travaux réalisés sur une parcelle privée riveraine. Des travaux de remise en…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/corentin-29-ans-les-francais-ne-sont-pas-representes" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BC7D3D12-CE4A-4C65-B6FB-8962B6BEAE1B/NW_listB/pour-cet-elu-cgt-les-francais-ne-sont-pas-representes-par-les-candidats-1797178216.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Corentin, 29 ans. Pour cet élu CGT, « les Français ne sont pas représentés » par les candidats</span>
-      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, étape en Isère, dans l’agglomération roussillonnaise, là où se trouve la plus grande plateforme chimique de France. Corentin Maillet y travaille…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/gangrene-par-le-narcotrafic-il-avait-ete-ferme-il-y-a-deux-ans-le-carrare-a-rouvert-mais-les-coproprietaires-restent-dans-l-impasse" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/929C2A1D-4046-4B4D-AEB4-2A56BF21F222/NW_listB/gangrene-par-le-narcotrafic-il-avait-ete-ferme-il-y-a-deux-ans-le-carrare-a-rouvert-mais-les-coproprietaires-restent-dans-l-impasse-1797191924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Échirolles. Gangrené par le narcotrafic, il avait été fermé il y a deux ans : Le Carrare a rouvert, mais les copropriétaires restent dans l’impasse</span>
-      <span class="actus-texte">Environ 30 % des 82 logements de cette résidence fermée il y a deux ans sont à nouveau habités. Mais entre les 9 000 € mensuels de frais de sécurité, les impayés, le trafic qui subsiste et l’incertitude…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1140,12 +1140,12 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-03">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152394/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains-pour-faire-face-aux-defis-du-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152399/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains?xtor=RSS-2" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Mieux intégrer l’eau dans la planification et les aménagements urbains pour faire face aux défis du changement climatique</span>
+      <span class="actus-titre">Mieux intégrer l’eau dans la planification et les aménagements urbains</span>
       <span class="actus-texte">L’eau est essentielle à la vie et à l’attractivité des territoires. Pourtant, les tensions sur l’approvisionnement en eau potable étaient encore d’actualité en France cet automne, tandis que 6 millions de…</span>
-      <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
+      <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3116,6 +3116,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152035/fr/le-comite-de-bassin-rhone-mediterranee-se-reunit-dans-un-contexte-hydrologique-degrade?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Le comité de bassin Rhône-Méditerranée se réunit dans un contexte hydrologique dégradé</span>
+      <span class="actus-texte">Le comité de bassin Rhône-Méditerranée s’est réuni, ce jeudi 8 octobre 2026, sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence d’Étienne GUYOT…</span>
+      <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
@@ -3647,6 +3666,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-08-24">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151694/fr/emmanuel-donnaint-nouveau-directeur-en-rhone-alpes-de-l-agence-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Emmanuel Donnaint, nouveau directeur en Rhône-Alpes de l’agence de l’eau</span>
+      <span class="actus-texte">Emmanuel Donnaint, ingénieur divisionnaire de l’Industrie et des Mines, est le nouveau directeur de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Lyon depuis le 1er juillet dernier. Il…</span>
+      <span class="actus-pied"><span class="actus-date">24 août 2026</span><span class="actus-sous-tag">Communiqués</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-23">
     <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28212/2613-ma-toute-petite-ecole-le-film-tourne-en-haute-tarentaise-bientot-au-cinema.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-0">CC Haute Tarentaise</span>
@@ -3838,6 +3876,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151504/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-preserver-les-ressources-en-eau-face-au-changement-climatique?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour préserver les ressources en eau face au changement climatique</span>
+      <span class="actus-texte">Catherine Lagneau, Présidente-Directrice générale du BRGM (Bureau de Recherches Géologiques et Minières) et Nicolas Mourlon, Directeur général de l’Agence de l’eau Rhône Méditerranée Corse ont signé le 9…</span>
+      <span class="actus-pied"><span class="actus-date">16 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
@@ -3857,12 +3914,12 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-03">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151375/fr/conseil-d-administration-de-l-agence-de-l-eau-bilan-2025-et-vote-du-budget-rectificatif-2026?xtor=RSS-1" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151377/fr/conseil-d-administration-de-l-agence-de-l-eau-bilan-2025-et-vote-du-budget-rectificatif-2026-pour-la-gestion-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Conseil d’administration de l’agence de l'eau : bilan 2025 et vote du budget rectificatif 2026</span>
+      <span class="actus-titre">Conseil d’administration de l’agence de l'eau : bilan 2025 et vote du budget rectificatif 2026 pour la gestion de l’eau</span>
       <span class="actus-texte">Ce vendredi 3 juillet, le conseil d’administration de l’agence de l’eau Rhône Méditerranée Corse s’est réuni pour la première fois sous la présidence du préfet Etienne Guyot, préfet de la région…</span>
-      <span class="actus-pied"><span class="actus-date">3 juillet 2026</span><span class="actus-sous-tag">Actualités</span></span>
+      <span class="actus-pied"><span class="actus-date">3 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3882,6 +3939,25 @@ hide:
       <span class="actus-titre">ALLER-RETOUR : un projet franco-italien pour améliorer les déplacements en montagne</span>
       <span class="actus-texte">Le mercredi 25 juin 2026, les partenaires du projet ALCOTRA ALLER-RETOUR se sont réunis pour lancer officiellement cette coopération franco-italienne dédiée à la mobilité durable. Pendant deux ans, les…</span>
       <span class="actus-pied"><span class="actus-date">2 juillet 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151367/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-dans-les-territoires?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau dans les territoires</span>
+      <span class="actus-texte">Réuni ce jour sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence de Etienne GUYOT, préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur du…</span>
+      <span class="actus-pied"><span class="actus-date">2 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -4009,12 +4085,50 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151248/fr/l-agence-de-l-eau-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">L’agence de l’eau dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
+      <span class="actus-texte">L’agence de l’eau récompense tous les 2 ans les acteurs des territoires engagés dans la préservation de leurs milieux aquatiques en décernant la distinction "Rivière en bon état" aux cours d’eau des…</span>
+      <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L’agence de l’eau Rhône Méditerranée Corse dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
       <span class="actus-texte">L’agence de l’eau récompense tous les 2 ans les acteurs des territoires engagés dans la préservation de leurs milieux aquatiques en décernant la distinction "Rivière en bon état" aux cours d’eau des…</span>
       <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Actualités</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151022/fr/plan-de-bassin-d-adaptation-au-changement-climatique-amplifier-massivement-l-action?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Plan de bassin d'adaptation au changement climatique : amplifier massivement l'action</span>
+      <span class="actus-texte">Le changement climatique impacte fortement les ressources en eau et les milieux aquatiques, en particulier sur le bassin Rhône-Méditerranée qui couvre le quart sud-est de la France. Tous les territoires…</span>
+      <span class="actus-pied"><span class="actus-date">16 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -4218,12 +4332,50 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-21">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150740/fr/julie-colomb-est-la-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Julie Colomb est la nouvelle directrice de l'agence de l'eau à Montpellier</span>
+      <span class="actus-texte">Julie Colomb, ingénieure en chef des ponts, des eaux et des forêts, est la nouvelle directrice de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Montpellier depuis le 16 mars dernier. Elle…</span>
+      <span class="actus-pied"><span class="actus-date">21 avril 2026</span><span class="actus-sous-tag">Communiqués</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-21">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150733/fr/julie-colomb-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Julie Colomb, nouvelle directrice de l’agence de l’eau à Montpellier</span>
       <span class="actus-texte">Julie Colomb, ingénieure en chef des ponts, des eaux et des forêts, est la nouvelle directrice de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Montpellier depuis le 16 mars dernier. Elle…</span>
       <span class="actus-pied"><span class="actus-date">21 avril 2026</span><span class="actus-sous-tag">Actualités</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-16">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150713/fr/l-agence-de-l-eau-soutient-27-projets-de-paiements-pour-services-environnementaux?xtor=RSS-2" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">L'agence de l'eau soutient 27 projets de paiements pour services environnementaux</span>
+      <span class="actus-texte">L’agence de l’eau a sélectionné 27 projets de Paiements pour Services Environnementaux (PSE), portés majoritairement par des collectivités. Ces dernières auront pour rôle d’accompagner les exploitations…</span>
+      <span class="actus-pied"><span class="actus-date">16 avril 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
