@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://symbhi.fr/a-tullins-la-digue-de-lisere-va-faire-lobjet-de-travaux-de-confortement/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/plan_aerien_tullins.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">À Tullins, la digue de l’Isère va faire l’objet de travaux de confortement</span>
+      <span class="actus-texte">Un diagnostic réalisé sur la digue rive droite de l’Isère, à Tullins, a mis en évidence une fragilisation du talus à la suite de travaux réalisés sur une parcelle privée riveraine. Des travaux de remise en…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/corentin-29-ans-les-francais-ne-sont-pas-representes" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -3140,25 +3159,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-bievre-est.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Délais paiement factures eau</span>
       <span class="actus-texte">Pour les factures d’eau reçues en boîtes aux lettres après le 12 octobre, la date d’échéance pour le règlement est exceptionnellement fixée au 15 novembre, contrairement à la date du 23 octobre indiquée…</span>
-      <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://symbhi.fr/schema-damenagement-de-la-romanche-ou-en-est-on/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
-      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2021/03/p1000773-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Schéma d’aménagement de la Romanche : où en est-on ?</span>
-      <span class="actus-texte">Le diagnostic est posé, un scénario d'aménagement est à l'étude. Explications sur une démarche engagée depuis 2023 pour réduire les risques d'inondation et mieux prendre en compte les rivières du territoire</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
