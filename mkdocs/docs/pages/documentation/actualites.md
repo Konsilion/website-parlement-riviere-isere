@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/eric-medeiros-nous-avons-des-valeurs-et-une-culture-qui-nous-permet-de-nous-challenger-meme-dans-la-souffrance" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1977CDCF-AECA-4424-97A1-22DBF5E50105/NW_listB/eric-medeiros-l-entraineur-de-villard-de-lans-sur-la-mauvaise-serie-des-ours-un-passage-difficile-1797261606.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Division 1. Eric Medeiros, l'entraîneur de Villard-de-Lans, sur la mauvaise série des Ours : « Un passage difficile »</span>
+      <span class="actus-texte">Alors que la Division 1 a repris ses droits depuis mardi soir après une dizaine de jours sans match, les Ours de Villard-de-Lans veulent profiter de ce retour à la compétition pour engranger des points…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/14/isere-plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A91A3890-0782-484D-BD93-31AC3AADD458/NW_listB/plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique-1797265417.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -306,7 +325,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/21E8D294-260B-4DBF-A449-2A1FFB1DA8E8/NW_listB/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu-1797256328.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D94AB5C7-E84F-4949-A719-C0E7AC10FB2C/NW_listB/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu-1797266062.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Un accident fait quatre blessés dont deux graves à Cessieu</span>
       <span class="actus-texte">Depuis 13 heures, lundi 14 décembre, la RD1006 est fermée à la circulation à hauteur de la commune de Cessieu.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA924F9-EDC2-4D90-84B1-C1191DD2DFFB/NW_listB/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec-1797265020.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bernin. Intelligence artificielle : « Produire » et « continuer d’innover », les deux défis de Soitec</span>
       <span class="actus-texte">Directeur général de Soitec depuis avril dernier, Laurent Rémont doit mener une réorganisation de l’entreprise iséroise spécialisée dans la production de matériaux semi-conducteurs pour répondre aux…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/fier-d-avoir-pu-porter-le-maillot-une-ancienne-pepite-du-fcg-debute-chez-les-pros-a-17-ans-avec-pau" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/53A8BA10-263A-4407-A0CA-5A5D48D3F5DF/NW_listB/fier-d-avoir-pu-porter-le-maillot-une-ancienne-pepite-du-fcg-debute-chez-les-pros-a-17-ans-avec-pau-1797198133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - coupe d’Europe. « Fier d’avoir pu porter le maillot » : une ancienne pépite du FCG débute chez les pros à 17 ans avec Pau</span>
-      <span class="actus-texte">Formé à Voiron puis au FC Grenoble, Gaël Totele (pas encore 18 ans) a disputé son premier match professionnel, ce week-end avec le Section Paloise, en Champions Cup.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
