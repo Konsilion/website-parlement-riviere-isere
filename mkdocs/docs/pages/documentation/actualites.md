@@ -133,6 +133,63 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/saint-hilaire-du-rosier-un-octogenaire-legerement-brule-dans-l-incendie-de-sa-maison" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40FE56A5-1803-4BEA-92C1-AB17C6B05EDC/NW_listB/saint-hilaire-du-rosier-un-octogenaire-legerement-brule-dans-l-incendie-de-sa-maison-1797246345.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Saint-Hilaire-du-Rosier : un octogénaire légèrement brûlé dans l'incendie de sa maison</span>
+      <span class="actus-texte">Un incendie s'est déclaré, dans des circonstances indéterminées, peu après 10 heures ce lundi 14 décembre, dans une maison située dans le quartier de la gare à Saint-Hilaire-du-Rosier.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/fier-d-avoir-pu-porter-le-maillot-une-ancienne-pepite-du-fcg-debute-chez-les-pros-a-17-ans-avec-pau" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/53A8BA10-263A-4407-A0CA-5A5D48D3F5DF/NW_listB/fier-d-avoir-pu-porter-le-maillot-une-ancienne-pepite-du-fcg-debute-chez-les-pros-a-17-ans-avec-pau-1797198133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - coupe d’Europe. « Fier d’avoir pu porter le maillot » : une ancienne pépite du FCG débute chez les pros à 17 ans avec Pau</span>
+      <span class="actus-texte">Formé à Voiron puis au FC Grenoble, Gaël Totele (pas encore 18 ans) a disputé son premier match professionnel, ce week-end avec le Section Paloise, en Champions Cup.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/grande-region-grenobloise-les-acteurs-de-lalimentation-font-reseau" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Grande région grenobloise : les acteurs de l’alimentation font réseau</span>
+      <span class="actus-texte">Grande région grenobloise : les acteurs de l’alimentation font réseau r_bruyere lun, 14/12/2026 - 12:04 Texte Conseil inter-territorial de l’alimentation : l’élevage et les initiatives locales au cœur des…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F3EA0BA-8A2C-43C8-BF4B-E75A41EE4DE9/NW_listB/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans-1797245416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -532,49 +589,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/grenoble-n-a-pas-tremble" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/969CA306-0C35-4A14-A394-28CAEE181F1A/NW_listB/le-gf38-n-a-pas-tremble-contre-un-club-de-regional-1-et-se-qualifie-pour-les-16es-de-finales-1797201960.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Coupe de France féminine. Le GF38 n'a pas tremblé contre un club de Régional 1 et se qualifie pour les 16es de finales</span>
-      <span class="actus-texte">En s’imposant 3-0 ce dimanche face à l’AS Saint-Martin-en-Haut (Régional 1), le GF38 poursuit son parcours en Coupe de France et s’est qualifié pour les 16es de finale.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797241011.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
       <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797203818.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « C’était très violent » : une femme de 79 ans agressée en pleine rue à Vienne samedi après-midi</span>
-      <span class="actus-texte">L’individu a essayé de lui arracher un collier puis son téléphone, et l’a traînée par terre devant de nombreux témoins. Il a rapidement été interpellé par la police.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1924,25 +1943,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La reproduction des grands rapaces, ça commence !</span>
       <span class="actus-texte">La reproduction des grands rapaces, ça commence ! r_bruyere jeu, 19/11/2026 - 18:19 Texte Avec ses nombreuses parois rocheuses, le Vercors accueille plusieurs espèces dites « rupestres », dont le cycle de…</span>
-      <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
-    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/formation-collectivites-Lizmap" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Consultation du cadastre | Formation des collectivités</span>
-      <span class="actus-texte">Consultation du cadastre | Formation des collectivités r_bruyere jeu, 19/11/2026 - 17:57 Texte Consultation du cadastre : place à l'outil libre Lizmap ! Durant les mois d'octobre et de novembre, le Parc a…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
