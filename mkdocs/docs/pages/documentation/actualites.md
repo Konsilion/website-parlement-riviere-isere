@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/08/17/gf38-vidal-diaby-olliero-qui-sera-le-meilleur-joueur-de-la-saison" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C1BE472C-C291-45AD-8F7A-CCC27E4EDE94/NW_listB/gf38-dans-le-marasme-clement-vidal-reste-n-1-qui-sera-le-meilleur-joueur-de-la-saison-1796477935.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. GF38 : dans le marasme, Clément Vidal reste n°1... Qui sera le meilleur joueur de la saison ?</span>
+      <span class="actus-texte">Tout au long de la saison, les joueurs du GF38 sont notés par Le Dauphiné Libéré après chacun de leur match de Ligue 2. Voici les notes moyennes des Isérois.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/interpelle-apres-un-refus-d-obtemperer-et-une-course-poursuite-avec-la-police" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/697F29ED-71C6-4CCF-ABCA-4FE189FD524F/NW_listB/interpelle-apres-un-refus-d-obtemperer-et-une-course-poursuite-avec-la-police-1797241107.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B9847967-2023-4B39-8476-8CCBCEB4AAE5/NW_listB/une-victoire-et-le-bonus-offensif-les-saint-jeannais-s-offrent-un-cadeau-de-noel-avant-l-heure-contre-andrezieux-boutheon-1797201662.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Fédérale 2. Une victoire et le bonus offensif : les Saint-Jeannais s'offrent un cadeau de Noël avant l'heure contre Andrézieux-Bouthéon</span>
       <span class="actus-texte">Les Saint-Jeannais voulaient basculer dans le positif après la défaite concédée à Meyzieu (30-27). C’est chose faite ce dimanche à domicile face à Andrézieux-Bouthéon (31-6). Le RCSJ repart même avec le…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/voiron-est-venu-a-bout-de-vinay" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/08191900-7DF5-4683-BB2B-779E58346467/NW_listB/decu-de-perdre-le-derby-un-petit-point-separe-voiron-de-vinay-1797201663.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Fédérale 2. « Déçu de perdre le derby » : un petit point sépare Voiron de Vinay</span>
-      <span class="actus-texte">Plus de 2 000 spectateurs avaient pris place dimanche dans l’enceinte de Géo-Martin pour un derby entre Voiron et Vinay. Dans une ambiance chaleureuse, ce sont finalement ces premiers qui ont arraché la…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
