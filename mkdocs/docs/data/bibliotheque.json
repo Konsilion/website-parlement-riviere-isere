@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-14T14:37:13+01:00",
+ "genere_le": "2026-12-14T14:52:13+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 95,
+ "count": 96,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 58
+   "items_total": 59
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -99,8 +99,8 @@
     "Etudes & Rapports",
     "MEPAG"
    ],
-   "items": 1,
-   "items_total": 1
+   "items": 2,
+   "items_total": 2
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1751,6 +1751,36 @@
    "editeur": "",
    "revue": "",
    "langue": "fr",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "6BA975T8",
+   "titre": "Sécheresses historiques : Panel de sources",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Alexis Metzger",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
    "dossier": "Etudes & Rapports › MEPAG",
    "dossier_id": "etudes-rapports-mepag",
    "dossier_chemin": [
