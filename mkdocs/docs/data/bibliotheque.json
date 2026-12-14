@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T15:37:12+01:00",
+ "genere_le": "2026-12-14T15:52:12+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
  "count": 101,
@@ -1424,7 +1424,7 @@
    "date": "Mars 2025",
    "annee": 2025,
    "resume": "Rapport détaillé des résultats de l'étude prospective sur la ressource en eau et le changement climatique en Isère, à l'échelle du périmètre de l'étude (le département). Il réunit deux volets : la fiche technique du diagnostic hydroclimatique — évolution passée du climat et de la ressource en eau, puis projections futures selon les scénarios d'émissions du groupe d'experts intergouvernemental sur le climat (GIEC) — et le rapport d'analyse des grands enjeux de gestion de l'eau face au changement climatique, avec leur degré de consensus. L'étude s'inscrit dans la politique de transition écologique du Département (axe 4.1 d'« Isère durable », septembre 2024), face aux évolutions de la ressource : sécheresses, baisse des débits des cours d'eau et des nappes.\n\nSes objectifs : partager les grands enjeux de la gestion de l'eau face au changement climatique, objectiver la vulnérabilité des territoires et des usages, et diffuser ces informations pour susciter le passage à l'action. Le Département s'y positionne en facilitateur de la connaissance, pour appuyer les structures gemapiennes (celles qui gèrent les rivières et préviennent les inondations), les collectivités en charge du petit cycle de l'eau (l'eau potable et sa gestion) et les usagers économiques. Les résultats sont déclinés pour chacun des bassins versants de l'étude.",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/i8aiqSJKMKK7WDL",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese_perimetre-etude.pdf",
    "editeur": "",
    "revue": "",
    "langue": "fr",
@@ -1444,9 +1444,7 @@
     "etudes-rapports-departement-de-l-isere",
     "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude"
    ],
-   "tags": [
-    "google_drive"
-   ],
+   "tags": [],
    "date_ajout": "2026-08-19"
   },
   {
