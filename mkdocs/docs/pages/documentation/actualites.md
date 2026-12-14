@@ -75,13 +75,13 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
-  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/actualites/" target="_blank" rel="noopener">
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://merlin.fne.asso.fr/civicrm/mailing/view?reset=1&amp;id=5633&amp;cid=259973&amp;cs=0203d847b13ffd8ef144f8bb5a061f67_1796949533_360" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Une veille de l'eau et de la rivière sur le site</span>
-      <span class="actus-texte">La page Actualités rassemble les publications de seize sources du bassin de l'Isère, de l'Agence de l'eau aux collectivités, en passant par le SYMBHI et le Parc du Vercors. Chaque visiteur choisit ses…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+      <span class="actus-titre">Consultation publique gestion quantitative de l’eau</span>
+      <span class="actus-texte">Une consultation publique est en cours sur le site du ministère concernant un projet de décret sur la gestion quantitative de l'eau, héritage de la regrettable "Loi d'Urgence Agricole".</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -120,6 +120,44 @@ hide:
       <span class="actus-titre">La Déclaration des droits de la rivière Isère</span>
       <span class="actus-texte">Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</span>
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/14/isere-grenoble-accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/221FEA6B-DB79-47C7-A0C8-62D1AA1FFF25/NW_listB/accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas-1797269355.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Accusé de créer un « blocage institutionnel » à l’UGA, Yassine Lakhnech ne « démissionnera pas »</span>
+      <span class="actus-texte">Il se dit qu’il est de plus en plus isolé à la tête de l’université Grenoble Alpes (UGA). Critiqué par ses opposants politiques, Yassine Lakhnech assure pourtant que l’institution fonctionne bien. Il…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/isere-vif-le-nouvel-accueil-de-la-mairie-ouvre-ce-mercredi" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4B0D7D3-60A1-4224-A59F-04FD47C2E545/NW_listB/le-nouvel-accueil-de-la-mairie-ouvre-ce-mercredi-1797269965.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vif. Le nouvel accueil de la mairie ouvre ce mercredi !</span>
+      <span class="actus-texte">La livraison était attendue pour la rentrée 2025. Il aura finalement fallu attendre plus d’une année supplémentaire pour que le nouvel accueil de la mairie voie le jour. Le chantier est terminé, et les…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -399,49 +437,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/municipalite-1-217-592-de-subventions-pour-les-associations" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BB05DD76-A63F-498B-97B7-6D25C3875DDE/NW_listB/1-217-592-de-subventions-pour-les-associations-de-la-ville-1797256752.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. 1 217 592 € de subventions pour les associations de la ville</span>
-      <span class="actus-texte">Les fêtes de fin d’année se profilent et les associations berjalliennes vont recevoir leurs étrennes de la part de la municipalité. Les élus ont voté, jeudi 10 décembre, les subventions à verser aux…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D94AB5C7-E84F-4949-A719-C0E7AC10FB2C/NW_listB/un-accident-fait-quatre-blesses-dont-deux-graves-a-cessieu-1797266062.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Un accident fait quatre blessés dont deux graves à Cessieu</span>
       <span class="actus-texte">Depuis 13 heures, lundi 14 décembre, la RD1006 est fermée à la circulation à hauteur de la commune de Cessieu.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-voiron-le-kiwanis-un-nouveau-club-au-service-des-enfants-du-territoire" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41459F7F-4BC1-4EA7-BFB4-35FC2D4EBA47/NW_listB/kiwanis-voiron-chartreuse-un-nouveau-club-au-service-des-enfants-du-territoire-1797267736.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Kiwanis Voiron-Chartreuse, un nouveau club au service des enfants du territoire</span>
-      <span class="actus-texte">Le Voironnais Jean-Pierre Marcou a entrepris la création du club Kiwanis Voiron-Chartreuse, qui sera officialisée lorsqu’il atteindra les 15 membres. Une association à visée humanitaire qui souhaite…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1140,7 +1140,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-03">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152399/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152399/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Mieux intégrer l’eau dans la planification et les aménagements urbains</span>
@@ -3116,7 +3116,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152035/fr/le-comite-de-bassin-rhone-mediterranee-se-reunit-dans-un-contexte-hydrologique-degrade?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152035/fr/le-comite-de-bassin-rhone-mediterranee-se-reunit-dans-un-contexte-hydrologique-degrade" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée se réunit dans un contexte hydrologique dégradé</span>
@@ -3667,7 +3667,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-08-24">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151694/fr/emmanuel-donnaint-nouveau-directeur-en-rhone-alpes-de-l-agence-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151694/fr/emmanuel-donnaint-nouveau-directeur-en-rhone-alpes-de-l-agence-de-l-eau" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Emmanuel Donnaint, nouveau directeur en Rhône-Alpes de l’agence de l’eau</span>
@@ -3876,7 +3876,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151504/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-preserver-les-ressources-en-eau-face-au-changement-climatique?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151504/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-preserver-les-ressources-en-eau-face-au-changement-climatique" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour préserver les ressources en eau face au changement climatique</span>
@@ -3914,7 +3914,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-03">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151377/fr/conseil-d-administration-de-l-agence-de-l-eau-bilan-2025-et-vote-du-budget-rectificatif-2026-pour-la-gestion-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151377/fr/conseil-d-administration-de-l-agence-de-l-eau-bilan-2025-et-vote-du-budget-rectificatif-2026-pour-la-gestion-de-l-eau" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Conseil d’administration de l’agence de l'eau : bilan 2025 et vote du budget rectificatif 2026 pour la gestion de l’eau</span>
@@ -3952,7 +3952,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151367/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-dans-les-territoires?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151367/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-dans-les-territoires" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau dans les territoires</span>
@@ -4085,7 +4085,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151248/fr/l-agence-de-l-eau-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151248/fr/l-agence-de-l-eau-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L’agence de l’eau dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
@@ -4123,7 +4123,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151022/fr/plan-de-bassin-d-adaptation-au-changement-climatique-amplifier-massivement-l-action?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151022/fr/plan-de-bassin-d-adaptation-au-changement-climatique-amplifier-massivement-l-action" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Plan de bassin d'adaptation au changement climatique : amplifier massivement l'action</span>
@@ -4332,7 +4332,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-21">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150740/fr/julie-colomb-est-la-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150740/fr/julie-colomb-est-la-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Julie Colomb est la nouvelle directrice de l'agence de l'eau à Montpellier</span>
@@ -4370,7 +4370,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150713/fr/l-agence-de-l-eau-soutient-27-projets-de-paiements-pour-services-environnementaux?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150713/fr/l-agence-de-l-eau-soutient-27-projets-de-paiements-pour-services-environnementaux" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L'agence de l'eau soutient 27 projets de paiements pour services environnementaux</span>
