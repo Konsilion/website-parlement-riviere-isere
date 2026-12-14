@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/13/tcl-nouvelle-greve-dans-les-metros-ce-lundi-des-perturbations-perlees-jusqu-a-la-fin-de-l-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6E7C9E83-F663-4B95-BAC5-454704F05D90/NW_listB/tcl-nouvelle-greve-dans-les-metros-ce-lundi-des-perturbations-perlees-jusqu-a-la-fin-de-l-annee-1797191176.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Lyon. TCL : nouvelle grève dans les métros ce lundi, des perturbations perlées jusqu’à la fin de l’année ?</span>
+      <span class="actus-texte">Le mouvement social se poursuit pour une partie des agents de RATP Dev Lyon. Métros et funiculaires seront perturbés à certains moments de la journée ce lundi 14 décembre et peut-être au-delà.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://symbhi.fr/a-tullins-la-digue-de-lisere-va-faire-lobjet-de-travaux-de-confortement/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
@@ -385,25 +404,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6F3C0746-2333-4AFE-90FF-761A72E3F84C/NW_listB/on-a-su-aller-chercher-la-victoire-avec-nos-tripes-seyssinet-ne-s-arrete-plus-et-signe-un-quatrieme-succes-de-suite-1762623544.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football - Régional 1. « On a su aller chercher la victoire avec nos tripes » : Seyssinet ne s’arrête plus et signe un quatrième succès de suite</span>
       <span class="actus-texte">Seyssinet a dominé le FC Foron ce samedi à domicile (2-0). Avec ce quatrième succès de suite, les Isérois, désormais huitièmes, vont pouvoir passer les fêtes sereinement.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9EB73D12-F53F-4463-BDB5-F699A4D32DF1/NW_listB/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage-1797187659.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Sans ça, je serais foutu » : le Noël de la rue, un moment de solidarité et de partage</span>
-      <span class="actus-texte">L’association Amici (Samu social) de Grenoble a organisé son traditionnel Noël de la rue, au jardin de ville, samedi 12 décembre. L’occasion pour les personnes en grande précarité et parfois sans domicile…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
