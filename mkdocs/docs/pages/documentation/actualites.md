@@ -190,6 +190,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/17E0EB0C-C6D3-488E-B622-2F524A342CEC/NW_listB/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis-1797246476.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Ils vivent dans un complexe industriel désaffecté : un an après la fermeture des Aciéries, l’avenir reste flou à Bonpertuis</span>
+      <span class="actus-texte">Il y a plus d’un an, la lumière s’est éteinte dans leur quartier de Bonpertuis. Placées en liquidation judiciaire, les Aciéries étaient au centre de tout : de l’éclairage au déneigement des voiries. Pour…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F3EA0BA-8A2C-43C8-BF4B-E75A41EE4DE9/NW_listB/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans-1797245416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -346,7 +365,7 @@ hide:
       <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La réunion de clôture de l’Atlas de la biodiversité communale n°2</span>
-      <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC n°2.</span>
+      <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC n°2 qui concerne 25 communes du…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -494,11 +513,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/14/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB3CCA6-C134-460C-9E01-A2F14FD10851/NW_listB/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile-1797239713.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. « Il faut qu’on soit un petit peu plus tueurs » : le FCG ne veut pas se contenter de sa 3e place fragile</span>
-      <span class="actus-texte">Même s’il empile les victoires au Stade des Alpes, encore vendredi face à Nevers (36-16), le FC Grenoble ne se satisfait pas de ses prestations, entre passable et insatisfaisant. Clairement, les Isérois ne…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1EB78E97-2989-4B01-A001-8989FA10F9B2/NW_listB/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe-1797191719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Snowboardcross - Coupe du monde. « C’est de plus en plus dans ma tête » : victorieuse à Cervinia, Julia Nirani-Pereira « rêve » d'un gros globe</span>
+      <span class="actus-texte">Victorieuse ce dimanche à Cervinia (Italie), Julia Nirani-Pereira a décroché son premier maillot jaune de leader de la Coupe du monde. Comme Aidan Chollet, vainqueur la veille, la Française a fait du gros…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -513,11 +532,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/14/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1EB78E97-2989-4B01-A001-8989FA10F9B2/NW_listB/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe-1797191719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Snowboardcross - Coupe du monde. « C’est de plus en plus dans ma tête » : victorieuse à Cervinia, Julia Nirani-Pereira « rêve » d'un gros globe</span>
-      <span class="actus-texte">Victorieuse ce dimanche à Cervinia (Italie), Julia Nirani-Pereira a décroché son premier maillot jaune de leader de la Coupe du monde. Comme Aidan Chollet, vainqueur la veille, la Française a fait du gros…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB3CCA6-C134-460C-9E01-A2F14FD10851/NW_listB/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile-1797239713.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. « Il faut qu’on soit un petit peu plus tueurs » : le FCG ne veut pas se contenter de sa 3e place fragile</span>
+      <span class="actus-texte">Même s’il empile les victoires au Stade des Alpes, encore vendredi face à Nevers (36-16), le FC Grenoble ne se satisfait pas de ses prestations, entre passable et insatisfaisant. Clairement, les Isérois ne…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -557,25 +576,6 @@ hide:
       <span class="actus-titre">Isère. Ils “enquêtent” sur les personnes enterrées sous X : de Bourgoin-Jallieu à Reventin-Vaugris, entre pistes et impasse</span>
       <span class="actus-texte">L'association Assistance et recherche de personnes disparues (ARPD) dispose de 13 “enquêteurs” bénévoles en Isère. Ces derniers tentent de mettre un nom sur les différentes sépultures anonymes dans le…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/les-amazones-partaient-de-trop-loin" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/19B7E379-A342-4845-8CB0-91367A5369FF/NW_listB/le-resultat-est-decevant-les-amazones-du-fcg-frustrees-a-blagnac-1797203325.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Élite 1 féminine. « Le résultat est décevant » : Les Amazones du FCG frustrées à Blagnac</span>
-      <span class="actus-texte">Malgré leurs 13 points de retard à la pause, les Amazones du FCG auraient pu s’imposer à Blagnac ce dimanche. Mais elles partaient de trop loin, ont commis trop de fautes et ont fini par s’incliner (21-12).</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
