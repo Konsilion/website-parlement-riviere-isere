@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-14T14:52:13+01:00",
+ "genere_le": "2026-12-14T15:22:12+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 96,
+ "count": 98,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 59
+   "items_total": 61
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -99,8 +99,8 @@
     "Etudes & Rapports",
     "MEPAG"
    ],
-   "items": 2,
-   "items_total": 2
+   "items": 4,
+   "items_total": 4
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1736,6 +1736,66 @@
     "google_drive"
    ],
    "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "TMPVMT7N",
+   "titre": "(sans titre)",
+   "type": "note",
+   "type_label": "Autre",
+   "type_slug": "autre",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "FKAZCA36",
+   "titre": "Les sécheresses du passé sur le Drac et la Romanche (1877-2025) : analyse hydroclimatique",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Juliette Blanchet",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
   },
   {
    "cle": "SMYV2GX8",
