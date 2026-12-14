@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/reduire-l-impact-de-l-ia-faciliter-son-adaptation-locale-micelia-veut-faciliter-le-tri-des-dechets" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3627D6B9-C3E4-47FB-89DB-4F571AF8806E/NW_listB/reduire-l-impact-de-l-ia-micelia-veut-faciliter-le-tri-des-dechets-1797265222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Réduire l’impact de l’IA » : Micelia veut faciliter le tri des déchets</span>
+      <span class="actus-texte">Dans le cadre de l’appel à projets national “Pionniers de l’IA”, Micelia, jeune pousse iséroise spécialisée dans l’intelligence artificielle souveraine, va développer avec Pellenc ST une solution pour…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/eric-medeiros-nous-avons-des-valeurs-et-une-culture-qui-nous-permet-de-nous-challenger-meme-dans-la-souffrance" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1977CDCF-AECA-4424-97A1-22DBF5E50105/NW_listB/eric-medeiros-l-entraineur-de-villard-de-lans-sur-la-mauvaise-serie-des-ours-un-passage-difficile-1797261606.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -249,7 +268,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/isere-grenoble-fin-du-jumelage-avec-rehovot-pourquoi-deux-deliberations-seront-presentees-au-conseil-municipal-ce-mardi" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5CC1EE11-A6AC-4ECF-A571-50A47CC55A7C/NW_listB/fin-du-jumelage-avec-rehovot-pourquoi-deux-deliberations-seront-presentees-au-conseil-municipal-ce-mardi-1797257980.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5CC1EE11-A6AC-4ECF-A571-50A47CC55A7C/NW_listB/fin-du-jumelage-avec-rehovot-pourquoi-deux-deliberations-seront-presentees-au-conseil-municipal-ce-mardi-1797268366.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Fin du jumelage avec Rehovot : pourquoi deux délibérations seront présentées au conseil municipal ce mardi</span>
       <span class="actus-texte">Source de tensions depuis des mois entre la majorité et le groupe d’opposition La France insoumise, l’arrêt du jumelage entre Grenoble et Rehovot sera de nouveau à l’ordre du jour du conseil municipal ce…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -344,7 +363,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-voiron-le-kiwanis-un-nouveau-club-au-service-des-enfants-du-territoire" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41459F7F-4BC1-4EA7-BFB4-35FC2D4EBA47/NW_listB/kiwanis-voiron-chartreuse-un-nouveau-club-au-service-des-enfants-du-territoire-1797256126.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41459F7F-4BC1-4EA7-BFB4-35FC2D4EBA47/NW_listB/kiwanis-voiron-chartreuse-un-nouveau-club-au-service-des-enfants-du-territoire-1797267736.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Kiwanis Voiron-Chartreuse, un nouveau club au service des enfants du territoire</span>
       <span class="actus-texte">Le Voironnais Jean-Pierre Marcou a entrepris la création du club Kiwanis Voiron-Chartreuse, qui sera officialisée lorsqu’il atteindra les 15 membres. Une association à visée humanitaire qui souhaite…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -363,7 +382,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/je-voulais-m-en-sortir-percute-par-une-voiture-en-2013-alan-massoubre-revit-malgre-la-douleur" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/83A85CAB-1DCF-4283-97D8-11BD99116AD7/NW_listB/je-voulais-m-en-sortir-percute-par-une-voiture-en-2013-alan-massoubre-revit-malgre-la-douleur-1797256457.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/83A85CAB-1DCF-4283-97D8-11BD99116AD7/NW_listB/je-voulais-m-en-sortir-percute-par-une-voiture-en-2013-alan-massoubre-revit-malgre-la-douleur-1797267798.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Je voulais m’en sortir » : percuté par une voiture en 2013, Alan Massoubre revit malgré la douleur</span>
       <span class="actus-texte">Retrouvé gravement blessé sur une chaussée de la RD 17 à la sortie de Villages-du-Lac-de-Paladru dans la nuit du 14 au 15 décembre 2013, Alan Massoubre retrace son parcours depuis cet accident. Désormais…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -382,8 +401,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/isere-5-km-de-guirlandes-70-sapins-eliane-perpetue-une-tradition-lancee-par-ses-parent-il-y-60-ans-en-decorant-sa-maison-pour-la-fete" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE9DABD1-FFFB-42C7-A0BF-D1C7C2DD2F7B/NW_listB/5-km-de-guirlandes-70-sapins-eliane-perpetue-une-tradition-lancee-par-ses-parent-il-y-60-ans-en-decorant-sa-maison-pour-les-fetes-1797255311.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. 5 km de guirlandes, 70 sapins... : Eliane perpétue une tradition lancée par ses parent il y 60 ans en décorant sa maison pour les fêtes</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE9DABD1-FFFB-42C7-A0BF-D1C7C2DD2F7B/NW_listB/5-km-de-guirlandes-70-sapins-eliane-perpetue-une-tradition-lancee-par-ses-parents-il-y-60-ans-en-decorant-sa-maison-pour-les-fetes-1797268196.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. 5 km de guirlandes, 70 sapins... : Eliane perpétue une tradition lancée par ses parents il y 60 ans en décorant sa maison pour les fêtes</span>
       <span class="actus-texte">Eliane perpétue la tradition de ses parents, Monique et Jean-Pierre Mazin, en décorant sa maison pour les fêtes. Et quelle décoration ! Ce lieu féerique est à admirer tous les jours pendant les vacances…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0A87D26-F969-4E4F-9898-825C94E8CE65/NW_listB/motions-de-censure-votre-depute-a-t-il-vote-pour-renverser-le-gouvernement-de-sebastien-lecornu-1549916110.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Budget 2027. Motions de censure : votre député a-t-il voté pour renverser le gouvernement de Sébastien Lecornu ?</span>
       <span class="actus-texte">Après avoir déjà échappé à deux motions de censure vendredi sur la partie recettes du budget de la Sécurité sociale, Sébastien Lecornu et son gouvernement doivent faire face à quatre nouvelles motions de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA924F9-EDC2-4D90-84B1-C1191DD2DFFB/NW_listB/intelligence-artificielle-produire-et-continuer-d-innover-les-deux-defis-de-soitec-1797265020.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bernin. Intelligence artificielle : « Produire » et « continuer d’innover », les deux défis de Soitec</span>
-      <span class="actus-texte">Directeur général de Soitec depuis avril dernier, Laurent Rémont doit mener une réorganisation de l’entreprise iséroise spécialisée dans la production de matériaux semi-conducteurs pour répondre aux…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
