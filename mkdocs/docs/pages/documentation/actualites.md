@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/corentin-29-ans-les-francais-ne-sont-pas-representes" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BC7D3D12-CE4A-4C65-B6FB-8962B6BEAE1B/NW_listB/pour-cet-elu-cgt-les-francais-ne-sont-pas-representes-par-les-candidats-1797178216.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Corentin, 29 ans. Pour cet élu CGT, « les Français ne sont pas représentés » par les candidats</span>
+      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, étape en Isère, dans l’agglomération roussillonnaise, là où se trouve la plus grande plateforme chimique de France. Corentin Maillet y travaille…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB3CCA6-C134-460C-9E01-A2F14FD10851/NW_listB/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile-1797190801.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,11 +342,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797192447.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
-      <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7DBC2ADC-2407-4BD5-B08B-18B6F2CFD7BC/NW_listB/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps-1797194728.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football. Un ancien attaquant du GF38 brille en MLS avec les Vancouver Whitecaps</span>
+      <span class="actus-texte">Parti du Grenoble Foot 38 (Ligue 2) en fin de mercato estival, Yadaly Diaby a déjà trouvé le chemin du succès avec les Vancouver Whitecaps. Les Canadiens ont remporté la Conférence Ouest de Major League…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -342,11 +361,49 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/13/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/seyssinet-ne-s-arrete-plus" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BDBFD93-E4B5-47A7-B008-F102A46F2A8A/NW_listB/accords-ecologistes-lfi-generation-ecologie-isere-presentera-des-candidats-aux-legislatives-1797182794.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Politique. Accords Écologistes - LFI : Génération Écologie Isère présentera des candidats aux législatives…</span>
-      <span class="actus-texte">Ce dimanche, l’accord de coalition annoncé avec La France insoumise par Les Écologistes de Marine Tondelier a été validé par 67 % d’adhérents des Verts.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6F3C0746-2333-4AFE-90FF-761A72E3F84C/NW_listB/on-a-su-aller-chercher-la-victoire-avec-nos-tripes-seyssinet-ne-s-arrete-plus-et-signe-un-quatrieme-succes-de-suite-1762623544.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Régional 1. « On a su aller chercher la victoire avec nos tripes » : Seyssinet ne s’arrête plus et signe un quatrième succès de suite</span>
+      <span class="actus-texte">Seyssinet a dominé le FC Foron ce samedi à domicile (2-0). Avec ce quatrième succès de suite, les Isérois, désormais huitièmes, vont pouvoir passer les fêtes sereinement.</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9EB73D12-F53F-4463-BDB5-F699A4D32DF1/NW_listB/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage-1797187659.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Sans ça, je serais foutu » : le Noël de la rue, un moment de solidarité et de partage</span>
+      <span class="actus-texte">L’association Amici (Samu social) de Grenoble a organisé son traditionnel Noël de la rue, au jardin de ville, samedi 12 décembre. L’occasion pour les personnes en grande précarité et parfois sans domicile…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797192447.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
+      <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -418,25 +475,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB0ECFF-7160-40B8-9A8F-773A00190485/NW_listB/deux-tonnes-de-poudre-d-argent-derobees-jusqu-a-quatre-ans-de-prison-et-1-2-million-d-euros-a-rembourser-1797175112.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux tonnes de poudre d’argent dérobées : jusqu’à quatre ans de prison et 1,2 million d'euros à rembourser</span>
-      <span class="actus-texte">En juin 2022, à Moirans, un commando avait ligoté l’agent de sécurité d’un site de la société Schneider avant de dérober deux tonnes de poudre d’argent ainsi que des déchets d’argent et 110 kg de carbone…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/85741CE9-F43B-4FF0-8429-E7778EC0DCEB/NW_listB/c-etait-tres-violent-une-femme-de-79-ans-agressee-en-pleine-rue-a-vienne-samedi-apres-midi-1797203818.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -461,44 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/68B1CA8A-8E6E-4AA2-9AA9-9F35854FA874/NW_listB/apres-deux-ans-de-travaux-et-six-millions-d-euros-le-chu-grenoble-alpes-a-mis-en-service-14-nouveaux-blocs-operatoires-1797194745.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Santé. Après deux ans de travaux et six millions d’euros, le CHU Grenoble Alpes a mis en service 14 nouveaux blocs opératoires</span>
       <span class="actus-texte">C’est l’une des étapes du vaste chantier de rénovation engagé au CHU Grenoble Alpes : depuis la fin de l’été, quatorze nouveaux blocs opératoires sont opérationnels au sein de l’hôpital Michallon. Un…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EF3AEA0-56FB-46D1-A940-45B32B1D1978/NW_listB/36-personnes-enterrees-sous-x-en-isere-quelle-est-cette-association-qui-tente-de-leur-rendre-un-nom-1797201826.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Société. 36 personnes enterrées sous X en Isère : quelle est cette association qui tente de leur rendre un nom ?</span>
-      <span class="actus-texte">En Isère, ils sont treize enquêteurs bénévoles au sein de l’ARPD, association Assistance et recherche de personnes disparues, à assister les familles de proches disparus. Un travail de longue haleine…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/13/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A62A7F9-A67F-4F33-8FB7-0D69E24EC41B/NW_listB/soupconnes-d-avoir-torture-un-dealer-a-grenoble-des-mercenaires-colombiens-dont-une-ex-membre-des-farc-interpelles-1797154537.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Narcotrafic. Soupçonnés d'avoir torturé un dealer à Grenoble, des mercenaires colombiens, dont une ex-membre des Farc, interpellés</span>
-      <span class="actus-texte">Six personnes recrutées en Colombie et soupçonnées d'avoir séquestré et torturé un homme à Grenoble, ont été interpellées par des policiers lyonnais révèle Le Parisien.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
