@@ -133,6 +133,82 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/romand-perenniser-notre-presence-parmi-l-elite" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/717D7D21-92B8-4628-8353-451C9934D191/NW_listB/yves-romand-sur-les-debuts-de-sa-formation-de-la-motte-d-aveillans-perenniser-notre-presence-parmi-l-elite-1797269145.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Sport-boules - Ligue M1. Yves Romand, sur les débuts de sa formation de La Motte-d'Aveillans : « Pérenniser notre présence parmi l’élite »</span>
+      <span class="actus-texte">Promu au plus haut niveau des quadrettes de l’hexagone, Yves Romand décortique les débuts de sa formation (La Motte-d'Aveillans) en Ligue M1 et se projette sur cette première saison.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/le-gsmh38-est-dans-les-temps" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D3FCEE36-9D05-4214-9419-71496A42EED6/NW_listB/vainqueur-de-17-buts-contre-martigues-le-gsmh38-est-deja-au-rendez-vous-1797268898.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Handball - Nationale 2. Vainqueur de 17 buts contre Martigues, le GSMH38 est « déjà au rendez-vous »</span>
+      <span class="actus-texte">Samedi soir, les Grenoblois ont largement dominé Martigues (42-25) lors de leur dernière sortie devant leur public de l’année 2026. Prochain rendez-vous, samedi, à Marseille</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/14/isere-grenoble-violences-sexistes-et-sexuelles-les-personnels-de-l-education-nationale-alertent-le-rectorat" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1C7F6D62-E396-4B91-BE8A-8AEE62D73551/NW_listB/violences-sexistes-et-sexuelles-les-personnels-de-l-education-nationale-alertent-le-rectorat-1797269167.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Violences sexistes et sexuelles : les personnels de l’Éducation nationale alertent le rectorat</span>
+      <span class="actus-texte">Une quinzaine de personnels sociaux, de santé et psychologues de l’Éducation nationale, ainsi que des enseignants de la FSU, se sont rassemblés ce lundi 14 décembre en fin de journée devant le rectorat de…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-voiron-quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1C39C59-D5D2-4519-B2A5-07ABD1EF109C/NW_listB/quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue-1797268445.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Quinquagénaire blessé d’un coup de couteau : sa compagne toujours en garde à vue</span>
+      <span class="actus-texte">La jeune femme de 35 ans, interpellée dimanche après-midi par la police, est suspectée de tentative de meurtre sur son conjoint, lequel est désormais hors de danger.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/reduire-l-impact-de-l-ia-faciliter-son-adaptation-locale-micelia-veut-faciliter-le-tri-des-dechets" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3627D6B9-C3E4-47FB-89DB-4F571AF8806E/NW_listB/reduire-l-impact-de-l-ia-micelia-veut-faciliter-le-tri-des-dechets-1797265222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -398,63 +474,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/isere-5-km-de-guirlandes-70-sapins-eliane-perpetue-une-tradition-lancee-par-ses-parent-il-y-60-ans-en-decorant-sa-maison-pour-la-fete" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE9DABD1-FFFB-42C7-A0BF-D1C7C2DD2F7B/NW_listB/5-km-de-guirlandes-70-sapins-eliane-perpetue-une-tradition-lancee-par-ses-parents-il-y-60-ans-en-decorant-sa-maison-pour-les-fetes-1797268196.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. 5 km de guirlandes, 70 sapins... : Eliane perpétue une tradition lancée par ses parents il y 60 ans en décorant sa maison pour les fêtes</span>
-      <span class="actus-texte">Eliane perpétue la tradition de ses parents, Monique et Jean-Pierre Mazin, en décorant sa maison pour les fêtes. Et quelle décoration ! Ce lieu féerique est à admirer tous les jours pendant les vacances…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/deux-bmw-interceptees-en-grand-exces-de-vitesse" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6C83BDDD-34B5-4471-B8E4-D12457C7DC15/NW_listB/deux-bmw-interceptees-en-grand-exces-de-vitesse-1797255090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux BMW interceptées en grand excès de vitesse</span>
-      <span class="actus-texte">Samedi 12 et dimanche 13 décembre, lors de contrôles menés sur le réseau secondaire, les gendarmes du peloton motorisé de La Verpillière ont intercepté deux automobilistes en grand excès de vitesse.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/il-ecume-les-salles-de-sport-et-se-sert-dans-les-casiers-des-clients" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E28F6F9-D502-4A53-9CAA-B70230720ACE/NW_listB/il-ecume-les-salles-de-sport-et-se-sert-dans-les-casiers-des-clients-1797253954.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Il écume les salles de sport et se sert dans les casiers des clients</span>
-      <span class="actus-texte">Il a été surpris en flagrant délit, après avoir écumé plusieurs salles de sport.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/cet-hiver-montez-en-station-sans-prendre-le-volant/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
@@ -493,25 +512,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/motions-de-censure-votre-depute-a-t-il-vote-pour-renverser-le-gouvernement-de-sebastien-lecornu" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0A87D26-F969-4E4F-9898-825C94E8CE65/NW_listB/motions-de-censure-votre-depute-a-t-il-vote-pour-renverser-le-gouvernement-de-sebastien-lecornu-1549916110.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Budget 2027. Motions de censure : votre député a-t-il voté pour renverser le gouvernement de Sébastien Lecornu ?</span>
-      <span class="actus-texte">Après avoir déjà échappé à deux motions de censure vendredi sur la partie recettes du budget de la Sécurité sociale, Sébastien Lecornu et son gouvernement doivent faire face à quatre nouvelles motions de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/grande-region-grenobloise-les-acteurs-de-lalimentation-font-reseau" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
@@ -534,7 +534,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/17E0EB0C-C6D3-488E-B622-2F524A342CEC/NW_listB/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis-1797246476.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D0E84EE5-3DE6-435A-846D-E060C6288C1B/NW_listB/ils-vivent-dans-un-complexe-industriel-desaffecte-un-an-apres-la-fermeture-des-acieries-l-avenir-reste-flou-a-bonpertuis-1797268776.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ils vivent dans un complexe industriel désaffecté : un an après la fermeture des Aciéries, l’avenir reste flou à Bonpertuis</span>
       <span class="actus-texte">Il y a plus d’un an, la lumière s’est éteinte dans leur quartier de Bonpertuis. Placées en liquidation judiciaire, les Aciéries étaient au centre de tout : de l’éclairage au déneigement des voiries. Pour…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
