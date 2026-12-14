@@ -132,6 +132,82 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BB3CCA6-C134-460C-9E01-A2F14FD10851/NW_listB/il-faut-qu-on-soit-un-petit-peu-plus-tueurs-le-fcg-ne-veut-pas-se-contenter-de-sa-3e-place-fragile-1797190801.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. « Il faut qu’on soit un petit peu plus tueurs » : le FCG ne veut pas se contenter de sa 3e place fragile</span>
+      <span class="actus-texte">Même s’il empile les victoires au Stade des Alpes, encore vendredi face à Nevers (36-16), le FC Grenoble ne se satisfait pas de ses prestations, entre passable et insatisfaisant. Clairement, les Isérois ne…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/14/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1EB78E97-2989-4B01-A001-8989FA10F9B2/NW_listB/c-est-de-plus-en-plus-dans-ma-tete-victorieuse-a-cervinia-julia-nirani-pereira-reve-d-un-gros-globe-1797191719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Snowboardcross - Coupe du monde. « C’est de plus en plus dans ma tête » : victorieuse à Cervinia, Julia Nirani-Pereira « rêve » d'un gros globe</span>
+      <span class="actus-texte">Victorieuse ce dimanche à Cervinia (Italie), Julia Nirani-Pereira a décroché son premier maillot jaune de leader de la Coupe du monde. Comme Aidan Chollet, vainqueur la veille, la Française a fait du gros…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/gangrene-par-le-narcotrafic-il-avait-ete-ferme-il-y-a-deux-ans-le-carrare-a-rouvert-mais-les-coproprietaires-restent-dans-l-impasse" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/929C2A1D-4046-4B4D-AEB4-2A56BF21F222/NW_listB/gangrene-par-le-narcotrafic-il-avait-ete-ferme-il-y-a-deux-ans-le-carrare-a-rouvert-mais-les-coproprietaires-restent-dans-l-impasse-1797191924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Gangrené par le narcotrafic, il avait été fermé il y a deux ans : Le Carrare a rouvert, mais les copropriétaires restent dans l’impasse</span>
+      <span class="actus-texte">Environ 30 % des 82 logements de cette résidence fermée il y a deux ans sont à nouveau habités. Mais entre les 9 000 € mensuels de frais de sécurité, les impayés, le trafic qui subsiste et l’incertitude…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/ils-enquetent-sur-les-personnes-enterrees-sous-x-de-bourgoin-jallieu-a-reventin-vaugris-entre-pistes-et-impasse" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/31AFD2D8-5388-4E96-BB22-AA1711A3FBD1/NW_listB/ils-enquetent-sur-les-personnes-enterrees-sous-x-de-bourgoin-jallieu-a-reventin-vaugris-entre-pistes-et-impasse-1797187722.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Ils “enquêtent” sur les personnes enterrées sous X : de Bourgoin-Jallieu à Reventin-Vaugris, entre pistes et impasse</span>
+      <span class="actus-texte">L'association Assistance et recherche de personnes disparues (ARPD) dispose de 13 “enquêteurs” bénévoles en Isère. Ces derniers tentent de mettre un nom sur les différentes sépultures anonymes dans le…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/les-amazones-partaient-de-trop-loin" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -247,87 +323,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7DBC2ADC-2407-4BD5-B08B-18B6F2CFD7BC/NW_listB/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps-1797194728.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football. Un ancien attaquant du GF38 brille en MLS avec les Vancouver Whitecaps</span>
-      <span class="actus-texte">Parti du Grenoble Foot 38 (Ligue 2) en fin de mercato estival, Yadaly Diaby a déjà trouvé le chemin du succès avec les Vancouver Whitecaps. Les Canadiens ont remporté la Conférence Ouest de Major League…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/seyssinet-ne-s-arrete-plus" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6F3C0746-2333-4AFE-90FF-761A72E3F84C/NW_listB/on-a-su-aller-chercher-la-victoire-avec-nos-tripes-seyssinet-ne-s-arrete-plus-et-signe-un-quatrieme-succes-de-suite-1762623544.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Régional 1. « On a su aller chercher la victoire avec nos tripes » : Seyssinet ne s’arrête plus et signe un quatrième succès de suite</span>
-      <span class="actus-texte">Seyssinet a dominé le FC Foron ce samedi à domicile (2-0). Avec ce quatrième succès de suite, les Isérois, désormais huitièmes, vont pouvoir passer les fêtes sereinement.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/13/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9EB73D12-F53F-4463-BDB5-F699A4D32DF1/NW_listB/sans-ca-je-serais-foutu-le-noel-de-la-rue-un-moment-de-solidarite-et-de-partage-1797187659.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Sans ça, je serais foutu » : le Noël de la rue, un moment de solidarité et de partage</span>
-      <span class="actus-texte">L’association Amici (Samu social) de Grenoble a organisé son traditionnel Noël de la rue, au jardin de ville, samedi 12 décembre. L’occasion pour les personnes en grande précarité et parfois sans domicile…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/13/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ED992814-F8BE-4259-A83A-09E104F66F79/NW_listB/oui-on-peut-etre-commercant-de-gauche-et-pour-le-mouvement-social-1797192447.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « Oui, on peut être commerçant, de gauche et pour le mouvement social »</span>
       <span class="actus-texte">Un collectif de commerçants du centre-ville grenoblois a signé une tribune incisive pour défendre les revendications des manifestants et pointer du doigt ce qui les met vraiment en danger. Yasmine Nick…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/13/il-y-a-cinq-rendez-vous-chaque-annee-dans-la-region-pres-de-120-sportifs-reunis-au-hall-cassan-pour-du-basket-fauteuil" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/30091A7D-879A-458F-8915-BC80F08B5915/NW_listB/il-y-a-cinq-rendez-vous-chaque-annee-dans-la-region-pres-de-120-sportifs-reunis-au-hall-cassan-pour-du-basket-fauteuil-1797188531.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. « Il y a cinq rendez-vous chaque année dans la région » : près de 120 sportifs réunis au hall Cassan pour du basket fauteuil</span>
-      <span class="actus-texte">Le CSBJ handisport organisait ce dimanche 13 décembre un tournoi régional de basket fauteuil. Plus d’une centaine de sportifs en situation de handicap étaient réunis pour la journée, enchaînant les matchs…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
