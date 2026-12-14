@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/14/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/70F31804-37A3-466C-870F-91A9B3C3D11B/NW_listB/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir-1776354099.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vous partez au ski pour Noël ? Bison Futé annonce plusieurs journées difficiles sur les routes, voici les dates à retenir</span>
+      <span class="actus-texte">Vacances de Noël : Bison Futé annonce plusieurs journées rouges et orange. Découvrez les dates et les axes routiers à éviter pour rejoindre les stations de ski.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/isere-voiron-jerome-commandeur-de-retour-sur-scene-avec-apres-soleil" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE967D9C-33C3-45B8-9EBC-A4804093B1F6/NW_listB/jerome-commandeur-de-retour-sur-scene-avec-apres-soleil-1797258942.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DA5CFB91-A3C7-4B12-B667-399D01FC7F28/NW_listB/coldplay-vivaldi-hans-zimmer-ou-queen-les-concerts-a-la-bougie-arrivent-a-vienne-1797244154.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Coldplay, Vivaldi, Hans Zimmer ou Queen : les concerts à la bougie arrivent à Vienne</span>
       <span class="actus-texte">C’est une nouveauté à Vienne.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/une-decision-avant-tout-personnelle-olivier-cloarec-quitte-la-presidence-de-toulouse-pour-celle-de-rennes" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7D7244C3-60CC-49E5-8271-C06C1B6AE795/NW_listB/reorganisation-a-rennes-l-ancien-du-gf38-walid-regragui-debarque-comme-entraineur-olivier-cloarec-nouveau-president-1797244005.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football. Réorganisation à Rennes : l'ancien du GF38 Walid Regragui débarque comme entraîneur, Olivier Cloarec nouveau président</span>
-      <span class="actus-texte">Le Stade rennais a annoncé plusieurs nouveautés lundi sur son organisation : officialisant l'arrivée de l'ancien sélectionneur du Maroc Walid Regragui sur son banc et celle d'Olivier Cloarec à la tête du…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
