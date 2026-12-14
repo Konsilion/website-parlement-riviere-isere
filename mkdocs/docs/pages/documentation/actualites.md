@@ -190,11 +190,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-reunion-de-cloture-de-latlas-de-la-biodiversite-communale-ndeg2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/cloture-ABC2-20261119" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La réunion de clôture de l’Atlas de la biodiversité communale n°2</span>
-      <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC2. Ce temps d’échange convivial…</span>
+      <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC n°2.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
