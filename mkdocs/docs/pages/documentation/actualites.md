@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-coincee-dans-des-arbustres-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
+      <span class="actus-texte">Ce lundi après-midi, les sapeurs-pompiers de La Mure sont intervenus pour secourir une jument âgée de 34 ans, coincée dans des arbustes, dans un pré situé à proximité du centre-ville, en bordure de…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/14/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A463CBB7-DCE7-4267-BA8A-89AB22ED4DC3/NW_listB/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030-1797274646.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -423,25 +442,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-callandret-se-hisse-aux-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. Les stats du FCG pour la saison 2026-2027 : Callandret se hisse aux sommets</span>
       <span class="actus-texte">Le FC Grenoble dispute sa huitième saison consécutive en Pro D2. Après chacune des trente journées de championnat, nous vous proposons un focus sur les marqueurs, l'indiscipline et les temps de jeu des…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/14/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/70F31804-37A3-466C-870F-91A9B3C3D11B/NW_listB/vous-partez-au-ski-pour-noel-bison-fute-annonce-plusieurs-journees-difficiles-sur-les-routes-voici-les-dates-a-retenir-1776354099.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vous partez au ski pour Noël ? Bison Futé annonce plusieurs journées difficiles sur les routes, voici les dates à retenir</span>
-      <span class="actus-texte">Vacances de Noël : Bison Futé annonce plusieurs journées rouges et orange. Découvrez les dates et les axes routiers à éviter pour rejoindre les stations de ski.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
