@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/nationale-la-j14-a-la-loupe" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C3EB0CBF-7B0E-4D0D-8588-44AAEA49919F/NW_listB/le-so-chambery-leader-inconteste-le-csbj-manque-une-belle-opportunite-la-14e-journee-a-la-loupe-1797201562.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Nationale. Le SO Chambéry leader incontesté, le CSBJ manque une belle opportunité... La 14e journée à la loupe</span>
+      <span class="actus-texte">La première journée de la phase retour du championnat marque également le début de la trêve hivernale. Un ultime rendez-vous marqué par la rébellion des Bressans, la déception berjallienne dans le Nord et…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.arlysere.fr/osez-la-cohabitation-intergenerationnelle-solidaire/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
@@ -404,25 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7DBC2ADC-2407-4BD5-B08B-18B6F2CFD7BC/NW_listB/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps-1797194728.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football. Un ancien attaquant du GF38 brille en MLS avec les Vancouver Whitecaps</span>
       <span class="actus-texte">Parti du Grenoble Foot 38 (Ligue 2) en fin de mercato estival, Yadaly Diaby a déjà trouvé le chemin du succès avec les Vancouver Whitecaps. Les Canadiens ont remporté la Conférence Ouest de Major League…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/seyssinet-ne-s-arrete-plus" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6F3C0746-2333-4AFE-90FF-761A72E3F84C/NW_listB/on-a-su-aller-chercher-la-victoire-avec-nos-tripes-seyssinet-ne-s-arrete-plus-et-signe-un-quatrieme-succes-de-suite-1762623544.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Régional 1. « On a su aller chercher la victoire avec nos tripes » : Seyssinet ne s’arrête plus et signe un quatrième succès de suite</span>
-      <span class="actus-texte">Seyssinet a dominé le FC Foron ce samedi à domicile (2-0). Avec ce quatrième succès de suite, les Isérois, désormais huitièmes, vont pouvoir passer les fêtes sereinement.</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
