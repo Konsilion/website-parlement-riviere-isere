@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Arlysère" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/osez-la-cohabitation-intergenerationnelle-solidaire/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">Arlysère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">OSEZ, la cohabitation intergénérationnelle solidaire</span>
+      <span class="actus-texte">C’est l’hébergement d’un jeune entre 18 et 30 ans chez une personne de plus de 60 ans contre un loyer modéré, des temps de partage et une présence rassurante. Soutenez la cohabitation entre générations !…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/13/tcl-nouvelle-greve-dans-les-metros-ce-lundi-des-perturbations-perlees-jusqu-a-la-fin-de-l-annee" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -670,25 +689,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Radio Murmures, la radio qui chuchote à l'oreille des arbres</span>
       <span class="actus-texte">Radio Murmures, la radio qui chuchote à l'oreille des arbres r_bruyere mer, 09/12/2026 - 17:10 Texte Durant les vacances de la Toussaint 2026, les jeunes d’ Activ’Ados ont exploré le patrimoine végétal et…</span>
-      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Arlysère" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.arlysere.fr/balade-thermographique-le-12-decembre/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">Arlysère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Balade thermographique | le 12 décembre</span>
-      <span class="actus-texte">Balade thermographique à Albertville : découvrez par où s’échappe la chaleur de votre immeuble ! Comment repérer les déperditions de chaleur d’un immeuble ? Quels sont les effets concrets d’une rénovation…</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
