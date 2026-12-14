@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/une-mineure-prostituee-de-ville-en-ville-un-homme-condamne-a-six-ans-de-prison" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F0A2C95F-D957-4E89-9F8A-7637B8AB6DFF/NW_listB/une-mineure-prostituee-de-ville-en-ville-un-homme-condamne-a-six-ans-de-prison-1797287125.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une mineure prostituée de ville en ville : un homme condamné à six ans de prison</span>
+      <span class="actus-texte">Il était en cavale depuis sept mois. Depuis que cette jeune femme avait poussé la porte du commissariat de Bourgoin-Jallieu afin de dénoncer celui qu’elle connaissait sous le prénom d’Oscar. Ce jeune homme…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797281708.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -211,7 +230,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/isere-le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797278855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797286766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Le scrutin s’était joué à deux voix : le Conseil d’État annule les élections municipales de Seyssins à cause d'un post sur Facebook et Instagram</span>
       <span class="actus-texte">Le Conseil d’État a décidé ce lundi 14 décembre d’annuler les élections municipales de Seyssins, des 15 et 22 mars derniers. Un scrutin très serré qui avait tourné en faveur du maire sortant Fabrice…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -475,11 +494,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/14/isere-plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/reduire-l-impact-de-l-ia-faciliter-son-adaptation-locale-micelia-veut-faciliter-le-tri-des-dechets" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A91A3890-0782-484D-BD93-31AC3AADD458/NW_listB/plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique-1797265417.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Plus de 25 millions d’euros pour doter l’hôpital de Saint-Marcellin d’un nouveau plateau technique</span>
-      <span class="actus-texte">Un nouveau plateau technique favorisant l’installation d’une IRM et permettant une hausse du nombre de consultations annuelles doit voir le jour, d’ici la fin de la décennie, à l’hôpital de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3627D6B9-C3E4-47FB-89DB-4F571AF8806E/NW_listB/reduire-l-impact-de-l-ia-micelia-veut-faciliter-le-tri-des-dechets-1797265222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Réduire l’impact de l’IA » : Micelia veut faciliter le tri des déchets</span>
+      <span class="actus-texte">Dans le cadre de l’appel à projets national “Pionniers de l’IA”, Micelia, jeune pousse iséroise spécialisée dans l’intelligence artificielle souveraine, va développer avec Pellenc ST une solution pour…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -499,25 +518,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Cet hiver, montez en station sans prendre le volant !</span>
       <span class="actus-texte">Se rendre en station l’esprit léger, sans se soucier de l’état des routes ni des problèmes de stationnement à l’arrivée, c’est possible du 19 décembre au 11 avril avec les lignes Destinations Neige à…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/apres-eric-piolle-laurence-ruffin-soutiendra-t-elle-a-son-tour-jean-luc-melenchon" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24120CA9-1F86-4B71-86A0-CCBC3526B6CB/NW_listB/apres-eric-piolle-laurence-ruffin-soutiendra-t-elle-a-son-tour-jean-luc-melenchon-1797252589.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Présidentielle 2027. Après Éric Piolle, Laurence Ruffin soutiendra-t-elle à son tour Jean-Luc Mélenchon ?</span>
-      <span class="actus-texte">Après l’accord entre Les Écologistes et La France insoumise pour la présidentielle et les législatives, et alors que son premier adjoint a annoncé ce week-end soutenir Jean-Luc Mélenchon, la maire de…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
