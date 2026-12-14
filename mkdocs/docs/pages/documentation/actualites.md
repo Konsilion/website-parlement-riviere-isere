@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/phenoclim-observer-le-rythme-des-arbres-face-au-changement-climatique" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Phénoclim : observer le rythme des arbres face au changement climatique</span>
+      <span class="actus-texte">Phénoclim : observer le rythme des arbres face au changement climatique r_bruyere lun, 14/12/2026 - 11:13 Texte En montagne, il n’est pas rare de croiser des arbres âgés de plusieurs centaines d’années…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/08/17/gf38-vidal-diaby-olliero-qui-sera-le-meilleur-joueur-de-la-saison" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -2685,25 +2704,6 @@ hide:
       <span class="actus-titre">A LA RECHERCHE DU LYNX BOREAL</span>
       <span class="actus-texte">samedi 14 novembre 2026 - De 20h à 22h - Salle des fêtes ST JEAN D'ARVEY - Projection-conférence</span>
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-10-26">
-    <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/journee-technique-natura-2000-lus-la-croix-haute" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Journée technique Natura 2000 à Lus-la-Croix-Haute</span>
-      <span class="actus-texte">Journée technique Natura 2000 à Lus-la-Croix-Haute r_bruyere lun, 26/10/2026 - 16:45 Texte Le 24 septembre 2026 s’est tenue la première journée technique de terrain du réseau Natura 2000…</span>
-      <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
