@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/le-retour-du-derby-de-la-boue-et-un-match-verrouille-voiron-et-vinay-ont-regale-les-puristes-du-rugby" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/93F0299F-2A7F-44A3-9612-1804FB0B04F4/NW_listB/le-retour-du-derby-de-la-boue-et-un-match-verrouille-voiron-et-vinay-ont-regale-les-puristes-du-rugby-1797188101.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">En image. Le retour du derby, de la boue et un match verrouillé : Voiron et Vinay ont régalé les puristes du rugby</span>
+      <span class="actus-texte">Après une saison séparés, le SO Voiron et l'US Vinay (de retour après un passage en Fédérale 1) ont profité de ce dernier week-end de rugby avant les Fêtes pour se retrouver, en Fédérale 2. Devant une…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/nationale-la-j14-a-la-loupe" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C3EB0CBF-7B0E-4D0D-8588-44AAEA49919F/NW_listB/le-so-chambery-leader-inconteste-le-csbj-manque-une-belle-opportunite-la-14e-journee-a-la-loupe-1797201562.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -404,25 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89448823-0AC4-4370-B681-65EFA0DED5CD/NW_listB/bis-repetita-pour-bassin-de-crussol-encore-vainqueur-du-match-rejoue-contre-saint-marcellin-1797203326.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Fédérale 3. Bis repetita pour Bassin de Crussol, encore vainqueur du match rejoué contre Saint-Marcellin</span>
       <span class="actus-texte">Lors de ce match de la 6e journée de Fédérale 3, que les deux équipes ont dû rejouer ce dimanche à la suite d’un malheureux imbroglio, le Bassin de Crussol s’est de nouveau imposé (36-33) face à…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7DBC2ADC-2407-4BD5-B08B-18B6F2CFD7BC/NW_listB/un-ancien-attaquant-du-gf38-brille-en-mls-avec-les-vancouver-whitecaps-1797194728.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football. Un ancien attaquant du GF38 brille en MLS avec les Vancouver Whitecaps</span>
-      <span class="actus-texte">Parti du Grenoble Foot 38 (Ligue 2) en fin de mercato estival, Yadaly Diaby a déjà trouvé le chemin du succès avec les Vancouver Whitecaps. Les Canadiens ont remporté la Conférence Ouest de Major League…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
