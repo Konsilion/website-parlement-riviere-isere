@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-14T15:22:12+01:00",
+ "genere_le": "2026-12-14T15:37:12+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 98,
+ "count": 101,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 61
+   "items_total": 64
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -99,8 +99,8 @@
     "Etudes & Rapports",
     "MEPAG"
    ],
-   "items": 4,
-   "items_total": 4
+   "items": 7,
+   "items_total": 7
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1768,14 +1768,104 @@
    "date_ajout": "2026-12-14"
   },
   {
+   "cle": "3SURTBU9",
+   "titre": "De la sécheresse à la pénurie : Une histoire de l’alimentation en eau de l’agglomération grenobloise (1880-2026)",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Antoine Brochet",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "E8K9XXRD",
+   "titre": "Etude des évènements de sécheresse et de leurs conséquences dans le bassin versant du Drac de la fin du XIXe à la fin du XXe siècle par le prisme de la presse quotidienne locale",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Julie Guettaz",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "P9SZWJD8",
+   "titre": "La fin de l’abondance ou le début d’une nouvelle : Grenoble, le Drac et la sécheresse (1962-1964)",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Sébastien Salomon",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
    "cle": "FKAZCA36",
    "titre": "Les sécheresses du passé sur le Drac et la Romanche (1877-2025) : analyse hydroclimatique",
    "type": "presentation",
    "type_label": "Présentation",
    "type_slug": "presentation",
    "auteurs": "Juliette Blanchet",
-   "date": "",
-   "annee": null,
+   "date": "27 novembre 2026",
+   "annee": 2026,
    "resume": "",
    "lien": "",
    "editeur": "",
