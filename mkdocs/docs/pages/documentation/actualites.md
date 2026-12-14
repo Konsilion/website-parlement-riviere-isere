@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F3EA0BA-8A2C-43C8-BF4B-E75A41EE4DE9/NW_listB/consacre-aux-sports-de-montagne-ce-conseil-s-est-reuni-pour-la-premiere-fois-depuis-14-ans-1797245416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Annecy. Consacré aux sports de montagne, ce Conseil s’est réuni pour la première fois depuis 14 ans</span>
+      <span class="actus-texte">Il n’avait jamais été réuni depuis 2012. Le Conseil supérieur des sports de montagne a tenu une séance plénière le 11 décembre à Annecy. Une manière de relancer cette instance à l’aune des Jeux olympiques…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/coldplay-vivaldi-hans-zimmer-ou-queen-les-concerts-a-la-bougie-arrivent-a-vienne" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DA5CFB91-A3C7-4B12-B667-399D01FC7F28/NW_listB/coldplay-vivaldi-hans-zimmer-ou-queen-les-concerts-a-la-bougie-arrivent-a-vienne-1797244154.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/969CA306-0C35-4A14-A394-28CAEE181F1A/NW_listB/le-gf38-n-a-pas-tremble-contre-un-club-de-regional-1-et-se-qualifie-pour-les-16es-de-finales-1797201960.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football - Coupe de France féminine. Le GF38 n'a pas tremblé contre un club de Régional 1 et se qualifie pour les 16es de finales</span>
       <span class="actus-texte">En s’imposant 3-0 ce dimanche face à l’AS Saint-Martin-en-Haut (Régional 1), le GF38 poursuit son parcours en Coupe de France et s’est qualifié pour les 16es de finale.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/le-fctc-renverse-sud-lyonnais-au-terme-d-un-final-haletant" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64E91949-309D-4D11-9A13-D18F75F7B222/NW_listB/notre-esprit-de-groupe-fait-notre-force-la-tour-saint-clair-renverse-sud-lyonnais-au-terme-d-un-final-haletant-1797201696.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Régional 2. « Notre esprit de groupe fait notre force » : La Tour/Saint-Clair renverse Sud Lyonnais au terme d’un final haletant</span>
-      <span class="actus-texte">Au terme d’une rencontre riche en rebondissements, le FC La Tour/Saint-Clair a décroché une précieuse victoire face à Sud Lyonnais (3-2) samedi. Les Nord-Isérois ont fait preuve de caractère pour renverser…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
