@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/isere-grenoble-fin-du-jumelage-avec-rehovot-pourquoi-deux-deliberations-seront-presentees-au-conseil-municipal-ce-mardi" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5CC1EE11-A6AC-4ECF-A571-50A47CC55A7C/NW_listB/fin-du-jumelage-avec-rehovot-pourquoi-deux-deliberations-seront-presentees-au-conseil-municipal-ce-mardi-1797257980.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Fin du jumelage avec Rehovot : pourquoi deux délibérations seront présentées au conseil municipal ce mardi</span>
+      <span class="actus-texte">Source de tensions depuis des mois entre la majorité et le groupe d’opposition La France insoumise, l’arrêt du jumelage entre Grenoble et Rehovot sera de nouveau à l’ordre du jour du conseil municipal ce…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/metropole-de-grenoble-nouvelles-destinations-covoiturage-reservations-destinations-neige-evolue-cet-hiver" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DF17B992-8DDE-4DB3-8A1D-9166D556D1B3/NW_listB/nouvelles-destinations-covoiturage-reservations-destinations-neige-evolue-cet-hiver-1797256797.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -537,25 +556,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/697F29ED-71C6-4CCF-ABCA-4FE189FD524F/NW_listB/interpelle-apres-un-refus-d-obtemperer-et-une-course-poursuite-avec-la-police-1797241107.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Interpellé après un refus d’obtempérer et une course-poursuite avec la police</span>
       <span class="actus-texte">Le suspect, âgé de 26 ans, était au volant d’une voiture volée qui avait servi à commettre plusieurs délits dans l’agglomération.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/il-avait-oublie-pres-de-5-kilos-de-drogue-dans-un-airbnb" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/55BB96ED-D3FC-49D6-B0BE-9AD68733AB01/NW_listB/il-avait-oublie-pres-de-5-kilos-de-drogue-dans-un-airbnb-1797239970.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. Il avait oublié près de 5 kilos de drogue dans un Airbnb</span>
-      <span class="actus-texte">C’est parce qu’il était menacé par le jeune homme de 17 ans qui disait vouloir récupérer un sac contenant une grosse somme d’argent dans le logement qu’il avait loué la veille, que le service de…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
