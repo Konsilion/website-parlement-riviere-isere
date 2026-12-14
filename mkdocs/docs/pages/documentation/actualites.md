@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes au sans-abri</span>
+      <span class="actus-texte">Ce lundi, au restaurant Ici Grenoble, près d’une centaine de personnes en situation de précarité ont partagé un repas de Noël offert bénévolement par les équipes de l’établissement et l’association Accueil…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/isere-le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797278855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -192,7 +211,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/14/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A463CBB7-DCE7-4267-BA8A-89AB22ED4DC3/NW_listB/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030-1797274646.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A463CBB7-DCE7-4267-BA8A-89AB22ED4DC3/NW_listB/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030-1797280058.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Jeux olympiques d’hiver. « Aucun feu n’est au rouge » : quelles sont les dernières avancées pour les Alpes 2030 ?</span>
       <span class="actus-texte">Nominations, budget, financement des projets… les Alpes 2030 ont acté plusieurs décisions ce lundi 14 décembre. Mais le comité d’organisation des prochains Jeux olympiques et paralympiques d’hiver a…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A91A3890-0782-484D-BD93-31AC3AADD458/NW_listB/plus-de-25-millions-d-euros-pour-doter-l-hopital-de-saint-marcellin-d-un-nouveau-plateau-technique-1797265417.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Plus de 25 millions d’euros pour doter l’hôpital de Saint-Marcellin d’un nouveau plateau technique</span>
       <span class="actus-texte">Un nouveau plateau technique favorisant l’installation d’une IRM et permettant une hausse du nombre de consultations annuelles doit voir le jour, d’ici la fin de la décennie, à l’hôpital de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-la-perte-du-pouvoir-d-achat-ne-va-pas-dans-le-sens-de-la-cause-animale-l-abandon-des-animaux-un-phenomene-qui-depasse-la-periode-des-fetes" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6D356BF-3E38-449A-9CCF-DA3F6F19A6BC/NW_listB/la-perte-du-pouvoir-d-achat-ne-va-pas-dans-le-sens-de-la-cause-animale-l-abandon-des-animaux-un-phenomene-qui-depasse-la-periode-des-fetes-1689237565.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « La perte du pouvoir d’achat ne va pas dans le sens de la cause animale » : l’abandon des animaux, un phénomène qui dépasse la période des fêtes</span>
-      <span class="actus-texte">Chaque année, le nombre d’animaux abandonnés est revu à la hausse.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
