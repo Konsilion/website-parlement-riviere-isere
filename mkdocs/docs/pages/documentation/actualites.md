@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/222DF54A-03ED-4B99-BE57-4D7DB44F0E2E/NW_listB/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour-1797280129.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Une soixantaine de choristes gospel au milieu des rayons de Carrefour</span>
+      <span class="actus-texte">C’est au son de la musique gospel que les clients du magasin Carrefour Grand’Place vont faire leurs courses de vendredi à dimanche. Mais pas l’habituelle musique diffusée dans les haut-parleurs puisque…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -268,7 +287,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/pouvoir-d-achat-le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/793BBB93-3B80-425D-9267-10F7D4045A35/NW_listB/le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages-1797270943.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/793BBB93-3B80-425D-9267-10F7D4045A35/NW_listB/le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages-1797280244.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Pouvoir d'achat. Le trajet Lyon-Marseille passerait de 28 à 37 euros : une augmentation fulgurante des prix des péages ?</span>
       <span class="actus-texte">L’État avait annoncé une hausse moyenne de 2,5 % des tarifs des péages autoroutiers, en raison de la hausse des taxes sur les exploitants d’autoroute prévu dans le projet de loi de finance pour 2027…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -344,7 +363,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/romand-perenniser-notre-presence-parmi-l-elite" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/717D7D21-92B8-4628-8353-451C9934D191/NW_listB/yves-romand-sur-les-debuts-de-sa-formation-de-la-motte-d-aveillans-perenniser-notre-presence-parmi-l-elite-1797269145.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/717D7D21-92B8-4628-8353-451C9934D191/NW_listB/yves-romand-sur-les-debuts-de-sa-formation-de-la-motte-d-aveillans-perenniser-notre-presence-parmi-l-elite-1797280317.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Sport-boules - Ligue M1. Yves Romand, sur les débuts de sa formation de La Motte-d'Aveillans : « Pérenniser notre présence parmi l’élite »</span>
       <span class="actus-texte">Promu au plus haut niveau des quadrettes de l’hexagone, Yves Romand décortique les débuts de sa formation (La Motte-d'Aveillans) en Ligue M1 et se projette sur cette première saison.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -363,7 +382,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/le-gsmh38-est-dans-les-temps" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D3FCEE36-9D05-4214-9419-71496A42EED6/NW_listB/vainqueur-de-17-buts-contre-martigues-le-gsmh38-est-deja-au-rendez-vous-1797268898.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D3FCEE36-9D05-4214-9419-71496A42EED6/NW_listB/vainqueur-de-17-buts-contre-martigues-le-gsmh38-est-deja-au-rendez-vous-1797280317.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Handball - Nationale 2. Vainqueur de 17 buts contre Martigues, le GSMH38 est « déjà au rendez-vous »</span>
       <span class="actus-texte">Samedi soir, les Grenoblois ont largement dominé Martigues (42-25) lors de leur dernière sortie devant leur public de l’année 2026. Prochain rendez-vous, samedi, à Marseille</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
@@ -423,25 +442,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3627D6B9-C3E4-47FB-89DB-4F571AF8806E/NW_listB/reduire-l-impact-de-l-ia-micelia-veut-faciliter-le-tri-des-dechets-1797265222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Réduire l’impact de l’IA » : Micelia veut faciliter le tri des déchets</span>
       <span class="actus-texte">Dans le cadre de l’appel à projets national “Pionniers de l’IA”, Micelia, jeune pousse iséroise spécialisée dans l’intelligence artificielle souveraine, va développer avec Pellenc ST une solution pour…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/eric-medeiros-nous-avons-des-valeurs-et-une-culture-qui-nous-permet-de-nous-challenger-meme-dans-la-souffrance" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1977CDCF-AECA-4424-97A1-22DBF5E50105/NW_listB/eric-medeiros-l-entraineur-de-villard-de-lans-sur-la-mauvaise-serie-des-ours-un-passage-difficile-1797278976.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Division 1. Eric Medeiros, l'entraîneur de Villard-de-Lans, sur la mauvaise série des Ours : « Un passage difficile »</span>
-      <span class="actus-texte">Alors que la Division 1 a repris ses droits depuis mardi soir après une dizaine de jours sans match, les Ours de Villard-de-Lans veulent profiter de ce retour à la compétition pour engranger des points…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
