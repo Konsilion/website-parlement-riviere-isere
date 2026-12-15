@@ -17,10 +17,4 @@ hide:
   <div class="actus-grid collectifs-grid" id="collectifs-grille" aria-live="polite"></div>
   <p class="actus-vide collectifs-vide" hidden>Aucun collectif ne correspond à ces filtres.</p>
   <nav id="collectifs-pagination" class="actus-pagination" aria-label="Pagination des collectifs"></nav>
-
-  <details class="actus-info">
-    <summary>D'où vient cette liste ?</summary>
-    <p>Elle est reprise du carnet de contacts partagé du Parlement, sur son nuage : chaque fiche y est tenue à jour par les personnes et les collectifs qui y figurent.</p>
-    <p>Chacun peut donc compléter sa fiche dans le nuage — présentation, lien web, adresse de contact — et la page suit à la mise à jour suivante.</p>
-  </details>
 </div>

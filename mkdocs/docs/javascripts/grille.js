@@ -489,18 +489,36 @@
             else { apres = parseInt(cible, 10) || 0; }
             if (apres === avant) { return; }
             options.aller(apres);
-            if (options.remonter) { options.remonter(); }
+            if (options.remonter) {
+                options.remonter();
+            } else {
+                /* Comportement commun aux applications : après un changement
+                   de page, on revient à la barre de filtres. C'est ici, dans le
+                   socle, pour qu'aucune application ne puisse l'oublier. */
+                remonter(nav.closest ? nav.closest(".actus") : nav);
+            }
         });
     }
 
     /* Ramène le haut de l'application sous l'en-tête du site (mode iframe :
-       l'en-tête n'existe pas, la marge est alors nulle). */
+       l'en-tête n'existe pas, la marge est alors nulle). En mode embarqué,
+       l'iframe a la hauteur de son contenu et c'est la PAGE HÔTE qui défile :
+       on lui passe donc la consigne par message, sinon le clic ne remonte
+       rien du tout pour le visiteur. */
     function remonter(ancre) {
         if (!ancre) { return; }
         var entete = document.querySelector(".md-header");
         var marge = (entete ? entete.getBoundingClientRect().height : 0) + 8;
         var y = ancre.getBoundingClientRect().top + window.pageYOffset - marge;
-        window.scrollTo(0, Math.max(0, y));
+        y = Math.max(0, y);
+        window.scrollTo(0, y);
+        if (window.parent !== window && document.body
+                && document.body.classList.contains("ksln-embed")) {
+            try {
+                window.parent.postMessage(
+                    { type: "ksln-embed-scroll", top: y }, "*");
+            } catch (err) { /* hôte qui refuse les messages : rien à faire */ }
+        }
     }
 
     window.KslnGrille = {

@@ -576,15 +576,10 @@
            compteur et ses filtres, pas seulement les numéros de page. */
         var ancre = app.querySelector(".actus-bar")
             || document.getElementById("actus-pagination-top") || app;
-        /* Hauteur RÉELLE de l'en-tête collant (96 px sur ordinateur, 48 sur
-           téléphone) : une valeur fixe laissait la barre à moitié cachée. */
-        var entete = document.querySelector(".md-header");
-        var marge = (entete ? entete.getBoundingClientRect().height : 76) + 8;
-        var y = ancre.getBoundingClientRect().top + window.pageYOffset - marge;
-        /* Défilement IMMÉDIAT, pas « smooth » : mesuré sur la page en ligne,
-           l'animation s'arrêtait 67 px trop bas. Un saut net atterrit juste
-           sous l'en-tête. */
-        window.scrollTo(0, Math.max(0, y));
+        /* Le calcul et l'annonce à la page hôte vivent dans le socle
+           (grille.js) : une seule règle pour toutes les applications, y
+           compris en mode embarqué où c'est la page WordPress qui défile. */
+        window.KslnGrille.remonter(ancre);
     }
 
     /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
