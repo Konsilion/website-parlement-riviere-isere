@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/mort-de-lilian-dejean-abdoul-diallo-fait-appel-de-son-renvoi-devant-les-assises-pour-meurtre" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A99E3D80-B586-4D7B-A2AA-945C44E41F1E/NW_listB/mort-de-lilian-dejean-abdoul-diallo-fait-appel-de-son-renvoi-devant-les-assises-pour-meurtre-1797356189.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Mort de Lilian Dejean : Abdoul Diallo fait appel de son renvoi devant les assises pour meurtre</span>
+      <span class="actus-texte">Depuis le départ, le suspect et son avocat, Me Grégoire de Petiville contestent la qualification retenue par le parquet dans ce dossier et au terme de l’information judiciaire par le juge d’instruction, à…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/isere-la-morte-faute-de-neige-l-alpe-du-grand-serre-reporte-l-ouverture-de-son-domaine-skiable" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BA321604-143B-42D3-B303-AFCF4437B289/NW_listB/faute-de-neige-l-alpe-du-grand-serre-reporte-l-ouverture-de-son-domaine-skiable-1797355617.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -379,6 +398,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-echirolles-des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D7FE5FF4-62C6-4B62-9840-3EDC5411B686/NW_listB/des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027-1797347917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Des bases solides, un contexte contraint… Comment la Ville voit son budget 2027</span>
+      <span class="actus-texte">La présentation du rapport d’orientation budgétaire (ROB) 2027 lundi 14 décembre en conseil municipal a donné à voir le cap de la majorité échirolloise pour la construction de son budget de l’an prochain.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/des-idees-pour-un-noel-zero-dechet/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
@@ -499,44 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/une-cinquantaine-d-emplois-menaces-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797335699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Une cinquantaine d'emplois menacés au sein du groupe Thales : « On va se battre avec un contre-projet qui tient la route »</span>
       <span class="actus-texte">À Moirans, où sont situées plusieurs entités du groupe Thales, la direction a annoncé, en début de mois, l’arrêt programmé de plusieurs projets de radiologie. Une cinquantaine d’emplois sont ainsi…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F04578F6-A834-48C1-8584-CDFEE96AC605/NW_listB/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue-1797333053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne. Jeune femme grièvement blessée : le chauffard qui conduisait ivre, sous stupéfiants et sans permis écroué</span>
-      <span class="actus-texte">Le conducteur qui a provoqué un grave accident, tard samedi 12 décembre place du Jeu de Paume Vienne, a été mis en examen et écroué.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AA01BF3-BAA4-4B8E-9DB3-BB6A3497547D/NW_listB/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude-1797330574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Des chutes de neige pour le début des vacances de Noël : la limite pluie-neige pourrait s'abaisser à 800 m d'altitude</span>
-      <span class="actus-texte">La neige fera son retour ce week-end pour les vacances de Noël, mais les chutes annoncées pourraient compliquer la circulation et l'accès aux stations de ski.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
