@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F04578F6-A834-48C1-8584-CDFEE96AC605/NW_listB/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue-1797333053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne. Jeune femme grièvement blessée : le chauffard qui conduisait ivre, sous stupéfiants et sans permis écroué</span>
+      <span class="actus-texte">Le conducteur qui a provoqué un grave accident, tard samedi 12 décembre place du Jeu de Paume Vienne, a été mis en examen et écroué.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/csbj-csv-le-programme-de-la-treve" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/31C154CF-ADE1-4C94-A00C-23C40A198175/NW_listB/vacances-reprise-infirmerie-le-programme-de-la-treve-pour-le-csbj-et-le-cs-vienne-1797265028.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -499,25 +518,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797291636.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Deux morts dont un conducteur de 17 ans : l’adolescent était titulaire du permis de conduire depuis quelques jours seulement</span>
       <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin de journée. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-coincee-dans-des-arbustres-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
-      <span class="actus-texte">Selon un proche de son propriétaire présent sur place, la vétérinaire pense que l’animal a probablement fait un malaise. Compte tenu de son âge et du traumatisme subi, elle pourrait malheureusement être…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
