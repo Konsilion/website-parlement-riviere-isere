@@ -133,6 +133,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/15/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74D63E81-9348-4E85-BD6B-2D3573B8FD77/NW_listB/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives-1797331127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Hervé Gerbi : « Je ne serai pas candidat aux législatives »</span>
+      <span class="actus-texte">L’avocat Hervé Gerbi, délégué de la première circonscription pour Horizons, parti d’Edouard Philippe, annonce au Dauphiné Libéré qu’il ne souhaite pas se présenter en juin prochain.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/le-gf38-s-en-sort-bien-un-choc-asse-om-le-tirage-au-sort-des-16es-de-finale" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4BAC52CD-8EC4-4A5E-82A2-B671DE13E9D3/NW_listB/le-gf38-s-en-sort-bien-un-choc-asse-om-le-tirage-au-sort-des-16es-de-finale-1797338914.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Coupe de France féminine. Le GF38 s'en sort bien, un choc ASSE - OM... Le tirage au sort des 16es de finale</span>
+      <span class="actus-texte">Retrouvez le tirage au sort des 16es de finale de la Coupe de France féminine qui a été effectué ce mardi au siège de la Fédération française de football.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3963F1F2-0114-426C-9FFF-9FE85B2475A7/NW_listB/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois-1797337689.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -214,25 +252,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6921F4AD-881A-4462-A09C-117B44796431/NW_listB/miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru-1797324452.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Miss France. Miss Rhône-Alpes « déçue » mais fière « du chemin parcouru »</span>
       <span class="actus-texte">Bien qu’elle n’ait pas à rougir de son résultat (6e du classement Miss France et 5e dauphine), Julia Grid-Costantino se dit « forcément un peu déçue » d’être arrivée aux portes de la finale. Elle revient…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/15/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74D63E81-9348-4E85-BD6B-2D3573B8FD77/NW_listB/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives-1797331127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Hervé Gerbi : « Je ne serai pas candidat aux législatives »</span>
-      <span class="actus-texte">L’avocat Hervé Gerbi, délégué de la première circonscription pour Horizons, parti d’Edouard Philippe, annonce au Dauphiné Libéré qu’il ne souhaite pas se présenter en juin prochain.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -423,25 +442,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB5394A-5523-42CE-B7B3-35424FB02915/NW_listB/echirolles-un-immeuble-evacue-en-pleine-nuit-a-la-suite-d-un-incendie-volontaire-1797322710.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. Echirolles : un immeuble évacué en pleine nuit à la suite d'un incendie volontaire</span>
       <span class="actus-texte">Un scooter et plusieurs pneus ont été volontairement incendiés devant la montée d'un immeuble situé rue de Touraine à Echirolles, vers 3 heures dans la nuit du lundi 14 au mardi 15 décembre.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1D07CEF0-EAEC-4DD9-B1BA-847E316F0E98/NW_listB/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus-1797273441.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenier, Richard, Collin... Qui a marqué la première partie de saison en Ligue Magnus ?</span>
-      <span class="actus-texte">Qu’ils soient leader en points, en buts, en arrêts ou dans d’autres secteurs de jeu, voici les noms qui ont marqué la première partie de saison en Ligue Magnus.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
