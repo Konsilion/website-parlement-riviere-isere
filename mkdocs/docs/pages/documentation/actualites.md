@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/15/le-systeme-de-qualifications-pour-les-alpes-2030-valide-par-le-cio" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/21B9CAEB-6EF5-4B1F-B334-FFEEFED914AF/NW_listB/le-systeme-de-qualifications-pour-les-alpes-2030-valide-par-le-cio-1797357871.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Jeux olympiques d’hiver. Le système de qualifications pour les Alpes 2030 validé par le CIO</span>
+      <span class="actus-texte">Au total, 3046 athlètes pourront participer aux prochains Jeux olympiques d’hiver. Mais comment les sélectionner ? Le système de qualifications pour les Alpes 2030 a été validé, ce mardi 15 décembre, par…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/10A09B5D-86FF-4FE6-8720-DB7612AC144E/NW_listB/il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs-1797357016.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,7 +249,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-le-gresivaudan-la-facture-d-eau-grimpe-pour-rehabiliter-les-stations-d-epuration" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A87AEC3-DCCD-4638-A883-DF37D905AE2E/NW_listB/la-facture-d-eau-grimpe-pour-rehabiliter-les-stations-d-epuration-1797354618.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A87AEC3-DCCD-4638-A883-DF37D905AE2E/NW_listB/la-facture-d-eau-grimpe-pour-rehabiliter-les-stations-d-epuration-1797357937.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le Grésivaudan. La facture d’eau grimpe pour réhabiliter les stations d’épuration</span>
       <span class="actus-texte">Le Grésivaudan a acté, lundi, lors du conseil communautaire une hausse des tarifs de l’eau au 1er janvier 2027. Si la facture d’eau potable suit l’inflation et la hausse des coûts de production (3 %) soit…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
@@ -287,7 +306,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/pourquoi-cette-reduction-drastique-une-baisse-de-subventions-pour-deux-clubs-du-rhodia-suspendue" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1157442-17B0-4AE8-8AD3-A85EC0CF67E6/NW_listB/nous-avons-des-difficultes-a-comprendre-cette-reduction-drastique-une-baisse-de-subventions-pour-deux-clubs-du-rhodia-suspendue-1797352560.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1157442-17B0-4AE8-8AD3-A85EC0CF67E6/NW_listB/nous-avons-des-difficultes-a-comprendre-cette-reduction-drastique-une-baisse-de-subventions-pour-deux-clubs-du-rhodia-suspendue-1797358269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Entre Bièvre et Rhône. « Nous avons des difficultés à comprendre cette réduction drastique » : une baisse de subventions pour deux clubs du Rhodia suspendue</span>
       <span class="actus-texte">Lundi 14 décembre au soir, lors du conseil communautaire, une majorité d’élus a retoqué une délibération portant sur une baisse des subventions pour les clubs d’athlétisme et de natation. Ces baisses…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
@@ -366,25 +385,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/887BD4AF-60C4-4773-B4A1-F32F098D575B/NW_listB/314-km-de-golfe-juan-a-grenoble-sur-la-route-de-napoleon-la-voie-imperiale-des-alpes-1797350554.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Histoire. 314 km de Golfe Juan à Grenoble... Sur la route de Napoléon, la voie impériale des Alpes</span>
       <span class="actus-texte">De Golfe Juan à Grenoble, 314 km, quatre départements… Le chemin traverse le temps et l’histoire. Ouvert par l’exilé d’Elbe, pour une éphémère reconquête du pouvoir, un livre publié par Le Dauphiné Libéré…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/on-fait-tout-de-a-a-z-circino-le-jeu-familial-qui-parle-de-la-tour-du-pin-et-du-territoire" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BDC99BFF-F5BF-4652-AAF6-940BC7C4AF76/NW_listB/on-fait-tout-de-a-a-z-circino-le-jeu-familial-qui-parle-de-la-tour-du-pin-et-du-territoire-1797351757.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On fait tout de A à Z » : Circino, le jeu familial qui parle de La Tour-du-Pin et du territoire</span>
-      <span class="actus-texte">Et si vous glissiez un peu de patrimoine local sous le sapin ? Avec son édition spéciale Isère, le jeu familial Circino transforme 36 communes du département, dont La Tour-du-Pin, en terrain de chasse aux…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
