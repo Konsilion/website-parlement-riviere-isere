@@ -11,7 +11,7 @@ L’objectif est de **protéger la rivière** et le **bien commun** qu'est l'eau
 
 Il ne s’agit pas d’abandonner la démocratie représentative, mais de l’enrichir avec des formes participatives et directes. Cela pourrait passer par des droits confiés à des assemblées populaires, tels que le droit de veto temporaire, l'institution de conventions citoyennes à l’initiative de référendums.  
 
-Nous proposons deé, en la rend resocialiser la libertant collective, et d’élargir l’espace démocratique. Dans un contexte de décroissance, cela permettrait de repenser des institutions plus inclusives aux enjeux écologiques et sociaux.
+Nous proposons de resocialiser la liberté, en la rendant collective, et d’élargir l’espace démocratique. Dans un contexte de décroissance, cela permettrait de repenser des institutions plus inclusives aux enjeux écologiques et sociaux.
 
 ??? info "Déclaration des droits de la rivière Isère"
 
