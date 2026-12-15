@@ -132,6 +132,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/des-idees-pour-un-noel-zero-dechet/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Des idées pour un Noël zéro déchet</span>
+      <span class="actus-texte">À l’approche des fêtes de fin d’année, une nouvelle manière de célébrer Noël séduit de plus en plus de consommateurs : le Noël zéro déchet. L’objectif ? Profiter pleinement des moments de partage et de…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/kevin-aymoz-sur-la-polemique-du-pin-s-lgbt-en-chine-j-ai-ete-deboussole" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -2152,25 +2171,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/images.jpeg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Technolac, Chautagne, Maurienne : qui veut un Data Center ?</span>
       <span class="actus-texte">Président de CGLE (Chambéry Grand Lac Economie), Luc Berthoud confirme les informations recueillies par FNE Savoie. Oui il y a bien eu des contacts entre deux porteurs de projets juste avant l’été 2026…</span>
-      <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-18">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/le-7-cemebre-cest-apero-buches/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Le 7 décembre c’est Apéro Bûches !</span>
-      <span class="actus-texte">Dans une ambiance conviviale, découvrez chez un habitant les bonnes pratiques du chauffage au bois pour gagner en confort, économiser l’énergie et limiter la pollution. Au programme : Cet apéro est…</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
