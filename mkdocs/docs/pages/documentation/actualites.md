@@ -42,8 +42,6 @@ hide:
         <label class="actus-dd-opt"><input type="checkbox" value="Département de l&#x27;Isère" checked><span>Département de l'Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Grenoble-Alpes Métropole" checked><span>Grenoble-Alpes Métropole</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Saint-Marcellin Vercors Isère Communauté" checked><span>Saint-Marcellin Vercors Isère Communauté</span></label>
-        <p class="actus-dd-groupe">Médias</p>
-        <label class="actus-dd-opt"><input type="checkbox" value="Le Dauphiné Libéré" checked><span>Le Dauphiné Libéré</span></label>
         <p class="actus-dd-groupe">Associations</p>
         <label class="actus-dd-opt"><input type="checkbox" value="FNE Isère" checked><span>FNE Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="FNE Savoie" checked><span>FNE Savoie</span></label>
@@ -70,7 +68,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">236</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">216</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -132,386 +130,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/nouvelle-etape-pour-countact-pour-rester-toujours-en-avance-sur-le-marche" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B22492BE-9D70-416D-91D4-E447A1410694/NW_listB/french-tech-nova-pour-rester-toujours-en-avance-sur-le-marche-countact-integre-la-premiere-promotion-1797262521.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Entreprises. French Tech Nova : « pour rester toujours en avance sur le marché », CountAct intègre la première promotion</span>
-      <span class="actus-texte">La start-up CountAct fait partie des 36 entreprises sélectionnées pour le programme Nova, qui doit le permettre à la jeune pousse de continuer son essor. L'objectif de la société est d'atteindre « le…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0626BA5F-B056-4EF0-A84E-BFB4A68AA0ED/NW_listB/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter-1797278975.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Coupe de France. Les choses se compliquent pour Grenoble, opposé à Bordeaux pour un carré final : « Tout ce qu’on veut, c’est l’emporter »</span>
-      <span class="actus-texte">Ce mardi (20h15), les Brûleurs de loups jouent un quart de finale relevé en Coupe de France. Face aux Boxers, les joueurs de Juha Juujärvi doivent réaliser un match parfait pour continuer l’aventure dans…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/isere-grenoble-accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/00ADD5EA-48B3-4C6D-9939-1FAD2D97813B/NW_listB/accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa-1797273916.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Accusé de viol, il ne peut revenir en France pour être jugé faute de visa</span>
-      <span class="actus-texte">Un Égyptien de 23 ans accusé de viol et que la justice avait autorisé à se rendre dans son pays natal pour quelques semaines se trouve dans l’impossibilité de revenir en France pour y être jugé par la cour…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-la-hotte-du-pere-noel-sous-haute-surveillance-comment-les-gendarmes-protegent-l-un-des-plus-grands-poles-logistiques-d-europe" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/37743455-739E-4CA2-9726-3710EF152836/NW_listB/la-hotte-du-pere-noel-sous-haute-surveillance-comment-les-gendarmes-protegent-l-un-des-plus-grands-poles-logistiques-d-europe-1797273486.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. La hotte du père Noël sous haute surveillance : comment les gendarmes protègent l’un des plus grands pôles logistiques d’Europe</span>
-      <span class="actus-texte">À l’approche des fêtes de fin d’année, les gendarmes accentuent leur surveillance de l’un des plus grands pôles logistiques d’Europe.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/une-mineure-prostituee-de-ville-en-ville-un-homme-condamne-a-six-ans-de-prison" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F0A2C95F-D957-4E89-9F8A-7637B8AB6DFF/NW_listB/une-mineure-prostituee-de-ville-en-ville-un-homme-condamne-a-six-ans-de-prison-1797287125.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une mineure prostituée de ville en ville : un homme condamné à six ans de prison</span>
-      <span class="actus-texte">Il était en cavale depuis sept mois. Depuis que cette jeune femme avait poussé la porte du commissariat de Bourgoin-Jallieu afin de dénoncer celui qu’elle connaissait sous le prénom d’Oscar. Ce jeune homme…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797291636.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux morts dont un conducteur de 17 ans : l’adolescent était titulaire du permis de conduire depuis quelques jours seulement</span>
-      <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin de journée. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-une-collision-fait-quatre-blesses-une-voiture-a-echoue-a-cheval-sur-une-glissiere-en-beton" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7FFBBE41-8FF0-4B59-8E10-9808F69C0F17/NW_listB/une-collision-fait-quatre-blesses-une-voiture-a-echoue-a-cheval-sur-une-glissiere-en-beton-1797289142.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une collision fait quatre blessés : une voiture a échoué à cheval sur une glissière en béton</span>
-      <span class="actus-texte">L’accident s’est produit à 13 heures, lundi 14 décembre, sur la RD 1006.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/222DF54A-03ED-4B99-BE57-4D7DB44F0E2E/NW_listB/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour-1797280129.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Échirolles. Une soixantaine de choristes gospel au milieu des rayons de Carrefour</span>
-      <span class="actus-texte">C’est au son de la musique gospel que les clients du magasin Carrefour Grand’Place vont faire leurs courses de vendredi à dimanche. Mais pas l’habituelle musique diffusée dans les haut-parleurs puisque…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-aux-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes aux sans-abri</span>
-      <span class="actus-texte">Ce lundi, au restaurant Ici Grenoble, près d’une centaine de personnes en situation de précarité ont partagé un repas de Noël offert bénévolement par les équipes de l’établissement et l’association Accueil…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/isere-le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797286766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Le scrutin s’était joué à deux voix : le Conseil d’État annule les élections municipales de Seyssins à cause d'un post sur Facebook et Instagram</span>
-      <span class="actus-texte">Le Conseil d’État a décidé ce lundi 14 décembre d’annuler les élections municipales de Seyssins, des 15 et 22 mars derniers. Un scrutin très serré qui avait tourné en faveur du maire sortant Fabrice…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/defaits-a-domicile-les-hommes-ont-tout-de-meme-decroche-leur-maintien" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8000556-050D-4A9F-8D62-A165E47E5394/NW_listB/championnats-nationaux-tous-les-resultats-du-week-end-pour-les-clubs-iserois-1797277562.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Tennis de table. Championnats nationaux : tous les résultats du week-end pour les clubs isérois</span>
-      <span class="actus-texte">Le rideau est tombé sur la première phase des championnats nationaux de tennis de table ce samedi. À domicile, les trois formations ont vécu une journée bien différente pour cet ultime rendez-vous de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-coincee-dans-des-arbustres-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
-      <span class="actus-texte">Selon un proche de son propriétaire présent sur place, la vétérinaire pense que l’animal a probablement fait un malaise. Compte tenu de son âge et du traumatisme subi, elle pourrait malheureusement être…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/14/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A463CBB7-DCE7-4267-BA8A-89AB22ED4DC3/NW_listB/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030-1797280058.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Jeux olympiques d’hiver. « Aucun feu n’est au rouge » : quelles sont les dernières avancées pour les Alpes 2030 ?</span>
-      <span class="actus-texte">Nominations, budget, financement des projets… les Alpes 2030 ont acté plusieurs décisions ce lundi 14 décembre. Mais le comité d’organisation des prochains Jeux olympiques et paralympiques d’hiver a…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/deux-morts-dont-un-adolescent-de-17-ans-dans-une-collision-frontale" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/336C0C00-E89A-4A0E-807E-3AA83A71DCC6/NW_listB/deux-morts-dont-un-adolescent-de-17-ans-dans-une-collision-frontale-1797273367.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux morts dont un adolescent de 17 ans dans une collision frontale</span>
-      <span class="actus-texte">La RD73 entre Bévenais et La Frette a été le théâtre d'un drame de la route, peu après 18 heures, lundi 14 décembre.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/ce-mercredi-une-premiere-rencontre-pour-le-collectif-citoyen-soutenant-jean-luc-melenchon" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Échirolles. Ce mercredi, une première rencontre pour le collectif citoyen soutenant Jean-Luc Mélenchon</span>
-      <span class="actus-texte">Pour eux, le programme de Jean-Luc Mélenchon, “l’avenir en commun”, est « à la hauteur des enjeux de notre société ».</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/pouvoir-d-achat-le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/793BBB93-3B80-425D-9267-10F7D4045A35/NW_listB/le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages-1797280244.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pouvoir d'achat. Le trajet Lyon-Marseille passerait de 28 à 37 euros : une augmentation fulgurante des prix des péages ?</span>
-      <span class="actus-texte">L’État avait annoncé une hausse moyenne de 2,5 % des tarifs des péages autoroutiers, en raison de la hausse des taxes sur les exploitants d’autoroute prévu dans le projet de loi de finance pour 2027…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/isere-grenoble-conseil-municipal-vers-des-debats-plus-apaises-et-une-treve-presidentielle" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E3B676B3-243C-4003-893B-8CCA3F457F23/NW_listB/conseil-municipal-vers-des-debats-plus-apaises-et-une-treve-presidentielle-1797272398.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Conseil municipal : vers des débats plus apaisés et une « trêve présidentielle » ?</span>
-      <span class="actus-texte">L’accord conclu pour la présidentielle et les législatives entre Les Écologistes et La France insoumise aura-t-il des conséquences sur les relations entre la majorité grenobloise et le groupe d’opposition…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/14/isere-grenoble-accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/221FEA6B-DB79-47C7-A0C8-62D1AA1FFF25/NW_listB/accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas-1797289965.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Accusé de créer un « blocage institutionnel » à l’UGA, Yassine Lakhnech ne « démissionnera pas »</span>
-      <span class="actus-texte">Il se dit qu’il est de plus en plus isolé à la tête de l’université Grenoble Alpes (UGA). Critiqué par ses opposants politiques, Yassine Lakhnech assure pourtant que l’institution fonctionne bien. Il…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/isere-vif-le-nouvel-accueil-de-la-mairie-ouvre-ce-mercredi" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4B0D7D3-60A1-4224-A59F-04FD47C2E545/NW_listB/le-nouvel-accueil-de-la-mairie-ouvre-ce-mercredi-1797269965.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vif. Le nouvel accueil de la mairie ouvre ce mercredi !</span>
-      <span class="actus-texte">La livraison était attendue pour la rentrée 2025. Il aura finalement fallu attendre plus d’une année supplémentaire pour que le nouvel accueil de la mairie voie le jour. Le chantier est terminé, et les…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/romand-perenniser-notre-presence-parmi-l-elite" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/717D7D21-92B8-4628-8353-451C9934D191/NW_listB/yves-romand-sur-les-debuts-de-sa-formation-de-la-motte-d-aveillans-perenniser-notre-presence-parmi-l-elite-1797280317.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Sport-boules - Ligue M1. Yves Romand, sur les débuts de sa formation de La Motte-d'Aveillans : « Pérenniser notre présence parmi l’élite »</span>
-      <span class="actus-texte">Promu au plus haut niveau des quadrettes de l’hexagone, Yves Romand décortique les débuts de sa formation (La Motte-d'Aveillans) en Ligue M1 et se projette sur cette première saison.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/cet-hiver-montez-en-station-sans-prendre-le-volant/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
@@ -533,7 +151,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/grande-region-grenobloise-les-acteurs-de-lalimentation-font-reseau" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Grande région grenobloise : les acteurs de l’alimentation font réseau</span>
       <span class="actus-texte">Grande région grenobloise : les acteurs de l’alimentation font réseau r_bruyere lun, 14/12/2026 - 12:04 Texte Conseil inter-territorial de l’alimentation : l’élevage et les initiatives locales au cœur des…</span>
@@ -552,7 +170,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/phenoclim-observer-le-rythme-des-arbres-face-au-changement-climatique" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Phénoclim : observer le rythme des arbres face au changement climatique</span>
       <span class="actus-texte">Phénoclim : observer le rythme des arbres face au changement climatique r_bruyere lun, 14/12/2026 - 11:13 Texte En montagne, il n’est pas rare de croiser des arbres âgés de plusieurs centaines d’années…</span>
@@ -571,7 +189,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/cloture-ABC2-20261119" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La réunion de clôture de l’Atlas de la biodiversité communale n°2</span>
       <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC n°2 qui concerne 25 communes du…</span>
@@ -609,7 +227,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://symbhi.fr/a-tullins-la-digue-de-lisere-va-faire-lobjet-de-travaux-de-confortement/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/plan_aerien_tullins.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">À Tullins, la digue de l’Isère va faire l’objet de travaux de confortement</span>
       <span class="actus-texte">Un diagnostic réalisé sur la digue rive droite de l’Isère, à Tullins, a mis en évidence une fragilisation du talus à la suite de travaux réalisés sur une parcelle privée riveraine. Des travaux de remise en…</span>
@@ -647,7 +265,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Saint-Marcellin Vercors Isère Communauté</span>
+      <span class="actus-tag src-0">Saint-Marcellin Vercors Isère Communauté</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les permanences habitat-logement</span>
       <span class="actus-texte">Saint-Marcellin Vercors Isère communauté finance des permanences (gratuites) relatives à l'habitat et au logement pour ses habitants. De l'information juridique en passant par la rénovation énergétique…</span>
@@ -666,7 +284,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/nouveaute-la-boutique-parc-arrive-chez-vous" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Nouveauté : la Boutique du Parc arrive chez vous !</span>
       <span class="actus-texte">Nouveauté : la Boutique du Parc arrive chez vous ! s_collavet ven, 11/12/2026 - 11:34 Texte Bonne nouvelle pour les amoureux du massif : plus besoin d'attendre votre prochaine escapade dans le Vercors pour…</span>
@@ -761,7 +379,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/radio-murmures-la-radio-qui-chuchote-loreille-des-arbres" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Radio Murmures, la radio qui chuchote à l'oreille des arbres</span>
       <span class="actus-texte">Radio Murmures, la radio qui chuchote à l'oreille des arbres r_bruyere mer, 09/12/2026 - 17:10 Texte Durant les vacances de la Toussaint 2026, les jeunes d’ Activ’Ados ont exploré le patrimoine végétal et…</span>
@@ -1103,7 +721,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-une-operation-de-curage-achevee-le-canal-damenee-remis-en-eau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261030_105050_Curage-canal-amenee-1024x498.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Lac de Paladru : une opération de curage achevée, le canal d’amenée remis en eau</span>
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont…</span>
@@ -1863,7 +1481,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/le-musee-de-la-prehistoire-vercors-inaugure-son-nouveau-parcours-de-visite" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite</span>
       <span class="actus-texte">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite r_bruyere ven, 20/11/2026 - 10:43 Texte Samedi 14 novembre 2026, de nombreux élus et partenaires se sont réunis pour inaugurer…</span>
@@ -1901,7 +1519,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/experienciel-astronomes-Vercors" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Experien'Ciel, des astronomes dans le Vercors</span>
       <span class="actus-texte">Experien'Ciel, des astronomes dans le Vercors r_bruyere ven, 20/11/2026 - 09:18 Texte Dans le cadre de sa Réserve internationale de ciel étoilé , le Parc du Vercors souhaite sensibiliser le plus grand…</span>
@@ -1920,7 +1538,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/sencabaner-giono-FIFMA-20261204" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre</span>
       <span class="actus-texte">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre r_bruyere jeu, 19/11/2026 - 18:47 Texte S’encabaner avec Giono , suite et fin de la saison 2026 au Festival International d’Autrans !…</span>
@@ -1939,7 +1557,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/tetentaires-cabanes-et-abris" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris !</span>
       <span class="actus-texte">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris ! r_bruyere jeu, 19/11/2026 - 18:32 Texte En 2025, le Parc et la compagnie Tête en terre , accompagnés par la Direction régionale des…</span>
@@ -1958,7 +1576,7 @@ hide:
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-reproduction-des-grands-rapaces-ca-commence" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Parc naturel régional du Vercors</span>
+      <span class="actus-tag src-7">Parc naturel régional du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La reproduction des grands rapaces, ça commence !</span>
       <span class="actus-texte">La reproduction des grands rapaces, ça commence ! r_bruyere jeu, 19/11/2026 - 18:19 Texte Avec ses nombreuses parois rocheuses, le Vercors accueille plusieurs espèces dites « rupestres », dont le cycle de…</span>
@@ -2072,7 +1690,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/UTG_20200513_DR_MAS_CHARTREUSE_002-1024x511.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Torrent de l’Aiguille à Biviers : des travaux pour renforcer la protection contre les crues</span>
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion…</span>
@@ -2148,7 +1766,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-17">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/A5_conf_debat_fred_laval_WEB_page-0001-722x1024.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Des rivières en mouvement : partez à la découverte du voyage des sédiments !</span>
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre…</span>
@@ -2167,7 +1785,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://symbhi.fr/le-symbhi-inaugure-son-nouveau-siege/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/DJI_0692-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le SYMBHI inaugure son nouveau siège : un lieu pour travailler ensemble et préparer l’avenir</span>
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement…</span>
@@ -2319,7 +1937,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_104248_233_1793353558076_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Pierre-Châtel : réunion publique pour projet d’aménagement de la jonche</span>
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la…</span>
@@ -2338,7 +1956,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/malentraz-la-digue-confortee-pour-mieux-proteger-le-hameau-des-faures/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/dji_fly_20261030_093856_212_1793349615417_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Malentraz : la digue confortée pour mieux protéger le hameau des Faures</span>
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le…</span>
@@ -2566,7 +2184,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-29">
     <a class="actus-card-lien" href="https://symbhi.fr/isere-amont-curage-de-la-plage-de-depots-n-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
       <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles</span>
@@ -2585,7 +2203,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-des-travaux-de-curage-pour-preserver-lalimentation-en-eau-de-la-fure/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/dji_fly_20260930_115400_186_1790762070399_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Lac de Paladru : des travaux de curage pour préserver l’alimentation en eau de la Fure</span>
       <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue…</span>
@@ -2794,7 +2412,7 @@ hide:
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://symbhi.fr/au-fil-du-drac-succes-de-notre-semaine-de-sensibilisation/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">SYMBHI (Isère et Drac)</span>
+      <span class="actus-tag src-1">SYMBHI (Isère et Drac)</span>
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
       <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette…</span>
