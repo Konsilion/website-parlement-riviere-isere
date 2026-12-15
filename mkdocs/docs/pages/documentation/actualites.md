@@ -132,6 +132,63 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0626BA5F-B056-4EF0-A84E-BFB4A68AA0ED/NW_listB/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter-1797278975.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Coupe de France. Les choses se compliquent pour Grenoble, opposé à Bordeaux pour un carré final : « Tout ce qu’on veut, c’est l’emporter »</span>
+      <span class="actus-texte">Ce mardi (20h15), les Brûleurs de loups jouent un quart de finale relevé en Coupe de France. Face aux Boxers, les joueurs de Juha Juujärvi doivent réaliser un match parfait pour continuer l’aventure dans…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/isere-grenoble-accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/00ADD5EA-48B3-4C6D-9939-1FAD2D97813B/NW_listB/accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa-1797273916.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Accusé de viol, il ne peut revenir en France pour être jugé faute de visa</span>
+      <span class="actus-texte">Un Égyptien de 23 ans accusé de viol et que la justice avait autorisé à se rendre dans son pays natal pour quelques semaines se trouve dans l’impossibilité de revenir en France pour y être jugé par la cour…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-la-hotte-du-pere-noel-sous-haute-surveillance-comment-les-gendarmes-protegent-l-un-des-plus-grands-poles-logistiques-d-europe" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/37743455-739E-4CA2-9726-3710EF152836/NW_listB/la-hotte-du-pere-noel-sous-haute-surveillance-comment-les-gendarmes-protegent-l-un-des-plus-grands-poles-logistiques-d-europe-1797273486.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. La hotte du père Noël sous haute surveillance : comment les gendarmes protègent l’un des plus grands pôles logistiques d’Europe</span>
+      <span class="actus-texte">À l’approche des fêtes de fin d’année, les gendarmes accentuent leur surveillance de l’un des plus grands pôles logistiques d’Europe.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/une-mineure-prostituee-de-ville-en-ville-un-homme-condamne-a-six-ans-de-prison" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -437,68 +494,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/le-gsmh38-est-dans-les-temps" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D3FCEE36-9D05-4214-9419-71496A42EED6/NW_listB/vainqueur-de-17-buts-contre-martigues-le-gsmh38-est-deja-au-rendez-vous-1797280317.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Handball - Nationale 2. Vainqueur de 17 buts contre Martigues, le GSMH38 est « déjà au rendez-vous »</span>
-      <span class="actus-texte">Samedi soir, les Grenoblois ont largement dominé Martigues (42-25) lors de leur dernière sortie devant leur public de l’année 2026. Prochain rendez-vous, samedi, à Marseille</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/14/isere-grenoble-violences-sexistes-et-sexuelles-les-personnels-de-l-education-nationale-alertent-le-rectorat" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1C7F6D62-E396-4B91-BE8A-8AEE62D73551/NW_listB/violences-sexistes-et-sexuelles-les-personnels-de-l-education-nationale-alertent-le-rectorat-1797269167.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Violences sexistes et sexuelles : les personnels de l’Éducation nationale alertent le rectorat</span>
-      <span class="actus-texte">Une quinzaine de personnels sociaux, de santé et psychologues de l’Éducation nationale, ainsi que des enseignants de la FSU, se sont rassemblés ce lundi 14 décembre en fin de journée devant le rectorat de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-voiron-quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1C39C59-D5D2-4519-B2A5-07ABD1EF109C/NW_listB/quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue-1797268445.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Quinquagénaire blessé d’un coup de couteau : sa compagne toujours en garde à vue</span>
       <span class="actus-texte">La jeune femme de 35 ans, interpellée dimanche après-midi par la police, est suspectée de tentative de meurtre sur son conjoint, lequel est désormais hors de danger.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/reduire-l-impact-de-l-ia-faciliter-son-adaptation-locale-micelia-veut-faciliter-le-tri-des-dechets" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3627D6B9-C3E4-47FB-89DB-4F571AF8806E/NW_listB/reduire-l-impact-de-l-ia-micelia-veut-faciliter-le-tri-des-dechets-1797265222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Réduire l’impact de l’IA » : Micelia veut faciliter le tri des déchets</span>
-      <span class="actus-texte">Dans le cadre de l’appel à projets national “Pionniers de l’IA”, Micelia, jeune pousse iséroise spécialisée dans l’intelligence artificielle souveraine, va développer avec Pellenc ST une solution pour…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
