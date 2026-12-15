@@ -7,7 +7,7 @@
    hérités par la classe `actus` portée par la racine de la page.
 
    Ici : le champ de recherche, la mise en page d'une fiche (nom,
-   description, filet, liens), le menu « Lettre » et les messages d'état.
+   description, filet, liens, mention sans contact) et les messages d'état.
    Aucune variable --actus-* n'est redéfinie, aucun bloc .actus-* n'est
    recopié : ce qui manque est complété par une règle .collectifs-…
    ------------------------------------------------------------------ */
@@ -184,6 +184,17 @@
     outline-offset: 2px;
 }
 
+/* Mention « aucun contact renseigné » : même place que l'adresse, en
+   italique et en gris clair, pour qu'elle se lise comme une information
+   et non comme un lien. */
+.md-typeset .collectifs-mail--vide,
+.collectifs-mail--vide {
+    font-style: italic;
+    color: var(--actus-doux) !important;
+    opacity: 0.85;
+    cursor: default;
+}
+
 /* Adresse de contact : un lien texte, sobre, jamais un troisième bouton. */
 .md-typeset .collectifs-mail,
 .collectifs-mail {
@@ -200,69 +211,6 @@
 .collectifs-mail:hover {
     color: var(--actus-bleu) !important;
     text-decoration: underline;
-}
-
-
-/* --- Menu « Lettre » -------------------------------------------- */
-/* Un choix unique, dessiné comme la liste de boutons du menu « Date » des
-   Actualités : la lettre à gauche, son compte en italique à droite. */
-.collectifs-dd--lettre .actus-dd-menu {
-    min-width: 210px;
-}
-
-.md-typeset .collectifs-lettre,
-.collectifs-lettre {
-    display: flex;
-    align-items: baseline;
-    gap: 6px;
-    width: 100%;
-    margin: 0;
-    padding: 6px 10px;
-    font: inherit;
-    font-size: 15px;
-    line-height: 1.35;
-    text-align: left;
-    color: var(--actus-titre);
-    background: none;
-    border: 0;
-    border-radius: 8px;
-    box-shadow: none;
-    cursor: pointer;
-}
-
-.md-typeset .collectifs-lettre:hover,
-.collectifs-lettre:hover {
-    background: #f4f7fc;
-}
-
-.md-typeset .collectifs-lettre.actif,
-.collectifs-lettre.actif {
-    background: #e8f0fb;
-    color: var(--actus-bleu);
-    font-weight: 600;
-}
-
-.md-typeset .collectifs-lettre:focus-visible,
-.collectifs-lettre:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: -2px;
-}
-
-.collectifs-lettre--toutes {
-    border-bottom: 1px solid var(--actus-bord);
-    border-radius: 8px 8px 0 0;
-    margin-bottom: 2px;
-    font-weight: 600;
-    color: var(--actus-bleu);
-}
-
-.collectifs-lettre-nb {
-    margin-left: auto;
-    font-size: 0.72em;
-    font-style: italic;
-    font-weight: 400;
-    color: var(--actus-doux);
-    font-variant-numeric: tabular-nums;
 }
 
 
@@ -298,11 +246,6 @@
         flex: 1 1 100%;
         min-width: 0;
         order: -1;
-    }
-
-    .collectifs-dd--lettre .actus-dd-menu {
-        min-width: 0;
-        width: calc(100vw - 60px);
     }
 
     .collectifs-card .collectifs-nom {

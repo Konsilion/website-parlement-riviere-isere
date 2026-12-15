@@ -1,5 +1,5 @@
 /* Page « Autres collectifs » : l'annuaire du carnet d'adresses partagé du
-   Parlement, en cartes, avec recherche, menu « Lettre » et pagination.
+   Parlement, en cartes, avec recherche et pagination.
 
    Ce fichier ne porte QUE ce qui est propre à l'annuaire : le chargement des
    données, les deux filtres, le balisage d'une carte. Les menus déroulants et
@@ -44,16 +44,12 @@
         return;
     }
 
-    var ddLettre = G.decrire(app.querySelector(".collectifs-dd--lettre"));
-    var menusLettre = G.menus([ddLettre]);
-
     /* Douze cartes par page, comme la bibliothèque : une seule constante à
        changer, elle n'est recopiée nulle part. */
     var PAR_PAGE = 12;
 
     var pageCourante = 0;
     var filtreTexte = "";
-    var lettreChoisie = "";
     var collectifs = [];
     var minuteur = null;
 
@@ -78,16 +74,6 @@
         if (classe) { noeud.className = classe; }
         if (texte !== undefined && texte !== null) { noeud.textContent = texte; }
         return noeud;
-    }
-
-    /* Lettre de classement d'un nom : la première lettre, accents et
-       ligatures neutralisés. Un nom qui ne commence pas par une lettre tombe
-       dans la case « # ». */
-    function initiale(nom) {
-        var s = normaliser(nom).replace(/^[^a-z0-9]+/, "");
-        if (!s) { return "#"; }
-        var c = s.charAt(0).toUpperCase();
-        return /[A-Z]/.test(c) ? c : "#";
     }
 
     /* --- Cartes --------------------------------------------------- */
@@ -116,7 +102,6 @@
     function carte(c) {
         var article = el("article", "actus-card collectifs-card");
         article.setAttribute("data-cle", c.id || "");
-        article.setAttribute("data-lettre", initiale(c.nom));
 
         var corps = el("div", "collectifs-corps");
         corps.appendChild(el("span", "actus-titre collectifs-nom", c.nom));
@@ -137,30 +122,13 @@
         corps.appendChild(desc);
         article.appendChild(corps);
 
-        var liens = (c.urls || []).slice();
-        var site = liens.filter(function (l) {
-            var lib = l.libelle || "";
-            return lib !== "Article" && lib !== "Autre article";
-        });
-        var presse = liens.filter(function (l) {
-            var lib = l.libelle || "";
-            return lib === "Article" || lib === "Autre article";
-        });
-        /* Le site web passe en bouton principal ; s'il n'y en a pas, le
-           premier article prend sa place plutôt que de laisser la fiche
-           sans bouton plein. */
+        /* Un seul lien, toujours appelé « Lien web » : la fiche est une porte
+           d'entrée vers l'acteur, pas une revue de ses publications. */
+        var lien = (c.urls || [])[0];
         var pied = el("div", "collectifs-pied");
-        var rangee = el("div", "collectifs-liens");
-        var rang = 0;
-        var pousser = function (lien) {
-            rangee.appendChild(boutonLien(lien, rang === 0));
-            rang += 1;
-        };
-        site.forEach(pousser);
-        presse.forEach(pousser);
-
-        if (rang) {
-            article.appendChild(el("hr", "collectifs-sep"));
+        if (lien && lien.url) {
+            var rangee = el("div", "collectifs-liens");
+            rangee.appendChild(boutonLien(lien, true));
             pied.appendChild(rangee);
         }
         if (c.email) {
@@ -168,8 +136,14 @@
             mail.href = "mailto:" + c.email;
             mail.title = "Écrire à " + (c.nom || "ce collectif");
             pied.appendChild(mail);
+        } else {
+            /* Pas d'adresse dans le carnet : on le dit, plutôt que de laisser
+               un blanc que le lecteur prendrait pour un oubli d'affichage. */
+            pied.appendChild(el("span", "collectifs-mail collectifs-mail--vide",
+                "(aucun contact renseigné)"));
         }
-        if (rang || c.email) { article.appendChild(pied); }
+        article.appendChild(el("hr", "collectifs-sep"));
+        article.appendChild(pied);
 
         return article;
     }
@@ -181,86 +155,8 @@
         return (c._cherchable || "").indexOf(filtreTexte) !== -1;
     }
 
-    function lettre(c) {
-        if (!lettreChoisie) { return true; }
-        return c._lettre === lettreChoisie;
-    }
-
     function visibles() {
-        return collectifs.filter(function (c) {
-            return cherche(c) && lettre(c);
-        });
-    }
-
-    /* --- Menu « Lettre » ------------------------------------------ */
-    /* Même dessin et même logique que le menu « Date » des Actualités : un
-       choix unique, remis à zéro par « Toutes les lettres », un compte par
-       lettre, et seules les lettres réellement présentes apparaissent (une
-       lettre à zéro ne mène qu'à une page vide). */
-    function lettresPresentes() {
-        var ordre = [];
-        var vues = {};
-        collectifs.forEach(function (c) {
-            if (!cherche(c)) { return; }
-            if (!c._lettre) { return; }
-            if (vues[c._lettre]) { vues[c._lettre] += 1; return; }
-            vues[c._lettre] = 1;
-            ordre.push(c._lettre);
-        });
-        ordre.sort();
-        return { ordre: ordre, comptes: vues };
-    }
-
-    function dessinerMenuLettres() {
-        if (!ddLettre || !ddLettre.menu) { return; }
-        var etat = lettresPresentes();
-        ddLettre.menu.textContent = "";
-
-        var toutes = el("button", "collectifs-lettre collectifs-lettre--toutes"
-            + (lettreChoisie ? "" : " actif"), "Toutes les lettres");
-        toutes.type = "button";
-        toutes.setAttribute("data-lettre", "");
-        toutes.setAttribute("aria-pressed", lettreChoisie ? "false" : "true");
-        ddLettre.menu.appendChild(toutes);
-
-        etat.ordre.forEach(function (l) {
-            var b = el("button", "collectifs-lettre" + (l === lettreChoisie
-                ? " actif" : ""));
-            b.type = "button";
-            b.setAttribute("data-lettre", l);
-            b.setAttribute("aria-pressed", l === lettreChoisie
-                ? "true" : "false");
-            b.appendChild(el("span", null, l === "#" ? "0 – 9" : l));
-            b.appendChild(el("em", "collectifs-lettre-nb",
-                "(" + etat.comptes[l] + ")"));
-            ddLettre.menu.appendChild(b);
-        });
-
-        if (ddLettre.resume) {
-            ddLettre.resume.textContent = lettreChoisie
-                ? (lettreChoisie === "#" ? "0 – 9" : lettreChoisie)
-                : "Toutes";
-        }
-        if (ddLettre.toggle) {
-            ddLettre.toggle.classList.toggle("actif", !!lettreChoisie);
-        }
-    }
-
-    function brancherMenuLettres() {
-        if (!ddLettre || !ddLettre.menu) { return; }
-        ddLettre.menu.addEventListener("click", function (e) {
-            var bouton = e.target.closest
-                ? e.target.closest("button[data-lettre]") : null;
-            if (!bouton) { return; }
-            var valeur = bouton.getAttribute("data-lettre") || "";
-            lettreChoisie = (valeur === lettreChoisie) ? "" : valeur;
-            changerFiltre();
-            /* Choix unique : le menu se referme une fois la lettre posée. On
-               le ferme explicitement, la reconstruction de son contenu suffit
-               sinon à le fermer par accident (le bouton cliqué n'est plus dans
-               le menu quand l'événement remonte au document). */
-            menusLettre.fermerTout();
-        });
+        return collectifs.filter(cherche);
     }
 
     /* --- Rendu ---------------------------------------------------- */
@@ -289,7 +185,6 @@
         if (pagination) {
             pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
         }
-        dessinerMenuLettres();
     }
 
     function changerFiltre() {
@@ -345,7 +240,6 @@
         return reponse.json();
     }).then(function (donnees) {
         collectifs = (donnees.collectifs || []).map(function (c) {
-            c._lettre = initiale(c.nom);
             c._cherchable = normaliser([
                 c.nom, c.description, c.email,
                 (c.urls || []).map(function (l) {
@@ -361,7 +255,6 @@
             if (ta < tb) { return -1; }
             return ta > tb ? 1 : 0;
         });
-        brancherMenuLettres();
         rendre();
     }).catch(function () {
         erreur("Les collectifs n'ont pas pu être chargés.");
