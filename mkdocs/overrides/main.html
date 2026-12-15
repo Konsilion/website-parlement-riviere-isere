@@ -1,14 +1,24 @@
 {% extends "base.html" %}
 
 {#
-  Découverte automatique du flux RSS du Parlement : un lecteur de flux
-  (ou un partenaire qui colle l'adresse du site) trouve le flux sans
-  connaître son chemin. Le fichier est généré par
-  scripts/actualites_rss.py à côté de la page Actualités.
+  Découverte automatique des flux RSS du Parlement : un lecteur de flux
+  (ou un partenaire qui colle l'adresse du site) trouve les deux flux sans
+  connaître leur chemin.
+
+  1. « /flux/parlement.xml » est le flux des PUBLICATIONS du Parlement,
+     généré par scripts/actualites_rss.py. Il réunit les deux natures de
+     publication, chacune portant sa balise <category> : les communiqués
+     (onglet « Parlement » du classeur du nuage) et les billets du blog.
+  2. Le blog est un site WordPress : WordPress produit lui-même le flux de sa
+     catégorie « Billets », que l'on suit ici tel quel. Rien à générer, rien
+     à maintenir : un billet publié y entre à la seconde.
 #}
 {% block extrahead %}
   {{ super() }}
   <link rel="alternate" type="application/rss+xml"
-        title="Actualités du Parlement de la rivière Isère"
+        title="Toutes les publications du Parlement de la rivière Isère"
         href="{{ 'flux/parlement.xml' | url }}">
+  <link rel="alternate" type="application/rss+xml"
+        title="Le blog du Parlement de la rivière Isère"
+        href="https://vitrine.parlement-isere.org/category/billets/feed/">
 {% endblock %}
