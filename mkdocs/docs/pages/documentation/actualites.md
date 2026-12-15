@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797335699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Menaces sur l’emploi au sein du groupe Thales : « On va se battre avec un contre-projet qui tient la route »</span>
+      <span class="actus-texte">À Moirans, où sont situées plusieurs entités du groupe Thales, la direction a annoncé, en début de mois, l’arrêt programmé de plusieurs projets de radiologie. Une cinquantaine d’emplois sont ainsi…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F04578F6-A834-48C1-8584-CDFEE96AC605/NW_listB/jeune-femme-grievement-blessee-le-chauffard-qui-conduisait-ivre-sous-stupefiants-et-sans-permis-ecroue-1797333053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B22492BE-9D70-416D-91D4-E447A1410694/NW_listB/french-tech-nova-pour-rester-toujours-en-avance-sur-le-marche-countact-integre-la-premiere-promotion-1797262521.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Entreprises. French Tech Nova : « pour rester toujours en avance sur le marché », CountAct intègre la première promotion</span>
       <span class="actus-texte">La start-up CountAct fait partie des 36 entreprises sélectionnées pour le programme Nova, qui doit le permettre à la jeune pousse de continuer son essor. L'objectif de la société est d'atteindre « le…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0626BA5F-B056-4EF0-A84E-BFB4A68AA0ED/NW_listB/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter-1797278975.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Coupe de France. Les choses se compliquent pour Grenoble, opposé à Bordeaux pour un carré final : « Tout ce qu’on veut, c’est l’emporter »</span>
-      <span class="actus-texte">Ce mardi (20h15), les Brûleurs de loups jouent un quart de finale relevé en Coupe de France. Face aux Boxers, les joueurs de Juha Juujärvi doivent réaliser un match parfait pour continuer l’aventure dans…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
