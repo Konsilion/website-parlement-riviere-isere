@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-15T19:22:12+01:00",
+ "genere_le": "2026-12-15T19:37:13+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
  "count": 101,
@@ -12,7 +12,7 @@
    "chemin": [
     "Etudes & Rapports"
    ],
-   "items": 16,
+   "items": 15,
    "items_total": 64
   },
   {
@@ -99,8 +99,8 @@
     "Etudes & Rapports",
     "Travaux académiques"
    ],
-   "items": 0,
-   "items_total": 4
+   "items": 1,
+   "items_total": 5
   },
   {
    "id": "etudes-rapports-travaux-academiques-ensag",
@@ -627,36 +627,6 @@
     "etudes-rapports"
    ],
    "tags": [],
-   "date_ajout": "2026-10-08"
-  },
-  {
-   "cle": "VB9ZFK9U",
-   "titre": "État des lieux et formes de régulations des usages de l'eau dans le bassin versant de l'Isère",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "Kokou Fogan AKPADJEVI, Zoé BATTANDIER FERBUS, Ronaldine BOGNAHO, Julien CHAMOUSSET, Hugo COURTIN, Salma ELIMAM, Forouza ESSO ERATEI, Alassane KEITA, Nephtalie KIAWETE KIGANA, Tatiana NICOLAS, Marie Daphka PAUL, Rojo Armel RAVELOSON, Arnaud Buchs",
-   "date": "2026",
-   "annee": 2026,
-   "resume": "Rapport réalisé par douze étudiant·es du master ETD de la Faculté d'Économie de l'Université Grenoble Alpes (2025/2026), encadré par le professeur Arnaud Buchs, sur commande du Parlement de l'Isère. Il fait l'état des lieux des usages de l'eau dans le bassin versant de l'Isère et des façons de les réguler. Première partie : ajuster la gestion de l'eau pour les enjeux de 2050 — climat des bassins isérois, projections à l'horizon 2050, participation citoyenne.\n\nDeuxième partie : la méthode, fondée sur les « services écosystémiques », tout ce que la rivière apporte aux humains. Troisième partie : les résultats. Les aménagements « de sécurisation » (chemins, enrochements) rigidifient les berges et réduisent l'espace de mobilité du cours d'eau.\n\nL'usage industriel menace l'eau potable : rejets de polluants comme les PFAS — les « polluants éternels » —, produits chimiques, métaux lourds, eutrophisation (excès de nutriments) ; un enquêté affirme que « STMicroelectronics met en danger l'avenir de l'eau potable à cause de son usage massif ». Même les usages « culturels », souvent perçus comme moins impactants, transforment la rivière. Le rapport propose une typologie des régulations de l'eau en Isère et des recommandations ; une annexe récapitule les données de la ressource en eau en 2050 sur les onze bassins versants de l'Isère.",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/yH8zTGCJQd9x5fG",
-   "editeur": "",
-   "revue": "",
-   "langue": "fr",
-   "dossier": "Etudes & Rapports",
-   "dossier_id": "etudes-rapports",
-   "dossier_chemin": [
-    "Etudes & Rapports"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports"
-   ],
-   "tags": [
-    "google_drive"
-   ],
    "date_ajout": "2026-10-08"
   },
   {
@@ -1829,6 +1799,38 @@
    ],
    "tags": [],
    "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "VB9ZFK9U",
+   "titre": "État des lieux et formes de régulations des usages de l'eau dans le bassin versant de l'Isère",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Kokou Fogan AKPADJEVI, Zoé BATTANDIER FERBUS, Ronaldine BOGNAHO, Julien CHAMOUSSET, Hugo COURTIN, Salma ELIMAM, Forouza ESSO ERATEI, Alassane KEITA, Nephtalie KIAWETE KIGANA, Tatiana NICOLAS, Marie Daphka PAUL, Rojo Armel RAVELOSON, Arnaud Buchs",
+   "date": "2026",
+   "annee": 2026,
+   "resume": "Rapport réalisé par douze étudiant·es du master ETD de la Faculté d'Économie de l'Université Grenoble Alpes (2025/2026), encadré par le professeur Arnaud Buchs, sur commande du Parlement de l'Isère. Il fait l'état des lieux des usages de l'eau dans le bassin versant de l'Isère et des façons de les réguler. Première partie : ajuster la gestion de l'eau pour les enjeux de 2050 — climat des bassins isérois, projections à l'horizon 2050, participation citoyenne.\n\nDeuxième partie : la méthode, fondée sur les « services écosystémiques », tout ce que la rivière apporte aux humains. Troisième partie : les résultats. Les aménagements « de sécurisation » (chemins, enrochements) rigidifient les berges et réduisent l'espace de mobilité du cours d'eau.\n\nL'usage industriel menace l'eau potable : rejets de polluants comme les PFAS — les « polluants éternels » —, produits chimiques, métaux lourds, eutrophisation (excès de nutriments) ; un enquêté affirme que « STMicroelectronics met en danger l'avenir de l'eau potable à cause de son usage massif ». Même les usages « culturels », souvent perçus comme moins impactants, transforment la rivière. Le rapport propose une typologie des régulations de l'eau en Isère et des recommandations ; une annexe récapitule les données de la ressource en eau en 2050 sur les onze bassins versants de l'Isère.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/yH8zTGCJQd9x5fG",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Travaux académiques",
+   "dossier_id": "etudes-rapports-travaux-academiques",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-travaux-academiques",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
   },
   {
    "cle": "IE3XRK6U",
