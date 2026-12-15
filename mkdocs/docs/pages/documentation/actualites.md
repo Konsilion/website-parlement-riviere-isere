@@ -132,10 +132,67 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/un-jeune-skieur-gravement-blesse-apres-une-chute-sur-piste-a-l-alpe-d-huez" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A7E6B9B5-2BE3-434F-99F3-FD8C9CFFFADB/NW_listB/un-jeune-skieur-gravement-blesse-apres-une-chute-sur-piste-a-l-alpe-d-huez-1797353666.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un jeune skieur gravement blessé après une chute sur piste à l'Alpe d'Huez</span>
+      <span class="actus-texte">Un skieur âgé de 23 ans a été secouru ce mardi en début d’après-midi après avoir fait une violente chute sur le domaine skiable de l’Alpe d’Huez.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/250-eleves-evacues-d-une-ecole-apres-une-fuite-de-gaz" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C6B4D363-E078-4DEB-B246-FAC99BAF64B2/NW_listB/250-eleves-evacues-d-une-ecole-apres-une-fuite-de-gaz-1572429563.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. 250 élèves évacués d’une école après une fuite de gaz</span>
+      <span class="actus-texte">Environ 250 élèves ont été évacués ce mardi peu avant 13 heures de l’école Henri-Barbusse, située avenue Potié à Saint-Martin-d’Hères, à la suite d’une fuite de gaz dans une chaufferie, a indiqué la police.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/pourquoi-cette-reduction-drastique-une-baisse-de-subventions-pour-deux-clubs-du-rhodia-suspendue" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1157442-17B0-4AE8-8AD3-A85EC0CF67E6/NW_listB/nous-avons-des-difficultes-a-comprendre-cette-reduction-drastique-une-baisse-de-subventions-pour-deux-clubs-du-rhodia-suspendue-1797352560.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Entre Bièvre et Rhône. « Nous avons des difficultés à comprendre cette réduction drastique » : une baisse de subventions pour deux clubs du Rhodia suspendue</span>
+      <span class="actus-texte">Lundi 14 décembre au soir, lors du conseil communautaire, une majorité d’élus a retoqué une délibération portant sur une baisse des subventions pour les clubs d’athlétisme et de natation. Ces baisses…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/appel-a-benevoles-2/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">FNE Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/spppy-29.7-x-21-cm-1200x848.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Appel à bénévoles</span>
       <span class="actus-texte">Le Secrétariat Permanent pour la Prévention des Pollutions et des risques dans la région grenobloise (SPPPY) définit des politiques qui ont un impact dans notre vie quotidienne. Ce sont des lieux où les…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
@@ -418,25 +475,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3963F1F2-0114-426C-9FFF-9FE85B2475A7/NW_listB/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois-1797337689.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rhône. La police lyonnaise démantèle un important réseau de trafiquants, qui ont importé 9,8 tonnes de drogues en quelques mois</span>
-      <span class="actus-texte">Le réseau était spécialisé dans les « go-fast », ces transports en voitures rapides, depuis l'Espagne vers la région Auvergne-Rhône-Alpes. Quatre personnes ont été arrêtées.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/une-cinquantaine-d-emplois-menaces-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797335699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -475,49 +513,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/csbj-csv-le-programme-de-la-treve" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/31C154CF-ADE1-4C94-A00C-23C40A198175/NW_listB/vacances-reprise-infirmerie-le-programme-de-la-treve-pour-le-csbj-et-le-cs-vienne-1797265028.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Nationale. Vacances, reprise, infirmerie... Le programme de la trêve pour le CSBJ et le CS Vienne</span>
-      <span class="actus-texte">Berjalliens et Viennois en ont fini avec le championnat… pour l’année 2026. Les deux clubs nord-isérois s’apprêtent à respecter une trêve studieuse avant la reprise du championnat début janvier.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AA01BF3-BAA4-4B8E-9DB3-BB6A3497547D/NW_listB/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude-1797330574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Des chutes de neige pour le début des vacances de Noël : la limite pluie-neige pourrait s'abaisser à 800 m d'altitude</span>
       <span class="actus-texte">La neige fera son retour ce week-end pour les vacances de Noël, mais les chutes annoncées pourraient compliquer la circulation et l'accès aux stations de ski.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/miss-france-miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6921F4AD-881A-4462-A09C-117B44796431/NW_listB/miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru-1797324452.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Miss France. Miss Rhône-Alpes « déçue » mais fière « du chemin parcouru »</span>
-      <span class="actus-texte">Bien qu’elle n’ait pas à rougir de son résultat (6e du classement Miss France et 5e dauphine), Julia Grid-Costantino se dit « forcément un peu déçue » d’être arrivée aux portes de la finale. Elle revient…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
