@@ -901,9 +901,10 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     width: 100%;
     height: 100%;
     max-width: none;
-    /* Même règle que sur la page Actualités : l'image entière, jamais
-       rognée (demande CEO 13/12/2026 au soir). */
-    object-fit: contain;
+    /* Même règle que sur la page Actualités : la PHOTO remplit tout le cadre,
+       quitte à être rognée, jamais déformée (demande CEO 15/12/2026). Les
+       logos gardent `contain` plus bas. */
+    object-fit: cover;
     margin: 0 !important;
 }
 
@@ -1064,7 +1065,7 @@ body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut.actus-vig
 }
 
 
-.actus-accueil-vignette--defaut img {
+.actus-accueil-vignette.actus-accueil-vignette--defaut img {
     object-fit: contain;
     padding: 20px 22px;
     box-sizing: border-box;
