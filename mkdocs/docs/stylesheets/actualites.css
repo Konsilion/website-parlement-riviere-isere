@@ -403,13 +403,16 @@
 /* ------------------------------------------------------------------
    Visuel de remplacement (colonne F du classeur) : quand l'article n'a pas
    de photo, la carte affiche le logo du média ou sa bannière. L'image est
-   alors cadrée EN ENTIER sur un panneau, jamais rognée, et le badge de
-   source revient dans le flux sous le visuel : posé sur un logo, il le
-   masquerait.
+   alors cadrée EN ENTIER sur un panneau, jamais rognée. Le badge de source
+   reste posé dessus, comme sur une photo (15/12/2026).
    ------------------------------------------------------------------ */
-.actus-card .actus-vignette--defaut {
-    /* Le cadrage `contain` vient de la règle générale de la vignette. Ici on
-       ajoute seulement l'air autour du logo et le fond du panneau. */
+.actus-card .actus-vignette.actus-vignette--defaut {
+    /* Un LOGO n'est pas une photo : il reste vu EN ENTIER (jamais rogné),
+       sur son panneau clair, avec de l'air autour. Le cadrage `contain` de la
+       règle générale est donc rétabli ici (la vignette photo, elle, est en
+       `cover` depuis le 15/12/2026). Deux classes sur la vignette exprès :
+       à spécificité égale, la règle `cover` écrite PLUS BAS gagnerait. */
+    object-fit: contain;
     background: #eef2f7;
     padding: 22px 26px;
     box-sizing: border-box;
@@ -429,14 +432,10 @@
 }
 
 
-/* Le badge reprend sa place dans le flux, sous le visuel. */
-.actus-card-lien:has(.actus-vignette--defaut) .actus-tag {
-    position: static;
-    left: auto;
-    top: auto;
-    z-index: auto;
-    margin: 12px 0 8px calc(-1 * var(--actus-pad));
-}
+/* Le badge de source reste POSÉ SUR le visuel de remplacement, comme sur une
+   photo (demande CEO 15/12/2026 : le bandeau doit être dessus, pas en dessous).
+   L'ancienne règle qui le renvoyait dans le flux est supprimée : la règle
+   `:has(.actus-vignette)` ci-dessus s'applique donc aussi au logo. */
 
 
 /* Toutes les sources portent le même bleu, y compris Le Parlement. */
@@ -488,12 +487,12 @@
        l'image entière. La position du badge et du fondu suit par
        --actus-h-img dans grille.css : les deux valeurs vont ensemble. */
     aspect-ratio: 20 / 9;
-    /* L'image est vue EN ENTIÈRE dans le cadre, jamais rognée (demande CEO
-       13/12/2026 au soir : « la hauteur reste comme ça, mais l'image dedans
-       est pleine »). Un portrait garde donc des bandes du fond clair, au lieu
-       d'être coupé en haut et en bas. Ne pas remettre `cover` ici : c'est ce
-       réglage qui rognait les logos et les photos. */
-    object-fit: contain;
+    /* La PHOTO remplit tout le cadre, quitte à être rognée (demande CEO
+       15/12/2026 : « zoomée, pas déformée, pour remplir toute la largeur »).
+       `cover` ne déforme jamais : il agrandit l'image et coupe ce qui dépasse.
+       Les logos (classe --defaut) restent en `contain`, eux, pour être vus en
+       entier : la règle plus bas les rétablit. */
+    object-fit: cover;
     margin: calc(-1 * var(--actus-haut)) 0 0 calc(-1 * var(--actus-pad));
     border-radius: 5px 5px 0 0;
     background: #eef2f7;
