@@ -310,7 +310,7 @@
     flex-direction: column;
     background: #fff;
     border: 1px solid var(--actus-bord);
-    border-radius: 14px;
+    border-radius: 5px;
     padding: var(--actus-haut) var(--actus-pad) 12px;
     color: inherit;
     transition: border-color 0.18s ease, box-shadow 0.18s ease;

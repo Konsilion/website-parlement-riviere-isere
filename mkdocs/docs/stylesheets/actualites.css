@@ -495,7 +495,7 @@
        réglage qui rognait les logos et les photos. */
     object-fit: contain;
     margin: calc(-1 * var(--actus-haut)) 0 0 calc(-1 * var(--actus-pad));
-    border-radius: 13px 13px 0 0;
+    border-radius: 5px 5px 0 0;
     background: #eef2f7;
 }
 
@@ -853,7 +853,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
 .actus-accueil-rail:focus-visible {
     outline: 2px solid var(--aa-bleu);
     outline-offset: 3px;
-    border-radius: 13px;
+    border-radius: 5px;
 }
 
 
@@ -866,7 +866,7 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     flex-direction: column;
     background: var(--aa-fond);
     border: 1px solid var(--aa-bord);
-    border-radius: 13px;
+    border-radius: 5px;
     overflow: hidden;
     text-decoration: none !important;
     color: inherit !important;
