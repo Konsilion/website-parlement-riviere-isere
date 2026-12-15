@@ -132,6 +132,63 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/15/salomon-sera-le-nouveau-partenaire-des-alpes-2030" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E68C3E2A-D367-40D6-B4EE-77AF6F18687E/NW_listB/salomon-sera-le-nouveau-partenaire-des-alpes-2030-1797325913.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Jeux olympiques d’hiver. Salomon sera le nouveau partenaire des Alpes 2030</span>
+      <span class="actus-texte">Selon les informations du Dauphiné Libéré, Salomon sera le nouveau partenaire des Alpes 2030. Après EDF et Orange, l’alliance entre l’équipementier français de sports de montagne et d’outdoor, basé à…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/on-connait-desormais-la-date-du-derby-retour-entre-le-vrdr-et-le-fcg" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/007315B7-E558-45C8-ACB5-601E56C4F1B0/NW_listB/on-connait-desormais-la-date-du-derby-retour-entre-le-vrdr-et-le-fcg-1797325073.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. On connaît désormais la date du derby retour entre le VRDR et le FCG</span>
+      <span class="actus-texte">Un des grands rendez-vous de la phase retour de Pro D2 aura lieu dès le mois de janvier, avec le derby du Dauphiné entre Valence Romans et Grenoble, programmé le vendredi 15 à 19h30.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/le-travail-ne-m-a-jamais-fait-peur-a-seulement-22-ans-il-dirige-le-commerce-multiservices-de-ce-village" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6E3B9742-82A9-472B-BB5E-86E99C27B3ED/NW_listB/le-travail-ne-m-a-jamais-fait-peur-a-seulement-22-ans-il-dirige-le-commerce-multiservices-de-ce-village-1797324957.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Le travail ne m’a jamais fait peur » : à seulement 22 ans, il dirige le commerce multiservices de ce village</span>
+      <span class="actus-texte">Depuis deux ans et demi, un jeune Anthonois a repris l’un des seuls commerces de la commune avec sa mère. Poste, tabac, épicerie, restauration : le lieu est un véritable poumon commercial au sein du petit…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/et-si-vous-achetiez-local-pour-les-fetes/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
@@ -361,25 +418,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-aux-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes aux sans-abri</span>
-      <span class="actus-texte">Ce lundi, au restaurant Ici Grenoble, près d’une centaine de personnes en situation de précarité ont partagé un repas de Noël offert bénévolement par les équipes de l’établissement et l’association Accueil…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/isere-le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797286766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -399,49 +437,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/defaits-a-domicile-les-hommes-ont-tout-de-meme-decroche-leur-maintien" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8000556-050D-4A9F-8D62-A165E47E5394/NW_listB/championnats-nationaux-tous-les-resultats-du-week-end-pour-les-clubs-iserois-1797277562.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Tennis de table. Championnats nationaux : tous les résultats du week-end pour les clubs isérois</span>
-      <span class="actus-texte">Le rideau est tombé sur la première phase des championnats nationaux de tennis de table ce samedi. À domicile, les trois formations ont vécu une journée bien différente pour cet ultime rendez-vous de…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/14/isere-coincee-dans-des-arbustres-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
       <span class="actus-texte">Selon un proche de son propriétaire présent sur place, la vétérinaire pense que l’animal a probablement fait un malaise. Compte tenu de son âge et du traumatisme subi, elle pourrait malheureusement être…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/14/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A463CBB7-DCE7-4267-BA8A-89AB22ED4DC3/NW_listB/aucun-feu-n-est-au-rouge-quelles-sont-les-dernieres-avancees-pour-les-alpes-2030-1797280058.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Jeux olympiques d’hiver. « Aucun feu n’est au rouge » : quelles sont les dernières avancées pour les Alpes 2030 ?</span>
-      <span class="actus-texte">Nominations, budget, financement des projets… les Alpes 2030 ont acté plusieurs décisions ce lundi 14 décembre. Mais le comité d’organisation des prochains Jeux olympiques et paralympiques d’hiver a…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
