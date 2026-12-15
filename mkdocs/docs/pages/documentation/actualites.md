@@ -133,6 +133,63 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/15/314-km-de-golfe-juan-a-grenoble-sur-la-route-de-napoleon-la-voie-imperiale-des-alpes" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/887BD4AF-60C4-4773-B4A1-F32F098D575B/NW_listB/314-km-de-golfe-juan-a-grenoble-sur-la-route-de-napoleon-la-voie-imperiale-des-alpes-1797350554.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Histoire. 314 km de Golfe Juan à Grenoble... Sur la route de Napoléon, la voie impériale des Alpes</span>
+      <span class="actus-texte">De Golfe Juan à Grenoble, 314 km, quatre départements… Le chemin traverse le temps et l’histoire. Ouvert par l’exilé d’Elbe, pour une éphémère reconquête du pouvoir, un livre publié par Le Dauphiné Libéré…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/15/aidan-chollet-je-n-ai-pas-du-tout-envie-de-lacher-ce-dossard" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5FA9670C-B35F-48E6-A693-E1604BCB6A41/NW_listB/aidan-chollet-je-n-ai-pas-du-tout-envie-de-lacher-ce-dossard-1797328651.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ski Chronique - Snowboard. Aidan Chollet : « Je n’ai pas du tout envie de lâcher ce dossard »</span>
+      <span class="actus-texte">Vainqueur dès la première Coupe du monde de snowboardcross de l’hiver et leader du classement général, notre chroniqueur des Deux-Alpes Aidan Chollet savoure un début de saison réussi, marqué par un…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/718C166C-7E46-42E7-B0E4-10668B00A210/NW_listB/ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail-1797350304.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Ce n’est pas normal qu’on nous demande de ne pas prendre de repos » : les gardiens de troupeaux dénoncent leurs conditions de travail</span>
+      <span class="actus-texte">Ce mardi 15 décembre, un peu plus d’une vingtaine de militants politiques et de gardiens de troupeaux se sont rassemblés devant le tribunal judiciaire de Grenoble. Ils sont venus apporter leur soutien à…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-echirolles-des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D7FE5FF4-62C6-4B62-9840-3EDC5411B686/NW_listB/des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027-1797347917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -437,68 +494,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2023/09/15/pourquoi-vos-skis-ne-ressemblent-pas-tout-a-fait-a-ceux-des-champions" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9C9B5C3A-CEB7-45AC-8697-6CBDA10F0A0D/NW_listB/pourquoi-les-skis-des-champions-comme-clement-noel-sont-ils-si-differents-des-modeles-que-vous-utilisez-sur-les-pistes-1668608461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pourquoi les skis des champions comme Clément Noël sont-ils si différents des modèles que vous utilisez sur les pistes ?</span>
-      <span class="actus-texte">Des skis de slalom aux planches de descente de 2,20 m, découvrez les secrets des équipements des champions et ce qui les distingue des skis des amateurs.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/15/salomon-sera-le-nouveau-partenaire-des-alpes-2030" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E68C3E2A-D367-40D6-B4EE-77AF6F18687E/NW_listB/salomon-sera-le-nouveau-partenaire-des-alpes-2030-1797325913.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Jeux olympiques d’hiver. Salomon sera le nouveau partenaire des Alpes 2030</span>
       <span class="actus-texte">Selon les informations du Dauphiné Libéré, Salomon sera le nouveau partenaire des Alpes 2030. Après EDF et Orange, l’alliance entre l’équipementier français de sports de montagne et d’outdoor, basé à…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/on-connait-desormais-la-date-du-derby-retour-entre-le-vrdr-et-le-fcg" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/007315B7-E558-45C8-ACB5-601E56C4F1B0/NW_listB/on-connait-desormais-la-date-du-derby-retour-entre-le-vrdr-et-le-fcg-1797325073.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. On connaît désormais la date du derby retour entre le VRDR et le FCG</span>
-      <span class="actus-texte">Un des grands rendez-vous de la phase retour de Pro D2 aura lieu dès le mois de janvier, avec le derby du Dauphiné entre Valence Romans et Grenoble, programmé le vendredi 15 à 19h30.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2BAB5B7-AFF3-4029-A957-0EDA3B26F099/NW_listB/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref-1797109269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 2. Les matches nuls spectaculaires du FC Annecy et de l'ASSE, le GF38 n'y arrive toujours pas... La 15e journée en bref</span>
-      <span class="actus-texte">En attendant le déplacement de Montpellier à Sochaux, lundi soir (20h45), retrouvez toutes les feuilles de match de la 15e journée de Ligue 2.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
