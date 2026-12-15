@@ -133,6 +133,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/10A09B5D-86FF-4FE6-8720-DB7612AC144E/NW_listB/il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs-1797357016.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Il y a une carence d’aide dans le milieu agricole » : depuis plus de vingt ans, l’association Ecout’agri 38 accompagne les agriculteurs</span>
+      <span class="actus-texte">Depuis plus de vingt ans, l’association Ecout’agri 38 accompagne les agriculteurs confrontés à des difficultés personnelles ou professionnelles.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EC8B9144-9822-40CC-9BD3-11CB7A9E1D47/NW_listB/apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy-1797356685.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Après une tentative de suicide, un éleveur témoigne : « Allez dire à un agriculteur d’aller voir un psy… »</span>
+      <span class="actus-texte">À 42 ans, Fabien Ageron, éleveur laitier à Saint-Antoine-l’Abbaye a tenté de mettre fin à ses jours à l’été 2025. Derrière son quotidien auprès de ses vaches, il raconte l’épuisement, les difficultés…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/mort-de-lilian-dejean-abdoul-diallo-fait-appel-de-son-renvoi-devant-les-assises-pour-meurtre" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A99E3D80-B586-4D7B-A2AA-945C44E41F1E/NW_listB/mort-de-lilian-dejean-abdoul-diallo-fait-appel-de-son-renvoi-devant-les-assises-pour-meurtre-1797356189.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -361,49 +399,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/15/aidan-chollet-je-n-ai-pas-du-tout-envie-de-lacher-ce-dossard" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5FA9670C-B35F-48E6-A693-E1604BCB6A41/NW_listB/aidan-chollet-je-n-ai-pas-du-tout-envie-de-lacher-ce-dossard-1797328651.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Ski Chronique - Snowboard. Aidan Chollet : « Je n’ai pas du tout envie de lâcher ce dossard »</span>
-      <span class="actus-texte">Vainqueur dès la première Coupe du monde de snowboardcross de l’hiver et leader du classement général, notre chroniqueur des Deux-Alpes Aidan Chollet savoure un début de saison réussi, marqué par un…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/718C166C-7E46-42E7-B0E4-10668B00A210/NW_listB/ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail-1797350304.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Ce n’est pas normal qu’on nous demande de ne pas prendre de repos » : les gardiens de troupeaux dénoncent leurs conditions de travail</span>
       <span class="actus-texte">Ce mardi 15 décembre, un peu plus d’une vingtaine de militants politiques et de gardiens de troupeaux se sont rassemblés devant le tribunal judiciaire de Grenoble. Ils sont venus apporter leur soutien à…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-echirolles-des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D7FE5FF4-62C6-4B62-9840-3EDC5411B686/NW_listB/des-bases-solides-un-contexte-contraint-comment-la-ville-voit-son-budget-2027-1797347917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Échirolles. Des bases solides, un contexte contraint… Comment la Ville voit son budget 2027</span>
-      <span class="actus-texte">La présentation du rapport d’orientation budgétaire (ROB) 2027 lundi 14 décembre en conseil municipal a donné à voir le cap de la majorité échirolloise pour la construction de son budget de l’an prochain.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
