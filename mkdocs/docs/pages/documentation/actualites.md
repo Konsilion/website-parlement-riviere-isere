@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/le-bvt-devra-se-contenter-des-poules-basses" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3EDDD6C3-CA17-47F0-BEEC-0ED45AEB47E4/NW_listB/l-elan-basket-des-vallons-de-la-tour-cessieu-devra-se-contenter-des-poules-basses-1797368875.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Pré Nationale féminine. L’Élan Basket des Vallons de la Tour Cessieu devra se contenter des poules basses</span>
+      <span class="actus-texte">Avec la défaite (58-49) face à La Ravoire Challes samedi, les féminines de l’Élan Basket des Vallons de la Tour Cessieu devront passer par les poules basses du championnat de Pré Nationale.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/15/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC7C7BE-F56C-45BD-A350-38828CD68FFD/NW_listB/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs-1797368053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -290,25 +309,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/21B9CAEB-6EF5-4B1F-B334-FFEEFED914AF/NW_listB/le-systeme-de-qualifications-pour-les-alpes-2030-valide-par-le-cio-1797357871.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Jeux olympiques d’hiver. Le système de qualifications pour les Alpes 2030 validé par le CIO</span>
       <span class="actus-texte">Au total, 3046 athlètes pourront participer aux prochains Jeux olympiques d’hiver. Mais comment les sélectionner ? Le système de qualifications pour les Alpes 2030 a été validé, ce mardi 15 décembre, par…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/10A09B5D-86FF-4FE6-8720-DB7612AC144E/NW_listB/il-y-a-une-carence-d-aide-dans-le-milieu-agricole-depuis-plus-de-vingt-ans-l-association-ecout-agri-38-accompagne-les-agriculteurs-1797357016.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Il y a une carence d’aide dans le milieu agricole » : depuis plus de vingt ans, l’association Ecout’agri 38 accompagne les agriculteurs</span>
-      <span class="actus-texte">Depuis plus de vingt ans, l’association Ecout’agri 38 accompagne les agriculteurs confrontés à des difficultés personnelles ou professionnelles.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
