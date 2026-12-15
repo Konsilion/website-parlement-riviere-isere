@@ -1,0 +1,311 @@
+/* ------------------------------------------------------------------
+   Page « Autres collectifs » — styles PROPRES à l'annuaire.
+
+   Ce fichier ne porte QUE ce qui n'existe pas ailleurs. La barre de filtres,
+   les menus déroulants, la grille plafonnée à trois colonnes, la carte, le
+   compteur, l'accordéon et la pagination viennent de `stylesheets/grille.css`,
+   hérités par la classe `actus` portée par la racine de la page.
+
+   Ici : le champ de recherche, la mise en page d'une fiche (nom,
+   description, filet, liens), le menu « Lettre » et les messages d'état.
+   Aucune variable --actus-* n'est redéfinie, aucun bloc .actus-* n'est
+   recopié : ce qui manque est complété par une règle .collectifs-…
+   ------------------------------------------------------------------ */
+
+
+/* --- Champ de recherche dans la barre de filtres ---------------- */
+/* Même boîte que .actus-dd-toggle (17 px, interligne 1,25, 10 px de
+   rembourrage, bordure 1 px) : les deux contrôles de la barre ont exactement
+   la même hauteur, sans valeur figée sur le thème. */
+.collectifs-champ {
+    display: flex;
+    flex: 1 1 240px;
+    min-width: 220px;
+}
+
+.md-typeset .collectifs-recherche,
+.collectifs-recherche {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: calc(17px * 1.25 + 22px);
+    margin: 0;
+    padding: 0 16px;
+    font: inherit;
+    font-size: 17px !important;
+    line-height: 1 !important;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 999px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .collectifs-recherche::placeholder,
+.collectifs-recherche::placeholder {
+    color: var(--actus-doux);
+    opacity: 1;
+}
+
+.md-typeset .collectifs-recherche:hover,
+.collectifs-recherche:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+}
+
+.md-typeset .collectifs-recherche:focus,
+.collectifs-recherche:focus {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+
+/* --- Une fiche de collectif ------------------------------------- */
+/* Rangée de cartes à hauteurs égales (la grille étire ses éléments) : le corps
+   prend la place libre, le filet et les liens restent collés en bas. */
+.collectifs-card {
+    height: 100%;
+}
+
+.collectifs-corps {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.collectifs-card .collectifs-nom {
+    font-size: 19px !important;
+    line-height: 1.35 !important;
+    font-weight: 700;
+    color: var(--actus-titre);
+}
+
+.collectifs-desc {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+/* `personnel.css` impose `article p { font-size: 19px !important }` : sans
+   ces deux classes et ce !important, la description d'une fiche sortirait à
+   19 px dans un interligne de 35 px, hors de l'échelle des cartes. */
+.collectifs-card p.actus-texte {
+    margin: 0 !important;
+    font-size: 17px !important;
+    line-height: 1.6 !important;
+    color: var(--actus-texte);
+}
+
+/* Fiche sans note dans le carnet : mention discrète, jamais un blanc. */
+.collectifs-card p.collectifs-texte--vide {
+    color: var(--actus-doux) !important;
+}
+
+.collectifs-card p.collectifs-texte--vide em {
+    font-style: italic;
+}
+
+/* Filet de séparation : c'est lui qui tient les liens en bas de carte, avec le
+   corps en `flex: 1`. Une fiche sans lien n'en porte pas. */
+.collectifs-sep {
+    width: 100%;
+    margin: 14px 0 10px;
+    border: 0;
+    border-top: 1px solid #e6ecf3;
+}
+
+.collectifs-pied {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.collectifs-liens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+
+/* --- Liens : site web en bouton principal, article en secondaire -- */
+/* Repris du bouton Material du site (`.md-button`) pour la forme, mais aux
+   couleurs des applications : le bleu de marque des badges et de la page
+   active, pas le bleu-gris du thème. */
+.md-typeset .collectifs-lien,
+.collectifs-lien {
+    margin: 0;
+    padding: 8px 14px;
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+    font-weight: 600;
+    border-radius: 8px;
+    box-shadow: none;
+    text-decoration: none !important;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.md-typeset .collectifs-lien--principal,
+.collectifs-lien--principal {
+    color: #fff !important;
+    background: var(--actus-bleu-fond);
+    border: 1px solid var(--actus-bleu-fond);
+}
+
+.md-typeset .collectifs-lien--principal:hover,
+.collectifs-lien--principal:hover {
+    background: #093a76;
+    border-color: #093a76;
+    color: #fff !important;
+}
+
+.md-typeset .collectifs-lien--secondaire,
+.collectifs-lien--secondaire {
+    color: var(--actus-bleu) !important;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+}
+
+.md-typeset .collectifs-lien--secondaire:hover,
+.collectifs-lien--secondaire:hover {
+    background: #f4f8fd;
+    border-color: rgba(11, 67, 135, 0.45);
+}
+
+.md-typeset .collectifs-lien:focus-visible,
+.collectifs-lien:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+/* Adresse de contact : un lien texte, sobre, jamais un troisième bouton. */
+.md-typeset .collectifs-mail,
+.collectifs-mail {
+    font-size: 14px !important;
+    line-height: 1.35 !important;
+    color: var(--actus-doux) !important;
+    text-decoration: none;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.md-typeset .collectifs-mail:hover,
+.collectifs-mail:hover {
+    color: var(--actus-bleu) !important;
+    text-decoration: underline;
+}
+
+
+/* --- Menu « Lettre » -------------------------------------------- */
+/* Un choix unique, dessiné comme la liste de boutons du menu « Date » des
+   Actualités : la lettre à gauche, son compte en italique à droite. */
+.collectifs-dd--lettre .actus-dd-menu {
+    min-width: 210px;
+}
+
+.md-typeset .collectifs-lettre,
+.collectifs-lettre {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    width: 100%;
+    margin: 0;
+    padding: 6px 10px;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1.35;
+    text-align: left;
+    color: var(--actus-titre);
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    box-shadow: none;
+    cursor: pointer;
+}
+
+.md-typeset .collectifs-lettre:hover,
+.collectifs-lettre:hover {
+    background: #f4f7fc;
+}
+
+.md-typeset .collectifs-lettre.actif,
+.collectifs-lettre.actif {
+    background: #e8f0fb;
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+.md-typeset .collectifs-lettre:focus-visible,
+.collectifs-lettre:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+.collectifs-lettre--toutes {
+    border-bottom: 1px solid var(--actus-bord);
+    border-radius: 8px 8px 0 0;
+    margin-bottom: 2px;
+    font-weight: 600;
+    color: var(--actus-bleu);
+}
+
+.collectifs-lettre-nb {
+    margin-left: auto;
+    font-size: 0.72em;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--actus-doux);
+    font-variant-numeric: tabular-nums;
+}
+
+
+/* --- Hauteur minimale : la page annonce sa hauteur au cadre hôte ---
+   `embed.js` ne poste la hauteur du contenu au cadre WordPress qu'au-delà de
+   300 px (en dessous, il considère la mesure comme fantôme). Un carnet encore
+   presque vide — une fiche, aujourd'hui — donne une page de ~280 px : sans ce
+   plancher, aucune hauteur n'est annoncée et l'iframe du WordPress garde la
+   sienne, avec un défilement intérieur. Le plancher ne joue que dans ce cas,
+   dès que les fiches se remplissent il ne fait plus rien. */
+.collectifs {
+    min-height: 320px;
+}
+
+
+/* --- Messages d'état -------------------------------------------- */
+.md-typeset .collectifs-attente,
+.collectifs-attente,
+.md-typeset .collectifs-erreur,
+.collectifs-erreur {
+    grid-column: 1 / -1;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    color: var(--actus-doux) !important;
+}
+
+
+/* --- Téléphone : la recherche passe au-dessus du menu ----------- */
+@media screen and (max-width: 600px) {
+
+    .collectifs-champ {
+        flex: 1 1 100%;
+        min-width: 0;
+        order: -1;
+    }
+
+    .collectifs-dd--lettre .actus-dd-menu {
+        min-width: 0;
+        width: calc(100vw - 60px);
+    }
+
+    .collectifs-card .collectifs-nom {
+        font-size: 18px !important;
+    }
+}
