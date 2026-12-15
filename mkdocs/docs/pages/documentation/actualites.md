@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3963F1F2-0114-426C-9FFF-9FE85B2475A7/NW_listB/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois-1797337689.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Drogue. La police lyonnaise démantèle un important réseau de trafiquants, qui ont importé 9,8 tonnes de drogues en quelques mois</span>
+      <span class="actus-texte">Le réseau était spécialisé dans les « go-fast », ces transports en voitures rapides, depuis l'Espagne vers la région Auvergne-Rhône-Alpes. Quatre personnes ont été arrêtées.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797335699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -456,25 +475,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/nouvelle-etape-pour-countact-pour-rester-toujours-en-avance-sur-le-marche" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B22492BE-9D70-416D-91D4-E447A1410694/NW_listB/french-tech-nova-pour-rester-toujours-en-avance-sur-le-marche-countact-integre-la-premiere-promotion-1797262521.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Entreprises. French Tech Nova : « pour rester toujours en avance sur le marché », CountAct intègre la première promotion</span>
-      <span class="actus-texte">La start-up CountAct fait partie des 36 entreprises sélectionnées pour le programme Nova, qui doit le permettre à la jeune pousse de continuer son essor. L'objectif de la société est d'atteindre « le…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/isere-grenoble-accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/00ADD5EA-48B3-4C6D-9939-1FAD2D97813B/NW_listB/accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa-1797273916.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -515,7 +515,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797291636.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797337293.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Deux morts dont un conducteur de 17 ans : l’adolescent était titulaire du permis de conduire depuis quelques jours seulement</span>
       <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin de journée. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
