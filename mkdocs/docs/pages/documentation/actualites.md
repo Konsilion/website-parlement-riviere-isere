@@ -346,7 +346,7 @@ hide:
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F1EFAA48-0991-429C-90EF-4BBEA99068DA/NW_listB/eau-une-hausse-constante-mais-moderee-des-tarifs-jusqu-en-2040-1797360880.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bièvre Isère Communauté. Eau : « Une hausse constante mais modérée des tarifs jusqu’en 2040 »</span>
-      <span class="actus-texte">L’eau va coûter de plus en plus cher sur le territoire de Bièvre Isère Communauté dont les élus ont voté, ce mardi soir au siège de Saint-Étienne-de-Saint-Geoirs, une hausse progressive des tarifs jusqu’en…</span>
+      <span class="actus-texte">L’eau va coûter de plus en plus cher sur le territoire de Bièvre Isère Communauté dont les élus ont voté, ce lundi soir au siège de Saint-Étienne-de-Saint-Geoirs, une hausse progressive des tarifs jusqu’en…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
