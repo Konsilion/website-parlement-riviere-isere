@@ -132,6 +132,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/et-si-vous-achetiez-local-pour-les-fetes/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Et si vous achetiez local pour les fêtes ?</span>
+      <span class="actus-texte">Et si vous alliez plaisir et soutien au commerce local pour les fêtes de fin d’année ? Rien de plus simple avec la carte Voiron Commerces mise en place par l’Union Commerciale Voiron Commerces en…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/echirolles-un-immeuble-evacue-en-pleine-nuit-a-la-suite-d-un-incendie-volontaire" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB5394A-5523-42CE-B7B3-35424FB02915/NW_listB/echirolles-un-immeuble-evacue-en-pleine-nuit-a-la-suite-d-un-incendie-volontaire-1797322710.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Echirolles : un immeuble évacué en pleine nuit à la suite d'un incendie volontaire</span>
+      <span class="actus-texte">Un scooter et plusieurs pneus ont été volontairement incendiés devant la montée d'un immeuble situé rue de Touraine à Echirolles, vers 3 heures dans la nuit du lundi 14 au mardi 15 décembre.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
@@ -423,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/336C0C00-E89A-4A0E-807E-3AA83A71DCC6/NW_listB/deux-morts-dont-un-adolescent-de-17-ans-dans-une-collision-frontale-1797273367.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Deux morts dont un adolescent de 17 ans dans une collision frontale</span>
       <span class="actus-texte">La RD73 entre Bévenais et La Frette a été le théâtre d'un drame de la route, peu après 18 heures, lundi 14 décembre.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/ce-mercredi-une-premiere-rencontre-pour-le-collectif-citoyen-soutenant-jean-luc-melenchon" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Échirolles. Ce mercredi, une première rencontre pour le collectif citoyen soutenant Jean-Luc Mélenchon</span>
-      <span class="actus-texte">Pour eux, le programme de Jean-Luc Mélenchon, “l’avenir en commun”, est « à la hauteur des enjeux de notre société ».</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -879,25 +898,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Creys-Mépieu choisi pour accueillir une nouvelle paire d’EPR2</span>
       <span class="actus-texte">À l’issue du conseil de politique nucléaire de ce 8 décembre, le site de Creys-Mépieu, en Isère, fait partie des quatre sites retenus pour accueillir des réacteurs EPR2.</span>
-      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-08">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/et-si-vous-achetiez-local-pour-les-fetes/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Et si vous achetiez local pour les fêtes ?</span>
-      <span class="actus-texte">Et si vous alliez plaisir et soutien au commerce local pour les fêtes de fin d’année ? Rien de plus simple avec la carte Voiron Commerces mise en place par l’Union Commerciale Voiron Commerces en…</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
