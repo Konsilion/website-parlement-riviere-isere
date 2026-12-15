@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/nouvelle-etape-pour-countact-pour-rester-toujours-en-avance-sur-le-marche" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B22492BE-9D70-416D-91D4-E447A1410694/NW_listB/french-tech-nova-pour-rester-toujours-en-avance-sur-le-marche-countact-integre-la-premiere-promotion-1797262521.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Entreprises. French Tech Nova : « pour rester toujours en avance sur le marché », CountAct intègre la première promotion</span>
+      <span class="actus-texte">La start-up CountAct fait partie des 36 entreprises sélectionnées pour le programme Nova, qui doit le permettre à la jeune pousse de continuer son essor. L'objectif de la société est d'atteindre « le…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0626BA5F-B056-4EF0-A84E-BFB4A68AA0ED/NW_listB/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter-1797278975.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/717D7D21-92B8-4628-8353-451C9934D191/NW_listB/yves-romand-sur-les-debuts-de-sa-formation-de-la-motte-d-aveillans-perenniser-notre-presence-parmi-l-elite-1797280317.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Sport-boules - Ligue M1. Yves Romand, sur les débuts de sa formation de La Motte-d'Aveillans : « Pérenniser notre présence parmi l’élite »</span>
       <span class="actus-texte">Promu au plus haut niveau des quadrettes de l’hexagone, Yves Romand décortique les débuts de sa formation (La Motte-d'Aveillans) en Ligue M1 et se projette sur cette première saison.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-voiron-quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1C39C59-D5D2-4519-B2A5-07ABD1EF109C/NW_listB/quinquagenaire-blesse-d-un-coup-de-couteau-sa-compagne-toujours-en-garde-a-vue-1797268445.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Quinquagénaire blessé d’un coup de couteau : sa compagne toujours en garde à vue</span>
-      <span class="actus-texte">La jeune femme de 35 ans, interpellée dimanche après-midi par la police, est suspectée de tentative de meurtre sur son conjoint, lequel est désormais hors de danger.</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
