@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/15/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC7C7BE-F56C-45BD-A350-38828CD68FFD/NW_listB/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs-1797368053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">L’Albenc. Le festival L’Avenir au naturel en danger ? Le cri d’alerte de ses organisateurs</span>
+      <span class="actus-texte">Confrontée à des difficultés chroniques de financement et à une baisse régulière du nombre de bénévoles engagés, l’association Espace nature Isère (organisatrice notamment du festival L’Avenir au naturel…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/15/isere-accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/382ADAD8-D22A-4178-906D-205B2D60FE7D/NW_listB/accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme-1797360491.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -154,7 +173,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/15/isere-education-nationale-un-questionnaire-sur-les-violences-sexuelles-seme-la-colere" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/59192AC6-4616-4063-A541-477CE3C5C1D9/NW_listB/education-nationale-un-questionnaire-sur-les-violences-sexuelles-seme-la-colere-1797360394.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/59192AC6-4616-4063-A541-477CE3C5C1D9/NW_listB/education-nationale-un-questionnaire-sur-les-violences-sexuelles-seme-la-colere-1797368087.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Éducation nationale : un questionnaire sur les violences sexuelles sème la colère</span>
       <span class="actus-texte">Depuis début novembre, un questionnaire sur les violences sexistes et sexuelles (VSS) est proposé aux élèves, de la grande section à la terminale. Mais sa mise en place fait débat. Les personnels sociaux…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
@@ -233,6 +252,25 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D651D90C-22F8-427A-BC16-1475A5088F79/NW_listB/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar-1797356464.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auto. Roi du championnat de France des rallyes, Yoann Bonato va s'attaquer au Dakar</span>
       <span class="actus-texte">Le pilote des 2 Alpes Yoann Bonato, récent champion de France asphalte des rallyes pour la septième fois, va disputer son premier Dakar (rallye-raid, 9-23 janvier au Maroc) au volant d’un Taurus de…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/fcg-les-travaux-du-nouveau-stade-lesdiguieres-ont-demarre" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/22C70487-A4CC-4E73-90C1-B88554C24022/NW_listB/fcg-les-travaux-du-nouveau-stade-lesdiguieres-ont-demarre-1797358781.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Grenoble. FCG : les travaux du nouveau stade Lesdiguières ont démarré</span>
+      <span class="actus-texte">En vue de bâtir un centre d’entraînement et de performance, le FC Grenoble va transformer son stade Lesdiguières. Les travaux préalables à la déconstruction de trois tribunes ont débuté cette semaine.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -342,44 +380,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-bievre-isere-communaute-eau-une-hausse-constante-mais-moderee-des-tarifs-jusqu-en-2040" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F1EFAA48-0991-429C-90EF-4BBEA99068DA/NW_listB/eau-une-hausse-constante-mais-moderee-des-tarifs-jusqu-en-2040-1797360880.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bièvre Isère Communauté. Eau : « Une hausse constante mais modérée des tarifs jusqu’en 2040 »</span>
-      <span class="actus-texte">L’eau va coûter de plus en plus cher sur le territoire de Bièvre Isère Communauté dont les élus ont voté, ce lundi soir au siège de Saint-Étienne-de-Saint-Geoirs, une hausse progressive des tarifs jusqu’en…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-le-gresivaudan-la-facture-d-eau-grimpe-pour-rehabiliter-les-stations-d-epuration" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A87AEC3-DCCD-4638-A883-DF37D905AE2E/NW_listB/la-facture-d-eau-grimpe-pour-rehabiliter-les-stations-d-epuration-1797357937.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Le Grésivaudan. La facture d’eau grimpe pour réhabiliter les stations d’épuration</span>
-      <span class="actus-texte">Le Grésivaudan a acté, lundi, lors du conseil communautaire une hausse des tarifs de l’eau au 1er janvier 2027. Si la facture d’eau potable suit l’inflation et la hausse des coûts de production (3 %) soit…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/un-jeune-skieur-gravement-blesse-apres-une-chute-sur-piste-a-l-alpe-d-huez" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A7E6B9B5-2BE3-434F-99F3-FD8C9CFFFADB/NW_listB/un-jeune-skieur-gravement-blesse-apres-une-chute-sur-piste-a-l-alpe-d-huez-1797353666.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -420,7 +420,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/718C166C-7E46-42E7-B0E4-10668B00A210/NW_listB/ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail-1797350304.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/718C166C-7E46-42E7-B0E4-10668B00A210/NW_listB/ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail-1797368087.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Ce n’est pas normal qu’on nous demande de ne pas prendre de repos » : les gardiens de troupeaux dénoncent leurs conditions de travail</span>
       <span class="actus-texte">Ce mardi 15 décembre, un peu plus d’une vingtaine de militants politiques et de gardiens de troupeaux se sont rassemblés devant le tribunal judiciaire de Grenoble. Ils sont venus apporter leur soutien à…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
@@ -534,7 +534,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/menaces-sur-l-emploi-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/une-cinquantaine-d-emplois-menaces-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797335699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/460BD2A9-4FA2-487C-AA39-CC717E5B91ED/NW_listB/une-cinquantaine-d-emplois-menaces-au-sein-du-groupe-thales-on-va-se-battre-avec-un-contre-projet-qui-tient-la-route-1797367494.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Une cinquantaine d'emplois menacés au sein du groupe Thales : « On va se battre avec un contre-projet qui tient la route »</span>
       <span class="actus-texte">À Moirans, où sont situées plusieurs entités du groupe Thales, la direction a annoncé, en début de mois, l’arrêt programmé de plusieurs projets de radiologie. Une cinquantaine d’emplois sont ainsi…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
