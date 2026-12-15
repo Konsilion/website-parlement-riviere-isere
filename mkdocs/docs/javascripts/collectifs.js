@@ -101,7 +101,6 @@
 
     function carte(c) {
         var article = el("article", "actus-card collectifs-card");
-        article.setAttribute("data-cle", c.id || "");
 
         var corps = el("div", "collectifs-corps");
         corps.appendChild(el("span", "actus-titre collectifs-nom", c.nom));
@@ -126,7 +125,10 @@
            d'entrée vers l'acteur, pas une revue de ses publications. */
         var lien = (c.urls || [])[0];
         var pied = el("div", "collectifs-pied");
-        if (lien && lien.url) {
+        /* Le schéma est revérifié ici : le générateur ne laisse déjà passer
+           que http(s), mais une donnée retouchée à la main ne doit jamais
+           pouvoir poser un `javascript:` dans un href. */
+        if (lien && /^https?:\/\//i.test(lien.url || "")) {
             var rangee = el("div", "collectifs-liens");
             rangee.appendChild(boutonLien(lien, true));
             pied.appendChild(rangee);
@@ -235,7 +237,10 @@
             "Chargement de l'annuaire…"));
     }
 
-    window.fetch(urlDonnees.href).then(function (reponse) {
+    /* `no-cache` : GitHub Pages sert le JSON avec un cache de 10 minutes, ce
+       qui s'ajoute au délai du build. Sans cette option, une fiche modifiée
+       sur le nuage pouvait mettre près d'une demi-heure à paraître. */
+    window.fetch(urlDonnees.href, { cache: "no-cache" }).then(function (reponse) {
         if (!reponse.ok) { throw new Error("HTTP " + reponse.status); }
         return reponse.json();
     }).then(function (donnees) {

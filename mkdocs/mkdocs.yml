@@ -16,7 +16,7 @@ nav:
 
     - Documentation :
         - Actualités : pages/documentation/actualites.md
-        - pages/documentation/liste_autres_collectifs.md
+        - Les autres collectifs : pages/documentation/collectifs.md
     - Contact : pages/contact.md
 
 site_name: Parlement de la rivière Isère

@@ -1,9 +1,8 @@
 {
- "genere": "2026-12-15T22:05:15+01:00",
+ "genere": "2026-12-15T22:08:09+01:00",
  "total": 27,
  "collectifs": [
   {
-   "id": "79b8a141-51a7-5cf4-ba1c-ac5e018ce0fd",
    "nom": "Agence Bipolar",
    "description": "Structure de production artistique basée à Montpellier qui consacre plusieurs projets aux rivières et aux fleuves, dont la fiction sonore « Quand un fleuve se met en grève » sur le Lez. Elle travaille avec des collectifs et des habitants sur les récits de rivière, les procès fictifs et les atlas culturels, comme celui de la Mosson.",
    "urls": [
@@ -15,7 +14,6 @@
    "email": "contact@bipolar-production.com"
   },
   {
-   "id": "c5d4c31b-b3d3-5fe6-abc0-bcd3637c2d66",
    "nom": "Appel du Rhône",
    "description": "Mobilisation citoyenne et populaire pour la reconnaissance d'une personnalité juridique au Rhône, animée par l'association suisse id·eau, basée à Lausanne. Elle rassemble des signataires autour d'un appel et organise une assemblée populaire du Rhône, à l'échelle du bassin et au-delà des frontières.",
    "urls": [
@@ -27,7 +25,6 @@
    "email": "appeldurhone@id-eau.org"
   },
   {
-   "id": "8557a71b-28ec-57e8-b41d-11b7e2f3ff63",
    "nom": "Assemblée des Parlements des Fleuves et des Rivières",
    "description": "Rencontre annuelle organisée à Strasbourg par la Haute école des arts du Rhin dans le cadre du Festival du Rhin, des fleuves et des rivières. Elle réunit étudiants, artistes, chercheurs et collectifs de cours d'eau autour des droits et des récits des fleuves, avec une première édition en 2025 et une deuxième en 2026.",
    "urls": [
@@ -39,7 +36,6 @@
    "email": ""
   },
   {
-   "id": "484738fb-00c8-5ce8-aee1-d5c01054affc",
    "nom": "Collectif pour les droits du fleuve Charente",
    "description": "Association créée en février 2025 à Rochefort, issue d'un mouvement lancé en 2023, qui veut doter la Charente d'une personnalité juridique. Elle a élaboré une charte des droits du fleuve, ouvert une pétition et interpellé en 2026 les candidats aux élections municipales de tout le bassin. Ses membres fondateurs comptent des élus écologistes et des associations environnementales.",
    "urls": [
@@ -51,7 +47,6 @@
    "email": "droitsfleuvecharente@gmail.com"
   },
   {
-   "id": "4da23f75-3c57-5d73-b070-7d02f06c980d",
    "nom": "Conseil diplomatique des bassins versants",
    "description": "Institution en devenir, imaginée comme un miroir biorégionaliste de l'ONU, dont les rencontres fondatrices se sont tenues à Genève du 20 au 23 avril 2024. Portée depuis l'association genevoise Utopiana, elle explore une diplomatie des bassins versants et l'idée de réseaux d'écoles-territoires.",
    "urls": [
@@ -63,7 +58,6 @@
    "email": ""
   },
   {
-   "id": "9f0413ef-ce7b-5771-81e9-0c95b3d40647",
    "nom": "Déclaration des droits de la Têt",
    "description": "Déclaration proclamée le 26 novembre 2021 à Perpignan par les associations En Commun 66 et Notre Affaire à Tous, qui reconnaît des droits au fleuve Têt et prévoit que des gardiens les défendent en justice. Elle a vocation à être intégrée dans les documents d'urbanisme des Pyrénées-Orientales et s'inscrit dans le mouvement des droits de la nature.",
    "urls": [
@@ -75,7 +69,6 @@
    "email": ""
   },
   {
-   "id": "710ffe17-27be-505a-85d9-08cff52fdafd",
    "nom": "Eau Bien Commun Lyon-Métropole",
    "description": "Association loi 1901 qui défend le droit d'accès à l'eau, la préservation de la ressource et une gestion publique et participative dans la métropole de Lyon. Elle a accompagné la création de la régie publique de l'eau du Grand Lyon et de l'Assemblée des usagers de l'eau. Son siège est à la Maison des Passages, à Lyon.",
    "urls": [
@@ -87,7 +80,6 @@
    "email": "eaubiencommunlyon@protonmail.com"
   },
   {
-   "id": "1df83aa4-3554-5f77-8f64-e36cd8c78ab1",
    "nom": "Eau et Services Publics",
    "description": "Association stéphanoise de défense des usagers de l'eau, qui réclame une gestion publique, démocratique et transparente du service et un juste prix. Elle édite le site eaucitoyenne-biencommun.org, qui documente l'état des eaux et des milieux humides dans la Loire. Son siège est au 43 boulevard Alexandre de Fraissinette, à Saint-Étienne.",
    "urls": [
@@ -99,7 +91,6 @@
    "email": "contact@eaucitoyenne-biencommun.org"
   },
   {
-   "id": "c5c85bc1-2850-5301-aa86-ac1ec3237dde",
    "nom": "Gardiennes et Gardiens de Garonne",
    "description": "Collectif girondin constitué en 2022 qui réunit associations, élus et citoyens pour faire reconnaître les droits de la Garonne. Il a lancé une pétition en 2023, puis proclamé et fait signer une Déclaration des droits de Garonne en mai 2025 à Bordeaux, sur le pont Simone-Veil. Wild Legal, la Fondation Danielle Mitterrand, Darwin Climax Coalitions, France Libertés Gironde et Sepanso Gironde en sont partenaires.",
    "urls": [
@@ -111,7 +102,6 @@
    "email": ""
   },
   {
-   "id": "61b52d07-1d80-54c0-8ba6-76d6fce47722",
    "nom": "Gardiennes et Gardiens de la Seine",
    "description": "Collectif francilien pour la défense de la Seine et de ses droits, constitué en association de protection du fleuve. Il publie une déclaration des droits de la Seine, une pétition et des décryptages sur l'eau, et invite à adhérer ou à soutenir financièrement la démarche.",
    "urls": [
@@ -123,7 +113,6 @@
    "email": "bonjour@laseineencommun.org"
   },
   {
-   "id": "a1d47689-9249-5dd0-8dc7-8c029a955981",
    "nom": "Hydromondes",
    "description": "Collectif franco-suisse qui mène des enquêtes biorégionales sur l'eau en croisant arts, sciences et éducation populaire. Il travaille depuis octobre 2024 sur « Léman, être vivant » et a organisé en juin 2026 la première Assemblée biorégionale du Léman au théâtre de Vidy, à Lausanne.",
    "urls": [
@@ -135,7 +124,6 @@
    "email": "contact@hydromondes.org"
   },
   {
-   "id": "f1745db3-2f78-57e1-8f1b-a4e1e483d0f7",
    "nom": "L'Appel à la Vienne",
    "description": "Collectif limougeaud né en 2024 autour d'une baignade mensuelle dans la Vienne, pour réhabiliter la baignade en rivière au cœur de Limoges. Il demande un espace aménagé et gratuit et s'inspire du Parlement de Loire pour porter l'idée d'une personnalité juridique de la Vienne.",
    "urls": [
@@ -147,7 +135,6 @@
    "email": ""
   },
   {
-   "id": "4a0ae0fb-9818-5067-bb3f-257c13d16d18",
    "nom": "La rivière Drôme, donner une voix au vivant",
    "description": "Cycle de six rendez-vous autour de l'eau organisé en 2026 dans la vallée de la Drôme par l'association Biovallée, sur la place du vivant dans la gouvernance des territoires et des organisations. L'initiative est relatée par Médias Citoyens Diois et ne dispose pas de site propre.",
    "urls": [
@@ -159,7 +146,6 @@
    "email": ""
   },
   {
-   "id": "e1378dcd-b886-531f-b652-9a1d03357647",
    "nom": "Les Hommes Fourmillent",
    "description": "Association d'éducation à l'environnement basée à L'Aigle, dans l'Orne, qui encourage de nouveaux rapports aux espaces urbains et ruraux pour un développement local et durable. Elle est recensée dans l'annuaire des acteurs de l'éducation à l'environnement de Graine Normandie, qui publie ses coordonnées. Son lien avec la Risle, mentionné dans le recensement interne, n'est pas confirmé par cette fiche.",
    "urls": [
@@ -171,7 +157,6 @@
    "email": "leshommesfourmillent@free.fr"
   },
   {
-   "id": "f6a5939e-3d93-5724-a947-38f3af16943f",
    "nom": "Mar Menor",
    "description": "La lagune du Mar Menor et son bassin, en Murcie, ont obtenu la personnalité juridique par la loi espagnole 19/2022 du 30 septembre 2022, issue d'une initiative législative populaire. Le texte reconnaît à l'écosystème le droit d'exister, de se régénérer, d'être protégé et restauré, et confie sa représentation à une tutelle associant un comité de représentants, une commission de suivi formée de gardiens et un comité scientifique.",
    "urls": [
@@ -183,7 +168,6 @@
    "email": ""
   },
   {
-   "id": "4d3f6c6d-42bc-5586-9c34-49bd0a1b6778",
    "nom": "Nous sommes Orne",
    "description": "Dynamique habitante et culturelle à l'échelle du bassin-versant de l'Orne, de la forêt d'Écouves à la Manche, en Normandie. Ce projet culturel de bassin-versant est initié par Territoires pionniers avec le Muséum national d'histoire naturelle et les CPIE de la vallée de l'Orne et des Collines normandes, autour d'un manifeste de l'Orne.",
    "urls": [
@@ -195,7 +179,6 @@
    "email": "contact@territoirespionniers.fr"
   },
   {
-   "id": "23185cab-8f41-52d8-87b7-121a4cb81d83",
    "nom": "Osoba Odra",
    "description": "Fondation polonaise qui milite pour la reconnaissance de l'Odra, l'Oder, comme personne juridique et pour une loi en ce sens, en travail à la Diète. Elle est le partenaire polonais de l'initiative citoyenne européenne Rights for Nature et porte une initiative législative « Czysta Odra ».",
    "urls": [
@@ -207,7 +190,6 @@
    "email": "kontakt@osobaodra.pl"
   },
   {
-   "id": "59a4abcb-c998-5bd1-94d7-5e80646e4e68",
    "nom": "Parlement d'Isle",
    "description": "Démarche participative portée par le Syndicat mixte du bassin de l'Isle, en Dordogne et en Gironde, pour ouvrir un espace de discussion entre habitants, élus et acteurs du bassin. Née après une résidence naviguée en 2023, elle veut donner plus de droits à la rivière et associer le public aux décisions qui engagent son avenir.",
    "urls": [
@@ -219,7 +201,6 @@
    "email": "syndicat@bassin-isle.fr"
   },
   {
-   "id": "f41dd138-8cb5-5225-9b7d-56c1989d49e6",
    "nom": "Parlement de Creuse",
    "description": "Collectif d'une cinquantaine d'acteurs du bassin de la Creuse, citoyens, élus, artistes, juristes, naturalistes et scientifiques, constitué en 2024 en écho au Parlement de Loire. Son premier Manifeste des droits de la rivière Creuse a été signé au festival Chapitre Nature à Argenton-sur-Creuse. La démarche est accompagnée par Wild Legal et soutenue par Indre Nature et plusieurs CPIE.",
    "urls": [
@@ -231,7 +212,6 @@
    "email": ""
   },
   {
-   "id": "53e80714-94c5-5197-ac9e-59ab95bbf88d",
    "nom": "Parlement de Loire",
    "description": "Démarche initiée en 2019 par le POLAU pour donner une voix au fleuve et faire reconnaître ses droits sur l'ensemble du bassin versant. Depuis 2022, le collectif « Vers un parlement de Loire » réunit le POLAU, la Mission Val de Loire, l'Université populaire pour la Terre de Tours, la Rabouilleuse, Ligere, la Maison des sciences de l'homme Val de Loire, le Petit monde et Natexplorers. Le site permet de signer le manifeste de Loire.",
    "urls": [
@@ -243,7 +223,6 @@
    "email": "parlementdeloire@gmail.com"
   },
   {
-   "id": "704844fe-4f90-5c81-a09f-156cbbe36a5f",
    "nom": "Rechte der Spree",
    "description": "Initiative berlinoise qui demande que la Spree obtienne des droits propres et une représentation, en Saxe, en Brandebourg et à Berlin. Portée par le Verein Rechte der Natur avec Symbiotic Lab et Green Legal Impact, elle a rédigé un projet de loi, le SpRG, et lancé une pétition qui approche 20 000 signatures. Elle annonce vouloir construire un parlement de la Spree avec les habitants et les initiatives du fleuve.",
    "urls": [
@@ -255,7 +234,6 @@
    "email": "info@rechte-der-natur.org"
   },
   {
-   "id": "8b46758b-6ccf-5100-bb88-7117b47b8374",
    "nom": "RiVIVE",
    "description": "Projet de recherche européen coordonné par l'Université polytechnique de Valence de 2025 à 2028, qui expérimente des assemblées riveraines pour une restauration des rivières plus juste. Il est financé par Biodiversa+ et travaille sur six cours d'eau, l'Auzon, la Rize, l'Aurino, le Serpis, le Ter et la Regge. Il ne s'agit pas d'un parlement de fleuve.",
    "urls": [
@@ -267,7 +245,6 @@
    "email": ""
   },
   {
-   "id": "f207f1d2-4bab-5245-956d-6e8e1f16dd29",
    "nom": "Sambre 2030",
    "description": "Projet belge pour le bassin versant de la Sambre, qui associe recherche juridique, culture et acteurs socio-économiques autour des droits de la nature. Il porte un manifeste et un travail de proposition législative pour donner une identité juridique à la Sambre, en lien avec les initiatives internationales. La rivière circule aussi en France.",
    "urls": [
@@ -279,7 +256,6 @@
    "email": "sambre2030@gmail.com"
   },
   {
-   "id": "19840136-0f0b-581d-8cb3-15e979c174bd",
    "nom": "SOS Durance Vivante",
    "description": "Association de protection de la Durance, entre Alpes et Provence, dont la formule est « La parole à la rivière ». Elle suit les projets d'aménagement du lit et des plaines alluviales, les pollutions et les débits, et porte la campagne « Durance, sujet de droit » avec une pétition pour les droits du fleuve. Son siège est à Villelaure, dans le Vaucluse.",
    "urls": [
@@ -291,7 +267,6 @@
    "email": "contact@sosdurancevivante.org"
   },
   {
-   "id": "c8223010-b240-5886-91d4-7e938b620fb5",
    "nom": "Tavignanu Vivu",
    "description": "Collectif corse né pour s'opposer à un projet de centres d'enfouissement de déchets dans un méandre du Tavignanu, à Giuncaggio. La préfecture de Haute-Corse a refusé en 2023 la dérogation à la destruction d'espèces protégées et le tribunal administratif de Bastia a confirmé ce refus, avant l'appel de la société. Le collectif porte aussi une démarche « Des droits pour le Tavignanu ».",
    "urls": [
@@ -303,7 +278,6 @@
    "email": "tavignanu.vivu@gmail.com"
   },
   {
-   "id": "237adaa6-548c-5c83-9733-9854466924ee",
    "nom": "Vers un parlement de Rhin",
    "description": "Démarche naissante en Alsace pour sensibiliser le public et protéger le Rhin, relatée par les Dernières Nouvelles d'Alsace en mars 2024. Le collectif n'était pas constitué à cette date. Alsace Nature relaie de son côté les discussions sur une personnalité juridique du Rhin.",
    "urls": [
@@ -315,7 +289,6 @@
    "email": ""
   },
   {
-   "id": "75f329d5-1717-5f24-948e-f78c122245d4",
    "nom": "Vers une Internationale des rivières",
    "description": "Projet porté de 2023 à 2026 par l'Institut d'études avancées de Nantes, le Lieu unique et Notre Affaire à Tous, sous l'impulsion de l'écrivain Camille de Toledo. Par des auditions publiques et des ateliers, il explore l'extension des droits de la nature et l'hypothèse d'une internationale des rivières.",
    "urls": [
