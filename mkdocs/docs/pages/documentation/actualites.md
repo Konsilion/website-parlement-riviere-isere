@@ -152,6 +152,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/15/on-subit-la-decision-l-ecole-des-celestes-va-fermer-a-la-rentree-prochaine" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8535ABB9-3F63-46EF-B52E-F40CBC1D554A/NW_listB/on-subit-la-decision-l-ecole-des-celestes-va-fermer-a-la-rentree-prochaine-1797344844.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne. « On subit la décision » : l’école des Célestes va fermer à la rentrée prochaine</span>
+      <span class="actus-texte">La décision a été annoncée aux parents d’élèves le 7 décembre. Depuis, ces derniers font part de leurs inquiétudes pour la suite, entre attachement au modèle qu’ils connaissent et anxiété pour la rentrée.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/15/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/74D63E81-9348-4E85-BD6B-2D3573B8FD77/NW_listB/herve-gerbi-je-ne-serai-pas-candidat-aux-legislatives-1797331127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -461,25 +480,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB5394A-5523-42CE-B7B3-35424FB02915/NW_listB/echirolles-un-immeuble-evacue-en-pleine-nuit-a-la-suite-d-un-incendie-volontaire-1797322710.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. Echirolles : un immeuble évacué en pleine nuit à la suite d'un incendie volontaire</span>
       <span class="actus-texte">Un scooter et plusieurs pneus ont été volontairement incendiés devant la montée d'un immeuble situé rue de Touraine à Echirolles, vers 3 heures dans la nuit du lundi 14 au mardi 15 décembre.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1D07CEF0-EAEC-4DD9-B1BA-847E316F0E98/NW_listB/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus-1797273441.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenier, Richard, Collin... Qui a marqué la première partie de saison en Ligue Magnus ?</span>
-      <span class="actus-texte">Qu’ils soient leader en points, en buts, en arrêts ou dans d’autres secteurs de jeu, voici les noms qui ont marqué la première partie de saison en Ligue Magnus.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
