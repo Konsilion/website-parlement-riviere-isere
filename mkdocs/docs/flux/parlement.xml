@@ -3,7 +3,7 @@
   <channel>
     <title>Actualités du Parlement de la rivière Isère</title>
     <link>https://parlement-isere.org/pages/documentation/actualites/</link>
-    <description>Les actualités du Parlement de la rivière Isère : sessions, enquêtes citoyennes, rendez-vous et publications.</description>
+    <description>Les publications du Parlement de la rivière Isère : communiqués, sessions, enquêtes citoyennes, rendez-vous et billets du blog.</description>
     <language>fr</language>
     <atom:link href="https://parlement-isere.org/flux/parlement.xml" rel="self" type="application/rss+xml"/>
     <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0100</lastBuildDate>
@@ -12,13 +12,38 @@
       <title>Consultation publique gestion quantitative de l’eau</title>
       <link>https://www.consultations-publiques.developpement-durable.gouv.fr/projet-de-decret-relatif-a-la-gestion-quantitative-a3501.html</link>
       <guid isPermaLink="false">e2ad9b9e2f0e7ed0c4090816d4a5cdea8a860b61</guid>
+      <category>Communiqué</category>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0100</pubDate>
       <description>Une consultation publique est en cours sur le site du ministère concernant un projet de décret sur la gestion quantitative de l'eau, héritage de la regrettable "Loi d'Urgence Agricole".</description>
+    </item>
+    <item>
+      <title>Comment utiliser le blog du Parlement de la rivière Isère ?</title>
+      <link>https://vitrine.parlement-isere.org/comment-utiliser-le-blog-du-parlement-de-la-riviere-isere/</link>
+      <guid isPermaLink="false">https://vitrine.parlement-isere.org/?p=280</guid>
+      <category>Blog</category>
+      <pubDate>Sun, 13 Dec 2026 17:55:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Deuxième billet d’exemple, plus court</title>
+      <link>https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/</link>
+      <guid isPermaLink="false">https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/</guid>
+      <category>Blog</category>
+      <pubDate>Sun, 13 Dec 2026 17:32:49 +0000</pubDate>
+      <description>Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</description>
+    </item>
+    <item>
+      <title>Billet d’exemple pour voir la mise en page</title>
+      <link>https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/</link>
+      <guid isPermaLink="false">https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/</guid>
+      <category>Blog</category>
+      <pubDate>Sun, 13 Dec 2026 17:32:49 +0000</pubDate>
+      <description>Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</description>
     </item>
     <item>
       <title>La déambulation au bord de l'Isère en vidéo</title>
       <link>https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe</link>
       <guid isPermaLink="false">0055e7ea1a01bb929286457281fbb00e11357ee2</guid>
+      <category>Communiqué</category>
       <pubDate>Sat, 21 Mar 2026 09:00:00 +0100</pubDate>
       <description>Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif…</description>
     </item>
@@ -26,6 +51,7 @@
       <title>La Déclaration des droits de la rivière Isère</title>
       <link>https://parlement-isere.org/pages/sessions/deuxieme_session/</link>
       <guid isPermaLink="false">7d47eef4fa5e0d525cf18a2bfd7037dc2f32cce4</guid>
+      <category>Communiqué</category>
       <pubDate>Sat, 22 Mar 2025 09:00:00 +0100</pubDate>
       <description>Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</description>
     </item>
