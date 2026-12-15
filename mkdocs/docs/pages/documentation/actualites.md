@@ -70,7 +70,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">236</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">237</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -519,6 +519,25 @@ hide:
       <span class="actus-titre">Isère. La hotte du père Noël sous haute surveillance : comment les gendarmes protègent l’un des plus grands pôles logistiques d’Europe</span>
       <span class="actus-texte">À l’approche des fêtes de fin d’année, les gendarmes accentuent leur surveillance de l’un des plus grands pôles logistiques d’Europe.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/740/45-la-nouvelle-decheterie-de-fontaine-a-ouvert-ses-portes.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
+      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/f0/740_299_DecheterieJacquard-ClaraGoubaultGrenobleAlpesMetropole-7recadre.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La nouvelle déchèterie de Fontaine a ouvert ses portes</span>
+      <span class="actus-texte">Plus spacieuse, plus pratique et plus sûre, la nouvelle déchèterie métropolitaine de Fontaine a accueilli ses premiers usagers.</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
