@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-14T16:07:12+01:00",
+ "genere_le": "2026-12-15T19:22:12+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
  "count": 101,
@@ -67,18 +67,6 @@
    "items_total": 2
   },
   {
-   "id": "etudes-rapports-ensag",
-   "nom": "ENSAG",
-   "parent": "etudes-rapports",
-   "profondeur": 1,
-   "chemin": [
-    "Etudes & Rapports",
-    "ENSAG"
-   ],
-   "items": 4,
-   "items_total": 4
-  },
-  {
    "id": "etudes-rapports-marcel-macaire",
    "nom": "Marcel Macaire",
    "parent": "etudes-rapports",
@@ -101,6 +89,31 @@
    ],
    "items": 7,
    "items_total": 7
+  },
+  {
+   "id": "etudes-rapports-travaux-academiques",
+   "nom": "Travaux académiques",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques"
+   ],
+   "items": 0,
+   "items_total": 4
+  },
+  {
+   "id": "etudes-rapports-travaux-academiques-ensag",
+   "nom": "ENSAG",
+   "parent": "etudes-rapports-travaux-academiques",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques",
+    "ENSAG"
+   ],
+   "items": 4,
+   "items_total": 4
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1480,134 +1493,6 @@
    "date_ajout": "2026-09-10"
   },
   {
-   "cle": "IE3XRK6U",
-   "titre": "Expo Après l'or blanc, l'or bleu - Master DESIGN",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "Charlotte Perriand",
-   "date": "2025",
-   "annee": 2025,
-   "resume": "Dossier de l'exposition « #2 Après l'or blanc, l'or bleu. Les berges de l'Isère », produite par les étudiantes et étudiants du master Design, Résilience, Habiter de l'ENSAG, l'école nationale supérieure d'architecture de Grenoble, dans le cadre de leur atelier de design. Le point de départ est la démarche de la créatrice Charlotte Perriand : concevoir des objets et des espaces en dialogue étroit avec leurs contextes naturels, sociaux et culturels, en mêlant modernité et traditions locales, flexibilité et sobriété.\n\nSuivant cette pensée, les étudiants imaginent des projets de design adaptés aux contextes locaux, respectueux des ressources et porteurs d'une nouvelle relation entre humains et nature. La montagne a inspiré Charlotte Perriand toute sa carrière, mais la neige, « l'or blanc », se fait rare avec le changement climatique et le réchauffement global. Leurs projets s'ancrent donc au pied de la montagne, là où « l'or bleu », l'eau, sculpte les vallées : la vallée de l'Isère, du Versoud à St Egrève en passant par Grenoble, soit environ 27 km de berges, témoins des activités humaines et de leurs interactions avec les milieux naturels.",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/sztxJR6i4X3rwZG",
-   "editeur": "",
-   "revue": "",
-   "langue": "fr",
-   "dossier": "Etudes & Rapports › ENSAG",
-   "dossier_id": "etudes-rapports-ensag",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "ENSAG"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-ensag",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-ensag"
-   ],
-   "tags": [
-    "google_drive"
-   ],
-   "date_ajout": "2026-08-19"
-  },
-  {
-   "cle": "76C89JAX",
-   "titre": "L'Isère, de rivière pratiquée à rivière société.",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "Fatima Lydia Gacem",
-   "date": "2023",
-   "annee": 2023,
-   "resume": "Mémoire de fin d'étude (2022-2023) de Fatima Lydia Gacem, « Pour un parlement de la rivière Isère », qui porte sur l'Isère comme rivière pratiquée et société. La démarche vise à personnifier la rivière Isère en lui attribuant une personnalité juridique — un statut permettant à la rivière d'être représentée, et à ses droits et intérêts d'être discutés, débattus, reconnus et défendus auprès de différents acteurs et institutions. L'autrice situe cette initiative dans le sillage d'autres démarches françaises (appel du Rhône, auditions du parlement de Loire) et des exemples internationaux, notamment les tribus maories du fleuve Whanganui en Nouvelle-Zélande, dont les gardiens représentent le fleuve auprès des institutions.\n\nFace à l'absence, dans les visions occidentales, de relations particulières avec la rivière, le mémoire explore les relations entre humains et rivière ancrées dans le territoire isérois : qu'est-ce qu'un parlement, pourquoi créer un parlement de la rivière Isère, ce qu'est une personnalité juridique, et une lecture de la rivière par le corps, l'âme et l'esprit. L'exploration porte sur les pratiques quotidiennes de la rivière comme forme visible des relations entre espèces, jusqu'aux expérimentations d'une « rivière sublime ».",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/cngaHLAXprqWG25",
-   "editeur": "",
-   "revue": "",
-   "langue": "fr",
-   "dossier": "Etudes & Rapports › ENSAG",
-   "dossier_id": "etudes-rapports-ensag",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "ENSAG"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-ensag",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-ensag"
-   ],
-   "tags": [
-    "google_drive"
-   ],
-   "date_ajout": "2026-08-19"
-  },
-  {
-   "cle": "A6IZETNE",
-   "titre": "La rivière sublime",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "TRACY HAMZO",
-   "date": "2023",
-   "annee": 2023,
-   "resume": "PROJET PERSONNEL DE FIN D’ÉTUDE 2022-2023\nMASTER DESIGN - PARCOURS DESIGN, RÉSILIENCE, HABITER\nCourte contribution qui réfléchit à la façon de représenter la rivière Isère au sein du Parlement de la rivière Isère. Pour que ce parlement en soit vraiment un, l'auteur juge primordial de donner à la rivière une forme de représentativité.\n\nSon hypothèse construit cette représentation autour du corps, de l'âme et de l'esprit : le « corps » renvoie aux caractéristiques du biotope de l'Isère, le milieu naturel où vit la rivière ; l'« âme », aux relations interspécifiques de la rivière, c'est-à-dire aux relations entre les espèces qui la peuplent. Reste l'« esprit » : en Isère, les relations d'esprit entre l'homme et les entités naturelles, comme le chamanisme, n'existent pas ; l'auteur conclut qu'il est donc difficile d'interpréter ce paramètre dans l'ensemble représentatif de la rivière.",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/49gHCtpZ89q9Wai",
-   "editeur": "",
-   "revue": "",
-   "langue": "fr",
-   "dossier": "Etudes & Rapports › ENSAG",
-   "dossier_id": "etudes-rapports-ensag",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "ENSAG"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-ensag",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-ensag"
-   ],
-   "tags": [
-    "google_drive"
-   ],
-   "date_ajout": "2026-08-19"
-  },
-  {
-   "cle": "2ALBHW2Z",
-   "titre": "Rencontrer le vivant",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "AURÉLIE PIEDERRIERE",
-   "date": "2023",
-   "annee": 2023,
-   "resume": "Mémoire et projet de fin d'étude (2022-2023) d'Aurélie Piederriere, réalisé dans le cadre du master Design Résilience Habiter de l'École nationale supérieure d'architecture de Grenoble (ENSAG // UGA), avec le soutien de France Nature Environnement, sur le parlement de la rivière Isère, « à l'épreuve du sac à dos sociétal ». L'idée directrice : la rationalisation et l'optimisation du temps, de l'espace et des ressources que nous connaissons aujourd'hui sont le fruit d'une longue construction de croyances, un « sac à dos sociétal » que chaque société porte. Le mémoire retrace comment l'Occident a constitué le sien : peuples animistes, révolution agricole, Grèce antique et ses dieux à forme humaine, monothéismes, puis technosphère et techno-fiction de la révolution industrielle à nos jours.\n\nIl confronte ce bagage à d'autres sacs à dos sociétaux constitutifs d'autres mondes : le dao des philosophies de l'Asie de l'Est, le buen vivir des philosophies des Suds. La dernière partie explore comment influencer ce bagage pour changer de monde : la politique et l'évolution de la structure de la rivière Isère, les enjeux politiques et médiatiques, et la mise en scène médiatique comme condition de la rencontre avec les vivants — jusqu'au « parle-vivant ».",
-   "lien": "https://nuage.parlement-isere.org/index.php/s/kniRebBxmcsXP2G",
-   "editeur": "",
-   "revue": "",
-   "langue": "fr",
-   "dossier": "Etudes & Rapports › ENSAG",
-   "dossier_id": "etudes-rapports-ensag",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "ENSAG"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-ensag",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-ensag"
-   ],
-   "tags": [
-    "google_drive"
-   ],
-   "date_ajout": "2026-08-19"
-  },
-  {
    "cle": "IXSRMV28",
    "titre": "Carte de navigation Gren-Val",
    "type": "map",
@@ -1944,6 +1829,142 @@
    ],
    "tags": [],
    "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "IE3XRK6U",
+   "titre": "Expo Après l'or blanc, l'or bleu - Master DESIGN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Charlotte Perriand",
+   "date": "2025",
+   "annee": 2025,
+   "resume": "Dossier de l'exposition « #2 Après l'or blanc, l'or bleu. Les berges de l'Isère », produite par les étudiantes et étudiants du master Design, Résilience, Habiter de l'ENSAG, l'école nationale supérieure d'architecture de Grenoble, dans le cadre de leur atelier de design. Le point de départ est la démarche de la créatrice Charlotte Perriand : concevoir des objets et des espaces en dialogue étroit avec leurs contextes naturels, sociaux et culturels, en mêlant modernité et traditions locales, flexibilité et sobriété.\n\nSuivant cette pensée, les étudiants imaginent des projets de design adaptés aux contextes locaux, respectueux des ressources et porteurs d'une nouvelle relation entre humains et nature. La montagne a inspiré Charlotte Perriand toute sa carrière, mais la neige, « l'or blanc », se fait rare avec le changement climatique et le réchauffement global. Leurs projets s'ancrent donc au pied de la montagne, là où « l'or bleu », l'eau, sculpte les vallées : la vallée de l'Isère, du Versoud à St Egrève en passant par Grenoble, soit environ 27 km de berges, témoins des activités humaines et de leurs interactions avec les milieux naturels.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/sztxJR6i4X3rwZG",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Travaux académiques › ENSAG",
+   "dossier_id": "etudes-rapports-travaux-academiques-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-travaux-academiques-ensag",
+    "etudes-rapports-travaux-academiques",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-travaux-academiques-ensag"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "76C89JAX",
+   "titre": "L'Isère, de rivière pratiquée à rivière société.",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Fatima Lydia Gacem",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Mémoire de fin d'étude (2022-2023) de Fatima Lydia Gacem, « Pour un parlement de la rivière Isère », qui porte sur l'Isère comme rivière pratiquée et société. La démarche vise à personnifier la rivière Isère en lui attribuant une personnalité juridique — un statut permettant à la rivière d'être représentée, et à ses droits et intérêts d'être discutés, débattus, reconnus et défendus auprès de différents acteurs et institutions. L'autrice situe cette initiative dans le sillage d'autres démarches françaises (appel du Rhône, auditions du parlement de Loire) et des exemples internationaux, notamment les tribus maories du fleuve Whanganui en Nouvelle-Zélande, dont les gardiens représentent le fleuve auprès des institutions.\n\nFace à l'absence, dans les visions occidentales, de relations particulières avec la rivière, le mémoire explore les relations entre humains et rivière ancrées dans le territoire isérois : qu'est-ce qu'un parlement, pourquoi créer un parlement de la rivière Isère, ce qu'est une personnalité juridique, et une lecture de la rivière par le corps, l'âme et l'esprit. L'exploration porte sur les pratiques quotidiennes de la rivière comme forme visible des relations entre espèces, jusqu'aux expérimentations d'une « rivière sublime ».",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/cngaHLAXprqWG25",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Travaux académiques › ENSAG",
+   "dossier_id": "etudes-rapports-travaux-academiques-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-travaux-academiques-ensag",
+    "etudes-rapports-travaux-academiques",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-travaux-academiques-ensag"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "A6IZETNE",
+   "titre": "La rivière sublime",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "TRACY HAMZO",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "PROJET PERSONNEL DE FIN D’ÉTUDE 2022-2023\nMASTER DESIGN - PARCOURS DESIGN, RÉSILIENCE, HABITER\nCourte contribution qui réfléchit à la façon de représenter la rivière Isère au sein du Parlement de la rivière Isère. Pour que ce parlement en soit vraiment un, l'auteur juge primordial de donner à la rivière une forme de représentativité.\n\nSon hypothèse construit cette représentation autour du corps, de l'âme et de l'esprit : le « corps » renvoie aux caractéristiques du biotope de l'Isère, le milieu naturel où vit la rivière ; l'« âme », aux relations interspécifiques de la rivière, c'est-à-dire aux relations entre les espèces qui la peuplent. Reste l'« esprit » : en Isère, les relations d'esprit entre l'homme et les entités naturelles, comme le chamanisme, n'existent pas ; l'auteur conclut qu'il est donc difficile d'interpréter ce paramètre dans l'ensemble représentatif de la rivière.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/49gHCtpZ89q9Wai",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Travaux académiques › ENSAG",
+   "dossier_id": "etudes-rapports-travaux-academiques-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-travaux-academiques-ensag",
+    "etudes-rapports-travaux-academiques",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-travaux-academiques-ensag"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "2ALBHW2Z",
+   "titre": "Rencontrer le vivant",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "AURÉLIE PIEDERRIERE",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Mémoire et projet de fin d'étude (2022-2023) d'Aurélie Piederriere, réalisé dans le cadre du master Design Résilience Habiter de l'École nationale supérieure d'architecture de Grenoble (ENSAG // UGA), avec le soutien de France Nature Environnement, sur le parlement de la rivière Isère, « à l'épreuve du sac à dos sociétal ». L'idée directrice : la rationalisation et l'optimisation du temps, de l'espace et des ressources que nous connaissons aujourd'hui sont le fruit d'une longue construction de croyances, un « sac à dos sociétal » que chaque société porte. Le mémoire retrace comment l'Occident a constitué le sien : peuples animistes, révolution agricole, Grèce antique et ses dieux à forme humaine, monothéismes, puis technosphère et techno-fiction de la révolution industrielle à nos jours.\n\nIl confronte ce bagage à d'autres sacs à dos sociétaux constitutifs d'autres mondes : le dao des philosophies de l'Asie de l'Est, le buen vivir des philosophies des Suds. La dernière partie explore comment influencer ce bagage pour changer de monde : la politique et l'évolution de la structure de la rivière Isère, les enjeux politiques et médiatiques, et la mise en scène médiatique comme condition de la rencontre avec les vivants — jusqu'au « parle-vivant ».",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/kniRebBxmcsXP2G",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Travaux académiques › ENSAG",
+   "dossier_id": "etudes-rapports-travaux-academiques-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Travaux académiques",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-travaux-academiques-ensag",
+    "etudes-rapports-travaux-academiques",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-travaux-academiques-ensag"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
   },
   {
    "cle": "58W2QA45",
