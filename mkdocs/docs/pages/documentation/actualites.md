@@ -133,6 +133,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/15/michele-torr-lancera-sa-nouvelle-tournee-le-6-fevrier-a-porcieu-amblagnieu" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/66ADF789-4331-4F1F-B7CB-6C5E7F7BA3AC/NW_listB/michele-torr-lancera-sa-nouvelle-tournee-le-6-fevrier-a-porcieu-amblagnieu-1797328324.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Michèle Torr lancera sa nouvelle tournée le 6 février à Porcieu-Amblagnieu</span>
+      <span class="actus-texte">À presque 80 ans, Michèle Torr lance une nouvelle tournée, intitulée “Un dernier soir”.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/15/pourquoi-les-tarifs-de-l-assainissement-et-de-l-eau-couteront-plus-cher-en-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A227884D-3455-4993-916A-0C2BD6824B48/NW_listB/pourquoi-les-tarifs-de-l-assainissement-et-de-l-eau-couteront-plus-cher-en-2027-1797327598.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -195,6 +214,25 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/007315B7-E558-45C8-ACB5-601E56C4F1B0/NW_listB/on-connait-desormais-la-date-du-derby-retour-entre-le-vrdr-et-le-fcg-1797325073.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. On connaît désormais la date du derby retour entre le VRDR et le FCG</span>
       <span class="actus-texte">Un des grands rendez-vous de la phase retour de Pro D2 aura lieu dès le mois de janvier, avec le derby du Dauphiné entre Valence Romans et Grenoble, programmé le vendredi 15 à 19h30.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2BAB5B7-AFF3-4029-A957-0EDA3B26F099/NW_listB/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref-1797109269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. Les matches nuls spectaculaires du FC Annecy et de l'ASSE, le GF38 n'y arrive toujours pas... La 15e journée en bref</span>
+      <span class="actus-texte">En attendant le déplacement de Montpellier à Sochaux, lundi soir (20h45), retrouvez toutes les feuilles de match de la 15e journée de Ligue 2.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -323,6 +361,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0626BA5F-B056-4EF0-A84E-BFB4A68AA0ED/NW_listB/les-choses-se-compliquent-pour-grenoble-oppose-a-bordeaux-pour-un-carre-final-tout-ce-qu-on-veut-c-est-l-emporter-1797278975.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Coupe de France. Les choses se compliquent pour Grenoble, opposé à Bordeaux pour un carré final : « Tout ce qu’on veut, c’est l’emporter »</span>
+      <span class="actus-texte">Ce mardi (20h15), les Brûleurs de loups jouent un quart de finale relevé en Coupe de France. Face aux Boxers, les joueurs de Juha Juujärvi doivent réaliser un match parfait pour continuer l’aventure dans…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/isere-grenoble-accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/00ADD5EA-48B3-4C6D-9939-1FAD2D97813B/NW_listB/accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa-1797273916.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -418,11 +475,30 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/14/isere-le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/65AC3D57-1EEA-4DB2-AB8F-898D6C2D15C2/NW_listB/le-scrutin-s-etait-joue-a-deux-voix-le-conseil-d-etat-annule-les-elections-municipales-de-seyssins-a-cause-d-un-post-sur-facebook-et-instagram-1797286766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Le scrutin s’était joué à deux voix : le Conseil d’État annule les élections municipales de Seyssins à cause d'un post sur Facebook et Instagram</span>
-      <span class="actus-texte">Le Conseil d’État a décidé ce lundi 14 décembre d’annuler les élections municipales de Seyssins, des 15 et 22 mars derniers. Un scrutin très serré qui avait tourné en faveur du maire sortant Fabrice…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/222DF54A-03ED-4B99-BE57-4D7DB44F0E2E/NW_listB/une-soixantaine-de-choristes-gospel-au-milieu-des-rayons-de-carrefour-1797280129.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Une soixantaine de choristes gospel au milieu des rayons de Carrefour</span>
+      <span class="actus-texte">C’est au son de la musique gospel que les clients du magasin Carrefour Grand’Place vont faire leurs courses de vendredi à dimanche. Mais pas l’habituelle musique diffusée dans les haut-parleurs puisque…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/14/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-au-sans-abri" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E88A3D7-BAFA-4080-A63E-0FC04BBFE6CD/NW_listB/ici-ils-ont-un-vrai-repas-ou-tout-le-monde-est-assis-et-au-chaud-ce-restaurant-grenoblois-ouvre-ses-portes-aux-sans-abri-1797279628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Ici, ils ont un vrai repas où tout le monde est assis et au chaud » : ce restaurant grenoblois ouvre ses portes aux sans-abri</span>
+      <span class="actus-texte">Ce lundi, au restaurant Ici Grenoble, près d’une centaine de personnes en situation de précarité ont partagé un repas de Noël offert bénévolement par les équipes de l’établissement et l’association Accueil…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -442,63 +518,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/638C8F10-DAB8-4809-B581-4FB012403C34/NW_listB/coincee-dans-des-arbustes-une-jument-de-34-ans-secourue-par-les-pompiers-de-la-mure-apres-plus-de-deux-heures-1797277522.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Coincée dans des arbustes, une jument de 34 ans secourue par les pompiers de La Mure après plus de deux heures</span>
       <span class="actus-texte">Selon un proche de son propriétaire présent sur place, la vétérinaire pense que l’animal a probablement fait un malaise. Compte tenu de son âge et du traumatisme subi, elle pourrait malheureusement être…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/pouvoir-d-achat-le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/793BBB93-3B80-425D-9267-10F7D4045A35/NW_listB/le-trajet-lyon-marseille-passerait-de-28-a-37-euros-une-augmentation-fulgurante-des-prix-des-peages-1797280244.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pouvoir d'achat. Le trajet Lyon-Marseille passerait de 28 à 37 euros : une augmentation fulgurante des prix des péages ?</span>
-      <span class="actus-texte">L’État avait annoncé une hausse moyenne de 2,5 % des tarifs des péages autoroutiers, en raison de la hausse des taxes sur les exploitants d’autoroute prévu dans le projet de loi de finance pour 2027…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/14/isere-grenoble-conseil-municipal-vers-des-debats-plus-apaises-et-une-treve-presidentielle" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E3B676B3-243C-4003-893B-8CCA3F457F23/NW_listB/conseil-municipal-vers-des-debats-plus-apaises-et-une-treve-presidentielle-1797272398.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Conseil municipal : vers des débats plus apaisés et une « trêve présidentielle » ?</span>
-      <span class="actus-texte">L’accord conclu pour la présidentielle et les législatives entre Les Écologistes et La France insoumise aura-t-il des conséquences sur les relations entre la majorité grenobloise et le groupe d’opposition…</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/14/isere-grenoble-accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/221FEA6B-DB79-47C7-A0C8-62D1AA1FFF25/NW_listB/accuse-de-creer-un-blocage-institutionnel-a-l-uga-yassine-lakhnech-ne-demissionnera-pas-1797289965.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Accusé de créer un « blocage institutionnel » à l’UGA, Yassine Lakhnech ne « démissionnera pas »</span>
-      <span class="actus-texte">Il se dit qu’il est de plus en plus isolé à la tête de l’université Grenoble Alpes (UGA). Critiqué par ses opposants politiques, Yassine Lakhnech assure pourtant que l’institution fonctionne bien. Il…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -614,25 +633,6 @@ hide:
       <span class="actus-titre">À Tullins, la digue de l’Isère va faire l’objet de travaux de confortement</span>
       <span class="actus-texte">Un diagnostic réalisé sur la digue rive droite de l’Isère, à Tullins, a mis en évidence une fragilisation du talus à la suite de travaux réalisés sur une parcelle privée riveraine. Des travaux de remise en…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/13/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2BAB5B7-AFF3-4029-A957-0EDA3B26F099/NW_listB/les-matches-nuls-spectaculaires-du-fc-annecy-et-de-l-asse-le-gf38-n-y-arrive-toujours-pas-la-15e-journee-en-bref-1797109269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 2. Les matches nuls spectaculaires du FC Annecy et de l'ASSE, le GF38 n'y arrive toujours pas... La 15e journée en bref</span>
-      <span class="actus-texte">En attendant le déplacement de Montpellier à Sochaux, lundi soir (20h45), retrouvez toutes les feuilles de match de la 15e journée de Ligue 2.</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -1354,6 +1354,25 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Campagne de subventions 2027</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
+      <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-01">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/parole-ecoute-jeunes-un-lieu-a-votre-ecoute/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Parol’Écoute Jeunes, un lieu à votre écoute</span>
+      <span class="actus-texte">Vous avez entre 13 et 21 ans et vous rencontrez des difficultés relationnelles ou personnelles ? Vous êtes parents d’un jeune dont le comportement vous préoccupe ou avez besoin de soutien ? Vous êtes un…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2210,25 +2229,6 @@ hide:
       <span class="actus-titre">Information sur votre facture d’eau</span>
       <span class="actus-texte">Information sur votre facture d'eau.</span>
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-11">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/2-decembre-theatre-forum-sur-lepuisement-parental/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">2 décembre : Thèâtre forum sur l’épuisement parental</span>
-      <span class="actus-texte">« Je ne m’en sors plus à la maison… Qui peut m’aider ? » « J’ai besoin de souffler dans mon quotidien. » Ces paroles, exprimées par des parents témoignent d’une réalité parfois difficile à partager…</span>
-      <span class="actus-pied"><span class="actus-date">11 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
