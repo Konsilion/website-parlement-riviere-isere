@@ -79,18 +79,18 @@ markdown_extensions:
 
 
 extra_css:
-  - personnel.css?v=20261215e
-  - stylesheets/grille.css?v=20261215e
-  - stylesheets/actualites.css?v=20261215e
-  - stylesheets/bibliotheque.css?v=20261215e
-  - stylesheets/collectifs.css?v=20261215e
+  - personnel.css?v=20261215f
+  - stylesheets/grille.css?v=20261215f
+  - stylesheets/actualites.css?v=20261215f
+  - stylesheets/bibliotheque.css?v=20261215f
+  - stylesheets/collectifs.css?v=20261215f
 
 extra_javascript:
-  - javascripts/grille.js?v=20261215e
-  - javascripts/actualites.js?v=20261215e
-  - javascripts/actus-accueil.js?v=20261215e
-  - javascripts/bibliotheque.js?v=20261215e
-  - javascripts/collectifs.js?v=20261215e
-  - javascripts/embed.js?v=20261215e
+  - javascripts/grille.js?v=20261215f
+  - javascripts/actualites.js?v=20261215f
+  - javascripts/actus-accueil.js?v=20261215f
+  - javascripts/bibliotheque.js?v=20261215f
+  - javascripts/collectifs.js?v=20261215f
+  - javascripts/embed.js?v=20261215f
 
 copyright: Un site web développé avec ❤ par Nicolas Brémond pour le Collectif du Parlement de la rivière Isère. Made with <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank">Material for MkDocs Insiders</a>

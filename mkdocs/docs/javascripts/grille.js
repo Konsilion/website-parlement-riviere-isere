@@ -75,7 +75,8 @@
         };
     }
 
-    function menus(racines) {
+    function menus(racines, options) {
+        var o = options || {};
         /* On accepte un élément de page ou un menu déjà décrit : une
            application qui garde la poignée de ses menus la passe telle
            quelle. */
@@ -92,6 +93,10 @@
         function ouvrir(d, etat) {
             d.toggle.setAttribute("aria-expanded", etat ? "true" : "false");
             d.menu.hidden = !etat;
+            /* Crochet d'application : certains menus mesurent leur contenu
+               pour se donner une largeur (Actualités). Le socle ne connaît pas
+               ce besoin, il prévient au moment exact de l'ouverture. */
+            if (etat && o.surOuverture) { o.surOuverture(d); }
         }
 
         function fermerAutres(sauf) {
@@ -115,17 +120,53 @@
             });
         });
 
-        document.addEventListener("click", function (e) {
+        /* Fermeture au clic AILLEURS. Un seul écouteur pour tous les menus. */
+        function clicAilleurs(e) {
+            var cible = e.target;
+            if (!cible || !cible.nodeType) { return; }
             dds.forEach(function (d) {
-                if (ouvert(d) && !d.racine.contains(e.target)) { ouvrir(d, false); }
+                if (ouvert(d) && !d.racine.contains(cible)) { ouvrir(d, false); }
             });
-        });
+        }
+
+        document.addEventListener("click", clicAilleurs, true);
+
+        /* Pourquoi la phase de CAPTURE : un écouteur posé plus bas dans la page
+           (l'interrupteur « lu », la croix « masquer ») appelle
+           stopPropagation, et le clic n'arrive alors jamais jusqu'à document en
+           phase de bouillonnement. Mesuré : menu ouvert + clic sur un
+           interrupteur = menu resté ouvert. En capture, personne ne peut nous
+           couper la route.
+           Ce qui ne ferme RIEN, volontairement : le défilement (aucun écouteur
+           de scroll ici, on ne veut pas du menu qui se referme quand le
+           visiteur fait défiler la liste). */
 
         document.addEventListener("keydown", function (e) {
             if (e.key !== "Escape") { return; }
             dds.forEach(function (d) {
                 if (ouvert(d)) { ouvrir(d, false); d.toggle.focus(); }
             });
+        });
+
+        /* --- Clics qui n'arrivent pas jusqu'à ce document ---------------
+           En mode embarqué (l'application tourne dans une iframe de la page
+           WordPress), un clic sur la PAGE HÔTE ne produit aucun événement ici :
+           le menu resterait ouvert, alors que le visiteur a cliqué ailleurs.
+           Deux canaux, dans cet ordre de fiabilité :
+           1. la page hôte nous prévient par message (déterministe) ;
+           2. l'iframe perd le focus au clic sur l'hôte : filet de sécurité
+              quand l'hôte n'a pas encore le greffon. */
+        window.addEventListener("message", function (e) {
+            var donnees = e.data;
+            if (!donnees || donnees.type !== "ksln-embed-fermer") { return; }
+            fermerTout();
+        });
+
+        window.addEventListener("blur", function () {
+            if (document.body
+                    && document.body.classList.contains("ksln-embed")) {
+                fermerTout();
+            }
         });
 
         return {

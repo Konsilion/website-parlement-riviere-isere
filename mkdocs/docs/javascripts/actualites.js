@@ -91,6 +91,17 @@
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!toggle || !menu || !cartes.length) { return; }
 
+    /* Menus déroulants : la mécanique vient du socle (grille.js) — ouverture,
+       un seul menu ouvert à la fois, fermeture au clic ailleurs et sur Échap.
+       Une application ne réécrit pas cette mécanique : une copie locale
+       n'hérite jamais des correctifs du socle. Ce que celle-ci ajoute : la
+       largeur du menu des sources se mesure au moment où il s'ouvre. */
+    var menusActus = window.KslnGrille.menus(dds, {
+        surOuverture: function (d) {
+            if (d === ddSources) { ajusterLargeurMenu(); }
+        }
+    });
+
     /* Pagination des cartes : même mécanique que les grilles Konnect
        (médiathèque), 12 cartes par page pour tous les visiteurs. Depuis le
        13/12/2026 (demande CEO) DEUX barres, une au-dessus de la grille
@@ -451,7 +462,7 @@
                 bouton.addEventListener("click", function () {
                     dateFiltre = bouton.getAttribute("data-date") || "";
                     ecrireDate(dateFiltre);
-                    ouvrir(ddDate, false);
+                    menusActus.ouvrir(ddDate, false);
                     changerFiltre();
                 });
             });
@@ -554,17 +565,13 @@
 
     /* --- Filtres : sources, « afficher les lus », « afficher les
        masquées » ---------------------------------------------------- */
-    function ouvert(d) { return d.toggle.getAttribute("aria-expanded") === "true"; }
-
-    function ouvrir(d, etat) {
-        d.toggle.setAttribute("aria-expanded", etat ? "true" : "false");
-        d.menu.hidden = !etat;
-    }
-
-    /* Un seul menu ouvert à la fois. */
-    function fermerAutres(garde) {
-        dds.forEach(function (d) { if (d !== garde) { ouvrir(d, false); } });
-    }
+    /* Ouverture et fermeture des menus : PLUS RIEN ici. Elles vivent dans le
+       socle (grille.js, KslnGrille.menus), qui les tient pour toutes les
+       applications et ferme le menu au clic ailleurs. Cette page gardait sa
+       propre copie de la mécanique : elle n'avait donc pas les correctifs du
+       socle, et son écouteur de clic, posé en phase de bouillonnement, était
+       court-circuité par le stopPropagation de l'interrupteur « lu » (menu
+       qui restait ouvert). Vécu le 15/12/2026. */
 
     /* Remonte à la grille après un changement de page (13/12/2026, demande
        CEO) : sans cela, cliquer « 2 » en bas de page laissait le visiteur
@@ -871,32 +878,6 @@
         filtre();
     });
 
-    toggle.addEventListener("click", function (e) {
-        e.preventDefault();
-        var etat = !ouvert(ddSources);
-        fermerAutres(ddSources);
-        if (etat) { ajusterLargeurMenu(); }
-        ouvrir(ddSources, etat);
-    });
-
-    if (ddAffichage) {
-        ddAffichage.toggle.addEventListener("click", function (e) {
-            e.preventDefault();
-            var etat = !ouvert(ddAffichage);
-            fermerAutres(ddAffichage);
-            ouvrir(ddAffichage, etat);
-        });
-    }
-
-    if (ddDate) {
-        ddDate.toggle.addEventListener("click", function (e) {
-            e.preventDefault();
-            var etat = !ouvert(ddDate);
-            fermerAutres(ddDate);
-            ouvrir(ddDate, etat);
-        });
-    }
-
     /* Restauration des sources écartées AVANT le premier rendu : le visiteur
        retrouve sa sélection au rechargement, comme ses articles lus. */
     var sourcesEcartees = lireSourcesEcartees();
@@ -945,21 +926,9 @@
         });
     }
 
-    document.addEventListener("click", function (e) {
-        dds.forEach(function (d) {
-            if (ouvert(d) && !d.racine.contains(e.target)) { ouvrir(d, false); }
-        });
-    });
-
-    document.addEventListener("keydown", function (e) {
-        if (e.key !== "Escape") { return; }
-        dds.forEach(function (d) {
-            if (ouvert(d)) {
-                ouvrir(d, false);
-                d.toggle.focus();
-            }
-        });
-    });
+    /* CLIC AILLEURS et ÉCHAP : tenus par le socle (KslnGrille.menus), avec la
+       phase de capture qui empêche le stopPropagation d'un interrupteur de
+       court-circuiter la fermeture. Ne pas les réécrire ici. */
 
     /* --- Sauvegarde et restauration du profil de lecture ----------
        Le site est statique : le profil (articles lus, cartes masquées,
