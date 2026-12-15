@@ -174,7 +174,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3963F1F2-0114-426C-9FFF-9FE85B2475A7/NW_listB/la-police-lyonnaise-demantele-un-important-reseau-de-trafiquants-qui-ont-importe-9-8-tonnes-de-drogues-en-quelques-mois-1797337689.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Drogue. La police lyonnaise démantèle un important réseau de trafiquants, qui ont importé 9,8 tonnes de drogues en quelques mois</span>
+      <span class="actus-titre">Rhône. La police lyonnaise démantèle un important réseau de trafiquants, qui ont importé 9,8 tonnes de drogues en quelques mois</span>
       <span class="actus-texte">Le réseau était spécialisé dans les « go-fast », ces transports en voitures rapides, depuis l'Espagne vers la région Auvergne-Rhône-Alpes. Quatre personnes ont été arrêtées.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
@@ -247,11 +247,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/miss-france-miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6921F4AD-881A-4462-A09C-117B44796431/NW_listB/miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru-1797324452.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Miss France. Miss Rhône-Alpes « déçue » mais fière « du chemin parcouru »</span>
-      <span class="actus-texte">Bien qu’elle n’ait pas à rougir de son résultat (6e du classement Miss France et 5e dauphine), Julia Grid-Costantino se dit « forcément un peu déçue » d’être arrivée aux portes de la finale. Elle revient…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AA01BF3-BAA4-4B8E-9DB3-BB6A3497547D/NW_listB/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude-1797330574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Des chutes de neige pour le début des vacances de Noël : la limite pluie-neige pourrait s'abaisser à 800 m d'altitude</span>
+      <span class="actus-texte">La neige fera son retour ce week-end pour les vacances de Noël, mais les chutes annoncées pourraient compliquer la circulation et l'accès aux stations de ski.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -266,11 +266,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/miss-france-miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AA01BF3-BAA4-4B8E-9DB3-BB6A3497547D/NW_listB/des-chutes-de-neige-pour-le-debut-des-vacances-de-noel-la-limite-pluie-neige-pourrait-s-abaisser-a-800-m-d-altitude-1797330574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Des chutes de neige pour le début des vacances de Noël : la limite pluie-neige pourrait s'abaisser à 800 m d'altitude</span>
-      <span class="actus-texte">La neige fera son retour ce week-end pour les vacances de Noël, mais les chutes annoncées pourraient compliquer la circulation et l'accès aux stations de ski.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6921F4AD-881A-4462-A09C-117B44796431/NW_listB/miss-rhone-alpes-decue-mais-fiere-du-chemin-parcouru-1797324452.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Miss France. Miss Rhône-Alpes « déçue » mais fière « du chemin parcouru »</span>
+      <span class="actus-texte">Bien qu’elle n’ait pas à rougir de son résultat (6e du classement Miss France et 5e dauphine), Julia Grid-Costantino se dit « forcément un peu déçue » d’être arrivée aux portes de la finale. Elle revient…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -456,6 +456,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/14/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1D07CEF0-EAEC-4DD9-B1BA-847E316F0E98/NW_listB/grenier-richard-collin-qui-a-marque-la-premiere-partie-de-saison-en-ligue-magnus-1797273441.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenier, Richard, Collin... Qui a marqué la première partie de saison en Ligue Magnus ?</span>
+      <span class="actus-texte">Qu’ils soient leader en points, en buts, en arrêts ou dans d’autres secteurs de jeu, voici les noms qui ont marqué la première partie de saison en Ligue Magnus.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/une-porte-d-appartement-visee-par-des-coups-de-feu-avant-d-etre-incendiee" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/58E94297-6848-4954-97AA-B1AEF81C86A3/NW_listB/une-porte-d-appartement-visee-par-des-coups-de-feu-avant-d-etre-incendiee-1797321866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -475,11 +494,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/isere-grenoble-accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/14/nouvelle-etape-pour-countact-pour-rester-toujours-en-avance-sur-le-marche" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/00ADD5EA-48B3-4C6D-9939-1FAD2D97813B/NW_listB/accuse-de-viol-il-ne-peut-revenir-en-france-pour-etre-juge-faute-de-visa-1797273916.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Accusé de viol, il ne peut revenir en France pour être jugé faute de visa</span>
-      <span class="actus-texte">Un Égyptien de 23 ans accusé de viol et que la justice avait autorisé à se rendre dans son pays natal pour quelques semaines se trouve dans l’impossibilité de revenir en France pour y être jugé par la cour…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B22492BE-9D70-416D-91D4-E447A1410694/NW_listB/french-tech-nova-pour-rester-toujours-en-avance-sur-le-marche-countact-integre-la-premiere-promotion-1797262521.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Entreprises. French Tech Nova : « pour rester toujours en avance sur le marché », CountAct intègre la première promotion</span>
+      <span class="actus-texte">La start-up CountAct fait partie des 36 entreprises sélectionnées pour le programme Nova, qui doit le permettre à la jeune pousse de continuer son essor. L'objectif de la société est d'atteindre « le…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -500,25 +519,6 @@ hide:
       <span class="actus-titre">Isère. La hotte du père Noël sous haute surveillance : comment les gendarmes protègent l’un des plus grands pôles logistiques d’Europe</span>
       <span class="actus-texte">À l’approche des fêtes de fin d’année, les gendarmes accentuent leur surveillance de l’un des plus grands pôles logistiques d’Europe.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-14">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/14/isere-deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/253EE32B-DCAD-440A-9C6B-FE133D1D6D9E/NW_listB/deux-morts-dont-un-conducteur-de-17-ans-l-adolescent-etait-titulaire-du-permis-de-conduire-depuis-quelques-jours-seulement-1797337293.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux morts dont un conducteur de 17 ans : l’adolescent était titulaire du permis de conduire depuis quelques jours seulement</span>
-      <span class="actus-texte">La RD 73, entre Bévenais et la Frette, a été le théâtre d’un drame de la route, lundi 14 décembre en fin de journée. Deux véhicules se sont téléscopés, tuant les deux conducteurs.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
