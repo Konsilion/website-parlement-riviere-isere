@@ -1,5 +1,6 @@
-/* Page « Autres collectifs » : l'annuaire du carnet d'adresses partagé du
-   Parlement, en cartes, avec recherche et pagination.
+/* Page « Annuaire » : les carnets d'adresses partagés du Parlement (les
+   collectifs de rivières, les membres du comité de pilotage) en cartes, avec
+   recherche, filtre par carnet et pagination.
 
    Ce fichier ne porte QUE ce qui est propre à l'annuaire : le chargement des
    données, les deux filtres, le balisage d'une carte. Les menus déroulants et
@@ -38,6 +39,13 @@
     var compteurNb = app.querySelector(".collectifs-compteur-nb");
     var compteurMot = app.querySelector(".collectifs-compteur-mot");
 
+    /* Menu « Carnets d'adresse » : un seul choix à la fois (deux boutons
+       radio), construit ici à partir des carnets que le JSON déclare. */
+    var ddCarnets = app.querySelector("#collectifs-dd-carnets");
+    var ddToggle = ddCarnets ? ddCarnets.querySelector(".actus-dd-toggle") : null;
+    var ddMenu = ddCarnets ? ddCarnets.querySelector(".actus-dd-menu") : null;
+    var ddResume = ddCarnets ? ddCarnets.querySelector(".actus-dd-resume") : null;
+
     var G = window.KslnGrille;
     if (!G) {
         erreur("Le socle des applications (grille.js) n'a pas pu être chargé.");
@@ -50,7 +58,10 @@
 
     var pageCourante = 0;
     var filtreTexte = "";
-    var collectifs = [];
+    var filtreCarnet = "";
+    var fiches = [];
+    var carnets = [];
+    var carnetsParCle = {};
     var minuteur = null;
 
     /* --- Outils --------------------------------------------------- */
@@ -100,6 +111,10 @@
     }
 
     function carte(c) {
+        var carnet = carnetsParCle[c.carnet];
+        if (carnet && carnet.type === "personnes") {
+            return cartePersonne(c, carnet);
+        }
         var article = el("article", "actus-card collectifs-card");
 
         var corps = el("div", "collectifs-corps");
@@ -150,15 +165,99 @@
         return article;
     }
 
+    /* Une personne d'un carnet (aujourd'hui les membres du comité de
+       pilotage) : le nom, et rien d'autre. Pas de description longue, pas de
+       bouton « lien web », pas d'adresse : les coordonnées personnelles des
+       membres ne sont pas publiées (décision CEO du 15/12/2026). Pour joindre
+       le Parlement, la page Contact donne l'adresse du collectif. */
+    function cartePersonne(c, carnet) {
+        var article = el("article",
+            "actus-card collectifs-card collectifs-card--personne");
+
+        var corps = el("div", "collectifs-corps");
+        corps.appendChild(el("span", "actus-titre collectifs-nom", c.nom));
+
+        /* Quand la page montre TOUS les carnets, l'étiquette dit d'où vient la
+           fiche. Quand un carnet est sélectionné, elle serait redondante. */
+        if (!filtreCarnet) {
+            corps.appendChild(el("span", "collectifs-etiquette", carnet.nom));
+        }
+
+        var blocs = paragraphes(c.description);
+        if (blocs.length) {
+            var desc = el("div", "collectifs-desc");
+            blocs.forEach(function (bloc) {
+                desc.appendChild(el("p", "actus-texte", bloc));
+            });
+            corps.appendChild(desc);
+        }
+        article.appendChild(corps);
+
+        return article;
+    }
+
     /* --- Filtres -------------------------------------------------- */
 
     function cherche(c) {
+        if (filtreCarnet && c.carnet !== filtreCarnet) { return false; }
         if (!filtreTexte) { return true; }
         return (c._cherchable || "").indexOf(filtreTexte) !== -1;
     }
 
     function visibles() {
-        return collectifs.filter(cherche);
+        return fiches.filter(cherche);
+    }
+
+    /* Un seul carnet à la fois : le résumé du bouton, l'état « actif » du
+       bouton et la liste se mettent à jour ensemble, jamais séparément. */
+    function choisirCarnet(cle) {
+        filtreCarnet = cle || "";
+        if (ddMenu) {
+            Array.prototype.forEach.call(
+                ddMenu.querySelectorAll("input[type=radio]"),
+                function (r) { r.checked = (r.value === filtreCarnet); });
+        }
+        if (ddResume) {
+            var carnet = carnetsParCle[filtreCarnet];
+            ddResume.textContent = carnet ? carnet.nom : "Tous";
+        }
+        if (ddToggle) { ddToggle.classList.toggle("actif", !!filtreCarnet); }
+        changerFiltre();
+    }
+
+    /* Le menu est construit à partir des carnets déclarés par le JSON : la
+       page n'a pas à recopier leurs noms, et un carnet ajouté dans le nuage
+       apparaît sans toucher au HTML. */
+    function construireMenu() {
+        if (!ddMenu) { return; }
+        ddMenu.textContent = "";
+
+        var tout = el("button", "actus-dd-all", "Tout afficher");
+        tout.type = "button";
+        tout.addEventListener("click", function () {
+            choisirCarnet("");
+            if (menusCarnets) { menusCarnets.fermerTout(); }
+        });
+        ddMenu.appendChild(tout);
+
+        carnets.forEach(function (carnet) {
+            var opt = el("label", "actus-dd-opt");
+            var radio = document.createElement("input");
+            radio.type = "radio";
+            radio.name = "collectifs-carnet";
+            radio.value = carnet.cle;
+            radio.checked = (carnet.cle === filtreCarnet);
+            radio.addEventListener("change", function () {
+                if (radio.checked) { choisirCarnet(carnet.cle); }
+            });
+            opt.appendChild(radio);
+            opt.appendChild(el("span", null, carnet.nom));
+            if (carnet.total !== undefined) {
+                opt.appendChild(el("span", "collectifs-dd-nb",
+                    "(" + carnet.total + ")"));
+            }
+            ddMenu.appendChild(opt);
+        });
     }
 
     /* --- Rendu ---------------------------------------------------- */
@@ -181,8 +280,12 @@
         if (vide) { vide.hidden = liste.length !== 0; }
         if (compteurNb) { compteurNb.textContent = String(liste.length); }
         if (compteurMot) {
-            compteurMot.textContent = liste.length > 1
-                ? "collectifs" : "collectif";
+            /* Le mot suit ce qui est affiché : des collectifs, des membres,
+               ou des fiches quand tous les carnets sont mêlés. */
+            var carnet = carnetsParCle[filtreCarnet];
+            compteurMot.textContent = carnet
+                ? (liste.length > 1 ? carnet.mot_pluriel : carnet.mot)
+                : (liste.length > 1 ? "fiches" : "fiche");
         }
         if (pagination) {
             pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
@@ -203,6 +306,10 @@
             }
         });
     }
+
+    /* --- Menu des carnets ------------------------------------------ */
+    /* Le socle ouvre et ferme le menu ; ici on ne fait que le remplir. */
+    var menusCarnets = ddCarnets ? G.menus([ddCarnets]) : null;
 
     /* --- Recherche ------------------------------------------------- */
     if (recherche) {
@@ -226,7 +333,7 @@
     }
 
     if (!urlDonnees) {
-        erreur("Les collectifs n'ont pas pu être chargés.");
+        erreur("L'annuaire n'a pas pu être chargé.");
         return;
     }
 
@@ -244,7 +351,24 @@
         if (!reponse.ok) { throw new Error("HTTP " + reponse.status); }
         return reponse.json();
     }).then(function (donnees) {
-        collectifs = (donnees.collectifs || []).map(function (c) {
+        /* Les carnets (les deux entrées du filtre) sont déclarés par le JSON :
+           noms, type d'affichage et mot du compteur viennent de là. */
+        carnets = (donnees.carnets || []).map(function (c) {
+            return {
+                cle: c.cle || "",
+                nom: c.nom || c.cle || "",
+                type: c.type || "collectifs",
+                mot: c.mot || "fiche",
+                mot_pluriel: c.mot_pluriel || "fiches",
+                total: typeof c.total === "number" ? c.total : undefined
+            };
+        });
+        carnets.forEach(function (c) { carnetsParCle[c.cle] = c; });
+
+        /* « entrees » est la clé courante ; « collectifs » celle des fichiers
+           écrits avant le passage aux deux carnets (15/12/2026). */
+        var brutes = donnees.entrees || donnees.collectifs || [];
+        fiches = brutes.map(function (c) {
             c._cherchable = normaliser([
                 c.nom, c.description, c.email,
                 (c.urls || []).map(function (l) {
@@ -253,15 +377,17 @@
             ].join(" "));
             return c;
         });
-        /* Le JSON est déjà trié par nom ; on retrie quand même côté page :
-           une donnée retouchée à la main ne doit pas casser l'ordre. */
-        collectifs.sort(function (a, b) {
+        /* Le JSON est déjà trié par carnet puis par nom ; on retrie quand
+           même côté page : une donnée retouchée à la main ne doit pas casser
+           l'ordre. */
+        fiches.sort(function (a, b) {
             var ta = normaliser(a.nom), tb = normaliser(b.nom);
             if (ta < tb) { return -1; }
             return ta > tb ? 1 : 0;
         });
+        construireMenu();
         rendre();
     }).catch(function () {
-        erreur("Les collectifs n'ont pas pu être chargés.");
+        erreur("L'annuaire n'a pas pu être chargé.");
     });
 }());

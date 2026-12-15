@@ -108,6 +108,55 @@
     font-style: italic;
 }
 
+
+/* --- Une fiche de personne (membre d'un carnet) ------------------ */
+/* Plus courte qu'une fiche de collectif : un nom, et le nom du carnet quand la
+   page montre tous les carnets à la fois. Aucune coordonnée personnelle.
+   La carte garde la hauteur de la rangée (la grille étire ses éléments) : le
+   nom reste calé en haut, ce qui aligne les noms d'une même rangée. */
+.collectifs-card--personne .collectifs-corps {
+    gap: 7px;
+}
+
+/* Étiquette du carnet d'origine : petite, discrète, sous le nom. */
+.md-typeset .collectifs-etiquette,
+.collectifs-etiquette {
+    align-self: flex-start;
+    display: inline-block;
+    margin: 0 !important;
+    padding: 3px 9px;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--actus-bleu) !important;
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+
+/* --- Menu « Carnets d'adresse » --------------------------------- */
+/* Le nom d'un carnet est long : le panneau s'élargit et le compte de fiches
+   reste sur la même ligne que le nom. */
+.collectifs-dd--carnets .actus-dd-menu {
+    min-width: 320px;
+}
+
+.collectifs-dd--carnets .actus-dd-opt span:first-of-type {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.md-typeset .collectifs-dd-nb,
+.collectifs-dd-nb {
+    margin: 0 !important;
+    font-size: 0.82rem !important;
+    color: var(--actus-doux) !important;
+    white-space: nowrap;
+}
+
 /* Filet de séparation : c'est lui qui tient les liens en bas de carte, avec le
    corps en `flex: 1`. Une fiche sans lien n'en porte pas. */
 .collectifs-sep {
