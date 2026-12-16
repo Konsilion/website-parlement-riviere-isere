@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chamrousse-terre-de-(future)-elite" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D5D9B36-1F26-4435-807C-7E6471629BE6/NW_listB/un-parcours-nerveux-des-talents-a-observer-ce-qu-il-faut-savoir-sur-les-championnats-de-france-jeunes-a-chamrousse-1797448024.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ski-alpinisme. Un parcours nerveux, des talents à observer... ce qu'il faut savoir sur les championnats de France jeunes à Chamrousse</span>
+      <span class="actus-texte">Chamrousse accueille ce samedi le championnat de France individuel jeunes de ski-alpinisme (catégories U16, U18, U20, hommes et femmes), au départ de Recoin. Une Coupe de France Open (ouverte à tous) sera…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/isere-y-en-avait-au-moins-sur-10-cm-d-epaisseur-200-kg-de-poissons-morts-a-l-etang-de-fallavier-qui-a-ouvert-la-vanne" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32606765-8368-4F95-8166-11BFE4FDF2F4/NW_listB/y-en-avait-au-moins-sur-10-cm-d-epaisseur-200-kg-de-poissons-morts-a-l-etang-de-fallavier-qui-a-ouvert-la-vanne-1797448825.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -269,25 +288,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E729FE37-2D9A-43E6-8DF7-D04EE5ED7176/NW_listB/pour-le-rn-a-la-region-de-wauquiez-et-pannekoucke-c-est-aussi-le-bal-des-faux-culs-1797444339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. Pour le RN, « à la Région de Wauquiez et Pannekoucke, c’est aussi le bal des faux culs »</span>
       <span class="actus-texte">Avant le début de l’assemblée plénière d’Auvergne-Rhône-Alpes, le groupe d’opposition du RN/UDR a tenu une conférence de presse pour annoncer la couleur de ses futures positions pendant cette session…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/spinar-verbat-et-olivier-ambitieux-a-vaujany" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F52F4C5-5549-4B64-BEB9-54F429F5E8FD/NW_listB/spinar-verbat-olivier-les-patineurs-haut-savoyards-ambitieux-a-vaujany-1797443519.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique - Championnats de France. Spinar, Verbat, Olivier... les patineurs haut-savoyards ambitieux à Vaujany</span>
-      <span class="actus-texte">Le SGA (Sports de Glace Annecy) Patinage aura trois représentants aux championnats de France élite de patinage artistique à Vaujany (17-19 décembre) : Corentin Spinar, Daniel Verbat et Lenny Olivier. Un…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
