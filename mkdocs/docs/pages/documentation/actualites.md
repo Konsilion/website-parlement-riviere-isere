@@ -73,6 +73,44 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/isere-grenoble-grand-corps-malade-20-ans-de-carriere-ca-commence-a-faire-je-suis-plutot-fier-de-ce-parcours" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/956DDF6E-8740-46EC-B169-8F20832E9221/NW_listB/grand-corps-malade-20-ans-de-carriere-ca-commence-a-faire-je-suis-plutot-fier-de-ce-parcours-1797431741.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Interview. Grand Corps Malade : « 20 ans de carrière ça commence à faire ! Je suis plutôt fier de ce parcours »</span>
+      <span class="actus-texte">Après deux ans de silence artistique et un exil en famille à Montréal, Grand Corps malade revient avec un nouvel album, Voir la mer, et une tournée qui débute en janvier et qui passera par Chambéry, Lyon…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-metropole-de-grenoble-invendus-alimentaires-dans-les-hypers-rien-ne-se-perd-ou-presque" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39541447-8ED3-4D26-8D36-ECD239695DD5/NW_listB/invendus-alimentaires-dans-les-hypers-rien-ne-se-perd-ou-presque-1797429661.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Invendus alimentaires : dans les “hypers”, rien ne se perd ou presque</span>
+      <span class="actus-texte">Derrière les rayons bien remplis des hypermarchés, que deviennent les produits qui n’ont pas trouvé preneur ? Entre dons aux associations, démarques, transformation et recyclage, les invendus alimentaires…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
@@ -399,8 +437,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/les-faits-ne-sont-pas-prescrits-la-justice-demande-de-reexaminer-une-plainte-pour-viol-contre-patrick-bruel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E45EA586-9493-42D3-A694-2F5813B46EED/NW_listB/les-faits-ne-sont-pas-prescrits-une-plainte-pour-viol-a-grenoble-contre-patrick-bruel-sera-reexaminee-1797411869.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Justice. « Les faits ne sont pas prescrits » : une plainte pour viol à Grenoble contre Patrick Bruel sera réexaminée</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E45EA586-9493-42D3-A694-2F5813B46EED/NW_listB/la-decision-des-juges-est-prematuree-une-plainte-pour-viol-contre-patrick-bruel-en-2000-a-grenoble-sera-reexaminee-1797411869.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Justice. « La décision des juges est prématurée » : une plainte pour viol contre Patrick Bruel en 2000 à Grenoble sera réexaminée</span>
       <span class="actus-texte">La cour d'appel de Versailles a demandé ce mercredi aux juges d'instruction de poursuivre leurs investigations sur une plainte pour viol visant Patrick Bruel, concernant des faits présumés remontant à 2000…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
@@ -440,44 +478,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8A83798D-BFC5-4CF5-A22F-96358E4EDFC0/NW_listB/il-ambitionnait-de-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment-1797408184.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Il ambitionnait de devenir inspecteur des impôts, il tombe pour escroquerie et blanchiment</span>
       <span class="actus-texte">Il était tout à la fois veilleur de nuit, garagiste, terrassier. Depuis des années, ce quadragénaire de La Chapelle-de-la-Tour multipliait les combines financières, espérant passer sous les radars. Jusqu’à…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/trouver-un-rythme-de-croisiere-plus-stable-avant-le-fcg-dax-veut-chasser-son-inconstance" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3BE47DAF-F24C-4F47-A435-CDFB90F40AD3/NW_listB/trouver-un-rythme-de-croisiere-plus-stable-avant-le-fcg-dax-veut-chasser-son-inconstance-1797374955.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. « Trouver un rythme de croisière plus stable » : avant le FCG, Dax veut chasser son inconstance</span>
-      <span class="actus-texte">Débarrassée de ses problèmes extra-sportifs, mais très irrégulière depuis le début de la saison, l’US Dax (11e) navigue en milieu de classement avant d’accueillir le FC Grenoble (jeudi à 21 heures). Son…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D651D90C-22F8-427A-BC16-1475A5088F79/NW_listB/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar-1797356464.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auto. Roi du championnat de France des rallyes, Yoann Bonato va s'attaquer au Dakar</span>
-      <span class="actus-texte">Le pilote des 2 Alpes Yoann Bonato, récent champion de France asphalte des rallyes pour la septième fois, va disputer son premier Dakar (rallye-raid, 9-23 janvier au Maroc) au volant d’un Taurus de…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
