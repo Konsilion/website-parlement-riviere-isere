@@ -74,6 +74,82 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/ce-magasin-offre-27-chariots-de-courses-pour-noel-a-des-familles-dans-le-besoin" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5F038CB6-69AF-4DDC-A5E1-6F3643406A6F/NW_listB/ce-magasin-et-une-association-offrent-27-chariots-de-courses-pour-noel-a-des-familles-demunies-1797439579.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Ce magasin et une association offrent 27 chariots de courses pour Noël à des familles démunies</span>
+      <span class="actus-texte">Des familles nord-iséroises démunies ont été choisies pour repartir avec un chariot de courses sans payer grâce au Rotary club de Bourgoin-Jallieu/La Tour-du-Pin et au gérant du magasin Carrefour market, à…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/isere-faute-d-un-enneigement-suffisant-lans-en-vercors-reporte-l-ouverture-de-son-domaine-skiable" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4EC799B8-6B8C-46BF-9B58-837BFD49B820/NW_listB/faute-d-un-enneigement-suffisant-lans-en-vercors-reporte-l-ouverture-de-son-domaine-skiable-1797441021.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Faute d’un enneigement suffisant, Lans-en-Vercors reporte l’ouverture de son domaine skiable</span>
+      <span class="actus-texte">La station a annoncé qu’elle devait décaler l’ouverture des domaines skiables prévus ce samedi 19 décembre faute de neige.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/fcg-lee-warner-et-coutin-de-retour-des-incertitudes-pendant-la-semaine-la-composition-pour-dax" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C0BA59F9-DAC1-4753-B8A2-3AE6873289CA/NW_listB/fcg-lee-warner-et-coutin-de-retour-des-incertitudes-pendant-la-semaine-la-composition-pour-dax-1797440628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. FCG : Lee-Warner et Coutin de retour, des incertitudes pendant la semaine... la composition pour Dax</span>
+      <span class="actus-texte">Pour son dernier rendez-vous de l’année 2026, en match avancé de la 15e journée, le FC Grenoble se déplace jeudi soir à Dax (21 heures). Ses entraîneurs ont misé sur la continuité mais ont dû faire face à…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-le-gresivaudan-subventions-emprunt-excedent-de-230-000-comment-le-gresivaudan-compte-financer-le-chantier-a-11-millions-du-funiculaire" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FCE061F0-09F1-485F-B920-964264DD5052/NW_listB/subventions-emprunt-excedent-de-230-000-comment-le-gresivaudan-compte-financer-le-chantier-a-11-millions-du-funiculaire-1797440430.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le Grésivaudan. Subventions, emprunt, excédent de 230 000 € : comment le Grésivaudan compte financer le chantier à 11 millions du funiculaire</span>
+      <span class="actus-texte">Les élus du Grésivaudan ont validé, lundi 14 décembre, le doublement de la facture du chantier de remise en service du funiculaire. Mais au terme d’un débat nourri où les doutes ont souvent dominé…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-metropole-de-grenoble-un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4A7CDA06-0F3D-4DFB-8D50-6126E9499109/NW_listB/un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi-1797439930.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -339,25 +415,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/le-nouveau-cru-du-flocon-vert-est-sorti-avec-une-premiere-historique-et-des-nouveautes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D8337F19-B072-4572-BB64-0081306BBA59/NW_listB/le-nouveau-cru-du-flocon-vert-est-sorti-avec-une-premiere-historique-et-des-nouveautes-1797415366.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Montagne. Le nouveau cru du Flocon vert est sorti avec une première historique et des nouveautés</span>
-      <span class="actus-texte">L’association Mountain Riders a dévoilé, ce mercredi 15 décembre, la nouvelle promotion du Flocon vert. Lancée il y a une dizaine d’années, cette démarche « accompagne les destinations de montagne dans…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/trafic-de-chardonnerets-elegants-trois-affaires-jugees-au-tribunal-judiciaire-de-grenoble/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">FNE Isère</span>
@@ -378,68 +435,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/la-porte-d-un-appartement-volontairement-incendiee-en-pleine-nuit" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/533AE44F-C998-4231-85FA-BBF56B5E8EB6/NW_listB/la-porte-d-un-appartement-volontairement-incendiee-en-pleine-nuit-1493189934.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. La porte d’un appartement volontairement incendiée en pleine nuit</span>
-      <span class="actus-texte">C’est l’un des occupants de l’appartement, situé au 2e étage d’un immeuble de la rue Claude-Kogan dans le quartier du Village Olympique à Grenoble, qui a été intrigué par des bruits suspects sur son…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/la-compagne-du-quinquagenaire-blesse-d-un-coup-de-couteau-a-ete-ecrouee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5C531016-B633-41E3-AC45-39AFAC6145EB/NW_listB/la-compagne-du-quinquagenaire-blesse-d-un-coup-de-couteau-a-ete-ecrouee-1795452680.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. La compagne du quinquagénaire blessé d’un coup de couteau a été écrouée</span>
-      <span class="actus-texte">À l’issue de sa garde à vue, cette femme de 35 ans souffrant de troubles psychologiques a été mise en examen pour tentative de meurtre et placées sous mandat de dépôt.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/la-verite-sur-les-pistes-aux-etoiles" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/029AF259-4D29-4E91-AC63-B2D1F5A6ACF8/NW_listB/la-piste-de-sarenne-n-est-pas-la-plus-longue-d-europe-mais-il-a-classifie-111-pistes-mythiques-dans-les-alpes-1797414663.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. « La piste de Sarenne n’est pas la plus longue d’Europe », mais... : il a classifié 111 pistes mythiques dans les Alpes</span>
       <span class="actus-texte">Les plus longues, les plus hautes, les plus raides… L’expert allemand qui, il y a 13 ans, faisait trembler les domaines skiables européens en les mesurant, a sélectionné 111 descentes mythiques des Alpes…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/grenoble-acte-la-fin-de-son-jumelage-avec-la-ville-israelienne-de-rehovot-l-opposition-saisit-la-prefete" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3BFB1018-BADA-43E8-B1A1-AD006093B39A/NW_listB/grenoble-acte-la-fin-de-son-jumelage-avec-la-ville-israelienne-de-rehovot-l-opposition-saisit-la-prefete-1797414778.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Grenoble acte la fin de son jumelage avec la ville israélienne de Rehovot, l’opposition saisit la préfète</span>
-      <span class="actus-texte">Les élus du conseil municipal de Grenoble ont voté, ce mardi 15 décembre, la fin du protocole d’amitié avec Rehovot entamé en 1984 et déjà suspendu depuis plusieurs années.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
