@@ -101,6 +101,37 @@
         return noeud;
     }
 
+    /* Épingle de localisation grise posée à gauche du lieu (demande CEO du
+       16/12/2026). Dessinée ici en SVG : aucune police d'icônes à charger, et
+       la couleur suit celle du texte (`currentColor`). */
+    var CHEMIN_EPINGLE = "M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 "
+        + "7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z";
+
+    function epingle() {
+        var ns = "http://www.w3.org/2000/svg";
+        var svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("class", "agendas-epingle");
+        svg.setAttribute("viewBox", "0 0 24 24");
+        svg.setAttribute("width", "14");
+        svg.setAttribute("height", "14");
+        svg.setAttribute("aria-hidden", "true");
+        svg.setAttribute("focusable", "false");
+        var trace = document.createElementNS(ns, "path");
+        trace.setAttribute("d", CHEMIN_EPINGLE);
+        trace.setAttribute("fill", "currentColor");
+        svg.appendChild(trace);
+        return svg;
+    }
+
+    /* Le lieu tel qu'il est écrit dans l'agenda du nuage, même quand c'est une
+       adresse web : il est publié sans retouche et précédé de l'épingle. */
+    function noeudLieu(tag, classe, texte) {
+        var bloc = el(tag, classe);
+        bloc.appendChild(epingle());
+        bloc.appendChild(el("span", "agendas-lieu-texte", texte || ""));
+        return bloc;
+    }
+
     function normaliser(v) {
         var s = (v === null || v === undefined) ? "" : String(v).toLowerCase();
         s = s.replace(/\u0153/g, "oe").replace(/\u00e6/g, "ae");
@@ -474,7 +505,7 @@
         corps.appendChild(meta(e));
 
         if (e.lieu) {
-            corps.appendChild(el("span", "agendas-lieu", e.lieu));
+            corps.appendChild(noeudLieu("span", "agendas-lieu", e.lieu));
         }
 
         var blocs = paragraphes(e.texte);
@@ -652,7 +683,7 @@
         detail.appendChild(el("p", "agendas-detail-quand", quandTexte));
 
         if (e.lieu) {
-            detail.appendChild(el("p", "agendas-detail-lieu", e.lieu));
+            detail.appendChild(noeudLieu("p", "agendas-detail-lieu", e.lieu));
         }
 
         var blocs = paragraphes(e.texte);
@@ -715,7 +746,8 @@
             ligne.appendChild(el("span", "agendas-detail-ligne-titre",
                 evenement.titre || ""));
             if (evenement.lieu) {
-                ligne.appendChild(el("span", "agendas-detail-ligne-lieu", evenement.lieu));
+                ligne.appendChild(noeudLieu("span", "agendas-detail-ligne-lieu",
+                    evenement.lieu));
             }
             ligne.addEventListener("click", function () {
                 ouvrirDetail(evenement, { jour: jour, evts: evts });
@@ -986,7 +1018,11 @@
                 titreLigne.appendChild(logoLigne);
             }
             ligne.appendChild(titreLigne);
-            ligne.appendChild(el("span", "agendas-liste-lieu", e.lieu || ""));
+            if (e.lieu) {
+                ligne.appendChild(noeudLieu("span", "agendas-liste-lieu", e.lieu));
+            } else {
+                ligne.appendChild(el("span", "agendas-liste-lieu", ""));
+            }
             ligne.addEventListener("click", function () { ouvrirDetail(e); });
             section.appendChild(ligne);
         });

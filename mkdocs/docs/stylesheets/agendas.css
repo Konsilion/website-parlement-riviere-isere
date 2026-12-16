@@ -130,6 +130,30 @@
     font-size: 14px !important;
     line-height: 1.4 !important;
     color: var(--actus-doux) !important;
+    /* Le lieu est publié tel quel, même quand c'est une longue adresse web :
+       l'épingle reste à gauche et le texte se coupe pour ne pas élargir la
+       carte. */
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Épingle de localisation grise, devant le texte du lieu (demande CEO du
+   16/12/2026) : elle prend la couleur du texte qui la porte. */
+.md-typeset .agendas-epingle,
+.agendas-epingle {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    margin: 2px 0 0 !important;
+    color: var(--actus-doux);
+}
+
+.agendas-lieu-texte {
+    min-width: 0;
+    overflow-wrap: anywhere;
 }
 
 .agendas-texte {
@@ -804,11 +828,25 @@
 .agendas-liste-lieu {
     margin: 0 !important;
     min-width: 0;
-    overflow: hidden;
     font-size: 13px !important;
     line-height: 1.45 !important;
     color: var(--actus-doux) !important;
     text-align: right;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.agendas-liste-lieu .agendas-epingle {
+    width: 12px;
+    height: 12px;
+    margin-top: 3px !important;
+}
+
+.agendas-liste-lieu .agendas-lieu-texte {
+    min-width: 0;
+    overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
@@ -896,6 +934,10 @@
     font-size: 14px !important;
     line-height: 1.45 !important;
     color: var(--actus-doux) !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
 }
 
 .md-typeset .agendas-detail-texte p,
@@ -998,6 +1040,16 @@
     font-size: 12.5px !important;
     line-height: 1.4 !important;
     color: var(--actus-doux) !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+}
+
+.agendas-detail-ligne-lieu .agendas-epingle {
+    width: 12px;
+    height: 12px;
+    margin-top: 2px !important;
 }
 
 
@@ -1170,6 +1222,7 @@
     .agendas-liste-lieu {
         grid-column: 3;
         padding-top: 1px;
+        justify-content: flex-start;
         text-align: left;
     }
 
