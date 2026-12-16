@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B677915-74A8-44F5-84CA-1080CD6AE283/NW_listB/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville-les-lignes-du-tramway-coupees-1797423699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Un piéton heurté par un véhicule utilitaire dans le centre-ville : les lignes du tramway coupées</span>
+      <span class="actus-texte">Les lignes du tramway ont été coupées ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d'un accident survenu à l'angle de la rue Lafayette et la rue de la République peu…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/le-nouveau-cru-du-flocon-vert-est-sorti-avec-une-premiere-historique-et-des-nouveautes" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D8337F19-B072-4572-BB64-0081306BBA59/NW_listB/le-nouveau-cru-du-flocon-vert-est-sorti-avec-une-premiere-historique-et-des-nouveautes-1797415366.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -211,8 +230,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/pourquoi-la-metropole-de-grenoble-annule-sa-grande-ceremonie-de-voeux-son-president-y-repond" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5DF24A9F-1838-4A33-90B5-002424B7316C/NW_listB/pourquoi-la-metropole-de-grenoble-annule-sa-grande-ceremonie-de-voeux-son-president-y-repond-1797414938.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Pourquoi la Métropole de Grenoble annule sa grande cérémonie de vœux ? Son président y répond</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5DF24A9F-1838-4A33-90B5-002424B7316C/NW_listB/mais-pourquoi-la-metropole-de-grenoble-annule-t-elle-sa-grande-ceremonie-de-voeux-son-president-repond-1797414938.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Politique. Mais pourquoi la Métropole de Grenoble annule-t-elle sa grande cérémonie de vœux ? Son président répond</span>
       <span class="actus-texte">C’était une institution dans l’agglomération grenobloise. La grande soirée de la Métro était « le » rendez-vous politique du mois de janvier. Mais en 2027, il n’aura pas lieu. Guillaume Lissy (PS)…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
@@ -462,25 +481,6 @@ hide:
       <span class="actus-titre">Ici on agit | Isère. Le chat domestique, un prédateur pas comme les autres</span>
       <span class="actus-texte">Nathalie de Lacoste, écologue et bénévole chez la Société française pour l’étude et la protection des mammifères (SFEPM), est revenue, lors d’une conférence, sur l’impact du chat domestique sur la…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3FADE7E0-212A-4351-A901-AC5B34996D38/NW_listB/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation-1744060230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Un tas de bois s'embrase et se propage à une habitation</span>
-      <span class="actus-texte">Une vingtaine de sapeurs-pompiers ont été mobilisés pour ce feu qui s'est propagé à une habitation, dans la nuit du mardi 15 au mercredi 16 décembre, à Saint-Didier-de-la-Tour.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
