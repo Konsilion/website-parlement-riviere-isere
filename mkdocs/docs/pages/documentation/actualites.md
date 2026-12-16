@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-suspect-interpelle-apres-des-coups-de-feu-tires-dans-la-nuit" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BBFA2FE-C668-4D0C-A881-50C976B587C4/NW_listB/un-suspect-interpelle-apres-des-coups-de-feu-tires-dans-la-nuit-1797410277.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Un suspect interpellé après des coups de feu tirés dans la nuit</span>
+      <span class="actus-texte">Des coups de feu ont retenti vers 23 heures, ce mardi 15 décembre sur la place des Écrins à Fontaine.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/il-ambitionnait-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8A83798D-BFC5-4CF5-A22F-96358E4EDFC0/NW_listB/il-ambitionnait-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment-1797408184.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -114,7 +133,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/une-decision-difficile-grenoble-rompt-son-jumelage-avec-la-ville-israelienne-de-rehovot" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EFCF6CE3-0F48-4AEB-B01B-4BF215D37982/NW_listB/une-decision-difficile-grenoble-rompt-son-jumelage-avec-la-ville-israelienne-de-rehovot-1797402665.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AEB225EB-30A5-49BE-A710-3A14874DDEDF/NW_listB/une-decision-difficile-grenoble-rompt-son-jumelage-avec-la-ville-israelienne-de-rehovot-1797410459.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Une décision difficile » : Grenoble rompt son jumelage avec la ville israélienne de Rehovot</span>
       <span class="actus-texte">Le conseil municipal de Grenoble a voté, mardi, la fin du protocole d'amitié avec Rehovot, signé en 1984. La municipalité justifie sa décision par le silence des autorités locales israéliennes sur les…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
@@ -383,25 +402,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC7C7BE-F56C-45BD-A350-38828CD68FFD/NW_listB/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs-1797368053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">L’Albenc. Le festival L’Avenir au naturel en danger ? Le cri d’alerte de ses organisateurs</span>
       <span class="actus-texte">Confrontée à des difficultés chroniques de financement et à une baisse régulière du nombre de bénévoles engagés, l’association Espace nature Isère (organisatrice notamment du festival L’Avenir au naturel…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/15/isere-accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/382ADAD8-D22A-4178-906D-205B2D60FE7D/NW_listB/accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme-1797371339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Accueil parents-bébés menacé, valse des médecins : psychiatrie, la CGT tire la sonnette d’alarme</span>
-      <span class="actus-texte">Les représentants syndicaux CGT de plusieurs établissements de psychiatrie en Rhône-Alpes ont interrogé les personnels des établissements de soins sur leur quotidien. Les résultats ne sont pas bons. La CGT…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
