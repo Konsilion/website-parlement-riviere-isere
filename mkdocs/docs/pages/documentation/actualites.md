@@ -74,6 +74,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/la-verite-sur-les-pistes-aux-etoiles" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/029AF259-4D29-4E91-AC63-B2D1F5A6ACF8/NW_listB/la-verite-sur-les-pistes-aux-etoiles-1797412338.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">MONTAGNE. La vérité sur les pistes aux étoiles</span>
+      <span class="actus-texte">Les plus longues, les plus hautes, les plus raides… L’expert allemand qui, il y a 13 ans, faisait trembler les domaines skiables européens en les mesurant, a sélectionné 111 descentes mythiques des Alpes…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-voironnaises-face-a-un-defi-de-taille" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3EF24A0E-95EE-483D-95C9-0783FF4099A6/NW_listB/intouchable-en-championnat-voiron-peut-il-realiser-l-exploit-contre-l-ogre-landerneau-1797374954.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Coupe de France féminine. Intouchable en championnat, Voiron peut-il réaliser l'exploit contre l'ogre Landerneau ?</span>
+      <span class="actus-texte">Ce mercredi soir (20h) au gymnase Henri Chautard, les joueuses du PVBC (LF2) accueillent Landerneau, pensionnaire de la Boulangère Wonderligue, pour le compte des huitièmes de finale de la Coupe de France…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-suspect-interpelle-apres-des-coups-de-feu-tires-dans-la-nuit" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7BBFA2FE-C668-4D0C-A881-50C976B587C4/NW_listB/un-suspect-interpelle-apres-des-coups-de-feu-tires-dans-la-nuit-1797410277.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -304,8 +342,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/15/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E029F8CF-676B-4944-AD79-BB4A903FD58E/NW_listB/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes-1797377338.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Présidentielle 2027. Fabien Roussel en meeting à Saint-Martin-d’Hères : « Quelle chance on a de vous avoir, vous les jeunes ! »</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E029F8CF-676B-4944-AD79-BB4A903FD58E/NW_listB/fabien-roussel-en-meeting-a-echirolles-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes-1797377338.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Présidentielle 2027. Fabien Roussel en meeting à Échirolles : « Quelle chance on a de vous avoir, vous les jeunes ! »</span>
       <span class="actus-texte">Plus de 450 personnes ont rempli ce mardi soir la grande salle des fêtes d’Échirolles pour le “meeting agora” du candidat communiste à la présidentielle de 2027. Fabien Roussel était accompagné d’Amandine…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
@@ -397,25 +435,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/15/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC7C7BE-F56C-45BD-A350-38828CD68FFD/NW_listB/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs-1797368053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">L’Albenc. Le festival L’Avenir au naturel en danger ? Le cri d’alerte de ses organisateurs</span>
-      <span class="actus-texte">Confrontée à des difficultés chroniques de financement et à une baisse régulière du nombre de bénévoles engagés, l’association Espace nature Isère (organisatrice notamment du festival L’Avenir au naturel…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EC8B9144-9822-40CC-9BD3-11CB7A9E1D47/NW_listB/apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy-1797360667.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -459,25 +478,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/spppy-29.7-x-21-cm-1200x848.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Appel à bénévoles</span>
       <span class="actus-texte">Le Secrétariat Permanent pour la Prévention des Pollutions et des risques dans la région grenobloise (SPPPY) définit des politiques qui ont un impact dans notre vie quotidienne. Ce sont des lieux où les…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/718C166C-7E46-42E7-B0E4-10668B00A210/NW_listB/ce-n-est-pas-normal-qu-on-nous-demande-de-ne-pas-prendre-de-repos-les-gardiens-de-troupeaux-denoncent-leurs-conditions-de-travail-1797368087.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Ce n’est pas normal qu’on nous demande de ne pas prendre de repos » : les gardiens de troupeaux dénoncent leurs conditions de travail</span>
-      <span class="actus-texte">Ce mardi 15 décembre, un peu plus d’une vingtaine de militants politiques et de gardiens de troupeaux se sont rassemblés devant le tribunal judiciaire de Grenoble. Ils sont venus apporter leur soutien à…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -701,11 +701,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -720,11 +720,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
