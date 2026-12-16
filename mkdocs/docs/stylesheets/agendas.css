@@ -194,8 +194,8 @@
 .md-typeset .agendas-logo,
 .agendas-logo {
     display: block;
+    width: 34px;
     height: 34px;
-    width: auto;
     margin: 0 !important;
 }
 
@@ -216,6 +216,36 @@
 .md-typeset .agendas-suite::after {
     content: " ↗";
     font-weight: 400;
+}
+
+
+/* --- Bouton « Ajouter cet événement à votre agenda » ------------- */
+/* Construit un fichier iCalendar dans le navigateur et le remet à
+   l'application agenda de l'appareil. Même dessin que les boutons du
+   panneau de détail, en plus petit dans le pied d'une carte. */
+.md-typeset .agendas-ajout,
+.agendas-ajout {
+    max-width: 100%;
+    padding: 4px 10px;
+    font: inherit;
+    font-size: 12.5px !important;
+    font-weight: 600;
+    line-height: 1.35 !important;
+    text-align: left;
+    color: var(--actus-bleu) !important;
+    background: #fff;
+    border: 1px solid #cbd8e8;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.agendas-ajout:hover {
+    border-color: var(--actus-bleu);
+}
+
+.agendas-ajout:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
 }
 
 
@@ -272,6 +302,15 @@
 /* --- Téléphone --------------------------------------------------- */
 @media screen and (max-width: 600px) {
 
+    /* En mode embarqué, la page hôte donne la largeur et l'application
+       prenait tout le cadre sans aucune marge : sur un téléphone le contenu
+       touchait les deux bords (mesuré à 390 px : contenu à x=0). */
+    .agendas {
+        box-sizing: border-box;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
     .agendas-card {
         grid-template-columns: 54px 1fr;
         gap: 11px;
@@ -293,6 +332,7 @@
 
     .md-typeset .agendas-logo,
     .agendas-logo {
+        width: 30px;
         height: 30px;
     }
 }
@@ -713,7 +753,7 @@
     font-size: 14px !important;
     font-weight: 700;
     line-height: 1.4 !important;
-    color: var(--teinte, var(--actus-bleu)) !important;
+    color: #000 !important;
     text-transform: capitalize;
 }
 
@@ -726,17 +766,34 @@
     font-variant-numeric: tabular-nums;
 }
 
-.md-typeset .agendas-liste-titre,
+/* Le titre et son logo forment une ligne souple : le texte garde la coupe
+   avec points de suspension, le logo reste visible à sa droite. */
 .agendas-liste-titre {
+    display: flex;
+    align-items: center;
+    gap: 6px;
     margin: 0 !important;
     min-width: 0;
-    overflow: hidden;
     font-size: 15px !important;
     font-weight: 600;
     line-height: 1.45 !important;
     color: var(--actus-titre) !important;
+}
+
+.agendas-liste-titre-texte {
+    min-width: 0;
+    overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+}
+
+.md-typeset .agendas-liste-logo,
+.agendas-liste-logo {
+    flex: none;
+    display: block;
+    width: 16px;
+    height: 16px;
+    margin: 0 !important;
 }
 
 .md-typeset .agendas-liste-lieu,
@@ -761,7 +818,9 @@
     background: #f4f8fd;
     border: 1px solid #d7e3f3;
     border-left: 4px solid var(--actus-bleu);
-    border-radius: 12px;
+    /* Coins droits (demande CEO 16/12/2026) : le panneau se lit comme un
+       encadré, pas comme une carte. */
+    border-radius: 0;
 }
 
 .agendas-detail-tete {
@@ -769,6 +828,7 @@
     align-items: center;
     gap: 10px;
     margin: 0 0 8px;
+    border-radius: 0;
 }
 
 .agendas-detail-mot {
@@ -857,6 +917,11 @@
 
 .agendas-detail-actions .agendas-suite {
     margin-left: 0;
+    font-size: 13px !important;
+}
+
+.agendas-detail-actions .agendas-ajout {
+    padding: 6px 12px;
     font-size: 13px !important;
 }
 
@@ -1089,7 +1154,11 @@
 
     .md-typeset .agendas-liste-titre,
     .agendas-liste-titre {
+        align-items: flex-start;
         font-size: 14.5px !important;
+    }
+
+    .agendas-liste-titre-texte {
         white-space: normal;
     }
 

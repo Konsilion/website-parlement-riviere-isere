@@ -264,6 +264,138 @@
         return e.heure;
     }
 
+    /* --- Fichier iCalendar (ajout dans l'agenda de l'appareil) ------ */
+
+    /* Échappement RFC 5545 : antislash, point-virgule, virgule et retours
+       ligne. Un retour ligne devient la séquence \n littérale. */
+    function echapperIcal(v) {
+        return String(v === null || v === undefined ? "" : v)
+            .replace(/\\/g, "\\\\")
+            .replace(/;/g, "\\;")
+            .replace(/,/g, "\\,")
+            .replace(/\r\n|\r|\n/g, "\\n");
+    }
+
+    /* Taille en octets d'une chaîne UTF-8. */
+    function octetsIcal(t) {
+        if (window.TextEncoder) { return new TextEncoder().encode(t).length; }
+        return unescape(encodeURIComponent(t)).length;
+    }
+
+    /* Repli des lignes à 75 octets (RFC 5545) : une continuation commence par
+       une espace, qui compte dans les 75 octets, et ne coupe jamais un
+       caractère multi-octets en deux. */
+    function replierIcal(ligne) {
+        if (octetsIcal(ligne) <= 75) { return ligne; }
+        var morceaux = [];
+        var courant = "";
+        var taille = 0;
+        var i = 0;
+        while (i < ligne.length) {
+            var c = ligne.charAt(i);
+            var code = ligne.charCodeAt(i);
+            if (code >= 0xd800 && code <= 0xdbff && i + 1 < ligne.length) {
+                c += ligne.charAt(i + 1);
+                i += 1;
+            }
+            var n = octetsIcal(c);
+            if (courant && taille + n > 75) {
+                morceaux.push(courant);
+                courant = " " + c;
+                taille = 1 + n;
+            } else {
+                courant += c;
+                taille += n;
+            }
+            i += 1;
+        }
+        if (courant) { morceaux.push(courant); }
+        return morceaux.join("\r\n");
+    }
+
+    /* Horodatage UTC au format iCalendar : AAAAMMJJTHHMMSSZ. */
+    function horodatageUtcIcal(d) {
+        return d.getUTCFullYear() + deux(d.getUTCMonth() + 1)
+            + deux(d.getUTCDate()) + "T" + deux(d.getUTCHours())
+            + deux(d.getUTCMinutes()) + deux(d.getUTCSeconds()) + "Z";
+    }
+
+    /* Date seule (événement « toute la journée ») : on lit le jour LOCAL,
+       celui que la page affiche, pour ne pas glisser d'un jour selon le
+       fuseau du visiteur. */
+    function dateSeuleIcal(d) {
+        return d.getFullYear() + deux(d.getMonth() + 1) + deux(d.getDate());
+    }
+
+    function nomFichierIcs(e) {
+        var base = normaliser(e.titre || "").replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
+        if (base.length > 60) { base = base.slice(0, 60).replace(/-+$/, ""); }
+        return "evenement-" + (base || "agenda") + ".ics";
+    }
+
+    /* Contenu d'un VEVENT minimal. Le DTEND d'une journée entière est le
+       lendemain, borne exclue par le format. */
+    function contenuIcs(e) {
+        var debut = dateDe(e);
+        var fin = dateFin(e);
+        var lignes = [
+            "BEGIN:VCALENDAR",
+            "VERSION:2.0",
+            "PRODID:-//Parlement de la riviere Isere//Agendas//FR",
+            "CALSCALE:GREGORIAN",
+            "METHOD:PUBLISH",
+            "BEGIN:VEVENT",
+            "UID:" + echapperIcal(e.uid
+                || (nomFichierIcs(e).replace(/\.ics$/, "") + "@parlement-isere.org")),
+            "DTSTAMP:" + horodatageUtcIcal(new Date())
+        ];
+        if (e.journee) {
+            lignes.push("DTSTART;VALUE=DATE:" + dateSeuleIcal(debut));
+            lignes.push("DTEND;VALUE=DATE:" + dateSeuleIcal(ajouterJours(debut, 1)));
+        } else {
+            if (fin.getTime() <= debut.getTime()) {
+                fin = new Date(debut.getTime() + 3600000);
+            }
+            lignes.push("DTSTART:" + horodatageUtcIcal(debut));
+            lignes.push("DTEND:" + horodatageUtcIcal(fin));
+        }
+        lignes.push("SUMMARY:" + echapperIcal(e.titre || ""));
+        if (e.lieu) { lignes.push("LOCATION:" + echapperIcal(e.lieu)); }
+        if (e.texte) { lignes.push("DESCRIPTION:" + echapperIcal(e.texte)); }
+        if (e.url && /^https?:\/\//i.test(e.url)) { lignes.push("URL:" + e.url); }
+        lignes.push("END:VEVENT", "END:VCALENDAR");
+        return lignes.map(replierIcal).join("\r\n") + "\r\n";
+    }
+
+    /* Le fichier part par un lien <a download> cliqué par le script : sur
+       ordinateur comme sur téléphone, le système propose ensuite
+       l'application agenda de l'appareil. */
+    function telechargerIcs(e) {
+        var blob = new Blob([contenuIcs(e)],
+            { type: "text/calendar;charset=utf-8" });
+        var adresse = URL.createObjectURL(blob);
+        var lien = document.createElement("a");
+        lien.href = adresse;
+        lien.download = nomFichierIcs(e);
+        lien.style.display = "none";
+        document.body.appendChild(lien);
+        lien.click();
+        document.body.removeChild(lien);
+        window.setTimeout(function () { URL.revokeObjectURL(adresse); }, 4000);
+    }
+
+    function boutonAjouter(e) {
+        var bouton = el("button", "agendas-ajout",
+            "Ajouter cet événement à votre agenda");
+        bouton.type = "button";
+        bouton.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            telechargerIcs(e);
+        });
+        return bouton;
+    }
+
     /* --- Une carte (vue grille) ------------------------------------ */
 
     function quand(e) {
@@ -338,14 +470,18 @@
             logo.src = agenda.logo;
             logo.alt = agenda.nom;
             logo.title = agenda.nom;
-            logo.loading = "lazy";
+            /* Pas de chargement différé : sans dimensions connues, un logo
+               `loading=lazy` reste large de 0 px et ne se charge jamais. */
+            logo.width = 34;
+            logo.height = 34;
             logo.decoding = "async";
             pied.appendChild(logo);
         } else if (agenda) {
             pied.appendChild(el("span", "agendas-etiquette", agenda.nom));
         }
+        pied.appendChild(boutonAjouter(e));
         if (e.url && /^https?:\/\//i.test(e.url)) {
-            var suite = el("a", "agendas-suite", "En savoir plus");
+            var suite = el("a", "agendas-suite", "Voir lien");
             suite.href = e.url;
             suite.target = "_blank";
             suite.rel = "noopener";
@@ -509,8 +645,9 @@
             });
             actions.appendChild(retourBouton);
         }
+        actions.appendChild(boutonAjouter(e));
         if (e.url && /^https?:\/\//i.test(e.url)) {
-            var suite = el("a", "agendas-suite", "En savoir plus");
+            var suite = el("a", "agendas-suite", "Voir lien");
             suite.href = e.url;
             suite.target = "_blank";
             suite.rel = "noopener";
@@ -799,7 +936,24 @@
                 etiquetteDate));
             ligne.appendChild(el("span", "agendas-liste-heure",
                 e.journee ? "journée" : (e.heure || "")));
-            ligne.appendChild(el("span", "agendas-liste-titre", e.titre || ""));
+            var titreLigne = el("span", "agendas-liste-titre");
+            titreLigne.appendChild(el("span", "agendas-liste-titre-texte",
+                e.titre || ""));
+            /* Petit logo de l'agenda porteur à la fin du titre : seul
+               l'agenda du Parlement en a un, la Veille n'affiche rien. Pas
+               d'étiquette texte à côté dans cette vue. */
+            var agendaLigne = agendasParCle[e.agenda];
+            if (agendaLigne && agendaLigne.logo) {
+                var logoLigne = el("img", "agendas-liste-logo");
+                logoLigne.src = agendaLigne.logo;
+                logoLigne.alt = agendaLigne.nom;
+                logoLigne.title = agendaLigne.nom;
+                logoLigne.width = 16;
+                logoLigne.height = 16;
+                logoLigne.decoding = "async";
+                titreLigne.appendChild(logoLigne);
+            }
+            ligne.appendChild(titreLigne);
             ligne.appendChild(el("span", "agendas-liste-lieu", e.lieu || ""));
             ligne.addEventListener("click", function () { ouvrirDetail(e); });
             section.appendChild(ligne);
