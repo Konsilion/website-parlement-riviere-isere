@@ -68,7 +68,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">233</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">248</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -206,6 +206,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Agora Strasbourg 2027 : Assemblée des rivières</span>
+      <span class="actus-texte">Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/pour-que-grenoble-demeure-une-terre-d-accueil-une-table-ronde-ce-vendredi-a-l-auditorium-du-musee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -308,6 +327,44 @@ hide:
       <span class="actus-titre">Auvergne-Rhône-Alpes. Pour les écologistes : « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »</span>
       <span class="actus-texte">Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.coursdeau.fr/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)</span>
+      <span class="actus-texte">Rendez-vous le mardi 26 janvier 2027 de 14h00 à 15h00, En ligne. Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation génie végétal : Grenoble (OFB)</span>
+      <span class="actus-texte">Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -586,6 +643,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-14">
+    <a class="actus-card-lien" href="https://visio.numerique.gouv.fr/uwf-jhop-sqd" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Présentation simulation Parlementaire</span>
+      <span class="actus-texte">Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, En ligne. Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h. Voici le lien…</span>
+      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/cet-hiver-montez-en-station-sans-prendre-le-volant/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
@@ -783,6 +859,25 @@ hide:
       <span class="actus-titre">La Banque alimentaire de l’Isère souffle ses 40 bougies</span>
       <span class="actus-texte">40 ans de lutte contre la précarité alimentaire et le gaspillage alimentaire, ça se fête ! La Banque alimentaire de l’Isère (BAI) a organisé une cérémonie dans son entrepôt à Fontaine pour célébrer son 40e…</span>
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-11">
+    <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Conférence et échange Hydrologie Régénérative</span>
+      <span class="actus-texte">Rendez-vous le mercredi 17 février 2027 de 18h00 à 22h00, Bar radis à Grenoble 38100.</span>
+      <span class="actus-pied"><span class="actus-date">11 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -1118,6 +1213,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-05">
+    <a class="actus-card-lien" href="https://mb.mail-isere.fr/form/47706/1519/form.aspx" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Rando étoilée : randonnée à skis nocturne à Pipay (Département de l'Isère)</span>
+      <span class="actus-texte">Rendez-vous le samedi 30 janvier 2027 de 17h30 à 21h00, Pipay, Les Sept-Laux. Randonnée à skis nocturne sur deux parcours balisés et sécurisés (3 km et 7 km), organisée par le Département, le Grésivaudan…</span>
+      <span class="actus-pied"><span class="actus-date">5 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-exposition-sur-la-riviere-isere-souvre-a-grenoble/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">EPTB Isère</span>
@@ -1251,6 +1365,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-03">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-sortie-les-petites-chouettes-de-montagne-2" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les petites chouettes de montagne » (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le samedi 27 mars 2027 de 15h00 à 21h00, Corrençon-en-Vercors. Formation FNE Isère : après-midi théorique puis sortie crépusculaire à la découverte de la Chevêchette d'Europe et de la Chouette…</span>
+      <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/736/45-prix-icapital-la-metropole-de-grenoble-passe-le-relais-a-valence.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
@@ -1296,6 +1429,25 @@ hide:
       <span class="actus-titre">Inauguration du Pont de Brégnier-Cordon</span>
       <span class="actus-texte">Rouvert à la circulation depuis le 30 octobre dernier après 7 mois de travaux, le pont rénové de Brégnier-Cordon a été inauguré le vendredi 27 novembre.</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-02">
+    <a class="actus-card-lien" href="https://forms.gle/7bp56Jd3JW7q5cPD7" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation au protocole CIMaE – mares d'altitude (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le jeudi 4 février 2027 de 18h30 à 21h00, Maison de la nature, Grenoble. Formation gratuite de FNE Isère au protocole CIMaE des mares d'altitude : amphibiens, odonates et macrophytes…</span>
+      <span class="actus-pied"><span class="actus-date">2 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -1631,6 +1783,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-29">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les carnivores des Alpes » – Sortie terrain (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le samedi 22 mai 2027 de 09h00 à 16h00, Belledonne. Sortie terrain de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins, en Belledonne…</span>
+      <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-29">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les carnivores des Alpes » – Soirée théorie (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le mardi 18 mai 2027 de 18h00 à 21h00, MNEI, Grenoble. Soirée théorique de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins : écologie et…</span>
+      <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -1941,6 +2131,82 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</span>
       <span class="actus-texte">Rendez-vous le dimanche 29 novembre 2026 de 16h30 à 18h30, Cinéma-Théâtre Le Jeu de Paume, Vizille. Soirée de clôture du 40e Festival du Film Nature &amp; Environnement, thème Montagne Alpes : projection de «…</span>
+      <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-ornithologie-oiseaux-forestiers-2-2" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Les oiseaux forestiers » – Initiation à l'ornithologie (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le lundi 8 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique de la formation FNE Isère « Les oiseaux forestiers » (salle Orchidée de la MNEI) ; séance de terrain le samedi 20 mars de…</span>
+      <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-aux-libellules" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation « Reconnaissance des libellules » (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le lundi 31 mai 2027 de 18h30 à 21h30, Maison de la Nature et de l'Environnement, Grenoble. Formation FNE Isère de reconnaissance des libellules et demoiselles (odonates) en trois séances…</span>
+      <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation herpéto – Séance théorique reptiles (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le mardi 11 mai 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux reptiles dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à…</span>
+      <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
+    <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Formation herpéto – Séance théorique amphibiens (FNE Isère)</span>
+      <span class="actus-texte">Rendez-vous le mardi 2 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux amphibiens dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
@@ -2474,6 +2740,25 @@ hide:
       <span class="actus-titre">Information sur votre facture d’eau</span>
       <span class="actus-texte">Information sur votre facture d'eau.</span>
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-12">
+    <a class="actus-card-lien" href="https://forms.gle/4TdqBRbztPY2UBZs9" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Soirée jeux de FNE Isère</span>
+      <span class="actus-texte">Rendez-vous le mercredi 6 janvier 2027 de 18h30 à 20h30, Maison de la Nature, Grenoble. Soirée jeux de FNE Isère : Coexistence (sports de montagne et biodiversité), Au fil de l'eau (truite fario) et…</span>
+      <span class="actus-pied"><span class="actus-date">12 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
