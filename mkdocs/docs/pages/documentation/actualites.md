@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/son-retour-au-club-la-saison-actuelle-avec-la-n3-en-ligne-de-mire-les-confidences-de-l-entraineur-du-sopcc-jimmy-dumortier" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6669E837-A4F6-45C0-9B2A-5E90A4BD857A/NW_listB/son-retour-au-club-la-saison-actuelle-avec-la-n3-en-ligne-de-mire-les-confidences-de-l-entraineur-du-sopcc-jimmy-dumortier-1797442449.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Prénationale masculine. Son retour au club, la saison actuelle avec la N3 en ligne de mire... les confidences de l'entraîneur du SOPCC Jimmy Dumortier</span>
+      <span class="actus-texte">Coach du SOPCC jusqu’en 2018, Jimmy Dumortier est revenu sur le banc pontois en 2025 pour aider le club à se reconstruire après sa rétrogradation. Le début de saison en Prénationale est réussi, avec une…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/guillaume-cizeron-et-laurence-fournier-beaudry-forfaits-pour-les-championnats-de-france-a-vaujany" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2B0FF80E-8386-4006-B094-06B246920973/NW_listB/guillaume-cizeron-et-laurence-fournier-beaudry-forfaits-pour-les-championnats-de-france-a-vaujany-1797445306.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -209,7 +228,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/ce-magasin-offre-27-chariots-de-courses-pour-noel-a-des-familles-dans-le-besoin" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5F038CB6-69AF-4DDC-A5E1-6F3643406A6F/NW_listB/ce-magasin-et-une-association-offrent-27-chariots-de-courses-pour-noel-a-des-familles-demunies-1797439579.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5F038CB6-69AF-4DDC-A5E1-6F3643406A6F/NW_listB/ce-magasin-et-une-association-offrent-27-chariots-de-courses-pour-noel-a-des-familles-demunies-1797446399.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ce magasin et une association offrent 27 chariots de courses pour Noël à des familles démunies</span>
       <span class="actus-texte">Des familles nord-iséroises démunies ont été choisies pour repartir avec un chariot de courses sans payer grâce au Rotary club de Bourgoin-Jallieu/La Tour-du-Pin et au gérant du magasin Carrefour market, à…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
@@ -231,25 +250,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4EC799B8-6B8C-46BF-9B58-837BFD49B820/NW_listB/faute-d-un-enneigement-suffisant-lans-en-vercors-reporte-l-ouverture-de-son-domaine-skiable-1797441021.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Faute d’un enneigement suffisant, Lans-en-Vercors reporte l’ouverture de son domaine skiable</span>
       <span class="actus-texte">La station a annoncé qu’elle devait décaler l’ouverture des domaines skiables prévus ce samedi 19 décembre faute de neige.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/fcg-lee-warner-et-coutin-de-retour-des-incertitudes-pendant-la-semaine-la-composition-pour-dax" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C0BA59F9-DAC1-4753-B8A2-3AE6873289CA/NW_listB/fcg-lee-warner-et-coutin-de-retour-des-incertitudes-pendant-la-semaine-la-composition-pour-dax-1797440628.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. FCG : Lee-Warner et Coutin de retour, des incertitudes pendant la semaine... la composition pour Dax</span>
-      <span class="actus-texte">Pour son dernier rendez-vous de l’année 2026, en match avancé de la 15e journée, le FC Grenoble se déplace jeudi soir à Dax (21 heures). Ses entraîneurs ont misé sur la continuité mais ont dû faire face à…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -456,7 +456,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/pourquoi-la-metropole-de-grenoble-annule-sa-grande-ceremonie-de-voeux-son-president-y-repond" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5DF24A9F-1838-4A33-90B5-002424B7316C/NW_listB/mais-pourquoi-la-metropole-de-grenoble-annule-t-elle-sa-grande-ceremonie-de-voeux-son-president-repond-1797414938.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5DF24A9F-1838-4A33-90B5-002424B7316C/NW_listB/mais-pourquoi-la-metropole-de-grenoble-annule-t-elle-sa-grande-ceremonie-de-voeux-son-president-repond-1797446433.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Politique. Mais pourquoi la Métropole de Grenoble annule-t-elle sa grande cérémonie de vœux ? Son président répond</span>
       <span class="actus-texte">C’était une institution dans l’agglomération grenobloise. La grande soirée de la Métro était « le » rendez-vous politique du mois de janvier. Mais en 2027, il n’aura pas lieu. Guillaume Lissy (PS)…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
