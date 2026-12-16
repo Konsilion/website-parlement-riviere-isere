@@ -64,15 +64,36 @@ hide:
         <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="actus-dd-menu" id="actus-dd-affichage" hidden>
-        <label class="actus-dd-opt"><input type="checkbox" class="actus-masque-lus" data-mode="seuls"><span>Afficher les lus</span></label>
-        <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
+        <p class="actus-dd-groupe">Afficher les actualités :</p>
+        <label class="actus-dd-opt"><input type="checkbox" class="actus-filtre-enregistrees" checked><span>Enregistrées</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" class="actus-filtre-non-enregistrees" checked><span>Non-enregistrées</span></label>
+        <label class="actus-dd-opt actus-filtre--ecartees"><input type="checkbox" class="actus-filtre-ecartees"><span>Écartées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">248</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">248</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/une-octogenaire-gravement-blessee-apres-avoir-ete-heurtee-par-un-vehicule" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Grenoble. Une octogénaire gravement blessée après avoir été heurtée par un véhicule</span>
+      <span class="actus-texte">Les lignes du tramway ont été momentanément coupées, ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d’un accident survenu à l’angle de la rue Lafayette et de la rue…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pvbc-l-exploit-etait-possible" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -82,13 +103,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -101,13 +122,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -120,13 +141,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -139,13 +160,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -158,51 +179,51 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/societe-animaux-empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D962224-FA13-4EF4-9B15-E5D1DAB2910D/NW_listB/empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique-1797450972.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D962224-FA13-4EF4-9B15-E5D1DAB2910D/NW_listB/empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique-1797462278.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Société. Empoisonné puis soigné, un loup va être relâché en Nord-Isère : la décision fait polémique</span>
       <span class="actus-texte">Mercredi 16 décembre, Le Dauphiné Libéré a appris qu’un loup doit être relâché dans le Nord-Isère, là où il a été prélevé. Alors que l’animal a passé trois semaines en captivité, le centre de soins où il a…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-ardeche-cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3D35DD-6E28-4FC7-B718-C578AFBF8781/NW_listB/cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle-1797460845.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3D35DD-6E28-4FC7-B718-C578AFBF8781/NW_listB/cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle-1797462283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère - Ardèche. Cannabis et cocaïne : une DS3 contrôlée sur l’A7, truffée de caches et présentant un impact de balle</span>
       <span class="actus-texte">Deux jeunes gens ont été interceptés, mercredi 9 décembre de retour d’une livraison à Annonay, au péage de Reventin-Vaugris sur l’A7. Originaires de la région lyonnaise, ils ont été jugés mercredi 16…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -215,13 +236,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -234,13 +255,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -253,13 +274,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -272,13 +293,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -291,13 +312,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -310,32 +331,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/isere-l-alpe-d-huez-a-decroche-son-premier-flocon-vert-c-est-un-point-de-depart" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D9D948D1-DB98-4E22-8241-6C0E5D9AE881/NW_listB/l-alpe-d-huez-a-decroche-son-premier-flocon-vert-c-est-un-point-de-depart-1797447288.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. L’Alpe d’Huez a décroché son premier Flocon vert : « C’est un point de départ »</span>
-      <span class="actus-texte">Après deux ans de démarches, L’Alpe d’Huez a décroché son premier Flocon vert.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -348,13 +350,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -367,13 +369,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -386,13 +388,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -405,13 +407,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -424,32 +426,32 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-grenoble-apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB4FBABC-0BF6-410E-8739-4CE6C5B894AE/NW_listB/apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15-1797438865.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB4FBABC-0BF6-410E-8739-4CE6C5B894AE/NW_listB/apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15-1797462279.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Après le décès de Morgane, mise en attente par le Samu pendant 1 h 15, une pétition lancée pour réformer le 15</span>
       <span class="actus-texte">Les parents de Morgane, cette Grenobloise de 28 ans décédée le 2 avril dernier d’une embolie pulmonaire pendant sa mise en attente par le Samu 38, lancent une pétition nationale pour que soit engagée une…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -462,13 +464,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -481,13 +483,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -500,13 +502,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -519,13 +521,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -538,13 +540,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -557,13 +559,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -576,13 +578,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -595,13 +597,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -614,13 +616,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -633,13 +635,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -652,13 +654,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -671,13 +673,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -690,13 +692,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -709,13 +711,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -728,13 +730,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -747,13 +749,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -766,13 +768,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -785,13 +787,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -804,13 +806,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -823,13 +825,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -842,13 +844,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -861,13 +863,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -880,13 +882,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -899,13 +901,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -918,13 +920,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -937,13 +939,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -956,13 +958,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -975,13 +977,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -994,13 +996,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1013,13 +1015,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1032,13 +1034,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1051,13 +1053,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1070,13 +1072,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1089,13 +1091,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1108,13 +1110,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1127,13 +1129,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1146,13 +1148,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1165,13 +1167,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1184,13 +1186,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1203,13 +1205,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1222,13 +1224,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">5 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1241,13 +1243,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1260,13 +1262,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1279,13 +1281,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1298,13 +1300,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1317,13 +1319,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1336,13 +1338,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1355,13 +1357,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1374,13 +1376,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1393,13 +1395,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1412,13 +1414,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1431,13 +1433,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1450,13 +1452,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1469,13 +1471,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1488,13 +1490,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1507,13 +1509,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1526,13 +1528,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1545,13 +1547,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1564,13 +1566,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1583,13 +1585,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1602,13 +1604,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1621,13 +1623,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1640,13 +1642,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1659,13 +1661,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1678,13 +1680,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1697,13 +1699,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1716,13 +1718,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1735,13 +1737,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1754,13 +1756,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1773,13 +1775,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1792,13 +1794,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1811,13 +1813,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1830,13 +1832,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1849,13 +1851,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1868,13 +1870,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1887,13 +1889,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1906,13 +1908,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1925,13 +1927,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1944,13 +1946,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1963,13 +1965,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -1982,13 +1984,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2001,13 +2003,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2020,13 +2022,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2039,13 +2041,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2058,13 +2060,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2077,13 +2079,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2096,13 +2098,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2115,13 +2117,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">22 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2134,13 +2136,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2153,13 +2155,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2172,13 +2174,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2191,13 +2193,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2210,13 +2212,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2229,13 +2231,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2248,13 +2250,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2267,13 +2269,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2286,13 +2288,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2305,13 +2307,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2324,13 +2326,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2343,13 +2345,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2362,13 +2364,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2381,13 +2383,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2400,13 +2402,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2419,13 +2421,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2438,13 +2440,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2457,13 +2459,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2476,13 +2478,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2495,13 +2497,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2514,13 +2516,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2533,13 +2535,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2552,13 +2554,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2571,13 +2573,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2590,13 +2592,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2609,13 +2611,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">17 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2628,13 +2630,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2647,13 +2649,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2666,13 +2668,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2685,13 +2687,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">15 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2704,13 +2706,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2723,13 +2725,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2742,13 +2744,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2761,13 +2763,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">12 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2780,13 +2782,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">10 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2799,13 +2801,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">10 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2818,13 +2820,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 novembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2837,13 +2839,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2856,13 +2858,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2875,13 +2877,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">6 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2894,13 +2896,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">6 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2913,13 +2915,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2932,13 +2934,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2951,13 +2953,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2970,13 +2972,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -2989,13 +2991,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3008,13 +3010,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3027,13 +3029,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3046,13 +3048,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3065,13 +3067,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3084,13 +3086,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3103,13 +3105,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3122,13 +3124,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3141,13 +3143,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3160,13 +3162,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3179,13 +3181,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3198,13 +3200,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3217,13 +3219,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3236,13 +3238,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3255,13 +3257,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3274,13 +3276,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3293,13 +3295,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3312,13 +3314,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3331,13 +3333,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3350,13 +3352,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3369,13 +3371,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3388,13 +3390,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3407,13 +3409,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3426,13 +3428,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3445,13 +3447,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3464,13 +3466,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3483,13 +3485,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3502,13 +3504,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3521,13 +3523,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3540,13 +3542,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3559,13 +3561,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3578,13 +3580,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3597,13 +3599,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3616,13 +3618,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3635,13 +3637,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">13 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3654,13 +3656,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">12 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3673,13 +3675,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">11 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3692,13 +3694,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3711,13 +3713,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3730,13 +3732,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3749,13 +3751,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3768,13 +3770,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3787,13 +3789,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3806,13 +3808,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3825,13 +3827,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3844,13 +3846,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">6 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3863,13 +3865,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">5 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3882,13 +3884,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3901,13 +3903,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3920,13 +3922,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3939,13 +3941,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3958,13 +3960,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">25 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3977,13 +3979,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -3996,13 +3998,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4015,13 +4017,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">22 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4034,13 +4036,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">22 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4053,13 +4055,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4072,13 +4074,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4091,13 +4093,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4110,13 +4112,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4129,13 +4131,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4148,13 +4150,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4167,13 +4169,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4186,13 +4188,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4205,13 +4207,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">9 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4224,13 +4226,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">7 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4243,13 +4245,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4262,13 +4264,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">31 août 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4281,13 +4283,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4300,13 +4302,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">24 août 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4319,13 +4321,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">6 août 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4338,13 +4340,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4357,13 +4359,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4376,13 +4378,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">23 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4395,13 +4397,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4414,13 +4416,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 juillet 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4433,13 +4435,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">3 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4452,13 +4454,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4471,13 +4473,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 juillet 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4490,13 +4492,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">29 juin 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4509,13 +4511,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4528,13 +4530,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4547,13 +4549,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4566,13 +4568,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 juin 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4585,13 +4587,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">5 mai 2026</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4604,13 +4606,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 avril 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4623,13 +4625,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 avril 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4642,13 +4644,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">16 avril 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4661,13 +4663,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 mars 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4680,13 +4682,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">18 novembre 2025</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4699,13 +4701,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4718,13 +4720,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4737,13 +4739,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">12 mai 2025</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4756,13 +4758,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4775,13 +4777,13 @@ hide:
       <span class="actus-pied"><span class="actus-date">2 février 2025</span></span>
     </a>
     <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
         <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
+        <span class="actus-switch-mot">non enregistrée</span>
       </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
         <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
+        <span class="actus-masquer-mot">écarter</span>
       </button>
     </div>
   </div>
@@ -4791,7 +4793,7 @@ hide:
 
   <details class="actus-info">
     <summary>Gérer votre profil de lecture</summary>
-    <p>Vos réglages (articles lus, cartes masquées, sources affichées, période affichée) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
+    <p>Vos réglages (actualités enregistrées, actualités écartées, sources affichées, période affichée) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
     <p>Ils ne suivent pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone a ses propres réglages. Et si vous effacez les données de votre navigateur, ils s'effacent aussi.</p>
   </details>
 </div>
