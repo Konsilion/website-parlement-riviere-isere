@@ -2244,7 +2244,7 @@ hide:
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Conférence : que serait la nature sans les loups ? (FNE Savoie)</span>
-      <span class="actus-texte">Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre.</span>
+      <span class="actus-texte">Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre. Lien…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
@@ -3517,7 +3517,7 @@ hide:
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les Forestivités : atelier IBP Kids en forêt</span>
-      <span class="actus-texte">Rendez-vous le mercredi 28 octobre 2026 de 14h30 à 16h30, Châbons. Atelier IBP Kids (indice de biodiversité potentielle) en forêt de Châbons, dans le cadre du festival Les Forestivités.</span>
+      <span class="actus-texte">Rendez-vous le mercredi 28 octobre 2026 de 14h30 à 16h30, Châbons. Atelier IBP Kids (indice de biodiversité potentielle) en forêt de Châbons, dans le cadre du festival Les Forestivités. Lien…</span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
@@ -4011,7 +4011,7 @@ hide:
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Albertville : marche du 26 septembre pour le climat, le vivant et la justice sociale</span>
-      <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 14h00 à 15h00, Hôtel de ville, Albertville. Rassemblement à 14h devant l'hôtel de ville. FNE Savoie appelle à rejoindre la marche.</span>
+      <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 14h00 à 15h00, Hôtel de ville, Albertville. Rassemblement à 14h devant l'hôtel de ville. FNE Savoie appelle à rejoindre la marche. Lien…</span>
       <span class="actus-pied"><span class="actus-date">22 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
@@ -4049,7 +4049,7 @@ hide:
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Saint-Jean-de-Maurienne : marche du 26 septembre pour le climat, le vivant et la justice sociale</span>
-      <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 10h30 à 11h30, Champ de foire, Saint-Jean-de-Maurienne. Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à rejoindre la marche.</span>
+      <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 10h30 à 11h30, Champ de foire, Saint-Jean-de-Maurienne. Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à rejoindre la marche. Lien…</span>
       <span class="actus-pied"><span class="actus-date">21 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
