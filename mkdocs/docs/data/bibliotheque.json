@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-15T20:52:12+01:00",
+ "genere_le": "2026-12-16T18:52:13+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 104,
+ "count": 108,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -122,8 +122,8 @@
    "chemin": [
     "Gestion de l'eau"
    ],
-   "items": 14,
-   "items_total": 23
+   "items": 18,
+   "items_total": 27
   },
   {
    "id": "gestion-de-l-eau-le-prix-de-l-eau",
@@ -2401,6 +2401,37 @@
    "date_ajout": "2026-10-08"
   },
   {
+   "cle": "VMQHVRQA",
+   "titre": "Guide technique pour la mesure du colmatage en rivière",
+   "type": "book",
+   "type_label": "Livre",
+   "type_slug": "livre",
+   "auteurs": "Benoît Camenen, Gabriel Melun, Dorian Hernandez, Adrien Bonnefoy, Junjian Deng",
+   "date": "2026-11-30",
+   "annee": 2026,
+   "resume": "Le colmatage désigne le comblement des interstices du lit d'une rivière par des particules fines. Il dégrade la qualité des habitats aquatiques et perturbe la vie des espèces qui vivent dans le substrat, comme les invertébrés et les poissons qui y frayent.\n\nCe guide technique, destiné aux techniciens, aux gestionnaires de cours d'eau et aux chargés d'étude, explique comment comprendre et caractériser l'état de colmatage d'un lit, puis comment suivre son évolution. Il permet ainsi de mieux appréhender la qualité des habitats benthiques, leur degré de dégradation et les modalités de gestion envisageables.\n\nLe document est publié par INRAE et l'Office français de la biodiversité. Il fait partie des documents d'appui du centre de ressources Cours d'eau pour le diagnostic du milieu.",
+   "lien": "https://ofb.hal.science/hal-05884902",
+   "editeur": "Office français de la biodiversité",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Hydromorphologie"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
    "cle": "VG7CJR3V",
    "titre": "Haro sur l'eau — Défaillances de l'État et mauvaise organisation des collectivités territoriales !",
    "type": "magazineArticle",
@@ -2513,6 +2544,68 @@
    "date_ajout": "2026-10-08"
   },
   {
+   "cle": "8NJBV69N",
+   "titre": "Les rivières à l'épreuve du changement climatique — Agir pour l'adaptation et la résilience",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Laurent Basilico, Josée Peress",
+   "date": "2026-11",
+   "annee": 2026,
+   "resume": "Cette synthèse revient sur la journée d'échanges techniques « Changement climatique et résilience des cours d'eau », organisée par le centre de ressources Cours d'eau de l'Office français de la biodiversité le 13 octobre 2025.\n\nLe point de départ est simple. D'ici 2050, la baisse annoncée des précipitations annuelles s'accompagnera d'une hausse des besoins en eau pour les usages humains. Les rivières françaises pourraient alors connaître un réchauffement des eaux et un stress hydrique sans précédent dans l'histoire récente.\n\nLe document se lit en quatre temps. Anticiper malgré l'incertitude, avec la question « comment sera ma rivière en 2050 », du niveau national au cas du bassin de la Moselle et de la Réserve naturelle régionale Confluence Garonne-Ariège. Atténuer les effets du climat et favoriser la résilience, avec des clés pour l'action. Restaurer en priorité là où c'est le plus utile, en protégeant d'abord les refuges thermiques et les espaces de bon fonctionnement, et en passant pour les bois flottants de l'« autoroute » au « labyrinthe ».\n\nLa dernière partie porte sur les acteurs et les perceptions, avec l'arpentage photographique sur les berges de l'Yerres et une contribution qui intéressera directement le Parlement : « De l'anthropocentrisme à l'écocentrisme. Et si les rivières avaient des droits ? »",
+   "lien": "https://ofb.gouv.fr/doc/les-rivieres-a-epreuve-du-changement-climatique-agir-pour-adaptation-et-la-resilience",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Changement climatique",
+    "Cours d'eau"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
+   "cle": "92W5USPX",
+   "titre": "Sensibilisation sur les cours d'eau : comment mieux atteindre sa cible ? Guide pratique",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Office français de la biodiversité",
+   "date": "2026-09",
+   "annee": 2026,
+   "resume": "Ce guide pratique a été élaboré par le groupe de travail « Sensibilisation et médiation » du Centre de ressources sur les cours d'eau, animé par l'Office français de la biodiversité.\n\nIl part d'une difficulté de terrain. Les gestionnaires de cours d'eau mènent beaucoup d'actions de communication vers des publics très divers, et parviennent mal à toucher réellement le public visé. Le guide a été écrit pour combler ce manque.\n\nIl traite six publics cibles identifiés comme prioritaires : la presse et les médias, les riverains de cours d'eau, les élus locaux, les exploitants agricoles, les acteurs de l'urbanisme et les corps des hauts fonctionnaires d'État.\n\nPour chacun, il rassemble sur une grille d'une page, à imprimer recto verso, cinq informations concrètes : les thématiques qui intéressent ce public, les outils de communication adaptés, le type d'informations pertinentes, les modes de diffusion et les acteurs relais sur lesquels s'appuyer. Une bibliographie complémentaire accompagne chaque cible.\n\nLe guide signale aussi ce qu'il vaut mieux éviter pour chaque public. Neuf structures l'ont testé, dont des parcs naturels régionaux, des syndicats de rivières et un centre permanent d'initiatives pour l'environnement.",
+   "lien": "https://professionnels.ofb.fr/sites/default/files/pdf/cdr-ce/20261015_Guide%20pratique%20CDR%20Cours%20deau%20-sensibilisation_VF.pdf",
+   "editeur": "Office français de la biodiversité — Centre de ressources Cours d'eau",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Sensibilisation"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
    "cle": "ZVAQUVQJ",
    "titre": "Sécheresse : un rapport interministériel appelle à un « changement radical » dans la gestion de l'eau",
    "type": "newspaperArticle",
@@ -2539,6 +2632,37 @@
    ],
    "tags": [],
    "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "F7JFXMJI",
+   "titre": "Transport solide grossier et seuils artificiels sur les rivières caillouteuses de faible à moyenne énergie — Recommandations pour le diagnostic de la continuité sédimentaire",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Anne-Julia Rollet, Frédéric Gob, Thomas Dépret, Gabriel Melun",
+   "date": "2026-12-01",
+   "annee": 2026,
+   "resume": "Les seuils artificiels, construits dans les rivières à charriage caillouteux de faible à moyenne énergie, modifient le transport des graviers et des galets et la connectivité sédimentaire.\n\nCette note technique vise à mieux appréhender cette influence. Elle propose un état de l'art sur la question de la continuité sédimentaire au droit des seuils en rivière, puis formule des recommandations à destination des praticiens chargés du diagnostic.\n\nLe document est publié par le CNRS et l'Office français de la biodiversité. Il fait partie des documents d'appui du centre de ressources Cours d'eau pour le diagnostic hydromorphologique.",
+   "lien": "https://ofb.hal.science/hal-05889109",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Hydromorphologie"
+   ],
+   "date_ajout": "2026-12-16"
   },
   {
    "cle": "STQXNPU3",
