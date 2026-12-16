@@ -348,7 +348,7 @@
     flex: 1;
     text-decoration: none !important;
     color: inherit;
-    transition: opacity 0.18s ease;
+    transition: opacity 0.45s ease;
 }
 
 
@@ -359,15 +359,16 @@
 }
 
 
-/* Carte lue : légèrement estompée, le survol la ravive. */
+/* Carte lue : légèrement estompée, le survol la ravive. Fondu adouci
+   (demande CEO 17/12/2026 : 0,18 s → 0,45 s, opacité 0,55 → 0,74). */
 .md-typeset .actus-card.est-lu .actus-card-lien,
 .actus-card.est-lu .actus-card-lien {
-    opacity: 0.55;
+    opacity: 0.74;
 }
 
 
 .actus-card.est-lu:hover .actus-card-lien {
-    opacity: 0.9;
+    opacity: 0.96;
 }
 
 

@@ -81,7 +81,7 @@ markdown_extensions:
 
 extra_css:
   - personnel.css?v=20261216e
-  - stylesheets/grille.css?v=20261217a
+  - stylesheets/grille.css?v=20261217b
   - stylesheets/actualites.css?v=20261216g
   - stylesheets/bibliotheque.css?v=20261216e
   - stylesheets/collectifs.css?v=20261216e
