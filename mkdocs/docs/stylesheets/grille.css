@@ -182,10 +182,19 @@
 }
 
 
-/* Menu « Affichage » : les deux cases qui règlent ce que la page montre
-   (articles lus, cartes masquées). */
+/* Menu « Affichage » : les cases qui règlent ce que la page montre
+   (depuis le 17/12/2026 : Enregistrées, Non-enregistrées et Écartées, sous le
+   sous-titre « Afficher les actualités : »). */
 .actus-dd--affichage .actus-dd-menu {
-    min-width: 236px;
+    /* 280 px : le sous-titre « AFFICHER LES ACTUALITÉS : » tient sur une
+       ligne et la ligne la plus longue (« Non-enregistrées (123) ») aussi. */
+    min-width: 280px;
+    max-width: calc(100vw - 40px);
+}
+
+
+.actus-dd--affichage .actus-dd-groupe {
+    padding: 0 10px !important;
 }
 
 
@@ -362,10 +371,14 @@
 }
 
 
-/* --- Interrupteur « non lu » / « lu » ----------------------------- */
+/* --- Interrupteur « non enregistrée » / « enregistrée » ----------- */
 .actus-etats {
     display: flex;
     align-items: center;
+    /* Les libellés « non enregistrée » et « écarter » sont plus longs que
+       les anciens « non lu » / « masquer » : sur un écran très étroit le
+       bouton « écarter » passe à la ligne au lieu de déborder de la carte. */
+    flex-wrap: wrap;
     gap: 6px;
     margin-top: 8px;
     padding-top: 11px;
@@ -527,8 +540,10 @@
 }
 
 
-/* Case « Afficher les masquées » : même famille de couleur que la croix. */
-.actus-masque--afficher input {
+/* Case « Afficher les masquées » (ancien gabarit) et case « Écartées » du
+   gabarit à trois cases : même famille de couleur que la croix. */
+.actus-masque--afficher input,
+.actus-filtre--ecartees input {
     accent-color: var(--actus-brun);
 }
 

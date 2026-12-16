@@ -1,8 +1,8 @@
-/* Page « Actualités » : menus « Sources » et « Affichage », interrupteur
-   « non lu / lu » et croix « masquer la carte ».
-   Le site est statique : les états de lecture et de masquage vivent dans le
-   localStorage du visiteur, jamais sur un serveur. Sans #actus-app dans la
-   page, ce script ne fait rien. */
+/* Page « Actualités » : menus « Sources », « Date » et « Affichage »,
+   interrupteur « non enregistrée / enregistrée » et croix « écarter la carte ».
+   Le site est statique : les états d'enregistrement et de mise à l'écart
+   vivent dans le localStorage du visiteur, jamais sur un serveur. Sans
+   #actus-app dans la page, ce script ne fait rien. */
 (function () {
     "use strict";
 
@@ -80,13 +80,29 @@
     var masqueLusLabel = app.querySelector(".actus-masque");
     var afficheMasquees = app.querySelector(".actus-afficher-masquees");
     var afficheMasqueesLabel = app.querySelector(".actus-masque--afficher");
-    /* Comptes des deux cases du menu « Affichage » (13/12/2026). La case des
-       lus vit dans un simple label « actus-dd-opt » sur le gabarit courant :
-       on la retrouve par son champ, sinon par l'ancienne classe. */
-    var labelLus = app.querySelector(".actus-masque")
-        || (masqueLus && masqueLus.closest ? masqueLus.closest("label") : null);
+    /* Filtre « Afficher les actualités » à TROIS cases indépendantes
+       (17/12/2026, demande CEO) : Enregistrées, Non-enregistrées, Écartées,
+       sous un sous-titre « Afficher les actualités : ». Le gabarit précédent
+       (deux cases exclusives, classes actus-masque-lus / actus-afficher-masquees)
+       reste piloté par les variables ci-dessus : le CSS et le JS partent avant
+       la page, donc le script doit tenir l'ancien HTML pendant la propagation. */
+    var filtreEnregistrees = app.querySelector(".actus-filtre-enregistrees");
+    var filtreNonEnregistrees = app.querySelector(".actus-filtre-non-enregistrees");
+    var filtreEcartees = app.querySelector(".actus-filtre-ecartees");
+    var modeTriple = !!(filtreEnregistrees && filtreNonEnregistrees && filtreEcartees);
+    /* Comptes des cases du menu « Affichage » (13/12/2026 ; trois cases depuis
+       le 17/12/2026). La case des lus vit dans un simple label « actus-dd-opt »
+       sur le gabarit courant : on la retrouve par son champ, sinon par
+       l'ancienne classe. */
+    function labelDe(champ) {
+        return (champ && champ.closest) ? champ.closest("label") : null;
+    }
+    var labelLus = app.querySelector(".actus-masque") || labelDe(masqueLus);
     var nbLusEl = labelLus ? ajouterNb(labelLus) : null;
     var nbMasqueesEl = afficheMasqueesLabel ? ajouterNb(afficheMasqueesLabel) : null;
+    var nbEnregistreesEl = modeTriple ? ajouterNb(labelDe(filtreEnregistrees)) : null;
+    var nbNonEnregistreesEl = modeTriple ? ajouterNb(labelDe(filtreNonEnregistrees)) : null;
+    var nbEcarteesEl = modeTriple ? ajouterNb(labelDe(filtreEcartees)) : null;
     var vide = app.querySelector(".actus-vide");
     var cartes = Array.prototype.slice.call(app.querySelectorAll(".actus-card"));
     if (!toggle || !menu || !cartes.length) { return; }
@@ -99,8 +115,30 @@
     var menusActus = window.KslnGrille.menus(dds, {
         surOuverture: function (d) {
             if (d === ddSources) { ajusterLargeurMenu(); }
+            if (d === ddAffichage) { ajusterPositionMenu(d); }
         }
     });
+
+    /* Garde le menu « Affichage » dans l'écran (17/12/2026) : posé à gauche de
+       son bouton il débordait à droite quand le bouton tombe de l'autre côté
+       de la barre (mobile), et ancré à droite il sortirait par la gauche sur
+       un écran plus étroit que lui. On le décale juste ce qu'il faut, avec
+       une marge de 16 px, la valeur par défaut restant left: 0 du CSS. */
+    function ajusterPositionMenu(d) {
+        if (!d || !d.menu) { return; }
+        d.menu.style.left = "";
+        d.menu.style.right = "";
+        var rect = d.menu.getBoundingClientRect();
+        var marge = 16;
+        var decal = 0;
+        if (rect.right > window.innerWidth - marge) {
+            decal = (window.innerWidth - marge) - rect.right;
+        }
+        if (rect.left + decal < marge) {
+            decal = marge - rect.left;
+        }
+        if (decal !== 0) { d.menu.style.left = Math.round(decal) + "px"; }
+    }
 
     /* Pagination des cartes : même mécanique que les grilles Konnect
        (médiathèque), 12 cartes par page pour tous les visiteurs. Depuis le
@@ -290,6 +328,12 @@
        plus »), d'où une nouvelle clé et l'effacement de l'ancienne. */
     var CLE_AFFICHE = "actus-masquees-seules.v1";
     var CLE_AFFICHE_ANCIENNE = "actus-afficher-masquees.v1";
+    /* Filtre « Afficher les actualités » à trois cases indépendantes
+       (17/12/2026). Défaut : Enregistrées et Non-enregistrées cochées,
+       Écartées décochée. Clé propre à cette sémantique : les clés des
+       gabarits précédents disaient autre chose (« lus seuls », « masquées
+       seules »…) et sont effacées au chargement de ce gabarit. */
+    var CLE_AFFICHAGE = "actus-affichage.v1";
     /* CLE_SOURCES (« actus-sources.v1 ») et CLE_DATE (« actus-date.v1 ») sont
        déclarées en tête du fichier : objets { "nom de la source": true } des
        sources DÉCOCHÉES, et période « 2026 » / « 2026-12 ». */
@@ -378,6 +422,52 @@
         try {
             if (etat) { window.localStorage.setItem(CLE_AFFICHE, "1"); }
             else { window.localStorage.removeItem(CLE_AFFICHE); }
+        } catch (e) {}
+    }
+
+    /* Le lecteur d'un état par défaut ne voit jamais de clé : au défaut, on
+       retire la clé au lieu d'écrire des valeurs par défaut, sinon le visiteur
+       ne peut plus revenir au défaut par simple absence. */
+    function lireAffichage() {
+        var etat = { enregistrees: true, non_enregistrees: true, ecartees: false };
+        try {
+            var brut = window.localStorage.getItem(CLE_AFFICHAGE);
+            if (!brut) { return etat; }
+            var objet = JSON.parse(brut);
+            if (objet && typeof objet === "object") {
+                ["enregistrees", "non_enregistrees", "ecartees"].forEach(function (k) {
+                    if (typeof objet[k] === "boolean") { etat[k] = objet[k]; }
+                });
+            }
+        } catch (e) {}
+        return etat;
+    }
+
+    function ecrireAffichage() {
+        try {
+            var etat = {
+                enregistrees: filtreEnregistrees.checked,
+                non_enregistrees: filtreNonEnregistrees.checked,
+                ecartees: filtreEcartees.checked
+            };
+            if (etat.enregistrees && etat.non_enregistrees && !etat.ecartees) {
+                window.localStorage.removeItem(CLE_AFFICHAGE);
+            } else {
+                window.localStorage.setItem(CLE_AFFICHAGE, JSON.stringify(etat));
+            }
+        } catch (e) {}
+    }
+
+    /* Les clés des anciens filtres de lecture/masquage ne veulent plus rien
+       dire avec trois cases indépendantes : on les efface dès que le nouveau
+       gabarit est en place (jamais sur l'ancien, encore en ligne pendant la
+       propagation, où elles pilotent les cases actuelles). */
+    function oublierAnciensFiltres() {
+        try {
+            [CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS, CLE_AFFICHE,
+             CLE_AFFICHE_ANCIENNE].forEach(function (k) {
+                window.localStorage.removeItem(k);
+            });
         } catch (e) {}
     }
 
@@ -531,25 +621,26 @@
         carte.classList.toggle("est-lu", lu);
         carte.classList.toggle("est-masquee", masquee);
 
-        /* Interrupteur : position et libellé suivent l'état. */
+        /* Interrupteur : position et libellé suivent l'état. Vocabulaire
+           « enregistrée / non enregistrée » (demande CEO 17/12/2026). */
         var interrupteurs = carte.querySelectorAll(".actus-switch");
         Array.prototype.forEach.call(interrupteurs, function (b) {
             b.classList.toggle("actif", lu);
             b.setAttribute("aria-checked", lu ? "true" : "false");
-            b.title = lu ? "Marquer comme non lu" : "Marquer comme lu";
+            b.title = lu ? "Marquer comme non enregistrée" : "Marquer comme enregistrée";
             var mot = b.querySelector(".actus-switch-mot");
-            if (mot) { mot.textContent = lu ? "lu" : "non lu"; }
+            if (mot) { mot.textContent = lu ? "enregistrée" : "non enregistrée"; }
         });
 
-        /* Croix « masquer » : l'état vit dans le bouton, jamais dans le
+        /* Croix « écarter » : l'état vit dans le bouton, jamais dans le
            lien de la carte (un bouton dans un <a> serait invalide). */
         var croix = carte.querySelectorAll(".actus-masquer");
         Array.prototype.forEach.call(croix, function (b) {
             b.classList.toggle("actif", masquee);
             b.setAttribute("aria-checked", masquee ? "true" : "false");
-            b.title = masquee ? "Afficher cette carte" : "Masquer cette carte";
+            b.title = masquee ? "Rétablir cette carte" : "Écarter cette carte";
             var mot = b.querySelector(".actus-masquer-mot");
-            if (mot) { mot.textContent = masquee ? "masquée" : "masquer"; }
+            if (mot) { mot.textContent = masquee ? "écartée" : "écarter"; }
         });
 
         /* Compatibilité : anciennes cartes à deux boutons « à lire / lu ». */
@@ -671,6 +762,14 @@
         cases.forEach(function (c) { if (c.checked) { actives[c.value] = true; } });
         var total = cases.length;
 
+        /* Trois cases indépendantes du menu « Affichage » (17/12/2026) :
+           Enregistrées, Non-enregistrées, Écartées. Hors de ce gabarit,
+           montrerEnregistrees / montrerNonEnregistrees / montrerEcartees ne
+           servent pas (la vue suit les cases héritées ci-dessous). */
+        var montrerEnregistrees = modeTriple ? filtreEnregistrees.checked : true;
+        var montrerNonEnregistrees = modeTriple ? filtreNonEnregistrees.checked : true;
+        var montrerEcartees = modeTriple ? filtreEcartees.checked : false;
+
         /* « Afficher les masquées » n'apparaît que si une croix a servi,
            et ne vaut que pour les masquées : cochée, la page ne montre
            QUE les cartes masquées (vue exclusive, demande CEO). */
@@ -716,6 +815,7 @@
         comptesDate = {};
         var compteLus = 0;
         var compteMasquees = 0;
+        var compteNonEnreg = 0;
 
         cartes.forEach(function (carte) {
             var source = carte.getAttribute("data-source") || "";
@@ -726,14 +826,24 @@
             /* Période : la valeur mémorisée est un préfixe de la date ISO de
                la carte (« 2026 » pour l'année, « 2026-12 » pour le mois). */
             var parDate = dateFiltre === "" || jour.indexOf(dateFiltre) === 0;
-            var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
-                                       : !(masquerLusActif && lu);
-            /* Vue « masquées seules » : exclusive, et l'état de lecture n'y
-               intervient pas (une carte masquée reste visible même lue). */
-            if (montrerMasquees) { parLecture = true; }
-            /* Ce que la carte doit passer quelle que soit sa source : la
-               période et la vue (lecture et masquage). */
-            var parVue = montrerMasquees ? masquee : (!masquee && parLecture);
+            var parVue;
+            if (modeTriple) {
+                /* Une carte écartée ne s'affiche que si « Écartées » est
+                   cochée, quel que soit son état d'enregistrement. Sinon elle
+                   suit sa case : Enregistrées ou Non-enregistrées. */
+                parVue = masquee
+                    ? montrerEcartees
+                    : (lu ? montrerEnregistrees : montrerNonEnregistrees);
+            } else {
+                var parLecture = modeSeuls ? (seulsLus ? lu : !lu)
+                                           : !(masquerLusActif && lu);
+                /* Vue « masquées seules » : exclusive, et l'état de lecture
+                   n'y intervient pas (une carte masquée reste visible même lue). */
+                if (montrerMasquees) { parLecture = true; }
+                /* Ce que la carte doit passer quelle que soit sa source : la
+                   période et la vue (lecture et masquage). */
+                parVue = montrerMasquees ? masquee : (!masquee && parLecture);
+            }
 
             if (parSource && parDate && parVue) {
                 visibles.push(carte);
@@ -754,10 +864,13 @@
                         (comptesDate[jour.slice(0, 7)] || 0) + 1;
                 }
             }
-            /* Menu « Affichage » : ce que chaque case montrerait. La case des
-               lus ignore le filtre de lecture en cours, la case des masquées
-               ignore le filtre de lecture (sa vue l'annule). */
+            /* Menu « Affichage » : ce que chaque case montrerait, hors filtres
+               du menu Affichage eux-mêmes (une case décochée rappelle ce
+               qu'elle ramènerait). Les cartes écartées sont comptées à part :
+               une carte écartée n'entre ni dans Enregistrées ni dans
+               Non-enregistrées. */
             if (parSource && parDate && lu && !masquee) { compteLus += 1; }
+            if (parSource && parDate && !lu && !masquee) { compteNonEnreg += 1; }
             if (parSource && parDate && masquee) { compteMasquees += 1; }
         });
 
@@ -783,7 +896,7 @@
         if (compteurLus && compteurLusNb) {
             compteurLusNb.textContent = String(nonLus);
             if (compteurLusMot) {
-                compteurLusMot.textContent = nonLus === 1 ? "non lu" : "non lus";
+                compteurLusMot.textContent = nonLus === 1 ? "non enregistrée" : "non enregistrées";
             }
             compteurLus.hidden = nonLus === 0 || nb === nonLus;
         }
@@ -812,6 +925,9 @@
 
         poserNb(nbLusEl, compteLus);
         poserNb(nbMasqueesEl, compteMasquees);
+        poserNb(nbEnregistreesEl, compteLus);
+        poserNb(nbNonEnregistreesEl, compteNonEnreg);
+        poserNb(nbEcarteesEl, compteMasquees);
 
         var coches = cases.filter(function (c) { return c.checked; }).length;
         var tous = coches === total;
@@ -829,18 +945,38 @@
         /* Menu « Affichage » : rappelle d'un mot ce qui est montré. */
         if (resumeAffichage) {
             var reglages = [];
-            if (montrerMasquees) {
-                /* Vue exclusive : les cartes de lecture n'y jouent pas. */
-                reglages.push("masquées seules");
-            } else if (modeSeuls) {
-                reglages.push(seulsLus ? "lus seuls" : "non lus");
-            } else if (masquerLusActif) {
-                reglages.push("sans les lus");
+            var actifAffichage = false;
+            if (modeTriple) {
+                var enr = filtreEnregistrees.checked;
+                var nonEnr = filtreNonEnregistrees.checked;
+                var ecar = filtreEcartees.checked;
+                /* Défaut = Enregistrées et Non-enregistrées cochées : le
+                   bouton ne s'allume pas et affiche « Tout ». */
+                actifAffichage = !(enr && nonEnr && !ecar);
+                if (!enr && !nonEnr && !ecar) {
+                    reglages.push("Aucune");
+                } else if (enr && nonEnr) {
+                    reglages.push("Tout");
+                } else {
+                    if (enr) { reglages.push("Enregistrées"); }
+                    if (nonEnr) { reglages.push("Non-enregistrées"); }
+                    if (ecar) { reglages.push("Écartées"); }
+                }
+            } else {
+                if (montrerMasquees) {
+                    /* Vue exclusive : les cartes de lecture n'y jouent pas. */
+                    reglages.push("masquées seules");
+                } else if (modeSeuls) {
+                    reglages.push(seulsLus ? "lus seuls" : "non lus");
+                } else if (masquerLusActif) {
+                    reglages.push("sans les lus");
+                }
+                actifAffichage = modeSeuls
+                    ? (seulsLus || montrerMasquees) : reglages.length > 0;
             }
             resumeAffichage.textContent = reglages.length ? reglages.join(" · ") : "Tout";
             if (ddAffichage) {
-                ddAffichage.toggle.classList.toggle("actif",
-                    modeSeuls ? (seulsLus || montrerMasquees) : reglages.length > 0);
+                ddAffichage.toggle.classList.toggle("actif", actifAffichage);
             }
         }
 
@@ -926,6 +1062,23 @@
         });
     }
 
+    /* Menu « Affichage » du gabarit à trois cases (17/12/2026) : état relu au
+       chargement, réécrit à chaque clic, anciennes clés effacées une fois pour
+       toutes (leur sens ne correspond plus aux trois cases). */
+    if (modeTriple) {
+        oublierAnciensFiltres();
+        var etatAffichage = lireAffichage();
+        filtreEnregistrees.checked = etatAffichage.enregistrees;
+        filtreNonEnregistrees.checked = etatAffichage.non_enregistrees;
+        filtreEcartees.checked = etatAffichage.ecartees;
+        [filtreEnregistrees, filtreNonEnregistrees, filtreEcartees].forEach(function (c) {
+            c.addEventListener("change", function () {
+                ecrireAffichage();
+                changerFiltre();
+            });
+        });
+    }
+
     /* CLIC AILLEURS et ÉCHAP : tenus par le socle (KslnGrille.menus), avec la
        phase de capture qui empêche le stopPropagation d'un interrupteur de
        court-circuiter la fermeture. Ne pas les réécrire ici. */
@@ -937,7 +1090,8 @@
        page, en font un petit fichier .json téléchargé, puis rechargé
        ailleurs. Aucune donnée ne part vers un serveur. */
     var CLES_PROFIL = [CLE_LUS, CLE_MASQUE, CLE_AFFICHE_LUS, CLE_SEULS_LUS,
-        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_SOURCES, CLE_DATE];
+        CLE_MASQUEES, CLE_AFFICHE, CLE_AFFICHE_ANCIENNE, CLE_AFFICHAGE,
+        CLE_SOURCES, CLE_DATE];
 
     if (window.KslnGrille && window.KslnGrille.profil) {
         window.KslnGrille.profil({
