@@ -393,16 +393,26 @@
         window.setTimeout(function () { URL.revokeObjectURL(adresse); }, 4000);
     }
 
-    /* Lien vers le fichier .ics publié avec les données : le navigateur
-       passe la main au gestionnaire text/calendar (Thunderbird sur
-       ordinateur, feuille « Ajouter à l'agenda » sur iOS). Cible _top pour
-       sortir de l'iframe de la vitrine. Si le fichier n'est pas encore
-       publié, on retombe sur le fichier construit dans la page. */
+    /* Adresse d'ajout à l'agenda. Sur mobile et dans Safari, le navigateur
+       ouvre lui-même le .ics (feuille Agenda d'iOS, import Calendar sur
+       macOS). Dans les navigateurs d'ordinateur (Chrome, Edge, Firefox),
+       un lien https vers un .ics est simplement téléchargé : on passe par
+       le schéma webcal:// qui appelle l'application agenda par défaut
+       (Thunderbird, Outlook, Calendar). */
+    function adresseAgenda(chemin) {
+        var mobile = /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent);
+        var safari = /Safari/i.test(navigator.userAgent)
+            && !/Chrome|Chromium|CriOS|Edg|OPR/i.test(navigator.userAgent);
+        if (mobile || safari) { return chemin; }
+        var relatif = chemin.replace(/^https?:\/\/[^\/]+/i, "");
+        return "webcal://" + window.location.host + relatif;
+    }
+
     function boutonAjouter(e) {
         if (e.ics && /^(https?:\/\/|\/)/i.test(e.ics)) {
             var lien = el("a", "agendas-ajout",
                 "Ajouter cet événement à votre agenda");
-            lien.href = e.ics;
+            lien.href = adresseAgenda(e.ics);
             lien.type = "text/calendar";
             lien.target = "_top";
             lien.addEventListener("click", function (ev) { ev.stopPropagation(); });
