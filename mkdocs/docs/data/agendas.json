@@ -1,0 +1,98 @@
+{
+ "genere": "2026-12-16T19:16:43+01:00",
+ "total": 4,
+ "agendas": [
+  {
+   "cle": "parlement-de-la-riviere-isere",
+   "nom": "Parlement de la rivière Isère",
+   "description": "Les rendez-vous du Parlement : sessions, réunions des commissions, rencontres publiques.",
+   "logo": "/media/logo-parlement-isere.png",
+   "total": 2
+  },
+  {
+   "cle": "veille-territoriale",
+   "nom": "Veille territoriale",
+   "description": "Les rendez-vous de l'eau et des rivières repérés par le Parlement : formations, webinaires, rencontres des acteurs du territoire.",
+   "logo": "",
+   "total": 2
+  }
+ ],
+ "evenements": [
+  {
+   "agenda": "parlement-de-la-riviere-isere",
+   "titre": "Présentation simulation Parlementaire",
+   "debut": "2027-01-22T19:00+01:00",
+   "fin": "2027-01-22T20:00+01:00",
+   "jour": "2027-01-22",
+   "journee": false,
+   "heure": "19:00",
+   "heure_fin": "20:00",
+   "jour_semaine": "vendredi",
+   "jour_numero": 22,
+   "mois": "janv.",
+   "mois_long": "janvier",
+   "annee": 2027,
+   "lieu": "En ligne",
+   "texte": "Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h.\n\nVoici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd",
+   "url": "https://visio.numerique.gouv.fr/uwf-jhop-sqd",
+   "uid": "e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900"
+  },
+  {
+   "agenda": "veille-territoriale",
+   "titre": "Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)",
+   "debut": "2027-01-26T14:00+01:00",
+   "fin": "2027-01-26T15:00+01:00",
+   "jour": "2027-01-26",
+   "journee": false,
+   "heure": "14:00",
+   "heure_fin": "15:00",
+   "jour_semaine": "mardi",
+   "jour_numero": 26,
+   "mois": "janv.",
+   "mois_long": "janvier",
+   "annee": 2027,
+   "lieu": "En ligne",
+   "texte": "Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de données topographiques et d'occupation du sol.\n\nAnnoncé par le Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/2026), relayée par Civipole. Inscription en ligne, lien dans la lettre. Durée annoncée non précisée.",
+   "url": "https://www.coursdeau.fr/",
+   "uid": "veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400"
+  },
+  {
+   "agenda": "parlement-de-la-riviere-isere",
+   "titre": "Conférence et échange Hydrologie Régénérative",
+   "debut": "2027-02-17T18:00+01:00",
+   "fin": "2027-02-17T22:00+01:00",
+   "jour": "2027-02-17",
+   "journee": false,
+   "heure": "18:00",
+   "heure_fin": "22:00",
+   "jour_semaine": "mercredi",
+   "jour_numero": 17,
+   "mois": "févr.",
+   "mois_long": "février",
+   "annee": 2027,
+   "lieu": "Bar radis à Grenoble 38100",
+   "texte": "",
+   "url": "",
+   "uid": "80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800"
+  },
+  {
+   "agenda": "veille-territoriale",
+   "titre": "Formation génie végétal : Grenoble (OFB)",
+   "debut": "2027-03-09T09:00+01:00",
+   "fin": "2027-03-11T17:00+01:00",
+   "jour": "2027-03-09",
+   "journee": false,
+   "heure": "09:00",
+   "heure_fin": "17:00",
+   "jour_semaine": "mardi",
+   "jour_numero": 9,
+   "mois": "mars",
+   "mois_long": "mars",
+   "annee": 2027,
+   "lieu": "Grenoble",
+   "texte": "Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique.\n\nInscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble.\n\nAnnoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.",
+   "url": "https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal",
+   "uid": "veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900"
+  }
+ ]
+}
