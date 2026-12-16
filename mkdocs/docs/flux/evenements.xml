@@ -6,14 +6,14 @@
     <description>Les événements enregistrés dans les agendas du Parlement de la rivière Isère : sessions, rencontres, formations, webinaires.</description>
     <language>fr</language>
     <atom:link href="https://parlement-isere.org/flux/evenements.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Wed, 16 Dec 2026 22:32:21 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 25 May 2027 18:30:00 +0200</lastBuildDate>
     <generator>Parlement de la rivière Isère</generator>
     <item>
       <title>Formation « Reconnaissance des libellules » (FNE Isère)</title>
       <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-aux-libellules</link>
       <guid isPermaLink="false">actus-20270531-formation-reconnaissance-des-libellu-9a56d9eb23@parlement-isere.org@20270531T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:21 +0100</pubDate>
+      <pubDate>Tue, 25 May 2027 18:30:00 +0200</pubDate>
       <description>Rendez-vous le lundi 31 mai 2027 de 18h30 à 21h30, Maison de la Nature et de l'Environnement, Grenoble. Formation FNE Isère de reconnaissance des libellules et demoiselles (odonates) en trois séances, limitée à 12 participants. L'inscription engage à suivre les trois séances. 90 € adhérents, 110 € non-adhérents.</description>
     </item>
     <item>
@@ -21,7 +21,7 @@
       <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes</link>
       <guid isPermaLink="false">actus-20270522-formation-les-carnivores-des-alpes-s-74997d52ee@parlement-isere.org@20270522T0900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:21 +0100</pubDate>
+      <pubDate>Mon, 17 May 2027 09:00:00 +0200</pubDate>
       <description>Rendez-vous le samedi 22 mai 2027 de 09h00 à 16h00, Belledonne. Sortie terrain de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins, en Belledonne. L'inscription engage à participer aux deux séances, avec la soirée théorique du 18 mai à Grenoble. 110 € adhérents.</description>
     </item>
     <item>
@@ -29,175 +29,207 @@
       <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes</link>
       <guid isPermaLink="false">actus-20270518-formation-les-carnivores-des-alpes-s-830766483c@parlement-isere.org@20270518T1800</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:21 +0100</pubDate>
+      <pubDate>Mon, 10 May 2027 18:00:00 +0200</pubDate>
       <description>Rendez-vous le mardi 18 mai 2027 de 18h00 à 21h00, MNEI, Grenoble. Soirée théorique de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins : écologie et identification des espèces iséroises. L'inscription engage aux deux séances, théorie et sortie terrain du 22 mai. 110 € adhérents.</description>
-    </item>
-    <item>
-      <title>Soirée jeux de FNE Isère</title>
-      <link>https://forms.gle/4TdqBRbztPY2UBZs9</link>
-      <guid isPermaLink="false">actus-20270106-soiree-jeux-de-fne-isere-19f3219eda@parlement-isere.org@20270106T1830</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
-      <description>Rendez-vous le mercredi 6 janvier 2027 de 18h30 à 20h30, Maison de la Nature, Grenoble. Soirée jeux de FNE Isère : Coexistence (sports de montagne et biodiversité), Au fil de l'eau (truite fario) et Ecopole (enjeux du territoire métropolitain). Inscription demandée via le formulaire en ligne.</description>
-    </item>
-    <item>
-      <title>Rando étoilée : randonnée à skis nocturne à Pipay (Département de l'Isère)</title>
-      <link>https://mb.mail-isere.fr/form/47706/1519/form.aspx</link>
-      <guid isPermaLink="false">actus-20270130-rando-etoilee-randonnee-a-skis-noctu-a8df0ba805@parlement-isere.org@20270130T1730</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
-      <description>Rendez-vous le samedi 30 janvier 2027 de 17h30 à 21h00, Pipay, Les Sept-Laux. Randonnée à skis nocturne sur deux parcours balisés et sécurisés (3 km et 7 km), organisée par le Département, le Grésivaudan et La Belle Étoile Ski. Dès 11 ans ; 7 € (réduit 5 €), matériel non fourni. Inscriptions en ligne.</description>
-    </item>
-    <item>
-      <title>Formation « Les petites chouettes de montagne » (FNE Isère)</title>
-      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-sortie-les-petites-chouettes-de-montagne-2</link>
-      <guid isPermaLink="false">actus-20270327-formation-les-petites-chouettes-de-m-a36a8c085d@parlement-isere.org@20270327T1500</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
-      <description>Rendez-vous le samedi 27 mars 2027 de 15h00 à 21h00, Corrençon-en-Vercors. Formation FNE Isère : après-midi théorique puis sortie crépusculaire à la découverte de la Chevêchette d'Europe et de la Chouette de Tengmalm. Dès 12 ans, environ 6 km et 300 m de dénivelé. Inscription en ligne ; 20 € adhérents, 30 € sinon.</description>
-    </item>
-    <item>
-      <title>Formation « Les oiseaux forestiers » – Initiation à l'ornithologie (FNE Isère)</title>
-      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-ornithologie-oiseaux-forestiers-2-2</link>
-      <guid isPermaLink="false">actus-20270308-formation-les-oiseaux-forestiers-ini-9d512bf746@parlement-isere.org@20270308T1830</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
-      <description>Rendez-vous le lundi 8 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique de la formation FNE Isère « Les oiseaux forestiers » (salle Orchidée de la MNEI) ; séance de terrain le samedi 20 mars de 8h30 à 14h. Limitée à 12 participants, l'inscription engage aux deux séances. 60 € adhérents.</description>
     </item>
     <item>
       <title>Formation herpéto – Séance théorique reptiles (FNE Isère)</title>
       <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles</link>
       <guid isPermaLink="false">actus-20270511-formation-herpeto-seance-theorique-r-eb65c49f9b@parlement-isere.org@20270511T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
+      <pubDate>Fri, 07 May 2027 18:30:00 +0200</pubDate>
       <description>Rendez-vous le mardi 11 mai 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux reptiles dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à suivre les deux séances théoriques et au moins deux sorties de terrain. 110 € adhérents.</description>
+    </item>
+    <item>
+      <title>Formation « Les petites chouettes de montagne » (FNE Isère)</title>
+      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-sortie-les-petites-chouettes-de-montagne-2</link>
+      <guid isPermaLink="false">actus-20270327-formation-les-petites-chouettes-de-m-a36a8c085d@parlement-isere.org@20270327T1500</guid>
+      <category>Événement</category>
+      <pubDate>Tue, 23 Mar 2027 15:00:00 +0100</pubDate>
+      <description>Rendez-vous le samedi 27 mars 2027 de 15h00 à 21h00, Corrençon-en-Vercors. Formation FNE Isère : après-midi théorique puis sortie crépusculaire à la découverte de la Chevêchette d'Europe et de la Chouette de Tengmalm. Dès 12 ans, environ 6 km et 300 m de dénivelé. Inscription en ligne ; 20 € adhérents, 30 € sinon.</description>
+    </item>
+    <item>
+      <title>Agora Strasbourg 2027 : Assemblée des rivières</title>
+      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
+      <guid isPermaLink="false">agora-strasbourg-2027@parlement-isere.org@20270320T0000</guid>
+      <category>Événement</category>
+      <pubDate>Sat, 13 Mar 2027 09:00:00 +0100</pubDate>
+      <description>Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</description>
+    </item>
+    <item>
+      <title>Formation génie végétal : Grenoble (OFB)</title>
+      <link>https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal</link>
+      <guid isPermaLink="false">veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 03 Mar 2027 09:00:00 +0100</pubDate>
+      <description>Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique. Inscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble. Annoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.</description>
+    </item>
+    <item>
+      <title>Formation « Les oiseaux forestiers » – Initiation à l'ornithologie (FNE Isère)</title>
+      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-ornithologie-oiseaux-forestiers-2-2</link>
+      <guid isPermaLink="false">actus-20270308-formation-les-oiseaux-forestiers-ini-9d512bf746@parlement-isere.org@20270308T1830</guid>
+      <category>Événement</category>
+      <pubDate>Sun, 28 Feb 2027 18:30:00 +0100</pubDate>
+      <description>Rendez-vous le lundi 8 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique de la formation FNE Isère « Les oiseaux forestiers » (salle Orchidée de la MNEI) ; séance de terrain le samedi 20 mars de 8h30 à 14h. Limitée à 12 participants, l'inscription engage aux deux séances. 60 € adhérents.</description>
     </item>
     <item>
       <title>Formation herpéto – Séance théorique amphibiens (FNE Isère)</title>
       <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles</link>
       <guid isPermaLink="false">actus-20270302-formation-herpeto-seance-theorique-a-58b89b17ac@parlement-isere.org@20270302T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
+      <pubDate>Sun, 21 Feb 2027 18:30:00 +0100</pubDate>
       <description>Rendez-vous le mardi 2 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux amphibiens dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à suivre les deux séances théoriques et au moins deux sorties de terrain. 110 € adhérents.</description>
+    </item>
+    <item>
+      <title>Conférence et échange Hydrologie Régénérative</title>
+      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
+      <guid isPermaLink="false">80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800</guid>
+      <category>Événement</category>
+      <pubDate>Sat, 13 Feb 2027 18:00:00 +0100</pubDate>
+      <description>Rendez-vous le mercredi 17 février 2027 de 18h00 à 22h00, Bar radis à Grenoble 38100.</description>
     </item>
     <item>
       <title>Formation au protocole CIMaE – mares d'altitude (FNE Isère)</title>
       <link>https://forms.gle/7bp56Jd3JW7q5cPD7</link>
       <guid isPermaLink="false">actus-20270204-formation-au-protocole-cimae-mares-d-5b746a9938@parlement-isere.org@20270204T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:20 +0100</pubDate>
+      <pubDate>Sun, 31 Jan 2027 18:30:00 +0100</pubDate>
       <description>Rendez-vous le jeudi 4 février 2027 de 18h30 à 21h00, Maison de la nature, Grenoble. Formation gratuite de FNE Isère au protocole CIMaE des mares d'altitude : amphibiens, odonates et macrophytes. L'inscription engage à suivre la théorie et au moins une journée sur le terrain.</description>
+    </item>
+    <item>
+      <title>Rando étoilée : randonnée à skis nocturne à Pipay (Département de l'Isère)</title>
+      <link>https://mb.mail-isere.fr/form/47706/1519/form.aspx</link>
+      <guid isPermaLink="false">actus-20270130-rando-etoilee-randonnee-a-skis-noctu-a8df0ba805@parlement-isere.org@20270130T1730</guid>
+      <category>Événement</category>
+      <pubDate>Sun, 24 Jan 2027 17:30:00 +0100</pubDate>
+      <description>Rendez-vous le samedi 30 janvier 2027 de 17h30 à 21h00, Pipay, Les Sept-Laux. Randonnée à skis nocturne sur deux parcours balisés et sécurisés (3 km et 7 km), organisée par le Département, le Grésivaudan et La Belle Étoile Ski. Dès 11 ans ; 7 € (réduit 5 €), matériel non fourni. Inscriptions en ligne.</description>
+    </item>
+    <item>
+      <title>Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)</title>
+      <link>https://www.coursdeau.fr/</link>
+      <guid isPermaLink="false">veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 20 Jan 2027 14:00:00 +0100</pubDate>
+      <description>Rendez-vous le mardi 26 janvier 2027 de 14h00 à 15h00, En ligne. Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de données topographiques et d'occupation du sol. Annoncé par le Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/2026), relayée par Civipole. Inscription en ligne, lien dans la lettre. Durée annoncée non précisée.</description>
+    </item>
+    <item>
+      <title>Présentation simulation Parlementaire</title>
+      <link>https://visio.numerique.gouv.fr/uwf-jhop-sqd</link>
+      <guid isPermaLink="false">e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900</guid>
+      <category>Événement</category>
+      <pubDate>Fri, 15 Jan 2027 19:00:00 +0100</pubDate>
+      <description>Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, En ligne. Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h. Voici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd</description>
+    </item>
+    <item>
+      <title>Soirée jeux de FNE Isère</title>
+      <link>https://forms.gle/4TdqBRbztPY2UBZs9</link>
+      <guid isPermaLink="false">actus-20270106-soiree-jeux-de-fne-isere-19f3219eda@parlement-isere.org@20270106T1830</guid>
+      <category>Événement</category>
+      <pubDate>Mon, 28 Dec 2026 18:30:00 +0100</pubDate>
+      <description>Rendez-vous le mercredi 6 janvier 2027 de 18h30 à 20h30, Maison de la Nature, Grenoble. Soirée jeux de FNE Isère : Coexistence (sports de montagne et biodiversité), Au fil de l'eau (truite fario) et Ecopole (enjeux du territoire métropolitain). Inscription demandée via le formulaire en ligne.</description>
     </item>
     <item>
       <title>Spectacle « Prélude de Pan » (Giono) au Festival International d'Autrans</title>
       <link>https://festival-autrans.com/fr</link>
       <guid isPermaLink="false">actus-20261204-spectacle-prelude-de-pan-giono-au-fe-0d17b25bc8@parlement-isere.org@20261204T2000</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 +0100</pubDate>
       <description>Rendez-vous le vendredi 4 décembre 2026 de 20h00 à 21h00, Salle Choranche, L'Escandille, Autrans-Méaudre-en-Vercors. Spectacle « Prélude de Pan », adaptation de Giono par la cie Scène nationale 7, au Festival International d'Autrans, suivi d'un échange en bord de scène. Réservation auprès du festival.</description>
-    </item>
-    <item>
-      <title>Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</title>
-      <link>https://www.festivalfilmfneisere.org/montagne-alpes-29-nov-16h30</link>
-      <guid isPermaLink="false">actus-20261129-soiree-de-cloture-du-40e-festival-du-1f3f2e9343@parlement-isere.org@20261129T1630</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
-      <description>Rendez-vous le dimanche 29 novembre 2026 de 16h30 à 18h30, Cinéma-Théâtre Le Jeu de Paume, Vizille. Soirée de clôture du 40e Festival du Film Nature &amp; Environnement, thème Montagne Alpes : projection de « 2000 jours au paradis » en présence de l'équipe du film et remise des prix. Billetterie du festival.</description>
-    </item>
-    <item>
-      <title>Soirée d'information : eau et assainissement sur votre territoire (Bièvre Est)</title>
-      <link>https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/</link>
-      <guid isPermaLink="false">actus-20261201-soiree-d-information-eau-et-assainis-85de0b80dd@parlement-isere.org@20261201T1900</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
-      <description>Rendez-vous le mardi 1 décembre 2026 de 19h00 à 20h00, Salle de l'Ovalie, Izeaux. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service, compréhension de la facture et coûts. Bièvre Est invite les habitants.</description>
     </item>
     <item>
       <title>Réunion d'information : devenir référent·e Sentinelles de la nature (FNE Isère)</title>
       <link>https://framaforms.org/inscription-a-la-reunion-dinformation-pour-devenir-referente-metropolitaine-dispositif-sentinelles</link>
       <guid isPermaLink="false">actus-20261208-reunion-d-information-devenir-refere-8020476c04@parlement-isere.org@20261208T1800</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
+      <pubDate>Mon, 30 Nov 2026 18:00:00 +0100</pubDate>
       <description>Rendez-vous le mardi 8 décembre 2026 de 18h00 à 19h30, MNEI, Grenoble. Réunion d'information pour rejoindre le groupe des référent·e·s Sentinelles de la nature de la métropole grenobloise : présentation du dispositif et de la plateforme, échanges sur le rôle. Inscription demandée via le formulaire ; visio possible sur demande.</description>
     </item>
     <item>
-      <title>Journée interassociative eau, montagne et aménagement (FNE AURA)</title>
-      <link>https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/</link>
-      <guid isPermaLink="false">actus-20261130-journee-interassociative-eau-montagn-4991040a6e@parlement-isere.org@20261130T0915</guid>
+      <title>Soirée d'information : eau et assainissement sur votre territoire (Bièvre Est)</title>
+      <link>https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/</link>
+      <guid isPermaLink="false">actus-20261201-soiree-d-information-eau-et-assainis-85de0b80dd@parlement-isere.org@20261201T1900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
-      <description>Rendez-vous le lundi 30 novembre 2026 de 09h15 à 17h00, Maison de la nature et de l'environnement, Grenoble. Journée de travail des réseaux eau, montagne et aménagement du territoire de FNE Auvergne-Rhône-Alpes. Réservée aux adhérents et membres des associations ; inscription obligatoire, événement complet.</description>
+      <pubDate>Fri, 27 Nov 2026 19:00:00 +0100</pubDate>
+      <description>Rendez-vous le mardi 1 décembre 2026 de 19h00 à 20h00, Salle de l'Ovalie, Izeaux. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service, compréhension de la facture et coûts. Bièvre Est invite les habitants.</description>
     </item>
     <item>
       <title>Conférence-débat : des rivières en mouvement, le voyage des sédiments (SYMBHI)</title>
       <link>https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/</link>
       <guid isPermaLink="false">actus-20261204-conference-debat-des-rivieres-en-mou-bf0f02ef08@parlement-isere.org@20261204T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:19 +0100</pubDate>
+      <pubDate>Fri, 27 Nov 2026 18:30:00 +0100</pubDate>
       <description>Rendez-vous le vendredi 4 décembre 2026 de 18h30 à 19h30, Cinéma Les Écrins, Le Bourg-d'Oisans. Conférence-débat du SYMBHI sur le voyage des sédiments et le fonctionnement des rivières. Au cinéma Les Écrins, entrée libre et gratuite, tout public à partir de 12 ans.</description>
     </item>
     <item>
-      <title>Sur les traces de la faune des Alpes (FNE Isère)</title>
-      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/randonnee-en-montagne-sur-les-traces-de-la-faune-des-alpes</link>
-      <guid isPermaLink="false">actus-20261129-sur-les-traces-de-la-faune-des-alpes-bae190ad10@parlement-isere.org@20261129T1000</guid>
+      <title>Journée interassociative eau, montagne et aménagement (FNE AURA)</title>
+      <link>https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/</link>
+      <guid isPermaLink="false">actus-20261130-journee-interassociative-eau-montagn-4991040a6e@parlement-isere.org@20261130T0915</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
-      <description>Rendez-vous le dimanche 29 novembre 2026 de 10h00 à 15h00, Secteur de Chamrousse. Sortie nature du 40e Festival du Film Nature &amp; Environnement, encadrée par l'Observatoire des carnivores alpins, sur les traces de la faune des Alpes (empreintes, indices de présence). Inscription obligatoire.</description>
+      <pubDate>Sun, 22 Nov 2026 09:15:00 +0100</pubDate>
+      <description>Rendez-vous le lundi 30 novembre 2026 de 09h15 à 17h00, Maison de la nature et de l'environnement, Grenoble. Journée de travail des réseaux eau, montagne et aménagement du territoire de FNE Auvergne-Rhône-Alpes. Réservée aux adhérents et membres des associations ; inscription obligatoire, événement complet.</description>
     </item>
     <item>
-      <title>Sortie : sous les lampadaires ! (FNE Savoie)</title>
-      <link>https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/</link>
-      <guid isPermaLink="false">actus-20261124-sortie-sous-les-lampadaires-fne-savo-0ffa049de2@parlement-isere.org@20261124T1800</guid>
+      <title>Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</title>
+      <link>https://www.festivalfilmfneisere.org/montagne-alpes-29-nov-16h30</link>
+      <guid isPermaLink="false">actus-20261129-soiree-de-cloture-du-40e-festival-du-1f3f2e9343@parlement-isere.org@20261129T1630</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
-      <description>Rendez-vous le mardi 24 novembre 2026 de 18h00 à 19h00, Quai Verdun, Chambéry. Sortie de terrain sur la pollution lumineuse dans les rues de Chambéry, animée par FNE Savoie et le service Voirie/Électricité. Sortie reportée du 12 au 24 novembre. Tout public dès 12 ans, gratuit, réservation obligatoire.</description>
-    </item>
-    <item>
-      <title>Soirée d'information : eau et assainissement sur votre territoire (Bièvre Est)</title>
-      <link>https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/</link>
-      <guid isPermaLink="false">actus-20261125-soiree-d-information-eau-et-assainis-85de0b80dd@parlement-isere.org@20261125T1900</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
-      <description>Rendez-vous le mercredi 25 novembre 2026 de 19h00 à 20h00, Salle des mariages, Bizonnes. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service, compréhension de la facture et coûts. Bièvre Est invite les habitants.</description>
-    </item>
-    <item>
-      <title>Journée des 3 R : réparer, réutiliser, réemployer (Renage)</title>
-      <link>https://www.bievre-est.fr/blog/troisieme-edition-de-la-semaine-europeenne-de-la-reduction-des-dechets-pour-bievre-est/</link>
-      <guid isPermaLink="false">actus-20261128-journee-des-3-r-reparer-reutiliser-r-4406f4afcc@parlement-isere.org@20261128T0900</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
-      <description>Rendez-vous le samedi 28 novembre 2026 de 09h00 à 17h00, Salle J. Aluigi, Renage. Journée des 3 R organisée par la commune de Renage et Bièvre Est : ressourcerie itinérante et expositions de 9h à 17h, ateliers 9h-12h et 14h-17h (produits ménagers, vannerie papier, emballage zéro déchet, troc de graines, couture).</description>
-    </item>
-    <item>
-      <title>Conférence : que serait la nature sans les loups ? (FNE Savoie)</title>
-      <link>https://www.fne-aura.org/evenement/faune-sauvage/</link>
-      <guid isPermaLink="false">actus-20261124-conference-que-serait-la-nature-sans-48f5bdddfc@parlement-isere.org@20261124T1900</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
-      <description>Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre.</description>
+      <pubDate>Sat, 21 Nov 2026 16:30:00 +0100</pubDate>
+      <description>Rendez-vous le dimanche 29 novembre 2026 de 16h30 à 18h30, Cinéma-Théâtre Le Jeu de Paume, Vizille. Soirée de clôture du 40e Festival du Film Nature &amp; Environnement, thème Montagne Alpes : projection de « 2000 jours au paradis » en présence de l'équipe du film et remise des prix. Billetterie du festival.</description>
     </item>
     <item>
       <title>40e Festival du Film Nature &amp; Environnement : soirée du 28 novembre</title>
       <link>https://www.festivalfilmfneisere.org/fragilit%C3%A9-28-nov-20h30</link>
       <guid isPermaLink="false">actus-20261128-40e-festival-du-film-nature-environn-51ebbeaf28@parlement-isere.org@20261128T2030</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:18 +0100</pubDate>
+      <pubDate>Fri, 20 Nov 2026 20:30:00 +0100</pubDate>
       <description>Rendez-vous le samedi 28 novembre 2026 de 20h30 à 23h15, Cinéma Le Club, Grenoble. Sixième soirée du 40e Festival du Film Nature &amp; Environnement, thème Fragilité : projections sur le Pic noir, le Castor d'Europe et les Libellules, suivies d'échanges. Billet 7 €.</description>
     </item>
     <item>
-      <title>Sortie nature : les gorges du Sierroz (FNE Savoie)</title>
-      <link>https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/</link>
-      <guid isPermaLink="false">actus-20261101-sortie-nature-les-gorges-du-sierroz-14bc8a659d@parlement-isere.org@20261101T1400</guid>
+      <title>Conférence : que serait la nature sans les loups ? (FNE Savoie)</title>
+      <link>https://www.fne-aura.org/evenement/faune-sauvage/</link>
+      <guid isPermaLink="false">actus-20261124-conference-que-serait-la-nature-sans-48f5bdddfc@parlement-isere.org@20261124T1900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
-      <description>Rendez-vous le dimanche 1 novembre 2026 de 14h00 à 16h00, Grésy-sur-Aix. Balade d'observation le long du Sierroz, à la découverte du patrimoine culturel et naturel du site classé. Dès 10 ans ; 4 € adultes, 2 € enfants, gratuit adhérents. Inscription obligatoire avant le 23 octobre à midi.</description>
+      <pubDate>Fri, 20 Nov 2026 19:00:00 +0100</pubDate>
+      <description>Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre.</description>
+    </item>
+    <item>
+      <title>Sur les traces de la faune des Alpes (FNE Isère)</title>
+      <link>https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/randonnee-en-montagne-sur-les-traces-de-la-faune-des-alpes</link>
+      <guid isPermaLink="false">actus-20261129-sur-les-traces-de-la-faune-des-alpes-bae190ad10@parlement-isere.org@20261129T1000</guid>
+      <category>Événement</category>
+      <pubDate>Fri, 20 Nov 2026 10:00:00 +0100</pubDate>
+      <description>Rendez-vous le dimanche 29 novembre 2026 de 10h00 à 15h00, Secteur de Chamrousse. Sortie nature du 40e Festival du Film Nature &amp; Environnement, encadrée par l'Observatoire des carnivores alpins, sur les traces de la faune des Alpes (empreintes, indices de présence). Inscription obligatoire.</description>
+    </item>
+    <item>
+      <title>Journée des 3 R : réparer, réutiliser, réemployer (Renage)</title>
+      <link>https://www.bievre-est.fr/blog/troisieme-edition-de-la-semaine-europeenne-de-la-reduction-des-dechets-pour-bievre-est/</link>
+      <guid isPermaLink="false">actus-20261128-journee-des-3-r-reparer-reutiliser-r-4406f4afcc@parlement-isere.org@20261128T0900</guid>
+      <category>Événement</category>
+      <pubDate>Fri, 20 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Rendez-vous le samedi 28 novembre 2026 de 09h00 à 17h00, Salle J. Aluigi, Renage. Journée des 3 R organisée par la commune de Renage et Bièvre Est : ressourcerie itinérante et expositions de 9h à 17h, ateliers 9h-12h et 14h-17h (produits ménagers, vannerie papier, emballage zéro déchet, troc de graines, couture).</description>
+    </item>
+    <item>
+      <title>Soirée d'information : eau et assainissement sur votre territoire (Bièvre Est)</title>
+      <link>https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/</link>
+      <guid isPermaLink="false">actus-20261125-soiree-d-information-eau-et-assainis-85de0b80dd@parlement-isere.org@20261125T1900</guid>
+      <category>Événement</category>
+      <pubDate>Mon, 16 Nov 2026 19:00:00 +0100</pubDate>
+      <description>Rendez-vous le mercredi 25 novembre 2026 de 19h00 à 20h00, Salle des mariages, Bizonnes. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service, compréhension de la facture et coûts. Bièvre Est invite les habitants.</description>
+    </item>
+    <item>
+      <title>Sortie : sous les lampadaires ! (FNE Savoie)</title>
+      <link>https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/</link>
+      <guid isPermaLink="false">actus-20261124-sortie-sous-les-lampadaires-fne-savo-0ffa049de2@parlement-isere.org@20261124T1800</guid>
+      <category>Événement</category>
+      <pubDate>Sun, 15 Nov 2026 18:00:00 +0100</pubDate>
+      <description>Rendez-vous le mardi 24 novembre 2026 de 18h00 à 19h00, Quai Verdun, Chambéry. Sortie de terrain sur la pollution lumineuse dans les rues de Chambéry, animée par FNE Savoie et le service Voirie/Électricité. Sortie reportée du 12 au 24 novembre. Tout public dès 12 ans, gratuit, réservation obligatoire.</description>
     </item>
     <item>
       <title>Soirée d'information : eau et assainissement sur votre territoire (Bièvre Est)</title>
       <link>https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/</link>
       <guid isPermaLink="false">actus-20261123-soiree-d-information-eau-et-assainis-85de0b80dd@parlement-isere.org@20261123T1900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
+      <pubDate>Sat, 14 Nov 2026 19:00:00 +0100</pubDate>
       <description>Rendez-vous le lundi 23 novembre 2026 de 19h00 à 20h00, Salle polyvalente, Colombe. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service, compréhension de la facture et coûts. Bièvre Est invite les habitants.</description>
     </item>
     <item>
@@ -205,7 +237,7 @@
       <link>https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/</link>
       <guid isPermaLink="false">actus-20261120-reunion-publique-amenagement-de-la-j-95f19a1d0b@parlement-isere.org@20261120T1730</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
+      <pubDate>Fri, 13 Nov 2026 17:30:00 +0100</pubDate>
       <description>Rendez-vous le vendredi 20 novembre 2026 de 17h30 à 18h30, Salle des fêtes, Pierre-Châtel. Réunion publique du SYMBHI et de la commune de Pierre-Châtel pour présenter le projet d'aménagement de la Jonche : protection de la route de la Preite contre les inondations et restauration de la rivière. Habitants invités.</description>
     </item>
     <item>
@@ -213,7 +245,7 @@
       <link>https://www.fne-aura.org/evenement/recherche-lynx/</link>
       <guid isPermaLink="false">actus-20261114-projection-conference-a-la-recherche-a9b9449ecb@parlement-isere.org@20261114T2000</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
+      <pubDate>Sun, 08 Nov 2026 20:00:00 +0100</pubDate>
       <description>Rendez-vous le samedi 14 novembre 2026 de 20h00 à 22h00, Salle des fêtes, Saint-Jean-d'Arvey. Projection-conférence du collectif Lynx/Loup de Savoie, animée par le naturaliste Yves Jorand, avec le documentaire « Vivre lynx » de Loïc Coat. Entrée libre.</description>
     </item>
     <item>
@@ -221,7 +253,7 @@
       <link>https://www.helloasso.com/associations/blairoudeurs-chambery/evenements/loup-biologie-ecologie-les-bases-pour-comprendre-la-bestiole</link>
       <guid isPermaLink="false">actus-20261113-conference-le-loup-biologie-et-ecolo-5c932bd61b@parlement-isere.org@20261113T1900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
+      <pubDate>Sun, 08 Nov 2026 19:00:00 +0100</pubDate>
       <description>Rendez-vous le vendredi 13 novembre 2026 de 19h00 à 21h00, Salle polyvalente, Vérel-Pragondran. Conférence du collectif Lynx/Loup animée par le naturaliste Philippe Poiré, sur la biologie et l'écologie du loup. Réservation obligatoire en ligne.</description>
     </item>
     <item>
@@ -229,144 +261,112 @@
       <link>https://www.fne-aura.org/evenement/chantier-participatif-en-chartreuse-des-plantations-pour-les-bourdons/</link>
       <guid isPermaLink="false">actus-20261110-chantier-participatif-plantations-po-d7322783f5@parlement-isere.org@20261110T0900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:17 +0100</pubDate>
+      <pubDate>Tue, 03 Nov 2026 09:00:00 +0100</pubDate>
       <description>Rendez-vous le mardi 10 novembre 2026 de 09h00 à 17h00, Le Sappey-en-Chartreuse. Chantier participatif de plantations sur des parcelles agricoles du Sappey-en-Chartreuse, pour favoriser les pollinisateurs et notamment les bourdons. Participation sur inscription auprès de FNE Isère.</description>
+    </item>
+    <item>
+      <title>Sortie nature : les gorges du Sierroz (FNE Savoie)</title>
+      <link>https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/</link>
+      <guid isPermaLink="false">actus-20261101-sortie-nature-les-gorges-du-sierroz-14bc8a659d@parlement-isere.org@20261101T1400</guid>
+      <category>Événement</category>
+      <pubDate>Tue, 27 Oct 2026 14:00:00 +0100</pubDate>
+      <description>Rendez-vous le dimanche 1 novembre 2026 de 14h00 à 16h00, Grésy-sur-Aix. Balade d'observation le long du Sierroz, à la découverte du patrimoine culturel et naturel du site classé. Dès 10 ans ; 4 € adultes, 2 € enfants, gratuit adhérents. Inscription obligatoire avant le 23 octobre à midi.</description>
     </item>
     <item>
       <title>Sortie nocturne : pollution lumineuse et lac du Bourget (FNE Savoie)</title>
       <link>https://www.fne-aura.org/evenement/la-pollution-lumineuse-et-le-lac-du-bourget/</link>
       <guid isPermaLink="false">actus-20261027-sortie-nocturne-pollution-lumineuse-2d86789fe3@parlement-isere.org@20261027T1800</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:16 +0100</pubDate>
+      <pubDate>Mon, 19 Oct 2026 18:00:00 +0100</pubDate>
       <description>Rendez-vous le mardi 27 octobre 2026 de 18h00 à 19h00, Port de Charpignat, Le Bourget-du-Lac. Sortie nocturne sur le port de Charpignat pour découvrir le compromis trouvé entre éclairage et préservation de la faune du lac du Bourget. Gratuit, inscription obligatoire.</description>
-    </item>
-    <item>
-      <title>Les Forestivités : projection du film « Le Chêne » (Bièvre Est)</title>
-      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
-      <guid isPermaLink="false">actus-20261017-les-forestivites-projection-du-film-1963b906a2@parlement-isere.org@20261017T1430</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:16 +0100</pubDate>
-      <description>Rendez-vous le samedi 17 octobre 2026 de 14h30 à 15h30, Médiathèque de la Fée Verte, Le Grand-Lemps. Projection du film documentaire « Le Chêne » à la médiathèque de la Fée Verte, dans le cadre du festival Les Forestivités. Animation proposée par Bièvre Est.</description>
-    </item>
-    <item>
-      <title>Les Forestivités : lecture Cultipouce « Promenons-nous dans les bois »</title>
-      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
-      <guid isPermaLink="false">actus-20261021-les-forestivites-lecture-cultipouce-1963b906a2@parlement-isere.org@20261021T1000</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:16 +0100</pubDate>
-      <description>Rendez-vous le mercredi 21 octobre 2026 de 10h00 à 10h20, Médiathèque de la Fée Verte, Le Grand-Lemps. Lecture Cultipouce « Promenons-nous dans les bois » à la médiathèque de la Fée Verte, dans le cadre du festival Les Forestivités.</description>
-    </item>
-    <item>
-      <title>Les Forestivités : balade commentée des milieux humides en forêt</title>
-      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
-      <guid isPermaLink="false">actus-20261023-les-forestivites-balade-commentee-de-1963b906a2@parlement-isere.org@20261023T1000</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:16 +0100</pubDate>
-      <description>Rendez-vous le vendredi 23 octobre 2026 de 10h00 à 12h00, ENS du Mas des Béroudières, Saint-Didier-de-Bizonnes. Balade commentée « À la découverte des milieux humides en forêt » à l'Espace naturel sensible du Mas des Béroudières, dans le cadre du festival Les Forestivités.</description>
     </item>
     <item>
       <title>Les Forestivités : atelier IBP Kids en forêt</title>
       <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
       <guid isPermaLink="false">actus-20261028-les-forestivites-atelier-ibp-kids-en-1963b906a2@parlement-isere.org@20261028T1430</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:16 +0100</pubDate>
+      <pubDate>Mon, 19 Oct 2026 14:30:00 +0100</pubDate>
       <description>Rendez-vous le mercredi 28 octobre 2026 de 14h30 à 16h30, Châbons. Atelier IBP Kids (indice de biodiversité potentielle) en forêt de Châbons, dans le cadre du festival Les Forestivités.</description>
+    </item>
+    <item>
+      <title>Les Forestivités : balade commentée des milieux humides en forêt</title>
+      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
+      <guid isPermaLink="false">actus-20261023-les-forestivites-balade-commentee-de-1963b906a2@parlement-isere.org@20261023T1000</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 14 Oct 2026 10:00:00 +0200</pubDate>
+      <description>Rendez-vous le vendredi 23 octobre 2026 de 10h00 à 12h00, ENS du Mas des Béroudières, Saint-Didier-de-Bizonnes. Balade commentée « À la découverte des milieux humides en forêt » à l'Espace naturel sensible du Mas des Béroudières, dans le cadre du festival Les Forestivités.</description>
+    </item>
+    <item>
+      <title>Les Forestivités : lecture Cultipouce « Promenons-nous dans les bois »</title>
+      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
+      <guid isPermaLink="false">actus-20261021-les-forestivites-lecture-cultipouce-1963b906a2@parlement-isere.org@20261021T1000</guid>
+      <category>Événement</category>
+      <pubDate>Tue, 13 Oct 2026 10:00:00 +0200</pubDate>
+      <description>Rendez-vous le mercredi 21 octobre 2026 de 10h00 à 10h20, Médiathèque de la Fée Verte, Le Grand-Lemps. Lecture Cultipouce « Promenons-nous dans les bois » à la médiathèque de la Fée Verte, dans le cadre du festival Les Forestivités.</description>
     </item>
     <item>
       <title>Webinaire : présentation du livret « Eau et Neige artificielle » (FNE)</title>
       <link>https://framaforms.org/15-octobre-webinaire-livret-eau-et-neige-artificielle-1789633804</link>
       <guid isPermaLink="false">actus-20261015-webinaire-presentation-du-livret-eau-aacc3cf253@parlement-isere.org@20261015T1800</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
+      <pubDate>Sun, 11 Oct 2026 18:00:00 +0200</pubDate>
       <description>Rendez-vous le jeudi 15 octobre 2026 de 18h00 à 19h30, En ligne. Webinaire de présentation du livret « Eau et Neige artificielle » sur la gestion quantitative de l'eau et la neige artificielle, par les salariés de FNE Savoie, Isère, Haute-Savoie et AURA. Inscription en ligne.</description>
     </item>
     <item>
-      <title>Saint-Jean-de-Maurienne : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
-      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
-      <guid isPermaLink="false">actus-20260926-saint-jean-de-maurienne-marche-du-26-4c5eab610c@parlement-isere.org@20260926T1030</guid>
+      <title>Les Forestivités : projection du film « Le Chêne » (Bièvre Est)</title>
+      <link>https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/</link>
+      <guid isPermaLink="false">actus-20261017-les-forestivites-projection-du-film-1963b906a2@parlement-isere.org@20261017T1430</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
-      <description>Rendez-vous le samedi 26 septembre 2026 de 10h30 à 11h30, Champ de foire, Saint-Jean-de-Maurienne. Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à rejoindre la marche.</description>
-    </item>
-    <item>
-      <title>Chambéry : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
-      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
-      <guid isPermaLink="false">actus-20260926-chambery-marche-du-26-septembre-pour-4c5eab610c@parlement-isere.org@20260926T1400</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
-      <description>Rendez-vous le samedi 26 septembre 2026 de 14h00 à 18h00, Parc du Verney, Chambéry. Rassemblement à 14h au parc du Verney avec animations, suivi à 16h d'une assemblée citoyenne et de 16h30 à 18h d'ateliers autogérés. FNE Savoie appelle à rejoindre la marche.</description>
+      <pubDate>Fri, 09 Oct 2026 14:30:00 +0200</pubDate>
+      <description>Rendez-vous le samedi 17 octobre 2026 de 14h30 à 15h30, Médiathèque de la Fée Verte, Le Grand-Lemps. Projection du film documentaire « Le Chêne » à la médiathèque de la Fée Verte, dans le cadre du festival Les Forestivités. Animation proposée par Bièvre Est.</description>
     </item>
     <item>
       <title>Animation « Prevento » : comprendre les risques naturels (CC de l'Oisans)</title>
       <link>https://docs.google.com/forms/d/e/1FAIpQLSelcoQKLRk_v9ikC7tbx5w9GS_3QXH_R-qwbCSIC1UBpIpRxg/viewform</link>
       <guid isPermaLink="false">actus-20261013-animation-prevento-comprendre-les-ri-a9c7c2b191@parlement-isere.org@20261013T0900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
+      <pubDate>Thu, 08 Oct 2026 09:00:00 +0200</pubDate>
       <description>Rendez-vous le mardi 13 octobre 2026 de 09h00 à 17h00, Maison de l'Oisans et du PNE, salle des Uissans. Animation ludique gratuite sur inscription autour du jeu « Prevento » pour comprendre les risques naturels, dès 15 ans, 6 participants par créneau. Cinq créneaux d'une heure : 9h, 10h30, 13h, 14h30 et 16h.</description>
-    </item>
-    <item>
-      <title>Albertville : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
-      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
-      <guid isPermaLink="false">actus-20260926-albertville-marche-du-26-septembre-p-4c5eab610c@parlement-isere.org@20260926T1400</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
-      <description>Rendez-vous le samedi 26 septembre 2026 de 14h00 à 15h00, Hôtel de ville, Albertville. Rassemblement à 14h devant l'hôtel de ville. FNE Savoie appelle à rejoindre la marche.</description>
     </item>
     <item>
       <title>6es Rencontres de l'Économie Territoriale en Oisans</title>
       <link>https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale-en-oisans/</link>
       <guid isPermaLink="false">actus-20260929-6es-rencontres-de-l-economie-territo-0df45cac52@parlement-isere.org@20260929T0900</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:15 +0100</pubDate>
+      <pubDate>Fri, 25 Sep 2026 09:00:00 +0200</pubDate>
       <description>Rendez-vous le mardi 29 septembre 2026 de 09h00 à 14h00, Foyer municipal, Le Bourg-d'Oisans. 6es Rencontres de l'Économie Territoriale en Oisans : tables rondes sur vivre et travailler en montagne et sur la formation comme levier d'attractivité, avec élus, entreprises et partenaires. Inscription en ligne.</description>
+    </item>
+    <item>
+      <title>Albertville : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
+      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
+      <guid isPermaLink="false">actus-20260926-albertville-marche-du-26-septembre-p-4c5eab610c@parlement-isere.org@20260926T1400</guid>
+      <category>Événement</category>
+      <pubDate>Tue, 22 Sep 2026 14:00:00 +0200</pubDate>
+      <description>Rendez-vous le samedi 26 septembre 2026 de 14h00 à 15h00, Hôtel de ville, Albertville. Rassemblement à 14h devant l'hôtel de ville. FNE Savoie appelle à rejoindre la marche.</description>
+    </item>
+    <item>
+      <title>Saint-Jean-de-Maurienne : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
+      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
+      <guid isPermaLink="false">actus-20260926-saint-jean-de-maurienne-marche-du-26-4c5eab610c@parlement-isere.org@20260926T1030</guid>
+      <category>Événement</category>
+      <pubDate>Mon, 21 Sep 2026 10:30:00 +0200</pubDate>
+      <description>Rendez-vous le samedi 26 septembre 2026 de 10h30 à 11h30, Champ de foire, Saint-Jean-de-Maurienne. Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à rejoindre la marche.</description>
     </item>
     <item>
       <title>Apéro bénévoles de FNE Savoie</title>
       <link>https://www.fne-aura.org/evenement/apero-benevoles-4-2-2-2-2-2-2/</link>
       <guid isPermaLink="false">actus-20260921-apero-benevoles-de-fne-savoie-66d8e53c8d@parlement-isere.org@20260921T1830</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 22:32:14 +0100</pubDate>
+      <pubDate>Thu, 17 Sep 2026 18:30:00 +0200</pubDate>
       <description>Rendez-vous le lundi 21 septembre 2026 de 18h30 à 19h30, Local FNE Savoie, Chambéry. Apéro de présentation des actions de FNE Savoie et des missions bénévoles possibles (Sentinelles, mares, appui juridique, éducation à l'environnement, tenues de stand). Échanges autour d'un apéro convivial.</description>
     </item>
     <item>
-      <title>Agora Strasbourg 2027 : Assemblée des rivières</title>
-      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
-      <guid isPermaLink="false">agora-strasbourg-2027@parlement-isere.org@20270320T0000</guid>
+      <title>Chambéry : marche du 26 septembre pour le climat, le vivant et la justice sociale</title>
+      <link>https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/</link>
+      <guid isPermaLink="false">actus-20260926-chambery-marche-du-26-septembre-pour-4c5eab610c@parlement-isere.org@20260926T1400</guid>
       <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 20:30:23 +0100</pubDate>
-      <description>Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</description>
-    </item>
-    <item>
-      <title>Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)</title>
-      <link>https://www.coursdeau.fr/</link>
-      <guid isPermaLink="false">veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 19:03:52 +0100</pubDate>
-      <description>Rendez-vous le mardi 26 janvier 2027 de 14h00 à 15h00, En ligne. Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de données topographiques et d'occupation du sol. Annoncé par le Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/2026), relayée par Civipole. Inscription en ligne, lien dans la lettre. Durée annoncée non précisée.</description>
-    </item>
-    <item>
-      <title>Formation génie végétal : Grenoble (OFB)</title>
-      <link>https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal</link>
-      <guid isPermaLink="false">veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900</guid>
-      <category>Événement</category>
-      <pubDate>Wed, 16 Dec 2026 19:03:52 +0100</pubDate>
-      <description>Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique. Inscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble. Annoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.</description>
-    </item>
-    <item>
-      <title>Présentation simulation Parlementaire</title>
-      <link>https://visio.numerique.gouv.fr/uwf-jhop-sqd</link>
-      <guid isPermaLink="false">e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900</guid>
-      <category>Événement</category>
-      <pubDate>Mon, 14 Dec 2026 18:26:42 +0100</pubDate>
-      <description>Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, En ligne. Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h. Voici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd</description>
-    </item>
-    <item>
-      <title>Conférence et échange Hydrologie Régénérative</title>
-      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
-      <guid isPermaLink="false">80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800</guid>
-      <category>Événement</category>
-      <pubDate>Fri, 11 Dec 2026 15:12:32 +0100</pubDate>
-      <description>Rendez-vous le mercredi 17 février 2027 de 18h00 à 22h00, Bar radis à Grenoble 38100.</description>
+      <pubDate>Thu, 17 Sep 2026 14:00:00 +0200</pubDate>
+      <description>Rendez-vous le samedi 26 septembre 2026 de 14h00 à 18h00, Parc du Verney, Chambéry. Rassemblement à 14h au parc du Verney avec animations, suivi à 16h d'une assemblée citoyenne et de 16h30 à 18h d'ateliers autogérés. FNE Savoie appelle à rejoindre la marche.</description>
     </item>
   </channel>
 </rss>
