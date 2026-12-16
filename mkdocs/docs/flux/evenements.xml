@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Événements du Parlement de la rivière Isère</title>
+    <link>https://parlement-isere.org/pages/documentation/agendas/</link>
+    <description>Les événements enregistrés dans les agendas du Parlement de la rivière Isère : sessions, rencontres, formations, webinaires.</description>
+    <language>fr</language>
+    <atom:link href="https://parlement-isere.org/flux/evenements.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 16 Dec 2026 20:30:23 +0100</lastBuildDate>
+    <generator>Parlement de la rivière Isère</generator>
+    <item>
+      <title>Agora Strasbourg 2027 : Assemblée des rivières</title>
+      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
+      <guid isPermaLink="false">agora-strasbourg-2027@parlement-isere.org@20270320T0000</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 16 Dec 2026 20:30:23 +0100</pubDate>
+      <description>Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</description>
+    </item>
+    <item>
+      <title>Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)</title>
+      <link>https://www.coursdeau.fr/</link>
+      <guid isPermaLink="false">veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 16 Dec 2026 19:03:52 +0100</pubDate>
+      <description>Rendez-vous le mardi 26 janvier 2027 de 14h00 à 15h00, En ligne. Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de données topographiques et d'occupation du sol. Annoncé par le Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/2026), relayée par Civipole. Inscription en ligne, lien dans la lettre. Durée annoncée non précisée.</description>
+    </item>
+    <item>
+      <title>Formation génie végétal : Grenoble (OFB)</title>
+      <link>https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal</link>
+      <guid isPermaLink="false">veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900</guid>
+      <category>Événement</category>
+      <pubDate>Wed, 16 Dec 2026 19:03:52 +0100</pubDate>
+      <description>Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique. Inscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble. Annoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.</description>
+    </item>
+    <item>
+      <title>Présentation simulation Parlementaire</title>
+      <link>https://visio.numerique.gouv.fr/uwf-jhop-sqd</link>
+      <guid isPermaLink="false">e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900</guid>
+      <category>Événement</category>
+      <pubDate>Mon, 14 Dec 2026 18:26:42 +0100</pubDate>
+      <description>Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, En ligne. Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h. Voici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd</description>
+    </item>
+    <item>
+      <title>Conférence et échange Hydrologie Régénérative</title>
+      <link>https://parlement-isere.org/pages/documentation/agendas/</link>
+      <guid isPermaLink="false">80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800</guid>
+      <category>Événement</category>
+      <pubDate>Fri, 11 Dec 2026 15:12:32 +0100</pubDate>
+      <description>Rendez-vous le mercredi 17 février 2027 de 18h00 à 22h00, Bar radis à Grenoble 38100.</description>
+    </item>
+  </channel>
+</rss>
