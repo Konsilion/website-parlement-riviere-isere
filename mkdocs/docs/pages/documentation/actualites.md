@@ -249,7 +249,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/15/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes" target="_blank" rel="noopener">
       <span class="actus-tag src-6">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E029F8CF-676B-4944-AD79-BB4A903FD58E/NW_listB/fabien-roussel-en-meeting-a-saint-martin-d-heres-quelle-chance-on-a-de-vous-avoir-vous-les-jeunes-1797377338.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Présidentielle 2027. Fabien Roussel en meeting à Saint-Martin-d’Hères : « Quelle chance, on a de vous avoir, vous les jeunes ! »</span>
+      <span class="actus-titre">Présidentielle 2027. Fabien Roussel en meeting à Saint-Martin-d’Hères : « Quelle chance on a de vous avoir, vous les jeunes ! »</span>
       <span class="actus-texte">Plus de 450 personnes ont rempli ce mardi soir la grande salle des fêtes d’Échirolles pour le “meeting agora” du candidat communiste à la présidentielle de 2027. Fabien Roussel était accompagné d’Amandine…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
