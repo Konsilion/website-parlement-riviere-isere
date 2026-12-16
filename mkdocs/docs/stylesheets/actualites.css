@@ -865,6 +865,10 @@ body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after 
     flex-direction: column;
     background: var(--aa-fond);
     border: 1px solid var(--aa-bord);
+    /* Contour des cartes du rail : #CCC comme toutes les cartes des apps
+       mkdocs (demande CEO 16/12/2026). --aa-bord reste en place pour les
+       autres éléments qui l'utilisent. */
+    border-color: #CCC;
     border-radius: 5px;
     overflow: hidden;
     text-decoration: none !important;
