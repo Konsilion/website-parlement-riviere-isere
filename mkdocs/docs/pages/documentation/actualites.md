@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/pres-de-200-kg-de-poissons-morts-apres-un-probable-acte-de-malveillance-dans-un-etang" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/98CFE8B7-665A-455A-A15B-AC579AD5129E/NW_listB/pres-de-200-kg-de-poissons-morts-apres-un-probable-acte-de-malveillance-dans-un-etang-1797424287.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Près de 200 kg de poissons morts après un « probable acte de malveillance » dans un étang</span>
+      <span class="actus-texte">Selon un communiqué diffusé par la communauté d’agglomération Porte de l’Isère (Capi), la vanne du barrage de l’étang de Saint-Quentin-Fallavier a été retrouvée anormalement ouverte ce lundi 14 décembre…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B677915-74A8-44F5-84CA-1080CD6AE283/NW_listB/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville-les-lignes-du-tramway-coupees-1797423699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -461,25 +480,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/543F6FC5-F88D-4781-AABA-028B534A2AAD/NW_listB/deux-hommes-condamnes-pour-avoir-passe-a-tabac-une-femme-a-la-sortie-d-une-boite-de-nuit-1797377661.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Deux hommes condamnés pour avoir passé à tabac une femme à la sortie d’une boîte de nuit</span>
       <span class="actus-texte">Samedi 12 décembre, les deux hommes, âgés de 25 et 23 ans, ont suivi l’ex-compagne de l’un des deux dans la rue vers 6 h avant de lui asséner des coups de poing et de pied à plusieurs reprises, notamment…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/le-chat-domestique-un-predateur-pas-comme-les-autres" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86631955-6FD9-4548-9F45-E205867CC938/NW_listB/le-chat-domestique-un-predateur-pas-comme-les-autres-1797339618.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Ici on agit | Isère. Le chat domestique, un prédateur pas comme les autres</span>
-      <span class="actus-texte">Nathalie de Lacoste, écologue et bénévole chez la Société française pour l’étude et la protection des mammifères (SFEPM), est revenue, lors d’une conférence, sur l’impact du chat domestique sur la…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
