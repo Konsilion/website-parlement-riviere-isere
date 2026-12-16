@@ -1,10 +1,15 @@
 /* Page « Agendas » : les deux agendas partagés du Parlement (les rendez-vous
-   du collectif et la veille territoriale) en cartes, avec filtre par agenda,
-   filtre de période et pagination.
+   du collectif et la veille territoriale), avec filtre par agenda, filtre de
+   période et quatre affichages :
+
+       mois     calendrier du mois (lundi → dimanche, semaines en lignes)
+       semaine  sept colonnes de jours pour une semaine
+       liste    liste chronologique groupée par mois
+       grille   cartes, comme à l'origine
 
    Ce fichier ne porte QUE ce qui est propre aux agendas : le chargement des
-   données, les deux filtres, le balisage d'une carte. Les menus déroulants et
-   la pagination viennent du socle commun des applications
+   données, les filtres, les quatre rendus, le panneau de détail. Les menus
+   déroulants et la pagination viennent du socle commun des applications
    (javascripts/grille.js) et leurs styles de stylesheets/grille.css.
 
    Les données sont un fichier statique (../data/agendas.json), écrit par
@@ -12,8 +17,9 @@
    aucun identifiant, aucun mot de passe.
 
    SÉCURITÉ : tout le contenu vient d'un calendrier, donc d'un champ libre.
-   Rien n'est écrit par `innerHTML` sauf la pagination du socle : les cartes se
-   construisent avec `createElement` et `textContent`.
+   Rien n'est écrit par `innerHTML` sauf la pagination du socle : les cartes,
+   les cases du calendrier et le panneau de détail se construisent avec
+   `createElement` et `textContent`.
 
    Sans #agendas-app dans la page, ce script ne fait rien. */
 (function () {
@@ -27,6 +33,8 @@
     var urlDonnees = script ? new URL("../data/agendas.json", script.src) : null;
 
     var grille = app.querySelector("#agendas-grille");
+    var calendrier = app.querySelector("#agendas-calendrier");
+    var detail = app.querySelector("#agendas-detail");
     var vide = app.querySelector(".agendas-vide");
     var pagination = app.querySelector("#agendas-pagination");
     var compteurNb = app.querySelector(".agendas-compteur-nb");
@@ -34,6 +42,7 @@
 
     var ddAgendas = app.querySelector("#agendas-dd-agendas");
     var ddPeriode = app.querySelector("#agendas-dd-periode");
+    var ddAffichage = app.querySelector("#agendas-dd-affichage");
 
     var G = window.KslnGrille;
     if (!G) {
@@ -42,17 +51,46 @@
     }
 
     /* Huit cartes par page : une carte d'agenda est plus haute qu'un article
-       (date, lieu, description), huit tiennent sur un écran de bureau. */
+       (date, lieu, description), huit tiennent sur un écran de bureau. La vue
+       « liste » est plus compacte, elle en montre vingt. */
     var PAR_PAGE = 8;
+    var PAR_PAGE_LISTE = 20;
+
+    /* Trois événements par case au plus : au-delà, la case annonce « + N
+       autres » et la journée entière s'ouvre dans le panneau. */
+    var MAX_PUCES = 3;
+
+    /* Un événement qui court sur plusieurs jours paraît sur CHACUN d'eux
+       (demande CEO du 16/12/2026). La borne évite qu'une faute de saisie
+       dans le calendrier (fin en 2099) ne remplisse des mois entiers. */
+    var MAX_JOURS_EVENEMENT = 366;
+
     var MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet",
         "août", "septembre", "octobre", "novembre", "décembre"];
+    var JOURS = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi",
+        "samedi"];
+    var JOURS_COURTS = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
 
+    var LIBELLES_VUE = {
+        mois: "Agenda mensuel",
+        semaine: "Agenda hebdomadaire",
+        liste: "Agenda liste",
+        grille: "Agenda grille"
+    };
+
+    var vue = "mois";
     var pageCourante = 0;
     var filtreAgenda = "";
     var periode = "avenir";
     var evenements = [];
     var agendas = [];
     var agendasParCle = {};
+
+    /* Le mois et la semaine affichés. Ils ne sont pas mémorisés d'une visite
+       à l'autre : la page s'ouvre toujours sur le mois courant. */
+    var ancreMois = null;
+    var ancreSemaine = null;
+    var dernierFocus = null;
 
     /* --- Outils --------------------------------------------------- */
 
@@ -81,7 +119,152 @@
             .filter(function (b) { return b.length > 0; });
     }
 
-    /* --- Une carte ------------------------------------------------- */
+    /* --- Dates de calendrier --------------------------------------- */
+
+    function deux(n) { return (n < 10 ? "0" : "") + n; }
+
+    function debutJour(d) {
+        var x = new Date(d.getTime());
+        x.setHours(0, 0, 0, 0);
+        return x;
+    }
+
+    function ajouterJours(d, n) {
+        var x = debutJour(d);
+        x.setDate(x.getDate() + n);
+        return x;
+    }
+
+    /* La semaine commence le lundi, comme le calendrier français. */
+    function lundiDe(d) {
+        var x = debutJour(d);
+        return ajouterJours(x, -((x.getDay() + 6) % 7));
+    }
+
+    function premierDuMois(d) { return new Date(d.getFullYear(), d.getMonth(), 1); }
+
+    function cleJour(d) {
+        return d.getFullYear() + "-" + deux(d.getMonth() + 1) + "-" + deux(d.getDate());
+    }
+
+    function jourDe(e) { return debutJour(dateDe(e)); }
+
+    function memeJour(a, b) { return cleJour(a) === cleJour(b); }
+
+    function dateLongue(d) {
+        return JOURS[d.getDay()] + " " + d.getDate() + " " + MOIS[d.getMonth()]
+            + " " + d.getFullYear();
+    }
+
+    /* Numéro de semaine ISO, affiché sur la case du lundi. */
+    function numeroSemaine(d) {
+        var cible = new Date(d.getFullYear(), d.getMonth(), d.getDate());
+        cible.setDate(cible.getDate() - ((cible.getDay() + 6) % 7) + 3);
+        var repere = new Date(cible.getFullYear(), 0, 4);
+        repere.setDate(repere.getDate() - ((repere.getDay() + 6) % 7) + 3);
+        return 1 + Math.round((cible - repere) / (7 * 86400000));
+    }
+
+    function moisMajuscule(d) {
+        var mot = MOIS[d.getMonth()];
+        return mot.charAt(0).toUpperCase() + mot.slice(1) + " " + d.getFullYear();
+    }
+
+    function titreSemaine(lundi) {
+        var fin = ajouterJours(lundi, 6);
+        if (lundi.getMonth() === fin.getMonth()) {
+            return "du " + lundi.getDate() + " au " + fin.getDate() + " "
+                + MOIS[fin.getMonth()] + " " + fin.getFullYear();
+        }
+        if (lundi.getFullYear() === fin.getFullYear()) {
+            return "du " + lundi.getDate() + " " + MOIS[lundi.getMonth()]
+                + " au " + fin.getDate() + " " + MOIS[fin.getMonth()]
+                + " " + fin.getFullYear();
+        }
+        return "du " + lundi.getDate() + " " + MOIS[lundi.getMonth()] + " "
+            + lundi.getFullYear() + " au " + fin.getDate() + " "
+            + MOIS[fin.getMonth()] + " " + fin.getFullYear();
+    }
+
+    /* Événement le plus proche d'aujourd'hui : sert à ouvrir le calendrier sur
+       un mois utile quand le mois courant est vide (les agendas publiés sont
+       souvent à venir de plusieurs semaines). */
+    function plusProche(liste) {
+        var maintenant = Date.now();
+        var retenu = null;
+        var ecart = Infinity;
+        liste.forEach(function (e) {
+            var d = Math.abs(dateDe(e).getTime() - maintenant);
+            if (d < ecart) { ecart = d; retenu = e; }
+        });
+        return retenu;
+    }
+
+    function ancresInitiales(liste) {
+        var auj = new Date();
+        var groupes = parJour(liste);
+        var proche = plusProche(liste);
+
+        ancreMois = premierDuMois(auj);
+        if (!groupes[cleJour(auj)] && proche) {
+            ancreMois = premierDuMois(jourDe(proche));
+        }
+        ancreSemaine = lundiDe(auj);
+        if (!groupes[cleJour(auj)] && proche) {
+            ancreSemaine = lundiDe(jourDe(proche));
+        }
+    }
+
+    /* Dernier jour où paraît un événement : un événement qui court sur
+       plusieurs jours tient sur chacun d'eux, dans la vue mensuelle comme
+       dans la vue hebdomadaire.
+
+       Le DTEND d'un calendrier est EXCLUSIF (du 25 au 26 mars s'écrit
+       fin = 27 mars 00:00) et une journée entière finit à minuit : on
+       retire donc une milliseconde avant de lire le jour de fin. */
+    function dernierJourDe(e) {
+        var debut = jourDe(e);
+        var fin = debutJour(new Date(dateFin(e).getTime() - 1));
+        if (fin.getTime() < debut.getTime()) { fin = debut; }
+        var borne = ajouterJours(debut, MAX_JOURS_EVENEMENT - 1);
+        if (fin.getTime() > borne.getTime()) { fin = borne; }
+        return fin;
+    }
+
+    function multiJour(e) {
+        return cleJour(dernierJourDe(e)) !== cleJour(jourDe(e));
+    }
+
+    function parJour(liste) {
+        var groupes = {};
+        liste.forEach(function (e) {
+            var jour = jourDe(e);
+            var dernier = dernierJourDe(e);
+            while (jour.getTime() <= dernier.getTime()) {
+                var k = cleJour(jour);
+                if (!groupes[k]) { groupes[k] = []; }
+                groupes[k].push(e);
+                jour = ajouterJours(jour, 1);
+            }
+        });
+        return groupes;
+    }
+
+    function horaires(e) {
+        if (e.journee) { return "Toute la journée"; }
+        if (!e.heure) { return ""; }
+        var fin = dateFin(e);
+        var finMot = e.heure_fin;
+        if (finMot && finMot !== e.heure) {
+            var autreJour = !memeJour(dateDe(e), fin);
+            return e.heure + " – " + finMot
+                + (autreJour && !multiJour(e)
+                    ? " le " + fin.getDate() + " " + MOIS[fin.getMonth()] : "");
+        }
+        return e.heure;
+    }
+
+    /* --- Une carte (vue grille) ------------------------------------ */
 
     function quand(e) {
         var date = dateDe(e);
@@ -96,21 +279,10 @@
 
     function meta(e) {
         var date = dateDe(e);
-        var fin = dateFin(e);
         var morceaux = [];
         morceaux.push(date.getDate() + " " + MOIS[date.getMonth()] + " " + date.getFullYear());
-        if (e.journee) {
-            morceaux.push("toute la journée");
-        } else if (e.heure) {
-            var heure = e.heure;
-            var heureFin = e.heure_fin;
-            var memeJour = date.toDateString() === fin.toDateString();
-            if (heureFin && heureFin !== heure) {
-                morceaux.push(heure + " – " + (memeJour ? heureFin : heureFin + " le " + fin.getDate() + " " + MOIS[fin.getMonth()]));
-            } else {
-                morceaux.push(heure);
-            }
-        }
+        var quandMeme = horaires(e);
+        if (quandMeme) { morceaux.push(quandMeme); }
         return el("span", "agendas-meta", morceaux.join(" · "));
     }
 
@@ -257,16 +429,396 @@
         });
     }
 
-    /* --- Rendu ----------------------------------------------------- */
+    /* --- Panneau de détail ----------------------------------------- */
 
-    function rendre() {
-        if (!grille) { return; }
-        var liste = visibles();
+    function viderDetail() {
+        if (!detail) { return; }
+        detail.hidden = true;
+        detail.textContent = "";
+    }
+
+    function fermerDetail() {
+        viderDetail();
+        if (dernierFocus && document.contains(dernierFocus)) {
+            try { dernierFocus.focus(); } catch (e) { /* focus refusé */ }
+        }
+        dernierFocus = null;
+    }
+
+    function boutonFermer() {
+        var bouton = el("button", "agendas-detail-fermer", "\u00d7");
+        bouton.type = "button";
+        bouton.setAttribute("aria-label", "Fermer le détail");
+        bouton.addEventListener("click", fermerDetail);
+        return bouton;
+    }
+
+    /* Le détail d'un événement, dans un panneau construit dans la page : ni
+       alerte, ni fenêtre modale, ni innerHTML. `retour` ramène à la journée
+       quand on vient de la vue « Événements du … ». */
+    function ouvrirDetail(e, retour) {
+        if (!detail) { return; }
+        if (detail.hidden) { dernierFocus = document.activeElement; }
+        detail.textContent = "";
+        detail.hidden = false;
+
+        var tete = el("div", "agendas-detail-tete");
+        var agenda = agendasParCle[e.agenda];
+        if (agenda) {
+            tete.appendChild(el("span", "agendas-etiquette", agenda.nom));
+        }
+        tete.appendChild(boutonFermer());
+        detail.appendChild(tete);
+
+        detail.appendChild(el("h3", "agendas-detail-titre", e.titre || "Événement"));
+
+        var quandTexte;
+        if (multiJour(e)) {
+            quandTexte = "du " + dateLongue(dateDe(e)) + " au "
+                + dateLongue(dernierJourDe(e));
+        } else {
+            quandTexte = dateLongue(dateDe(e));
+        }
+        var heure = horaires(e);
+        if (heure) { quandTexte += " · " + heure; }
+        detail.appendChild(el("p", "agendas-detail-quand", quandTexte));
+
+        if (e.lieu) {
+            detail.appendChild(el("p", "agendas-detail-lieu", e.lieu));
+        }
+
+        var blocs = paragraphes(e.texte);
+        var corps = el("div", "agendas-detail-texte");
+        if (blocs.length) {
+            blocs.forEach(function (bloc) { corps.appendChild(el("p", null, bloc)); });
+        } else {
+            var rien = el("p", "agendas-detail-vide");
+            rien.appendChild(el("em", null, "(aucune description dans l'agenda)"));
+            corps.appendChild(rien);
+        }
+        detail.appendChild(corps);
+
+        var actions = el("div", "agendas-detail-actions");
+        if (retour) {
+            var retourBouton = el("button", "agendas-detail-retour",
+                "Retour à la journée du " + retour.jour.getDate() + " "
+                + MOIS[retour.jour.getMonth()]);
+            retourBouton.type = "button";
+            retourBouton.addEventListener("click", function () {
+                ouvrirJour(retour.jour, retour.evts);
+            });
+            actions.appendChild(retourBouton);
+        }
+        if (e.url && /^https?:\/\//i.test(e.url)) {
+            var suite = el("a", "agendas-suite", "En savoir plus");
+            suite.href = e.url;
+            suite.target = "_blank";
+            suite.rel = "noopener";
+            actions.appendChild(suite);
+        }
+        detail.appendChild(actions);
+
+        amener(detail);
+    }
+
+    /* Les événements d'une journée, dans le même panneau : c'est ce que la case
+       d'un jour ouvre sur un téléphone, où les libellés ne tiennent pas. */
+    function ouvrirJour(jour, evts) {
+        if (!detail || !evts || !evts.length) { return; }
+        if (detail.hidden) { dernierFocus = document.activeElement; }
+        detail.textContent = "";
+        detail.hidden = false;
+
+        var tete = el("div", "agendas-detail-tete");
+        tete.appendChild(el("span", "agendas-detail-mot", "Journée"));
+        tete.appendChild(boutonFermer());
+        detail.appendChild(tete);
+
+        detail.appendChild(el("h3", "agendas-detail-titre",
+            "Événements du " + dateLongue(jour)));
+
+        var lignes = el("div", "agendas-detail-jour");
+        evts.forEach(function (evenement) {
+            var ligne = el("button", "agendas-detail-ligne");
+            ligne.type = "button";
+            ligne.appendChild(el("span", "agendas-detail-heure",
+                evenement.journee ? "journée" : (evenement.heure || "")));
+            ligne.appendChild(el("span", "agendas-detail-ligne-titre",
+                evenement.titre || ""));
+            if (evenement.lieu) {
+                ligne.appendChild(el("span", "agendas-detail-ligne-lieu", evenement.lieu));
+            }
+            ligne.addEventListener("click", function () {
+                ouvrirDetail(evenement, { jour: jour, evts: evts });
+            });
+            lignes.appendChild(ligne);
+        });
+        detail.appendChild(lignes);
+
+        amener(detail);
+    }
+
+    /* Amène le panneau à l'écran. En mode embarqué (iframe de la vitrine),
+       c'est la page hôte qui défile : G.remonter envoie le message. */
+    function amener(noeud) {
+        window.setTimeout(function () {
+            if (noeud && !noeud.hidden) { G.remonter(noeud); }
+        }, 40);
+    }
+
+    /* --- Une pastille d'événement (mois et semaine) ----------------- */
+
+    function teinteDe(cle) {
+        var rang = 0;
+        for (var i = 0; i < agendas.length; i += 1) {
+            if (agendas[i].cle === cle) { rang = i; break; }
+        }
+        return "agendas-cal-ev--t" + (rang % 3);
+    }
+
+    function puce(e, jour) {
+        var bouton = el("button", "agendas-cal-ev");
+        bouton.type = "button";
+        bouton.classList.add(teinteDe(e.agenda));
+        /* Les jours SUIVANTS d'un événement de plusieurs jours portent
+           « suite » : la date de début n'est pas répétée à chaque case. */
+        var apresDebut = jour && jour.getTime() > jourDe(e).getTime();
+        bouton.appendChild(el("span", "agendas-cal-heure",
+            apresDebut ? "suite"
+                : (e.journee ? "journée" : (e.heure || ""))));
+        bouton.appendChild(el("span", "agendas-cal-intitule", e.titre || ""));
+        var infobulle = (e.heure ? e.heure + " " : "") + (e.titre || "");
+        if (multiJour(e)) {
+            var der = dernierJourDe(e);
+            infobulle += " (du " + dateDe(e).getDate() + " "
+                + MOIS[dateDe(e).getMonth()] + " au " + der.getDate() + " "
+                + MOIS[der.getMonth()] + ")";
+        }
+        bouton.title = infobulle;
+        bouton.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            ouvrirDetail(e);
+        });
+        return bouton;
+    }
+
+    /* --- Navigation d'une vue (‹ titre ›  Aujourd'hui) -------------- */
+
+    function teteNav(titre, surPas, surAujourdhui, libellePas) {
+        var mots = libellePas || { avant: "Période précédente", apres: "Période suivante" };
+        var tete = el("div", "agendas-cal-tete");
+
+        var nav = el("div", "agendas-cal-nav");
+        var avant = el("button", "agendas-cal-fleche", "\u2039");
+        avant.type = "button";
+        avant.setAttribute("aria-label", mots.avant);
+        avant.addEventListener("click", function () { surPas(-1); });
+        nav.appendChild(avant);
+
+        nav.appendChild(el("h3", "agendas-cal-titre", titre));
+
+        var apres = el("button", "agendas-cal-fleche", "\u203a");
+        apres.type = "button";
+        apres.setAttribute("aria-label", mots.apres);
+        apres.addEventListener("click", function () { surPas(1); });
+        nav.appendChild(apres);
+        tete.appendChild(nav);
+
+        var auj = el("button", "agendas-cal-auj", "Aujourd'hui");
+        auj.type = "button";
+        auj.addEventListener("click", surAujourdhui);
+        tete.appendChild(auj);
+
+        return tete;
+    }
+
+    /* --- Vue « Agenda mensuel » ------------------------------------ */
+
+    function caseJour(d, horsMois, evts) {
+        var case_ = el("div", "agendas-cal-case");
+        case_.setAttribute("data-jour", cleJour(d));
+        if (horsMois) { case_.classList.add("agendas-cal-case--hors"); }
+        if (d.getDay() === 0 || d.getDay() === 6) {
+            case_.classList.add("agendas-cal-case--we");
+        }
+        if (memeJour(d, new Date())) {
+            case_.classList.add("agendas-cal-case--auj");
+        }
+
+        var tete = el("div", "agendas-cal-case-tete");
+        if (d.getDay() === 1) {
+            tete.appendChild(el("span", "agendas-cal-sem", "S" + numeroSemaine(d)));
+        }
+        var num = el("button", "agendas-cal-num", String(d.getDate()));
+        num.type = "button";
+        var annonce = dateLongue(d);
+        if (evts.length) {
+            annonce += ", " + evts.length + " événement" + (evts.length > 1 ? "s" : "");
+        }
+        num.setAttribute("aria-label", annonce);
+        num.addEventListener("click", function () { ouvrirJour(d, evts); });
+        tete.appendChild(num);
+        case_.appendChild(tete);
+
+        var zone = el("div", "agendas-cal-evts");
+        evts.slice(0, MAX_PUCES).forEach(function (e) {
+            zone.appendChild(puce(e, d));
+        });
+        if (evts.length > MAX_PUCES) {
+            var plus = el("button", "agendas-cal-plus",
+                "+ " + (evts.length - MAX_PUCES) + " autres");
+            plus.type = "button";
+            plus.setAttribute("aria-label", "Voir les " + evts.length
+                + " événements du " + dateLongue(d));
+            plus.addEventListener("click", function (ev) {
+                ev.stopPropagation();
+                ouvrirJour(d, evts);
+            });
+            zone.appendChild(plus);
+        }
+        case_.appendChild(zone);
+        return case_;
+    }
+
+    function afficherMois(liste) {
+        var groupes = parJour(liste);
+        var premier = ancreMois;
+        var debut = lundiDe(premier);
+        var fin = ajouterJours(lundiDe(new Date(premier.getFullYear(),
+            premier.getMonth() + 1, 0)), 6);
+
+        calendrier.textContent = "";
+        var bloc = el("div", "agendas-cal agendas-cal--mois");
+        bloc.appendChild(teteNav(moisMajuscule(premier), function (pas) {
+            ancreMois = new Date(premier.getFullYear(), premier.getMonth() + pas, 1);
+            rendre();
+        }, function () {
+            ancreMois = premierDuMois(new Date());
+            rendre();
+        }, { avant: "Mois précédent", apres: "Mois suivant" }));
+
+        var grilleMois = el("div", "agendas-cal-grille");
+        for (var j = 0; j < 7; j += 1) {
+            grilleMois.appendChild(el("div", "agendas-cal-entete",
+                JOURS_COURTS[(j + 1) % 7]));
+        }
+
+        var jour = debut;
+        while (jour.getTime() <= fin.getTime()) {
+            var evts = groupes[cleJour(jour)] || [];
+            grilleMois.appendChild(caseJour(jour, jour.getMonth() !== premier.getMonth(), evts));
+            jour = ajouterJours(jour, 1);
+        }
+        bloc.appendChild(grilleMois);
+        calendrier.appendChild(bloc);
+    }
+
+    /* --- Vue « Agenda hebdomadaire » -------------------------------- */
+
+    function afficherSemaine(liste) {
+        var groupes = parJour(liste);
+        var lundi = ancreSemaine;
+
+        calendrier.textContent = "";
+        var bloc = el("div", "agendas-cal agendas-sem");
+        bloc.appendChild(teteNav(titreSemaine(lundi), function (pas) {
+            ancreSemaine = ajouterJours(lundi, pas * 7);
+            rendre();
+        }, function () {
+            ancreSemaine = lundiDe(new Date());
+            rendre();
+        }, { avant: "Semaine précédente", apres: "Semaine suivante" }));
+
+        var jours = el("div", "agendas-sem-jours");
+        for (var i = 0; i < 7; i += 1) {
+            var d = ajouterJours(lundi, i);
+            var evts = groupes[cleJour(d)] || [];
+            var col = el("div", "agendas-sem-jour");
+            if (memeJour(d, new Date())) { col.classList.add("agendas-sem-jour--auj"); }
+
+            var tete = el("div", "agendas-sem-tete");
+            tete.appendChild(el("span", "agendas-sem-nom", JOURS[d.getDay()]));
+            tete.appendChild(el("span", "agendas-sem-num", String(d.getDate())));
+            if (d.getDate() === 1) {
+                tete.appendChild(el("span", "agendas-sem-mois", MOIS[d.getMonth()]));
+            }
+            col.appendChild(tete);
+
+            var zone = el("div", "agendas-sem-evts");
+            if (!evts.length) {
+                zone.appendChild(el("p", "agendas-sem-vide", "Rien ce jour"));
+            } else {
+                evts.forEach(function (e) {
+                    var p = puce(e, d);
+                    p.classList.add("agendas-sem-ev");
+                    zone.appendChild(p);
+                });
+            }
+            col.appendChild(zone);
+            jours.appendChild(col);
+        }
+        bloc.appendChild(jours);
+        calendrier.appendChild(bloc);
+    }
+
+    /* --- Vue « Agenda liste » --------------------------------------- */
+
+    function afficherListe(liste) {
+        var totalPages = Math.max(1, Math.ceil(liste.length / PAR_PAGE_LISTE));
+        if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
+        if (pageCourante < 0) { pageCourante = 0; }
+        var debut = pageCourante * PAR_PAGE_LISTE;
+        var tranche = liste.slice(debut, debut + PAR_PAGE_LISTE);
+
+        calendrier.textContent = "";
+        var bloc = el("div", "agendas-liste");
+
+        var moisCourant = "";
+        var section = null;
+        tranche.forEach(function (e) {
+            var d = dateDe(e);
+            var cle = d.getFullYear() + "-" + d.getMonth();
+            if (cle !== moisCourant) {
+                moisCourant = cle;
+                var titre = MOIS[d.getMonth()];
+                titre = titre.charAt(0).toUpperCase() + titre.slice(1)
+                    + " " + d.getFullYear();
+                bloc.appendChild(el("h3", "agendas-liste-mois", titre));
+                section = el("div", "agendas-liste-groupe");
+                bloc.appendChild(section);
+            }
+            var ligne = el("button", "agendas-liste-ligne");
+            ligne.type = "button";
+            var etiquetteDate = JOURS_COURTS[d.getDay()] + " " + d.getDate();
+            if (multiJour(e)) {
+                var derListe = dernierJourDe(e);
+                etiquetteDate += " au " + JOURS_COURTS[derListe.getDay()] + " "
+                    + derListe.getDate();
+            }
+            ligne.appendChild(el("span", "agendas-liste-date " + teinteDe(e.agenda),
+                etiquetteDate));
+            ligne.appendChild(el("span", "agendas-liste-heure",
+                e.journee ? "journée" : (e.heure || "")));
+            ligne.appendChild(el("span", "agendas-liste-titre", e.titre || ""));
+            ligne.appendChild(el("span", "agendas-liste-lieu", e.lieu || ""));
+            ligne.addEventListener("click", function () { ouvrirDetail(e); });
+            section.appendChild(ligne);
+        });
+        calendrier.appendChild(bloc);
+
+        if (pagination) {
+            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
+        }
+    }
+
+    /* --- Vue « Agenda grille » (cartes) ----------------------------- */
+
+    function afficherGrille(liste) {
         var totalPages = Math.max(1, Math.ceil(liste.length / PAR_PAGE));
         if (pageCourante >= totalPages) { pageCourante = totalPages - 1; }
         if (pageCourante < 0) { pageCourante = 0; }
-
         var debut = pageCourante * PAR_PAGE;
+
         grille.textContent = "";
         var fragment = document.createDocumentFragment();
         liste.slice(debut, debut + PAR_PAGE).forEach(function (e) {
@@ -274,34 +826,70 @@
         });
         grille.appendChild(fragment);
 
+        if (pagination) {
+            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
+        }
+    }
+
+    /* --- Rendu ----------------------------------------------------- */
+
+    function majCompteur(liste) {
+        if (compteurNb) { compteurNb.textContent = String(liste.length); }
+        if (!compteurMot) { return; }
+        var mot = liste.length > 1 ? "événements" : "événement";
+        if (periode === "avenir") { mot += " à venir"; }
+        else if (periode === "passes") { mot += liste.length > 1 ? " passés" : " passé"; }
+        compteurMot.textContent = mot;
+    }
+
+    function rendre() {
+        if (!grille || !calendrier) { return; }
+        var liste = visibles();
+
+        viderDetail();
+        majCompteur(liste);
+
         if (vide) {
             vide.hidden = liste.length !== 0;
             vide.textContent = periode === "passes"
                 ? "Aucun événement passé dans cet agenda."
                 : "Aucun événement à venir dans cet agenda.";
         }
-        if (compteurNb) { compteurNb.textContent = String(liste.length); }
-        if (compteurMot) {
-            var mot = "événement";
-            if (liste.length > 1) { mot = "événements"; }
-            if (periode === "avenir") { mot += " à venir"; }
-            else if (periode === "passes") { mot += liste.length > 1 ? " passés" : " passé"; }
-            compteurMot.textContent = mot;
+
+        /* Trois vues vivent dans le conteneur calendrier (mois, semaine,
+           liste), la quatrième est la grille de cartes d'origine. */
+        var avecCalendrier = (vue !== "grille");
+        calendrier.hidden = !avecCalendrier;
+        grille.hidden = avecCalendrier;
+        if (avecCalendrier) { grille.textContent = ""; }
+        else { calendrier.textContent = ""; }
+
+        /* La pagination du socle ne sert qu'aux vues qui découpent une liste
+           en pages (liste et grille) : elle est vidée partout ailleurs, sinon
+           elle resterait affichée sous un calendrier. */
+        if (pagination && (vue === "mois" || vue === "semaine")) {
+            pagination.textContent = "";
         }
-        if (pagination) {
-            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
-        }
+
+        if (vue === "mois") { afficherMois(liste); }
+        else if (vue === "semaine") { afficherSemaine(liste); }
+        else if (vue === "liste") { afficherListe(liste); }
+        else { afficherGrille(liste); }
     }
 
     function changerFiltre() {
         pageCourante = 0;
+        ancresInitiales(visibles());
         rendre();
     }
 
     function erreur(message) {
-        if (!grille) { return; }
-        grille.textContent = "";
-        grille.appendChild(el("p", "agendas-erreur", message));
+        var zone = (calendrier && !calendrier.hidden) ? calendrier : grille;
+        if (zone) {
+            zone.textContent = "";
+            zone.appendChild(el("p", "agendas-erreur", message));
+        }
+        if (grille && zone !== grille) { grille.textContent = ""; }
         if (compteurNb) { compteurNb.textContent = "0"; }
     }
 
@@ -315,7 +903,7 @@
         });
     }
 
-    var menus = G.menus([ddAgendas, ddPeriode]);
+    var menus = G.menus([ddAgendas, ddPeriode, ddAffichage]);
 
     if (ddPeriode) {
         var radios = ddPeriode.querySelectorAll("input[type=radio]");
@@ -336,6 +924,32 @@
         });
     }
 
+    /* Menu « Affichage » : quatre vues, mensuelle par défaut. Le choix n'est
+       pas mémorisé : chaque visite s'ouvre sur le mois. */
+    if (ddAffichage) {
+        var radiosVue = ddAffichage.querySelectorAll("input[type=radio]");
+        Array.prototype.forEach.call(radiosVue, function (radio) {
+            radio.addEventListener("change", function () {
+                if (!radio.checked) { return; }
+                vue = radio.value;
+                var resume = ddAffichage.querySelector(".actus-dd-resume");
+                if (resume) { resume.textContent = LIBELLES_VUE[vue] || ""; }
+                ddAffichage.querySelector(".actus-dd-toggle")
+                    .classList.toggle("actif", vue !== "mois");
+                pageCourante = 0;
+                rendre();
+                menus.fermerTout();
+            });
+        });
+    }
+
+    /* Échap referme le panneau de détail, comme il referme un menu. */
+    document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && detail && !detail.hidden) {
+            fermerDetail();
+        }
+    });
+
     /* --- Démarrage -------------------------------------------------- */
 
     if (!urlDonnees) {
@@ -343,9 +957,11 @@
         return;
     }
 
-    if (grille) {
-        grille.appendChild(el("p", "agendas-attente", "Chargement des agendas…"));
+    if (calendrier) {
+        calendrier.hidden = false;
+        calendrier.appendChild(el("p", "agendas-attente", "Chargement des agendas…"));
     }
+    if (grille) { grille.hidden = true; }
 
     /* `no-cache` : GitHub Pages sert le JSON avec un cache de 10 minutes, ce
        qui s'ajoute au délai du build. */
@@ -369,6 +985,7 @@
         });
 
         construireMenu();
+        ancresInitiales(visibles());
         rendre();
     }).catch(function () {
         erreur("Les agendas n'ont pas pu être chargés.");

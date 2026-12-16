@@ -28,17 +28,25 @@ hide:
         <label class="actus-dd-opt"><input type="radio" name="agendas-periode" value="tout"><span>Tout</span></label>
       </div>
     </div>
+    <div class="actus-dd actus-dd--affichage agendas-dd--affichage" id="agendas-dd-affichage">
+      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="agendas-dd-affichage-menu">
+        <span>Affichage</span>
+        <span class="actus-dd-resume">Agenda mensuel</span>
+        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="actus-dd-menu" id="agendas-dd-affichage-menu" hidden>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="mois" checked><span>Agenda mensuel</span></label>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="semaine"><span>Agenda hebdomadaire</span></label>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="liste"><span>Agenda liste</span></label>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="grille"><span>Agenda grille</span></label>
+      </div>
+    </div>
     <p class="actus-compteur"><span class="agendas-compteur-nb">—</span> <span class="agendas-compteur-mot">événements à venir</span></p>
   </div>
 
+  <div class="agendas-calendrier" id="agendas-calendrier"></div>
   <div class="actus-grid agendas-grid" id="agendas-grille" aria-live="polite"></div>
   <p class="actus-vide agendas-vide" hidden>Aucun événement ne correspond à ces filtres.</p>
   <nav id="agendas-pagination" class="actus-pagination" aria-label="Pagination des agendas"></nav>
-
-  <details class="actus-info">
-    <summary>D'où viennent ces agendas</summary>
-    <p>Les deux agendas sont tenus par les membres du Parlement dans le nuage du collectif, dans l'application Agenda. Cette page les recopie telle quelle, <strong>une fois par quart d'heure</strong> : un événement ajouté dans le nuage paraît ici au bout de quelques minutes.</p>
-    <p>Les événements récurrents (tous les mois, chaque mardi…) sont dépliés : chaque date apparaît séparément. Un événement annulé dans le nuage disparaît de cette page.</p>
-    <p>Les agendas contiennent aussi des notes de travail. Seuls le titre, la date, le lieu, la description et le lien d'un événement sont publiés ici, et les messages recopiés par erreur (adresses, formules de politesse) sont retirés automatiquement.</p>
-  </details>
+  <section class="agendas-detail" id="agendas-detail" aria-live="polite" hidden></section>
 </div>
