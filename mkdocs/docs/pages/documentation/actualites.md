@@ -152,9 +152,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B677915-74A8-44F5-84CA-1080CD6AE283/NW_listB/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville-les-lignes-du-tramway-coupees-1797423699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Un piéton heurté par un véhicule utilitaire dans le centre-ville : les lignes du tramway coupées</span>
-      <span class="actus-texte">Les lignes du tramway ont été coupées ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d'un accident survenu à l'angle de la rue Lafayette et la rue de la République peu…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B677915-74A8-44F5-84CA-1080CD6AE283/NW_listB/une-passante-de-80-ans-heurtee-par-un-vehicule-utilitaire-dans-le-centre-ville-les-lignes-du-tramway-coupees-1797423699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Une passante de 80 ans heurtée par un véhicule utilitaire dans le centre-ville : les lignes du tramway coupées</span>
+      <span class="actus-texte">Les lignes du tramway ont été coupées ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d'un accident survenu à l'angle de la rue Lafayette et de la rue Raoul Blanchard…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
