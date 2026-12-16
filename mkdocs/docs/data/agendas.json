@@ -1,25 +1,25 @@
 {
- "genere": "2026-12-16T19:16:43+01:00",
- "total": 4,
+ "genere": "2026-12-16T20:35:08+01:00",
+ "total": 5,
  "agendas": [
   {
-   "cle": "parlement-de-la-riviere-isere",
-   "nom": "Parlement de la rivière Isère",
+   "cle": "evenements-internes",
+   "nom": "Événements internes",
    "description": "Les rendez-vous du Parlement : sessions, réunions des commissions, rencontres publiques.",
    "logo": "/media/logo-parlement-isere.png",
    "total": 2
   },
   {
-   "cle": "veille-territoriale",
-   "nom": "Veille territoriale",
+   "cle": "evenements-externes",
+   "nom": "Événements externes",
    "description": "Les rendez-vous de l'eau et des rivières repérés par le Parlement : formations, webinaires, rencontres des acteurs du territoire.",
    "logo": "",
-   "total": 2
+   "total": 3
   }
  ],
  "evenements": [
   {
-   "agenda": "parlement-de-la-riviere-isere",
+   "agenda": "evenements-internes",
    "titre": "Présentation simulation Parlementaire",
    "debut": "2027-01-22T19:00+01:00",
    "fin": "2027-01-22T20:00+01:00",
@@ -38,7 +38,7 @@
    "uid": "e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900"
   },
   {
-   "agenda": "veille-territoriale",
+   "agenda": "evenements-externes",
    "titre": "Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)",
    "debut": "2027-01-26T14:00+01:00",
    "fin": "2027-01-26T15:00+01:00",
@@ -57,7 +57,7 @@
    "uid": "veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400"
   },
   {
-   "agenda": "parlement-de-la-riviere-isere",
+   "agenda": "evenements-internes",
    "titre": "Conférence et échange Hydrologie Régénérative",
    "debut": "2027-02-17T18:00+01:00",
    "fin": "2027-02-17T22:00+01:00",
@@ -76,7 +76,7 @@
    "uid": "80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800"
   },
   {
-   "agenda": "veille-territoriale",
+   "agenda": "evenements-externes",
    "titre": "Formation génie végétal : Grenoble (OFB)",
    "debut": "2027-03-09T09:00+01:00",
    "fin": "2027-03-11T17:00+01:00",
@@ -93,6 +93,25 @@
    "texte": "Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique.\n\nInscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble.\n\nAnnoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.",
    "url": "https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal",
    "uid": "veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900"
+  },
+  {
+   "agenda": "evenements-externes",
+   "titre": "Agora Strasbourg 2027 : Assemblée des rivières",
+   "debut": "2027-03-20T00:00+01:00",
+   "fin": "2027-04-16T00:00+02:00",
+   "jour": "2027-03-20",
+   "journee": true,
+   "heure": "",
+   "heure_fin": "",
+   "jour_semaine": "samedi",
+   "jour_numero": 20,
+   "mois": "mars",
+   "mois_long": "mars",
+   "annee": 2027,
+   "lieu": "Strasbourg",
+   "texte": "Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.",
+   "url": "",
+   "uid": "agora-strasbourg-2027@parlement-isere.org@20270320T0000"
   }
  ]
 }
