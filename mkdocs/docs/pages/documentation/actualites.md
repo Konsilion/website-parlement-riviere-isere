@@ -73,6 +73,44 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Séjour intergé 2027</span>
+      <span class="actus-texte">Pour les prochaines vacances d'hiver, les accueils de loisirs de Saint-Marcellin Vercors Isère communauté propose un séjour à la montagne "intergé". Un séjour "intergé" mêle plusieurs générations, de 7 à…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/ils-se-souviennent-de-ginette-kolinka-elle-a-donne-une-voix-a-l-indicible" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B0A55FAC-8DFB-41AE-A7B7-C1ABF39DED00/NW_listB/ils-se-souviennent-de-ginette-kolinka-elle-a-donne-une-voix-a-l-indicible-1797425838.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Marcellin. Ils se souviennent de Ginette Kolinka : « Elle a donné une voix à l’indicible »</span>
+      <span class="actus-texte">À Saint-Marcellin, le décès de Ginette Kolinka, survenu le 9 décembre à l’âge de 101 ans, a eu une résonance particulière. Cette survivante du camp d’Auschwitz-Birkenau était venue témoigner à trois…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/pres-de-200-kg-de-poissons-morts-apres-un-probable-acte-de-malveillance-dans-un-etang" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -117,25 +155,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D8337F19-B072-4572-BB64-0081306BBA59/NW_listB/le-nouveau-cru-du-flocon-vert-est-sorti-avec-une-premiere-historique-et-des-nouveautes-1797415366.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Le nouveau cru du Flocon vert est sorti avec une première historique et des nouveautés</span>
       <span class="actus-texte">L’association Mountain Riders a dévoilé, ce mercredi 15 décembre, la nouvelle promotion du Flocon vert. Lancée il y a une dizaine d’années, cette démarche « accompagne les destinations de montagne dans…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Prochains passages des déchèterie et ressourcerie mobiles</span>
-      <span class="actus-texte">Saint-Marcellin Vercors Isère Communauté propose un service de déchèterie mobile, ce dispositif est constitué d'un camion et d'une remorque équipée de conteneurs de tri. Sur place, il se transforme en une…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -342,9 +361,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/les-faits-ne-sont-pas-prescrits-la-justice-demande-de-reexaminer-une-plainte-pour-viol-contre-patrick-bruel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E45EA586-9493-42D3-A694-2F5813B46EED/NW_listB/les-faits-ne-sont-pas-prescrits-la-justice-demande-de-reexaminer-une-plainte-pour-un-viol-qui-aurait-ete-commis-a-grenoble-en-2000-1797411869.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Affaire Patrick Bruel. « Les faits ne sont pas prescrits » : la justice demande de réexaminer une plainte pour un viol qui aurait été commis à Grenoble en 2000</span>
-      <span class="actus-texte">La cour d'appel de Versailles a demandé ce mercredi aux juges d'instruction de poursuivre leurs investigations sur une plainte pour viol visant Patrick Bruel, concernant des faits présumés remontant à 2000.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E45EA586-9493-42D3-A694-2F5813B46EED/NW_listB/les-faits-ne-sont-pas-prescrits-une-plainte-pour-viol-a-grenoble-contre-patrick-bruel-sera-reexaminee-1797411869.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Justice. « Les faits ne sont pas prescrits » : une plainte pour viol à Grenoble contre Patrick Bruel sera réexaminée</span>
+      <span class="actus-texte">La cour d'appel de Versailles a demandé ce mercredi aux juges d'instruction de poursuivre leurs investigations sur une plainte pour viol visant Patrick Bruel, concernant des faits présumés remontant à 2000…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -416,6 +435,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D651D90C-22F8-427A-BC16-1475A5088F79/NW_listB/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar-1797356464.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auto. Roi du championnat de France des rallyes, Yoann Bonato va s'attaquer au Dakar</span>
+      <span class="actus-texte">Le pilote des 2 Alpes Yoann Bonato, récent champion de France asphalte des rallyes pour la septième fois, va disputer son premier Dakar (rallye-raid, 9-23 janvier au Maroc) au volant d’un Taurus de…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-grenoble-l-ancien-hotel-des-postes-a-chavant-est-a-vendre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CA52DE41-88FA-4F6E-9DAA-4E2748B1C3F3/NW_listB/l-ancien-hotel-des-postes-a-chavant-est-a-vendre-1797362659.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -435,49 +473,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/massa-cela-ne-sert-a-rien-de-se-faire-des-films" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44DD656D-9395-4991-9EC8-520730C3059E/NW_listB/le-xv-de-france-et-la-coupe-du-monde-sa-saison-avec-clermont-les-confessions-de-barnabe-massa-1797349165.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Top 14. Le XV de France et la Coupe du monde, sa saison avec Clermont : les confessions de Barnabé Massa</span>
-      <span class="actus-texte">Devenu un élément clé de l’ASM Clermont-Auvergne, Barnabé Massa poursuit son ascension. Le talonneur drômois (une sélection avec les Bleus) évoque ses premiers pas avec le XV de France. Toujours un de ses…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-je-rogne-un-peu-sur-ma-marge-ces-boulangeries-qui-conservent-la-baguette-a-1-coute-que-coute" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/331F08A3-B826-4664-A7CE-C429FBD4D51C/NW_listB/je-rogne-un-peu-sur-ma-marge-ces-boulangeries-qui-conservent-la-baguette-a-1-coute-que-coute-1797367648.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Je rogne un peu sur ma marge » : ces boulangeries qui conservent la baguette à 1 € coûte que coûte</span>
       <span class="actus-texte">Les boulangeries qui proposent la baguette à 1 euro sont de plus en plus rares dans le Nord-Isère. Celles qui y parviennent rognent sur leurs marges ou misent sur d’autres pains pour pouvoir maintenir ce…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-grenoble-deux-hommes-condamnes-pour-avoir-passe-a-tabac-une-femme-a-la-sortie-d-une-boite-de-nuit" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/543F6FC5-F88D-4781-AABA-028B534A2AAD/NW_listB/deux-hommes-condamnes-pour-avoir-passe-a-tabac-une-femme-a-la-sortie-d-une-boite-de-nuit-1797377661.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Deux hommes condamnés pour avoir passé à tabac une femme à la sortie d’une boîte de nuit</span>
-      <span class="actus-texte">Samedi 12 décembre, les deux hommes, âgés de 25 et 23 ans, ont suivi l’ex-compagne de l’un des deux dans la rue vers 6 h avant de lui asséner des coups de poing et de pied à plusieurs reprises, notamment…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
