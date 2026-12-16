@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20260929-6es-rencontres-de-l-economie-territo-0df45cac52@parlemen
+ t-isere.org@20260929T0900
+DTSTAMP:20260929T070000Z
+DTSTART:20260929T070000Z
+DTEND:20260929T120000Z
+SUMMARY:6es Rencontres de l'Économie Territoriale en Oisans
+LOCATION:Foyer municipal\, Le Bourg-d'Oisans
+DESCRIPTION:6es Rencontres de l'Économie Territoriale en Oisans : tables r
+ ondes sur vivre et travailler en montagne et sur la formation comme levier
+  d'attractivité\, avec élus\, entreprises et partenaires. Inscription en
+  ligne.
+URL:https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale
+ -en-oisans/
+END:VEVENT
+END:VCALENDAR

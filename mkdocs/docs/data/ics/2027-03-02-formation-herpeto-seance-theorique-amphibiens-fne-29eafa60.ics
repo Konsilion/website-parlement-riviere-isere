@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270302-formation-herpeto-seance-theorique-a-58b89b17ac@parlemen
+ t-isere.org@20270302T1830
+DTSTAMP:20270302T173000Z
+DTSTART:20270302T173000Z
+DTEND:20270302T203000Z
+SUMMARY:Formation herpéto – Séance théorique amphibiens (FNE Isère)
+LOCATION:MNEI\, Grenoble
+DESCRIPTION:Séance théorique consacrée aux amphibiens dans le cadre de l
+ a formation d'initiation à l'herpétologie de FNE Isère. L'inscription e
+ ngage à suivre les deux séances théoriques et au moins deux sorties de 
+ terrain. 110 € adhérents.
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles
+END:VEVENT
+END:VCALENDAR

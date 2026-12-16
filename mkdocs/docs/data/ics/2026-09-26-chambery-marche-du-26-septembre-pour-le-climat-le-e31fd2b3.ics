@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20260926-chambery-marche-du-26-septembre-pour-4c5eab610c@parlemen
+ t-isere.org@20260926T1400
+DTSTAMP:20260926T120000Z
+DTSTART:20260926T120000Z
+DTEND:20260926T160000Z
+SUMMARY:Chambéry : marche du 26 septembre pour le climat\, le vivant et la
+  justice sociale
+LOCATION:Parc du Verney\, Chambéry
+DESCRIPTION:Rassemblement à 14h au parc du Verney avec animations\, suivi 
+ à 16h d'une assemblée citoyenne et de 16h30 à 18h d'ateliers autogéré
+ s. FNE Savoie appelle à rejoindre la marche.
+URL:https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoind
+ re-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justic
+ e-sociale/
+END:VEVENT
+END:VCALENDAR

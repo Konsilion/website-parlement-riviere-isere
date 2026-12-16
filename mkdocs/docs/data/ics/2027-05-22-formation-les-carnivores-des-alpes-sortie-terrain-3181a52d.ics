@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270522-formation-les-carnivores-des-alpes-s-74997d52ee@parlemen
+ t-isere.org@20270522T0900
+DTSTAMP:20270522T070000Z
+DTSTART:20270522T070000Z
+DTEND:20270522T140000Z
+SUMMARY:Formation « Les carnivores des Alpes » – Sortie terrain (FNE Is
+ ère)
+LOCATION:Belledonne
+DESCRIPTION:Sortie terrain de la formation « Les carnivores des Alpes » d
+ e FNE Isère et de l'Observatoire des carnivores alpins\, en Belledonne. L
+ 'inscription engage à participer aux deux séances\, avec la soirée thé
+ orique du 18 mai à Grenoble. 110 € adhérents.
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/formation-les-carnivores-des-alpes
+END:VEVENT
+END:VCALENDAR

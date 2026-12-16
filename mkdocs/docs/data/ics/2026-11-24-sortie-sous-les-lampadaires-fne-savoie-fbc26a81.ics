@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261124-sortie-sous-les-lampadaires-fne-savo-0ffa049de2@parlemen
+ t-isere.org@20261124T1800
+DTSTAMP:20261124T170000Z
+DTSTART:20261124T170000Z
+DTEND:20261124T180000Z
+SUMMARY:Sortie : sous les lampadaires ! (FNE Savoie)
+LOCATION:Quai Verdun\, Chambéry
+DESCRIPTION:Sortie de terrain sur la pollution lumineuse dans les rues de C
+ hambéry\, animée par FNE Savoie et le service Voirie/Électricité. Sort
+ ie reportée du 12 au 24 novembre. Tout public dès 12 ans\, gratuit\, ré
+ servation obligatoire.
+URL:https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/
+END:VEVENT
+END:VCALENDAR

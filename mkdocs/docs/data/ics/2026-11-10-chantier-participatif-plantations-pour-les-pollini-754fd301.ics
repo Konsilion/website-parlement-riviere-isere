@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261110-chantier-participatif-plantations-po-d7322783f5@parlemen
+ t-isere.org@20261110T0900
+DTSTAMP:20261110T080000Z
+DTSTART:20261110T080000Z
+DTEND:20261110T160000Z
+SUMMARY:Chantier participatif : plantations pour les pollinisateurs en Char
+ treuse (FNE Isère)
+LOCATION:Le Sappey-en-Chartreuse
+DESCRIPTION:Chantier participatif de plantations sur des parcelles agricole
+ s du Sappey-en-Chartreuse\, pour favoriser les pollinisateurs et notamment
+  les bourdons. Participation sur inscription auprès de FNE Isère.
+URL:https://www.fne-aura.org/evenement/chantier-participatif-en-chartreuse-
+ des-plantations-pour-les-bourdons/
+END:VEVENT
+END:VCALENDAR

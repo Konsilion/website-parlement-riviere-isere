@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270308-formation-les-oiseaux-forestiers-ini-9d512bf746@parlemen
+ t-isere.org@20270308T1830
+DTSTAMP:20270308T173000Z
+DTSTART:20270308T173000Z
+DTEND:20270308T203000Z
+SUMMARY:Formation « Les oiseaux forestiers » – Initiation à l'ornithol
+ ogie (FNE Isère)
+LOCATION:MNEI\, Grenoble
+DESCRIPTION:Séance théorique de la formation FNE Isère « Les oiseaux fo
+ restiers » (salle Orchidée de la MNEI) \; séance de terrain le samedi 2
+ 0 mars de 8h30 à 14h. Limitée à 12 participants\, l'inscription engage 
+ aux deux séances. 60 € adhérents.
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/formation-initiation-a-l-ornithologie-oiseaux-forestiers-2-2
+END:VEVENT
+END:VCALENDAR

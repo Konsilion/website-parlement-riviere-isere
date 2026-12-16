@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261101-sortie-nature-les-gorges-du-sierroz-14bc8a659d@parlement
+ -isere.org@20261101T1400
+DTSTAMP:20261101T130000Z
+DTSTART:20261101T130000Z
+DTEND:20261101T150000Z
+SUMMARY:Sortie nature : les gorges du Sierroz (FNE Savoie)
+LOCATION:Grésy-sur-Aix
+DESCRIPTION:Balade d'observation le long du Sierroz\, à la découverte du 
+ patrimoine culturel et naturel du site classé. Dès 10 ans \; 4 € adult
+ es\, 2 € enfants\, gratuit adhérents. Inscription obligatoire avant le 
+ 23 octobre à midi.
+URL:https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/
+END:VEVENT
+END:VCALENDAR

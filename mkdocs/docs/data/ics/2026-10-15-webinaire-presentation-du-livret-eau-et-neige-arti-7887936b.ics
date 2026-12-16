@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261015-webinaire-presentation-du-livret-eau-aacc3cf253@parlemen
+ t-isere.org@20261015T1800
+DTSTAMP:20261015T160000Z
+DTSTART:20261015T160000Z
+DTEND:20261015T173000Z
+SUMMARY:Webinaire : présentation du livret « Eau et Neige artificielle »
+  (FNE)
+LOCATION:En ligne
+DESCRIPTION:Webinaire de présentation du livret « Eau et Neige artificiel
+ le » sur la gestion quantitative de l'eau et la neige artificielle\, par 
+ les salariés de FNE Savoie\, Isère\, Haute-Savoie et AURA. Inscription e
+ n ligne.
+URL:https://framaforms.org/15-octobre-webinaire-livret-eau-et-neige-artific
+ ielle-1789633804
+END:VEVENT
+END:VCALENDAR

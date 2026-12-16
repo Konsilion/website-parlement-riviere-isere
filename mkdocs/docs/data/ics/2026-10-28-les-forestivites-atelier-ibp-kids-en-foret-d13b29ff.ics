@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261028-les-forestivites-atelier-ibp-kids-en-1963b906a2@parlemen
+ t-isere.org@20261028T1430
+DTSTAMP:20261028T133000Z
+DTSTART:20261028T133000Z
+DTEND:20261028T153000Z
+SUMMARY:Les Forestivités : atelier IBP Kids en forêt
+LOCATION:Châbons
+DESCRIPTION:Atelier IBP Kids (indice de biodiversité potentielle) en forê
+ t de Châbons\, dans le cadre du festival Les Forestivités.
+URL:https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivit
+ es/
+END:VEVENT
+END:VCALENDAR

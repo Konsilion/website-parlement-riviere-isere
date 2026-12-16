@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261130-journee-interassociative-eau-montagn-4991040a6e@parlemen
+ t-isere.org@20261130T0915
+DTSTAMP:20261130T081500Z
+DTSTART:20261130T081500Z
+DTEND:20261130T160000Z
+SUMMARY:Journée interassociative eau\, montagne et aménagement (FNE AURA)
+LOCATION:Maison de la nature et de l'environnement\, Grenoble
+DESCRIPTION:Journée de travail des réseaux eau\, montagne et aménagement
+  du territoire de FNE Auvergne-Rhône-Alpes. Réservée aux adhérents et 
+ membres des associations \; inscription obligatoire\, événement complet.
+URL:https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/
+END:VEVENT
+END:VCALENDAR

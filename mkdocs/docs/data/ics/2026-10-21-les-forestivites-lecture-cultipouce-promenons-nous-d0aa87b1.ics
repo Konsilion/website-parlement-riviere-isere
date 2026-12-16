@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261021-les-forestivites-lecture-cultipouce-1963b906a2@parlement
+ -isere.org@20261021T1000
+DTSTAMP:20261021T080000Z
+DTSTART:20261021T080000Z
+DTEND:20261021T082000Z
+SUMMARY:Les Forestivités : lecture Cultipouce « Promenons-nous dans les b
+ ois »
+LOCATION:Médiathèque de la Fée Verte\, Le Grand-Lemps
+DESCRIPTION:Lecture Cultipouce « Promenons-nous dans les bois » à la mé
+ diathèque de la Fée Verte\, dans le cadre du festival Les Forestivités.
+URL:https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivit
+ es/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270106-soiree-jeux-de-fne-isere-19f3219eda@parlement-isere.org@
+ 20270106T1830
+DTSTAMP:20270106T173000Z
+DTSTART:20270106T173000Z
+DTEND:20270106T193000Z
+SUMMARY:Soirée jeux de FNE Isère
+LOCATION:Maison de la Nature\, Grenoble
+DESCRIPTION:Soirée jeux de FNE Isère : Coexistence (sports de montagne et
+  biodiversité)\, Au fil de l'eau (truite fario) et Ecopole (enjeux du ter
+ ritoire métropolitain). Inscription demandée via le formulaire en ligne.
+URL:https://forms.gle/4TdqBRbztPY2UBZs9
+END:VEVENT
+END:VCALENDAR

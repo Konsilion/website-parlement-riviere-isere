@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261114-projection-conference-a-la-recherche-a9b9449ecb@parlemen
+ t-isere.org@20261114T2000
+DTSTAMP:20261114T190000Z
+DTSTART:20261114T190000Z
+DTEND:20261114T210000Z
+SUMMARY:Projection-conférence : à la recherche du lynx boréal (FNE Savoi
+ e)
+LOCATION:Salle des fêtes\, Saint-Jean-d'Arvey
+DESCRIPTION:Projection-conférence du collectif Lynx/Loup de Savoie\, anim
+ ée par le naturaliste Yves Jorand\, avec le documentaire « Vivre lynx »
+  de Loïc Coat. Entrée libre.
+URL:https://www.fne-aura.org/evenement/recherche-lynx/
+END:VEVENT
+END:VCALENDAR
