@@ -74,6 +74,63 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACD345B4-A4E0-491F-AFC2-F34CD28640EC/NW_listB/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement-1797454784.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Pont-Évêque | Vienne. Pour ses 80 ans, l’entreprise Bonneau multiplie les projets de développement</span>
+      <span class="actus-texte">L’entreprise, qui emploie une trentaine de salariés, devrait déménager dans ses futurs locaux à Pont-Évêque l’été prochain.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2E9FD9D3-09D2-40FC-A358-7438737A939D/NW_listB/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires-1797454783.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. MaPrimeRénov’, concurrence… La Capeb remet sa propre proposition de loi aux parlementaires</span>
+      <span class="actus-texte">Alors que le budget de loi de finances pourrait être adopté par l’Assemblée nationale ce vendredi 18 décembre, la Confédération de l’artisanat et des petites entreprises du bâtiment (Capeb) a donné…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-ii-entre-formation-et-ambition" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/43401959-E496-4B2C-9D6D-D073E00360EE/NW_listB/on-prend-de-plus-en-plus-de-plaisir-deuxieme-au-classement-quel-bilan-de-la-premiere-partie-de-saison-de-la-reserve-du-gf38-1797453581.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Régional 1. « On prend de plus en plus de plaisir » : deuxième au classement, quel bilan de la première partie de saison de la réserve du GF38 ?</span>
+      <span class="actus-texte">La réserve du GF38 a terminé sa première partie de saison en fanfare, avec un net succès contre Craponne (3-0). C’est aussi un quatrième succès consécutif pour le groupe. Les Grenoblois restent déterminés…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/societe-animaux-empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D962224-FA13-4EF4-9B15-E5D1DAB2910D/NW_listB/empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique-1797450972.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -250,63 +307,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/14AA9F8B-A89D-4872-A074-69BA9DA10E37/NW_listB/le-gf38-en-deplacement-le-fc-annecy-et-l-asse-a-domicile-la-programmation-de-la-21e-journee-est-tombee-1797443487.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football - Ligue 2. Le GF38 en déplacement, le FC Annecy et l’ASSE à domicile : la programmation de la 21e journée est tombée</span>
       <span class="actus-texte">Les supporters des clubs de la région auront plusieurs rendez-vous à cocher dans leur agenda. La programmation de la 21e journée de Ligue 2, dévoilée par la LFP, réserve en effet trois affiches au Grenoble…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/son-retour-au-club-la-saison-actuelle-avec-la-n3-en-ligne-de-mire-les-confidences-de-l-entraineur-du-sopcc-jimmy-dumortier" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6669E837-A4F6-45C0-9B2A-5E90A4BD857A/NW_listB/son-retour-au-club-la-saison-actuelle-avec-la-n3-en-ligne-de-mire-les-confidences-de-l-entraineur-du-sopcc-jimmy-dumortier-1797442449.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Basket-ball - Prénationale masculine. Son retour au club, la saison actuelle avec la N3 en ligne de mire... les confidences de l'entraîneur du SOPCC Jimmy Dumortier</span>
-      <span class="actus-texte">Coach du SOPCC jusqu’en 2018, Jimmy Dumortier est revenu sur le banc pontois en 2025 pour aider le club à se reconstruire après sa rétrogradation. Le début de saison en Prénationale est réussi, avec une…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/guillaume-cizeron-et-laurence-fournier-beaudry-forfaits-pour-les-championnats-de-france-a-vaujany" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2B0FF80E-8386-4006-B094-06B246920973/NW_listB/guillaume-cizeron-et-laurence-fournier-beaudry-forfaits-pour-les-championnats-de-france-a-vaujany-1797452919.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique. Guillaume Cizeron et Laurence Fournier Beaudry forfaits pour les championnats de France à Vaujany</span>
-      <span class="actus-texte">Ils étaient attendus sur la glace de Vaujany après leur médaille d’or à la finale du Grand Prix à Chongqing, en Chine, la semaine dernière, mais ils ne seront pas sur la piste iséroise. Le couple Laurence…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/isere-la-tour-du-pin-gael-delattre-nouveau-visage-a-la-tete-des-services-de-la-ville" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BD78411F-9198-4915-AA88-0E0FCCF5633D/NW_listB/gael-delattre-nouveau-visage-a-la-tete-des-services-de-la-ville-1797445343.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">La Tour-du-Pin. Gaël Delattre, nouveau visage à la tête des services de la Ville</span>
-      <span class="actus-texte">Arrivé en 2023 comme directeur général adjoint, Gaël Delattre vient de prendre la tête des services municipaux de La Tour-du-Pin. Désormais habitant de la commune, le quadragénaire succède à Géraldine…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
