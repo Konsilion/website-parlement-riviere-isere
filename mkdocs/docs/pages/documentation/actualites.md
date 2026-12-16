@@ -648,7 +648,7 @@ hide:
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Présentation simulation Parlementaire</span>
-      <span class="actus-texte">Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, En ligne. Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h. Voici le lien…</span>
+      <span class="actus-texte">Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, https://visio.numerique.gouv.fr/uwf-jhop-sqd. Présentation des résultats intermédiaires de la simulation parlementaire. Vendredi 22 janvier 2027…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
