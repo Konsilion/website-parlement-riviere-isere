@@ -93,6 +93,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/isere-linh-a-l-auditorium-de-grenoble-le-18-decembre-longtemps-je-croyais-que-la-chanson-etait-un-reve-lointain" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA8AF4D5-7F9B-4843-90FD-781D7A85C973/NW_listB/je-suis-passee-des-concerts-dans-les-bars-aux-zeniths-pleins-a-craquer-linh-se-confie-avant-son-concert-a-grenoble-1797428220.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Je suis passée des concerts dans les bars aux Zéniths pleins à craquer » : Linh se confie avant son concert à Grenoble</span>
+      <span class="actus-texte">Après le succès du titre « Je pense à vous », Linh a sorti son premier album Boîte à musique en octobre dernier.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/ils-se-souviennent-de-ginette-kolinka-elle-a-donne-une-voix-a-l-indicible" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B0A55FAC-8DFB-41AE-A7B7-C1ABF39DED00/NW_listB/ils-se-souviennent-de-ginette-kolinka-elle-a-donne-une-voix-a-l-indicible-1797425838.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -418,8 +437,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/il-ambitionnait-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8A83798D-BFC5-4CF5-A22F-96358E4EDFC0/NW_listB/il-ambitionnait-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment-1797408184.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Il ambitionnait devenir inspecteur des impôts, il tombe pour escroquerie et blanchiment</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8A83798D-BFC5-4CF5-A22F-96358E4EDFC0/NW_listB/il-ambitionnait-de-devenir-inspecteur-des-impots-il-tombe-pour-escroquerie-et-blanchiment-1797408184.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Il ambitionnait de devenir inspecteur des impôts, il tombe pour escroquerie et blanchiment</span>
       <span class="actus-texte">Il était tout à la fois veilleur de nuit, garagiste, terrassier. Depuis des années, ce quadragénaire de La Chapelle-de-la-Tour multipliait les combines financières, espérant passer sous les radars. Jusqu’à…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
@@ -459,25 +478,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D651D90C-22F8-427A-BC16-1475A5088F79/NW_listB/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar-1797356464.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auto. Roi du championnat de France des rallyes, Yoann Bonato va s'attaquer au Dakar</span>
       <span class="actus-texte">Le pilote des 2 Alpes Yoann Bonato, récent champion de France asphalte des rallyes pour la septième fois, va disputer son premier Dakar (rallye-raid, 9-23 janvier au Maroc) au volant d’un Taurus de…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-je-rogne-un-peu-sur-ma-marge-ces-boulangeries-qui-conservent-la-baguette-a-1-coute-que-coute" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/331F08A3-B826-4664-A7CE-C429FBD4D51C/NW_listB/je-rogne-un-peu-sur-ma-marge-ces-boulangeries-qui-conservent-la-baguette-a-1-coute-que-coute-1797367648.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Je rogne un peu sur ma marge » : ces boulangeries qui conservent la baguette à 1 € coûte que coûte</span>
-      <span class="actus-texte">Les boulangeries qui proposent la baguette à 1 euro sont de plus en plus rares dans le Nord-Isère. Celles qui y parviennent rognent sur leurs marges ou misent sur d’autres pains pour pouvoir maintenir ce…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
