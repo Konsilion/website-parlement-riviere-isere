@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/evry-viry-intouchable-grenoble-et-marseille-bien-partis-le-bilan-du-debut-de-saison" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9174635A-E3ED-4CC3-88D8-1FC015C4AC80/NW_listB/evry-viry-intouchable-grenoble-et-marseille-bien-partis-le-bilan-du-debut-de-saison-1797437245.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Elite A féminine. Evry-Viry intouchable, Grenoble et Marseille bien partis : le bilan du début de saison</span>
+      <span class="actus-texte">La ligue élite de hockey féminin sortira de la trêve hivernale le 19 décembre avec un choc entre Marseille et Grenoble. L’occasion de faire un point sur la première partie de saison marquée par la…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/16/isere-villard-bonnot-le-passage-a-niveau-n-27-definitivement-ferme-a-tous" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0DCDC1A0-2280-407F-82E0-C59940F568B1/NW_listB/le-passage-a-niveau-n-27-definitivement-ferme-a-tous-1797435219.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -440,25 +459,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/63A005B9-5D00-4CDB-832E-8BBADE75CA8D/NW_listB/un-nouveau-chef-d-escadron-a-la-tete-de-la-compagnie-de-gendarmerie-1797427260.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La Mure. Un nouveau chef d’escadron à la tête de la compagnie de gendarmerie</span>
       <span class="actus-texte">Une prise d’arme a solennellement officialisé la prise de commandement de Ludovic Pandelé qui, dans les faits, occupe déjà ce poste depuis cet été.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/les-voironnaises-face-a-un-defi-de-taille" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3EF24A0E-95EE-483D-95C9-0783FF4099A6/NW_listB/intouchable-en-championnat-voiron-peut-il-realiser-l-exploit-contre-l-ogre-landerneau-1797374954.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Basket-ball - Coupe de France féminine. Intouchable en championnat, Voiron peut-il réaliser l'exploit contre l'ogre Landerneau ?</span>
-      <span class="actus-texte">Ce mercredi soir (20h) au gymnase Henri Chautard, les joueuses du PVBC (LF2) accueillent Landerneau, pensionnaire de la Boulangère Wonderligue, pour le compte des huitièmes de finale de la Coupe de France…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
