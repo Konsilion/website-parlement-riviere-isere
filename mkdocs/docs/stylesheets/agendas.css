@@ -731,7 +731,7 @@
 
 .md-typeset .agendas-liste-mois,
 .agendas-liste-mois {
-    margin: 22px 0 8px !important;
+    margin: 30px 0 8px !important;
     padding: 0 0 6px !important;
     font-size: 14px !important;
     font-weight: 700 !important;
@@ -741,7 +741,11 @@
     border-bottom: 2px solid #dbe6f4;
 }
 
-.agendas-liste:first-child .agendas-liste-mois {
+/* Seul le PREMIER titre de mois (enfant direct du bloc liste) supprime sa
+   marge haute : l'ancien selecteur .agendas-liste:first-child .agendas-liste-mois
+   visait TOUS les titres du premier bloc, et l'espace avant les mois suivants
+   restait a zero. */
+.agendas-liste-mois:first-child {
     margin-top: 0 !important;
 }
 
