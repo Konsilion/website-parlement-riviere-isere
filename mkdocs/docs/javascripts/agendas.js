@@ -250,18 +250,26 @@
         return groupes;
     }
 
+    /* Heure affichée à la française : 19:00 devient 19h00. */
+    function heureLisible(h) {
+        if (!h) { return ""; }
+        var m = /^(\d{1,2}):(\d{2})$/.exec(String(h).trim());
+        if (!m) { return String(h); }
+        return m[1] + "h" + m[2];
+    }
+
     function horaires(e) {
         if (e.journee) { return "Toute la journée"; }
         if (!e.heure) { return ""; }
         var fin = dateFin(e);
-        var finMot = e.heure_fin;
-        if (finMot && finMot !== e.heure) {
+        var finMot = heureLisible(e.heure_fin);
+        if (finMot && e.heure_fin !== e.heure) {
             var autreJour = !memeJour(dateDe(e), fin);
-            return e.heure + " – " + finMot
+            return heureLisible(e.heure) + " – " + finMot
                 + (autreJour && !multiJour(e)
                     ? " le " + fin.getDate() + " " + MOIS[fin.getMonth()] : "");
         }
-        return e.heure;
+        return heureLisible(e.heure);
     }
 
     /* --- Fichier iCalendar (ajout dans l'agenda de l'appareil) ------ */
@@ -385,7 +393,21 @@
         window.setTimeout(function () { URL.revokeObjectURL(adresse); }, 4000);
     }
 
+    /* Lien vers le fichier .ics publié avec les données : le navigateur
+       passe la main au gestionnaire text/calendar (Thunderbird sur
+       ordinateur, feuille « Ajouter à l'agenda » sur iOS). Cible _top pour
+       sortir de l'iframe de la vitrine. Si le fichier n'est pas encore
+       publié, on retombe sur le fichier construit dans la page. */
     function boutonAjouter(e) {
+        if (e.ics && /^(https?:\/\/|\/)/i.test(e.ics)) {
+            var lien = el("a", "agendas-ajout",
+                "Ajouter cet événement à votre agenda");
+            lien.href = e.ics;
+            lien.type = "text/calendar";
+            lien.target = "_top";
+            lien.addEventListener("click", function (ev) { ev.stopPropagation(); });
+            return lien;
+        }
         var bouton = el("button", "agendas-ajout",
             "Ajouter cet événement à votre agenda");
         bouton.type = "button";
@@ -679,7 +701,7 @@
             var ligne = el("button", "agendas-detail-ligne");
             ligne.type = "button";
             ligne.appendChild(el("span", "agendas-detail-heure",
-                evenement.journee ? "journée" : (evenement.heure || "")));
+                evenement.journee ? "journée" : heureLisible(evenement.heure)));
             ligne.appendChild(el("span", "agendas-detail-ligne-titre",
                 evenement.titre || ""));
             if (evenement.lieu) {
@@ -722,9 +744,9 @@
         var apresDebut = jour && jour.getTime() > jourDe(e).getTime();
         bouton.appendChild(el("span", "agendas-cal-heure",
             apresDebut ? "suite"
-                : (e.journee ? "journée" : (e.heure || ""))));
+                : (e.journee ? "journée" : heureLisible(e.heure))));
         bouton.appendChild(el("span", "agendas-cal-intitule", e.titre || ""));
-        var infobulle = (e.heure ? e.heure + " " : "") + (e.titre || "");
+        var infobulle = (e.heure ? heureLisible(e.heure) + " " : "") + (e.titre || "");
         if (multiJour(e)) {
             var der = dernierJourDe(e);
             infobulle += " (du " + dateDe(e).getDate() + " "
@@ -935,7 +957,7 @@
             ligne.appendChild(el("span", "agendas-liste-date " + teinteDe(e.agenda),
                 etiquetteDate));
             ligne.appendChild(el("span", "agendas-liste-heure",
-                e.journee ? "journée" : (e.heure || "")));
+                e.journee ? "journée" : heureLisible(e.heure)));
             var titreLigne = el("span", "agendas-liste-titre");
             titreLigne.appendChild(el("span", "agendas-liste-titre-texte",
                 e.titre || ""));

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@2027030
+ 9T0900
+DTSTAMP:20270309T080000Z
+DTSTART:20270309T080000Z
+DTEND:20270311T160000Z
+SUMMARY:Formation génie végétal : Grenoble (OFB)
+LOCATION:Grenoble
+DESCRIPTION:Formation de trois jours de l'Office français de la biodiversi
+ té\, organisée par le Centre de ressources Cours d'eau et le Centre de r
+ essources Génie écologique.\n\nInscription avant le 27 janvier 2027. Ses
+ sion 429 : du 9 au 11 mars 2027 à Grenoble.\n\nAnnoncée dans la lettre d
+ 'informations du Centre de ressources Cours d'eau du 15/12/2026.
+URL:https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vege
+ tal
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T20:35:08+01:00",
+ "genere": "2026-12-16T20:33:56+01:00",
  "total": 5,
  "agendas": [
   {
@@ -35,7 +35,8 @@
    "lieu": "En ligne",
    "texte": "Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h.\n\nVoici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd",
    "url": "https://visio.numerique.gouv.fr/uwf-jhop-sqd",
-   "uid": "e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900"
+   "uid": "e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900",
+   "ics": "/data/ics/2027-01-22-presentation-simulation-parlementaire-7b5e165b.ics"
   },
   {
    "agenda": "evenements-externes",
@@ -54,7 +55,8 @@
    "lieu": "En ligne",
    "texte": "Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de données topographiques et d'occupation du sol.\n\nAnnoncé par le Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/2026), relayée par Civipole. Inscription en ligne, lien dans la lettre. Durée annoncée non précisée.",
    "url": "https://www.coursdeau.fr/",
-   "uid": "veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400"
+   "uid": "veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400",
+   "ics": "/data/ics/2027-01-26-webinaire-mapd-o-cartographie-des-corridors-fluvia-b01370b7.ics"
   },
   {
    "agenda": "evenements-internes",
@@ -73,7 +75,8 @@
    "lieu": "Bar radis à Grenoble 38100",
    "texte": "",
    "url": "",
-   "uid": "80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800"
+   "uid": "80590ba6-a622-4c8b-85cc-370d03d5795c@20270217T1800",
+   "ics": "/data/ics/2027-02-17-conference-et-echange-hydrologie-regenerative-12ffb961.ics"
   },
   {
    "agenda": "evenements-externes",
@@ -92,7 +95,8 @@
    "lieu": "Grenoble",
    "texte": "Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources Génie écologique.\n\nInscription avant le 27 janvier 2027. Session 429 : du 9 au 11 mars 2027 à Grenoble.\n\nAnnoncée dans la lettre d'informations du Centre de ressources Cours d'eau du 15/12/2026.",
    "url": "https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal",
-   "uid": "veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900"
+   "uid": "veille-ofb-formation-genie-vegetal-20270309@parlement-isere.org@20270309T0900",
+   "ics": "/data/ics/2027-03-09-formation-genie-vegetal-grenoble-ofb-f89de4bc.ics"
   },
   {
    "agenda": "evenements-externes",
@@ -111,7 +115,8 @@
    "lieu": "Strasbourg",
    "texte": "Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.",
    "url": "",
-   "uid": "agora-strasbourg-2027@parlement-isere.org@20270320T0000"
+   "uid": "agora-strasbourg-2027@parlement-isere.org@20270320T0000",
+   "ics": "/data/ics/2027-03-20-agora-strasbourg-2027-assemblee-des-rivieres-edfe705c.ics"
   }
  ]
 }
