@@ -304,11 +304,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-grenoble-tres-ambitieux-pour-la-majorite-tres-critique-par-les-groupes-d-opposition-que-retenir-du-premier-budget-de-la-majorite-ruffin" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/15/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266B2C0B-110F-465F-B19E-9CA51BEBFA70/NW_listB/tres-ambitieux-pour-la-majorite-tres-critique-par-les-groupes-d-opposition-que-retenir-du-premier-budget-de-la-majorite-ruffin-1797360952.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « Très ambitieux » pour la majorité, très critiqué par les groupes d’opposition : que retenir du premier budget de la majorité Ruffin ?</span>
-      <span class="actus-texte">Réunis pour le dernier conseil municipal de l’année ce mardi 15 décembre, les élus grenoblois ont adopté le budget 2027. Un plan « très ambitieux » pour la majorité, très critiqué par les groupes…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACC7C7BE-F56C-45BD-A350-38828CD68FFD/NW_listB/le-festival-l-avenir-au-naturel-en-danger-le-cri-d-alerte-de-ses-organisateurs-1797368053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">L’Albenc. Le festival L’Avenir au naturel en danger ? Le cri d’alerte de ses organisateurs</span>
+      <span class="actus-texte">Confrontée à des difficultés chroniques de financement et à une baisse régulière du nombre de bénévoles engagés, l’association Espace nature Isère (organisatrice notamment du festival L’Avenir au naturel…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -323,11 +323,49 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-funiculaire-de-saint-hilaire-du-touvet-la-facture-des-travaux-va-doubler" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/15/isere-accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DB16EBA4-9435-4760-97F2-042D956D45B7/NW_listB/funiculaire-de-saint-hilaire-du-touvet-la-facture-des-travaux-va-doubler-1797359818.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Funiculaire de Saint-Hilaire-du-Touvet : la facture des travaux va doubler</span>
-      <span class="actus-texte">Après l’accident de câble du funiculaire de Lisbonne, la remise sur rails de celui de Saint-Hilaire coûtera 11 millions d’euros HT au lieu des 6 millions initialement prévus. Le Grésivaudan a décidé de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/382ADAD8-D22A-4178-906D-205B2D60FE7D/NW_listB/accueil-parents-bebes-menace-valse-des-medecins-psychiatrie-la-cgt-tire-la-sonnette-d-alarme-1797371339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Accueil parents-bébés menacé, valse des médecins : psychiatrie, la CGT tire la sonnette d’alarme</span>
+      <span class="actus-texte">Les représentants syndicaux CGT de plusieurs établissements de psychiatrie en Rhône-Alpes ont interrogé les personnels des établissements de soins sur leur quotidien. Les résultats ne sont pas bons. La CGT…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/15/isere-education-nationale-un-questionnaire-sur-les-violences-sexuelles-seme-la-colere" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/59192AC6-4616-4063-A541-477CE3C5C1D9/NW_listB/education-nationale-un-questionnaire-sur-les-violences-sexuelles-seme-la-colere-1797368087.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Éducation nationale : un questionnaire sur les violences sexuelles sème la colère</span>
+      <span class="actus-texte">Depuis début novembre, un questionnaire sur les violences sexistes et sexuelles (VSS) est proposé aux élèves, de la grande section à la terminale. Mais sa mise en place fait débat. Les personnels sociaux…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/15/isere-grenoble-tres-ambitieux-pour-la-majorite-tres-critique-par-les-groupes-d-opposition-que-retenir-du-premier-budget-de-la-majorite-ruffin" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266B2C0B-110F-465F-B19E-9CA51BEBFA70/NW_listB/tres-ambitieux-pour-la-majorite-tres-critique-par-les-groupes-d-opposition-que-retenir-du-premier-budget-de-la-majorite-ruffin-1797360952.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Très ambitieux » pour la majorité, très critiqué par les groupes d’opposition : que retenir du premier budget de la majorité Ruffin ?</span>
+      <span class="actus-texte">Réunis pour le dernier conseil municipal de l’année ce mardi 15 décembre, les élus grenoblois ont adopté le budget 2027. Un plan « très ambitieux » pour la majorité, très critiqué par les groupes…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -366,25 +404,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A99E3D80-B586-4D7B-A2AA-945C44E41F1E/NW_listB/mort-de-lilian-dejean-abdoul-diallo-fait-appel-de-son-renvoi-devant-les-assises-pour-meurtre-1797356189.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Mort de Lilian Dejean : Abdoul Diallo fait appel de son renvoi devant les assises pour meurtre</span>
       <span class="actus-texte">Depuis le départ, le suspect et son avocat, Me Grégoire de Petiville contestent la qualification retenue par le parquet dans ce dossier et au terme de l’information judiciaire par le juge d’instruction, à…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/15/isere-la-morte-faute-de-neige-l-alpe-du-grand-serre-reporte-l-ouverture-de-son-domaine-skiable" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BA321604-143B-42D3-B303-AFCF4437B289/NW_listB/faute-de-neige-l-alpe-du-grand-serre-reporte-l-ouverture-de-son-domaine-skiable-1797355617.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Faute de neige, L’Alpe du Grand Serre reporte l’ouverture de son domaine skiable</span>
-      <span class="actus-texte">La saison de la résurrection de l’Alpe du Grand Serre ne démarre pas tout à fait comme prévu.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2979571A-DD17-424F-BEA6-2E9336579E69/NW_listB/kevin-aymoz-sur-la-polemique-du-pin-s-lgbt-en-chine-j-ai-ete-deboussole-1797345338.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Patinage artistique. Kevin Aymoz sur la polémique du pin's LGBT en Chine : « J’ai été déboussolé »</span>
       <span class="actus-texte">Rentré en France après sa médaille de bronze lors de la finale du Grand Prix en Chine, Kevin Aymoz a pris le temps de revenir sur ce nouveau podium, mais aussi sur la polémique autour du pin’s aux couleurs…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/il-controlait-humiliait-et-dominait-sa-compagne-il-l-a-etouffee-jusque-dans-ses-libertes" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BB692E15-103E-4FB8-B4DC-E87D25F9B958/NW_listB/il-controlait-humiliait-et-dominait-sa-compagne-il-l-a-etouffee-jusque-dans-ses-libertes-1797327118.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Il contrôlait, humiliait et dominait sa compagne : « Il l’a étouffée jusque dans ses libertés »</span>
-      <span class="actus-texte">Durant quatre mois, un trentenaire a violenté, humilié et dominé sa compagne, rencontrée sur leur lieu de travail, jusqu’à ce qu’elle dépose plainte, le 18 octobre, car elle était à bout.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
