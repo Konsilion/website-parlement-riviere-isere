@@ -76,25 +76,6 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/une-octogenaire-gravement-blessee-apres-avoir-ete-heurtee-par-un-vehicule" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Grenoble. Une octogénaire gravement blessée après avoir été heurtée par un véhicule</span>
-      <span class="actus-texte">Les lignes du tramway ont été momentanément coupées, ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d’un accident survenu à l’angle de la rue Lafayette et de la rue…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pvbc-l-exploit-etait-possible" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C84AC93-08BE-4827-ADCB-7D37F28B8BE2/NW_listB/le-pays-voironnais-passe-tout-proche-de-l-exploit-face-a-landerneau-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -341,6 +322,63 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/isere-l-alpe-d-huez-a-decroche-son-premier-flocon-vert-c-est-un-point-de-depart" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D9D948D1-DB98-4E22-8241-6C0E5D9AE881/NW_listB/l-alpe-d-huez-a-decroche-son-premier-flocon-vert-c-est-un-point-de-depart-1797447288.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. L’Alpe d’Huez a décroché son premier Flocon vert : « C’est un point de départ »</span>
+      <span class="actus-texte">Après deux ans de démarches, L’Alpe d’Huez a décroché son premier Flocon vert.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-les-ecologiste-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/NW_listB/pour-les-ecologistes-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures-1797446912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Pour les écologistes : « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »</span>
+      <span class="actus-texte">Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-en-deplacement-le-fc-annecy-et-l-asse-a-domicile-la-programmation-de-la-21e-journee-est-tombee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/14AA9F8B-A89D-4872-A074-69BA9DA10E37/NW_listB/le-gf38-en-deplacement-le-fc-annecy-et-l-asse-a-domicile-la-programmation-de-la-21e-journee-est-tombee-1797443487.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. Le GF38 en déplacement, le FC Annecy et l’ASSE à domicile : la programmation de la 21e journée est tombée</span>
+      <span class="actus-texte">Les supporters des clubs de la région auront plusieurs rendez-vous à cocher dans leur agenda. La programmation de la 21e journée de Ligue 2, dévoilée par la LFP, réserve en effet trois affiches au Grenoble…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.coursdeau.fr/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -493,50 +531,12 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-pieton-heurte-par-un-vehicule-utilitaire-dans-le-centre-ville" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B677915-74A8-44F5-84CA-1080CD6AE283/NW_listB/une-passante-de-80-ans-heurtee-par-un-vehicule-utilitaire-dans-le-centre-ville-les-lignes-du-tramway-coupees-1797423699.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Une passante de 80 ans heurtée par un véhicule utilitaire dans le centre-ville : les lignes du tramway coupées</span>
-      <span class="actus-texte">Les lignes du tramway ont été coupées ce mercredi 16 décembre à la mi-journée dans le centre-ville de Grenoble, à la suite d'un accident survenu à l'angle de la rue Lafayette et de la rue Raoul Blanchard…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/trafic-de-chardonnerets-elegants-trois-affaires-jugees-au-tribunal-judiciaire-de-grenoble/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">FNE Isère</span>
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/theotherkev-goldfinch-4624905-1200x911.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Trafic de chardonnerets élégants : 3 affaires jugées au tribunal judiciaire de Grenoble</span>
       <span class="actus-texte">Fin 2026, les associations de défense de l’environnement FNE Isère, Le Tichodrome et la LPO AURA se sont constituées parties civiles devant le tribunal judiciaire de Grenoble dans 3 affaires portant sur la…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/la-verite-sur-les-pistes-aux-etoiles" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/029AF259-4D29-4E91-AC63-B2D1F5A6ACF8/NW_listB/la-piste-de-sarenne-n-est-pas-la-plus-longue-d-europe-mais-il-a-classifie-111-pistes-mythiques-dans-les-alpes-1797414663.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Montagne. « La piste de Sarenne n’est pas la plus longue d’Europe », mais... : il a classifié 111 pistes mythiques dans les Alpes</span>
-      <span class="actus-texte">Les plus longues, les plus hautes, les plus raides… L’expert allemand qui, il y a 13 ans, faisait trembler les domaines skiables européens en les mesurant, a sélectionné 111 descentes mythiques des Alpes…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
