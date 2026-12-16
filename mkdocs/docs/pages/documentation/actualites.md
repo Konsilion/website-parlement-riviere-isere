@@ -33,10 +33,10 @@ hide:
         <p class="actus-dd-groupe">Collectivités</p>
         <label class="actus-dd-opt"><input type="checkbox" value="Arlysère" checked><span>Arlysère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="CC Bièvre Est" checked><span>CC Bièvre Est</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" value="CC Cœur de Savoie" checked><span>CC Cœur de Savoie</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="CC de l&#x27;Oisans" checked><span>CC de l'Oisans</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="CC de la Matheysine" checked><span>CC de la Matheysine</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="CC du Massif du Vercors" checked><span>CC du Massif du Vercors</span></label>
+        <label class="actus-dd-opt"><input type="checkbox" value="CC Haute Tarentaise" checked><span>CC Haute Tarentaise</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Communauté du Pays Voironnais" checked><span>Communauté du Pays Voironnais</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Département de l&#x27;Isère" checked><span>Département de l'Isère</span></label>
         <label class="actus-dd-opt"><input type="checkbox" value="Grenoble-Alpes Métropole" checked><span>Grenoble-Alpes Métropole</span></label>
@@ -69,7 +69,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">210</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">233</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non lus</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -817,7 +817,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-12-10">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/12/10/fermetures-des-decheteries-les-deux-alpes-et-livet/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Fermetures des déchèteries Les Deux Alpes et Livet</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -841,25 +841,6 @@ hide:
       <span class="actus-titre">Fermeture équipements fin d’année 2026</span>
       <span class="actus-texte">La médiathèque La Fée Verte sera exceptionnellement fermée les 25 et 26 décembre 2026 et les 1er et 2 janvier 2027. Les déchèteries de Châbons, Apprieu et Beaucroissant seront également fermées les 25, 26…</span>
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/29597/3783-conseil-communautaire-le-17-decembre-2026.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/1a/29597_731_26574_839_IMG_9527.jpg" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Conseil communautaire le 17 décembre 2026</span>
-      <span class="actus-texte">Le Conseil communautaire de Coeur de Savoie se réunira en séance publique le jeudi 17 décembre 2026 à 18h30 à Montmélian.</span>
-      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -1119,25 +1100,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2026-12-06">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/29551/3783-fetes-de-fin-d-annee-les-horaires-de-vos-decheteries-changent.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/bd/29551_637_visuel_web.png" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Fêtes de fin d'année : les horaires de vos déchèteries changent !</span>
-      <span class="actus-texte">À l'occasion des fêtes de fin d'année, les horaires d'ouverture des déchèteries de Coeur de Savoie sont modifiés.</span>
-      <span class="actus-pied"><span class="actus-date">6 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-exposition-sur-la-riviere-isere-souvre-a-grenoble/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
@@ -1214,6 +1176,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-12-03">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/25571/2613-vacances-de-noel-les-programmes-d-activites-3-11-ans-et-11-17-ans-sont-disponibles.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/f2/25571_182_25571_152_christmas-snow-globes-illustration.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vacances de Noël : les programmes d'activités 3-11 ans et 11-17 ans sont disponibles !</span>
+      <span class="actus-texte">Découvrez les programmes concoctés par les Accueils de Loisirs du territoire pour les 3-11 ans ainsi que le programme de l'Espace Jeunes pour les 11-17 ans.</span>
+      <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152399/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains?xtor=RSS-2" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
@@ -1254,7 +1235,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/redevande-ordures-m%C3%A9nag%C3%A8res-comment-payer-ma-facture/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Redevance ordures ménagères : comment payer ma facture ?</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -1425,7 +1406,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/campagne-de-subventions-2027/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Campagne de subventions 2027</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -1558,7 +1539,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/mure-enquete-publique-projet-de-revision-plan-local-durbanisme/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La Mure – enquête publique – projet de révision du Plan local d’urbanisme</span>
       <span class="actus-texte">Une enquête publique concernant le projet de révision du Plan local d’urbanisme (PLU) de La Mure se déroulera du 15 décembre 2026 au 16 janvier 2027. Retrouvez toutes les informations sur le site de…</span>
@@ -1653,7 +1634,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/27/navette-oisans-hiver-2026-2027/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Navette OISANS hiver 2026-2027</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -1727,6 +1708,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-11-25">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29422/2613-nouvel-equipement-deux-chalets-compost-a-tignes-val-claret.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/f9/29422_459_Chalets-compost-Tignes-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Nouvel équipement ! Deux chalets compost à Tignes Val Claret</span>
+      <span class="actus-texte">Financés par la communauté de communes de Haute Tarentaise (CCHT) et aménagés par la commune de Tignes, ces équipements viennent remplacer les anciens composteurs classiques en milieu ouvert.</span>
+      <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/pucage-des-bacs-ce-quil-faut-savoir/" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Communauté du Pays Voironnais</span>
@@ -1748,7 +1748,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/25/truc-pousser-ensemble-la-chansonnette/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">TRUC : pousser ensemble la chansonnette</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -1841,6 +1841,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-11-23">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29388/2613-semaine-europeenne-de-la-reduction-des-dechets-serd.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/92/29388_834_SERD-spectacle-scolaires-V3-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Semaine Européenne de la Réduction des Déchets (SERD)</span>
+      <span class="actus-texte">La SERD est organisée chaque année partout en Europe, lors de la dernière semaine de novembre.</span>
+      <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-23">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/avec-quel-appareil-a-bois-vous-chauffez-vous/" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Communauté du Pays Voironnais</span>
@@ -1848,6 +1867,25 @@ hide:
       <span class="actus-titre">Avec quel appareil à bois vous chauffez-vous ?</span>
       <span class="actus-texte">Le Pays Voironnais organise une enquète téléphonique et en ligne à destination des habitants du territoire pour connaître le parc de chauffage au bois. Dans le but de dimensionner l’aide au remplacement…</span>
       <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-11-22">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/29381/2613-les-quatre-saisons-de-l-academie-festival-de-musique-des-arcs-au-sein-de-l-ecole-de-musique.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/21/29381_355_29381_180_08.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les quatre saisons de l'Académie Festival de Musique des Arcs au sein de l'école de musique</span>
+      <span class="actus-texte">Lorsque les artistes de l’Académie Festival de Musique des Arcs viennent à l’école de musique de Haute Tarentaise, leur souhait est de partager des moments musicaux ou des séances de médiations culturelles…</span>
+      <span class="actus-pied"><span class="actus-date">22 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -1881,7 +1919,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/actu-ram/tabula-spectacle-de-fin-dannee/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">TABULA Spectacle de fin d’année</span>
       <span class="actus-texte">Chaque année, le Relais Petite Enfance de la Communauté de Communes de la Matheysine propose un spectacle de fin d’année destiné aux familles et aux assistantes maternelles, pour partager un moment…</span>
@@ -2128,7 +2166,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-18">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/atelier-danse-parentenfant/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Atelier danse parent/enfant</span>
       <span class="actus-texte">Des activités à partager entre parents et enfants, pour vivre des moments privilégiés et ludiques : c’est l’idée de ces ateliers danse, animés par un danseur professionnel. Mercredi 9 décembre : de 9h à…</span>
@@ -2337,7 +2375,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-05">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/procedure-inscription-dechetteries/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Procédure inscription déchetteries</span>
       <span class="actus-texte">À partir du 1er janvier 2027, l’accès aux déchetteries de la Communauté de Communes de la Matheysine sera conditionné à une inscription obligatoire sur le site internet dédié. Vous pouvez des à présent…</span>
@@ -2356,7 +2394,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-05">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/appel-a-projet-residence-actions/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Appel à Projet résidence-actions 2027-2029</span>
       <span class="actus-texte">La Communauté de Communes de la Matheysine lance un nouvel appel à candidature pour la nouvelle résidence-actions d’éducation artistique et culturelle 2027-2029 (Culture scientifique Technique et…</span>
@@ -2375,7 +2413,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/inscription-vehicule-dechetteries-nouvelles-permanences/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Inscription véhicule déchetteries : nouvelles permanences</span>
       <span class="actus-texte">Sans internet, ni smartphone, ni ordinateur… … ou juste besoin d’aide pour inscrire votre véhicule, venez rencontrer l’ambassadrice. En 2026, des permanences sont organisées dans les déchetteries pendant…</span>
@@ -2394,7 +2432,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/nouveaute/faq-modernisation-dechetteries/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">FAQ — Modernisation des déchetteries</span>
       <span class="actus-texte">Les déchetteries du territoire se modernisent. À partir de 2027, l’accès se fera via un système de lecture de plaque d’immatriculation. Pour utiliser les déchetteries, vous pourrez inscrire votre véhicule…</span>
@@ -2451,7 +2489,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-11-03">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/soir%C3%A9e-jeux-le-2011/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Soirée jeux le 20/11</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2489,7 +2527,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-11-02">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/vercors-terre-de-pastoralisme/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Vercors, Terre de pastoralisme</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2755,7 +2793,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/le-mag-n105-octobre-2026/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le Mag n°105 | Octobre 2026</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2793,7 +2831,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/inauguration-du-transport-%C3%A0-la-demande-1/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Inauguration du transport à la demande solidaire</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2888,7 +2926,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-20">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/o%C3%B9-vont-nos-ordures-m%C3%A9nag%C3%A8res/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Où vont nos ordures ménagères ?</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2907,7 +2945,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-10-19">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/controle-dechetterie/creation-de-compte-acces-dechetterie/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC de la Matheysine</span>
+      <span class="actus-tag src-5">CC de la Matheysine</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-la-matheysine.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Création de compte accès déchetterie</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2926,7 +2964,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-16">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/cet-hiver-habillez-votre-compteur-deau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Cet hiver, habillez votre compteur d'eau !</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -2945,11 +2983,30 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-16">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/rapport-annuel-sur-le-prix-et-la-qualit%C3%A9-des-services-publics-2025/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Rapport annuel sur le prix et la qualité des services publics 2025</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">16 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-10-15">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28900/2613-bilan-du-world-cleanup-day-2026-en-haute-tarentaise.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/cd/28900_411_20261001_134135_fx.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bilan du World Cleanup Day 2026 en Haute Tarentaise</span>
+      <span class="actus-texte">L’association World Cleanup Day s’engage à ce que les opérations de nettoyage soient un tremplin pour inciter les changements de comportement et sensibiliser les individus à adopter des pratiques plus…</span>
+      <span class="actus-pied"><span class="actus-date">15 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -2983,7 +3040,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-12">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/les-d%C3%A9ch%C3%A8teries-changent-dhoraires-douverture/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">CC du Massif du Vercors</span>
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Les déchèteries changent d'horaires d'ouverture</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3152,6 +3209,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-10-04">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28771/2613-une-station-d-epuration-modernisee-pour-une-transition-ecologique-amorcee.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/cb/28771_732_INAUGURATION-BSM-2-11.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Une station d'épuration modernisée pour une transition écologique amorcée</span>
+      <span class="actus-texte">20 millions d’euros investis pour augmenter la capacité de traitement, mieux protéger l’Isère et produire localement une partie de l’énergie nécessaire au fonctionnement de l’équipement. Après trois…</span>
+      <span class="actus-pied"><span class="actus-date">4 octobre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/" target="_blank" rel="noopener">
       <span class="actus-tag src-4">FNE Savoie</span>
@@ -3211,7 +3287,7 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-29">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/29/journee-nationale-de-la-resilience-actions-en-oisans/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Journée nationale de la résilience : actions en Oisans</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3228,12 +3304,12 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2026-09-24">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/3647/3783-formation-base-bafa.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/bd/3647_811_VIsuel_site-2027.jpg" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Formation base BAFA</span>
-      <span class="actus-texte">Une session de base BAFA est organisée à Montmélian du 20 au 27 février 2027.</span>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-09-24">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28654/2613-des-compacteurs-de-canettes-pour-soutenir-les-actions-locales-des-p-tits-doudous.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/ff/28654_537_Compacteur-canettes-hopital-BSM-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Des compacteurs de canettes pour soutenir les actions locales des P'tits doudous</span>
+      <span class="actus-texte">La communauté de communes de Haute Tarentaise (CCHT) finance l’achat de deux compacteurs de canettes afin de développer la collecte et le recyclage des canettes en aluminium, au profit de l’association Les…</span>
       <span class="actus-pied"><span class="actus-date">24 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -3399,9 +3475,28 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-09-09">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28451/2613-semaine-bleue-en-haute-tarentaise-du-5-au-10-octobre-2026.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/1d/28451_518_05-au-10.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Semaine Bleue en Haute Tarentaise, du 5 au 10 octobre 2026</span>
+      <span class="actus-texte">« Relions tous les âges dans des territoires engagés » : la Semaine Bleue invite à se retrouver, partager et créer du lien entre petits et grands !</span>
+      <span class="actus-pied"><span class="actus-date">9 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-09">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/09/atelier-facturation-electronique/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Atelier facturation électronique</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3437,9 +3532,47 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-09-06">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28390/2613-accompagnement-de-proximite-aux-entrepreneurs-du-territoire.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/a8/28390_674_28390_574_Affiche-A3-actions-2026-BSM_version-ok.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Accompagnement de proximité aux entrepreneurs du territoire</span>
+      <span class="actus-texte">💡La CCI Savoie et ses partenaires (France Travail, banques partenaires, etc.) proposent, tout au long de l’année 2026, un accompagnement de proximité aux entrepreneurs du territoire au Campus Alpin Bourg…</span>
+      <span class="actus-pied"><span class="actus-date">6 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-09-03">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28374/2613-journees-europeennes-du-patrimoine-a-seez-un-week-end-pour-decouvrir-le-patrimoine-autrement.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/b3/28374_006_28374_975_JEP-1350x1080px.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Journées Européennes du Patrimoine : À Séez, un week-end pour découvrir le patrimoine autrement</span>
+      <span class="actus-texte">Les samedi 19 et dimanche 20 septembre 2026, Séez participe aux Journées européennes du patrimoine et invite habitants comme visiteurs à pousser les portes de ses lieux emblématiques. Pendant deux jours…</span>
+      <span class="actus-pied"><span class="actus-date">3 septembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-03">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/03/grandir-en-oisans-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Grandir en Oisans</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3477,11 +3610,30 @@ hide:
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-08-26">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/26/conference-logement-a-livet-et-gavet/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Conférence logement à Livet-et-Gavet</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-24">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28236/2613-a-tavola-une-journee-gourmande-au-col-du-petit-saint-bernard.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/01/28236_933_05.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">A Tavola ! Une journée gourmande au col du Petit Saint-Bernard</span>
+      <span class="actus-texte">Le samedi 5 septembre 2026, le col du Petit Saint-Bernard accueille la 2e édition de « A Tavola ! Goûtez au Petit Saint-Bernard », une journée placée sous le signe du terroir, de la gastronomie et du…</span>
+      <span class="actus-pied"><span class="actus-date">24 août 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3513,9 +3665,104 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-23">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28212/2613-ma-toute-petite-ecole-le-film-tourne-en-haute-tarentaise-bientot-au-cinema.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/15/28212_566_Bannie-Cre-e-uve-unement-Facebook-MA-TOUTE-PETITE-E-uCOLE.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">« Ma toute petite école » : le film tourné en Haute Tarentaise bientôt au cinéma</span>
+      <span class="actus-texte">Tourné au cœur de notre territoire, « Ma toute petite école » sera présenté en avant-première à Bourg-Saint-Maurice le mardi 29 septembre 2026.</span>
+      <span class="actus-pied"><span class="actus-date">23 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-20">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28189/2613-la-bernardette-un-nouveau-defi-cycliste-entre-france-et-italie.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/a6/28189_611_la-bernardette-panneau-ste-foyai.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">LA BERNARDETTE, un nouveau défi cycliste entre France et Italie</span>
+      <span class="actus-texte">Le dimanche 6 septembre 2026, la Haute Tarentaise Vanoise invite les cyclistes à gravir le col du Petit Saint-Bernard, sur une route exceptionnellement réservée aux vélos. Après le lancement de son nouvel…</span>
+      <span class="actus-pied"><span class="actus-date">20 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-17">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28160/2613-zero-dechet-une-panoplie-de-moyens-a-disposition-pour-les-evenements-locaux.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/f3/28160_934_28160_903_20260731_stand-dechets-EcoDay-Tignes-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">« ZÉRO DÉCHET », une panoplie de moyens à disposition pour les événements locaux</span>
+      <span class="actus-texte">Le service « Réduction et tri des déchets » sensibilise chaque année les habitants avec les animations « zéro déchet ». Celles-ci se font dans le cadre du Plan local de prévention des Déchets Ménagers et…</span>
+      <span class="actus-pied"><span class="actus-date">17 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-17">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28163/2613-3-nouvelles-bornes-textiles-linges-et-chaussures-a-tignes.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/c6/28163_644_28163_626_borne-textile-tignes-2026-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">3 nouvelles bornes textiles, linges et chaussures à Tignes</span>
+      <span class="actus-texte">La communauté de communes de Haute Tarentaise a augmenté le nombre de bornes textiles à Tignes pour répondre à la forte utilisation de ces collecteurs.</span>
+      <span class="actus-pied"><span class="actus-date">17 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-08-09">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/28095/2613-festival-de-jazz-manouche-un-voyage-musical-aux-couleurs-des-balkans-et-des-sonorites-gipsy.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/87/28095_608_Jazz-Manouche-320x250px.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">FESTIVAL DE JAZZ MANOUCHE : un voyage musical aux couleurs des Balkans et des sonorités Gipsy</span>
+      <span class="actus-texte">Du 23 au 28 août 2026, la Haute Tarentaise Vanoise vibrera au rythme de la 3ᵉ édition du Festival de Jazz Manouche. Pendant cinq jours, places de villages, amphithéâtres et salles de spectacle…</span>
+      <span class="actus-pied"><span class="actus-date">9 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-08-06">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/06/ateliers-lego/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Ateliers LEGO</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3532,9 +3779,28 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-07-29">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27968/2613-les-jours-heureux-4-jours-d-humour-et-de-spectacle-vivant-au-coeur-de-la-vallee.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/c3/27968_466_les-jours-heureux-panneau-ste-foyai.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">LES JOURS HEUREUX : 4 jours d'humour et de spectacle vivant au coeur de la vallée</span>
+      <span class="actus-texte">Du 11 au 14 août, la Haute Tarentaise Vanoise accueille la première édition du festival “Les Jours Heureux”. Pendant quatre jours, les villages de Séez, Val d'Isère, Sainte Foy Tarentaise et Villaroger…</span>
+      <span class="actus-pied"><span class="actus-date">29 juillet 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-07-29">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale-en-oisans/" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">CC de l'Oisans</span>
+      <span class="actus-tag src-4">CC de l'Oisans</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Rencontres de l’Économie Territoriale en Oisans</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
@@ -3646,6 +3912,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-07-02">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27607/2613-aller-retour-un-projet-franco-italien-pour-ameliorer-les-deplacements-en-montagne.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/bd/27607_623_Projet-Alcotra-Aller-Retour-CCHT-25.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">ALLER-RETOUR : un projet franco-italien pour améliorer les déplacements en montagne</span>
+      <span class="actus-texte">Le mercredi 25 juin 2026, les partenaires du projet ALCOTRA ALLER-RETOUR se sont réunis pour lancer officiellement cette coopération franco-italienne dédiée à la mobilité durable. Pendant deux ans, les…</span>
+      <span class="actus-pied"><span class="actus-date">2 juillet 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151367/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-dans-les-territoires?xtor=RSS-2" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
@@ -3684,13 +3969,51 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2026-06-29">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/23692/3783-budget-participatif-jeunes-edition-2025-2026.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/50/23692_372_visuel-site-actualites.png" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Budget participatif jeunes édition 2025-2026</span>
-      <span class="actus-texte">J'agis pour le climat en Cœur de Savoie !</span>
-      <span class="actus-pied"><span class="actus-date">29 juin 2026</span></span>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-07-01">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27594/2613-festival-les-hautes-envolees-quand-les-arts-prennent-de-la-hauteur.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/6a/27594_485_27594_437_STORIES-1920X1080.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">FESTIVAL LES HAUTES ENVOLÉES : Quand les arts prennent de la hauteur</span>
+      <span class="actus-texte">Du 6 au 10 juillet, le festival “Les Hautes Envolées” revient pour une deuxième édition haute en couleurs, mêlant cirque aérien, danse, musique et poésie dans des lieux emblématiques de Haute Tarentaise…</span>
+      <span class="actus-pied"><span class="actus-date">1 juillet 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-07-01">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27595/2613-reflets-du-vivant-une-exposition-photo-a-ciel-ouvert-sur-la-voie-verte.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/7d/27595_936_Capture-d-ecran-2026-07-02-142159.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">“REFLETS DU VIVANT” une exposition photo à ciel ouvert sur la voie verte</span>
+      <span class="actus-texte">Du 4 juillet au 16 octobre La voie verte de Haute Tarentaise accueille “Reflets du vivant”, une exposition photographique participative en plein air entre Séez et Villaroger. À travers une sélection…</span>
+      <span class="actus-pied"><span class="actus-date">1 juillet 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-07-01">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27596/2613-la-tournee-des-villages-de-l-academie-festival-de-musique-des-arcs-fait-vibrer-la-haute-tarentaise-vanoise.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/92/27596_164_27596_921_1080x1350-TOURNEE-VILLAGE-2.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">LA TOURNÉE DES VILLAGES de l'Académie-Festival de Musique des Arcs fait vibrer la Haute Tarentaise Vanoise</span>
+      <span class="actus-texte">Du 16 au 30 juillet, l’Académie-Festival de Musique des Arcs quitte les scènes de la station pour partir à la rencontre des habitants et des visiteurs dans les villages de Haute Tarentaise. Véritable…</span>
+      <span class="actus-pied"><span class="actus-date">1 juillet 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3798,6 +4121,120 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-06-14">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27241/2613-purple-solstice-une-experience-immersive-de-natacha-rottier-a-l-hospice-du-petit-saint-bernard.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/3c/27241_656_1080x1350-EXPO-PSB.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">“PURPLE SOLSTICE”, une expérience immersive de Natacha Rottier à l'hospice du Petit Saint-Bernard</span>
+      <span class="actus-texte">Du 20 juin au 20 septembre - Hospice du Petit Saint-Bernard, Séez À 2 188 mètres d’altitude, entre France et Italie, le col du Petit Saint-Bernard devient cet été le théâtre d’une expérience artistique…</span>
+      <span class="actus-pied"><span class="actus-date">14 juin 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-06-11">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27218/2613-un-nouvel-espace-pour-l-accueil-de-jour-france-alzheimer-a-bonconseil.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/87/27218_404_20260611_172947-CCHT.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Un nouvel espace pour l'accueil de jour France Alzheimer à Bonconseil</span>
+      <span class="actus-texte">Une partie de l’ancienne école de Bonconseil s’est transformée pour accueillir un nouvel espace dédié à l’accueil de jour France Alzheimer en Haute Tarentaise.</span>
+      <span class="actus-pied"><span class="actus-date">11 juin 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-06-07">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/27142/2613-un-podcast-cree-par-des-classes-de-cm2-en-collaboration-avec-la-ccht.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/46/27142_472_IMG-20260602-WA0004.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Un Podcast créé par des classes de CM2, en collaboration avec la CCHT</span>
+      <span class="actus-texte">Projet porté par Benjamin Groetzinger et réalisé dans le cadre des parcours d'Éducation Artistique et Culturelle.</span>
+      <span class="actus-pied"><span class="actus-date">7 juin 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-05-28">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26980/2613-haute-tarentaise-vanoise-un-ete-ou-la-culture-prend-de-la-hauteur.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/d8/26980_633_Barcelona-Gipsy-Balkan-Orchestra-Dani-Carbonell.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Haute Tarentaise Vanoise : un été où la culture prend de la hauteur</span>
+      <span class="actus-texte">Entre sommets mythiques et villages de caractère, la Haute Tarentaise Vanoise déploie une saison culturelle et patrimoniale vibrante. De juin à septembre, la destination transforme ses paysages en scènes à…</span>
+      <span class="actus-pied"><span class="actus-date">28 mai 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-05-21">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26902/2613-transports-scolaires-permanences-dans-les-communes.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/41/26902_558_26902_524_08.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Transports scolaires : permanences dans les communes</span>
+      <span class="actus-texte">Programmées du 8 juin au 17 juillet 2026. Inscriptions pour la RENTRÉE 2026-2027 Public concerné : élèves de la maternelle au lycée</span>
+      <span class="actus-pied"><span class="actus-date">21 mai 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-05-17">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26822/2613-semaine-de-la-parentalite-du-30-mai-au-10-juin.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/45/26822_899_26822_826_30.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Semaine de la parentalité, du 30 mai au 10 juin</span>
+      <span class="actus-texte">Tout un programme conçu pour les familles et leurs enfants de 0 à 17 ans, placé sous le signe de l'échange et la convivialité.</span>
+      <span class="actus-pied"><span class="actus-date">17 mai 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-05-05">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-premiere-etude-portee-par-leptb-isere-pour-une-vision-globale-et-partagee-de-la-ressource-en-eau/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">EPTB Isère</span>
@@ -3805,6 +4242,44 @@ hide:
       <span class="actus-titre">Une première étude portée par l’EPTB Isère, pour une vision globale et partagée de la ressource en eau</span>
       <span class="actus-texte">Le 27 janvier 2026 s’est tenue, à Barraux (38), la première réunion du comité de suivi de l’étude sur la ressource en eau à l’échelle du bassin versant de l’Isère, portée par l’EPTB</span>
       <span class="actus-pied"><span class="actus-date">5 mai 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-05-04">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26685/2613-transport-social-a-la-demande-reprise-du-service.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/84/26685_515_20210923_171354-fx.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Transport social à la demande : reprise du service</span>
+      <span class="actus-texte">Le transport social à la demande est de nouveau en fonctionnement sur le territoire.</span>
+      <span class="actus-pied"><span class="actus-date">4 mai 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-04-23">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26571/2613-ateliers-sur-le-sommeil-pour-les-seniors.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/1e/26571_771_Capture-d-ecran-2026-05-04-180453.png" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ateliers sur le sommeil pour les séniors</span>
+      <span class="actus-texte">Le Service Étoile organise en collaboration avec un intervenant de l’association Brain Up des ateliers pour les séniors sur « Les mécanismes du sommeil ».</span>
+      <span class="actus-pied"><span class="actus-date">23 avril 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3874,6 +4349,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Haute Tarentaise" data-jour="2026-04-09">
+    <a class="actus-card-lien" href="https://www.hautetarentaise.fr/actualite/26398/2613-academie-festival-de-musique-des-arcs-concert-le-23-avril-a-l-ecole-de-musique.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">CC Haute Tarentaise</span>
+      <img class="actus-vignette" src="https://www.hautetarentaise.fr/uploads/Actualite/e8/26398_683_26398_592_23.jpg" alt="" data-defaut="/media/sources/cc-haute-tarentaise.png" data-sombre="1" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Académie Festival de Musique des Arcs : concert le 23 avril à l'École de Musique</span>
+      <span class="actus-texte">Avec : SABINE TAVENARD, FLÛTE - ALICE PICAUD, VIOLONCELLE et MARION LÉNART, HARPE</span>
+      <span class="actus-pied"><span class="actus-date">9 avril 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-03-21">
     <a class="actus-card-lien" href="https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -3881,44 +4375,6 @@ hide:
       <span class="actus-titre">La déambulation au bord de l'Isère en vidéo</span>
       <span class="actus-texte">Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif…</span>
       <span class="actus-pied"><span class="actus-date">21 mars 2026</span><span class="actus-sous-tag">Communiqués</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2026-02-16">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/25829/3783-sorties-nature.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/9b/25829_428_visuel_web-2026.jpg" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Sorties nature</span>
-      <span class="actus-texte">La Communauté de communes organise des sorties nature gratuites pour les habitants de mars à octobre.</span>
-      <span class="actus-pied"><span class="actus-date">16 février 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2025-11-24">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/24986/3783-quels-changements-au-1er-janvier-2026.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/c7/24986_353_Visuel-site.png" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Quels changements au 1er janvier 2026 ?</span>
-      <span class="actus-texte">Suite à la dissolution du SIBRECSA le 31 décembre 2025, la Communauté de communes Cœur de Savoie reprend la gestion des déchets sur les 27 communes des secteurs de Montmélian et Valgelon-La Rochette.</span>
-      <span class="actus-pied"><span class="actus-date">24 novembre 2025</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
@@ -3976,25 +4432,6 @@ hide:
       <span class="actus-titre">Conseil Syndical du 2 juillet 2025</span>
       <span class="actus-texte">Présentation du comité syndical de l’EPTB Isère du 2 juillet 2025</span>
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC Cœur de Savoie" data-jour="2025-06-01">
-    <a class="actus-card-lien" href="https://www.coeurdesavoie.fr/actualite/23057/3783-besoin-de-conseils-pour-vos-travaux-de-renovation-d-isolation-de-chauffage-de-ventilation.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">CC Cœur de Savoie</span>
-      <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/e4/23057_669_Image.jpeg" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Besoin de conseils pour vos travaux de rénovation, d'isolation, de chauffage, de ventilation ?</span>
-      <span class="actus-texte">Prenez rendez-vous gratuitement avec un conseiller France Rénov' à Montmélian, Saint-Pierre d'Albigny et Valgelon-La Rochette !</span>
-      <span class="actus-pied"><span class="actus-date">1 juin 2025</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
