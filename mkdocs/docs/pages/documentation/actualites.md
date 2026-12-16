@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pvbc-l-exploit-etait-possible" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C84AC93-08BE-4827-ADCB-7D37F28B8BE2/NW_listB/le-pays-voironnais-passe-tout-proche-de-l-exploit-face-a-landerneau-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Coupe de France. Le Pays Voironnais passe tout proche de l'exploit face à Landerneau</span>
+      <span class="actus-texte">Lors des deux dernières saisons, les Voironnaises n’étaient pas parvenues à franchir ce huitième de finale de Coupe de France. L’adage « jamais deux sans trois » s’est malheureusement une nouvelle fois…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACD345B4-A4E0-491F-AFC2-F34CD28640EC/NW_listB/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -133,7 +152,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-ii-entre-formation-et-ambition" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/43401959-E496-4B2C-9D6D-D073E00360EE/NW_listB/on-prend-de-plus-en-plus-de-plaisir-deuxieme-au-classement-quel-bilan-de-la-premiere-partie-de-saison-de-la-reserve-du-gf38-1797453581.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/43401959-E496-4B2C-9D6D-D073E00360EE/NW_listB/on-prend-de-plus-en-plus-de-plaisir-deuxieme-au-classement-quel-bilan-de-la-premiere-partie-de-saison-de-la-reserve-du-gf38-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football - Régional 1. « On prend de plus en plus de plaisir » : deuxième au classement, quel bilan de la première partie de saison de la réserve du GF38 ?</span>
       <span class="actus-texte">La réserve du GF38 a terminé sa première partie de saison en fanfare, avec un net succès contre Craponne (3-0). C’est aussi un quatrième succès consécutif pour le groupe. Les Grenoblois restent déterminés…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
@@ -171,7 +190,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-ardeche-cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3D35DD-6E28-4FC7-B718-C578AFBF8781/NW_listB/cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle-1797450525.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3D35DD-6E28-4FC7-B718-C578AFBF8781/NW_listB/cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle-1797460845.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère - Ardèche. Cannabis et cocaïne : une DS3 contrôlée sur l’A7, truffée de caches et présentant un impact de balle</span>
       <span class="actus-texte">Deux jeunes gens ont été interceptés, mercredi 9 décembre de retour d’une livraison à Annonay, au péage de Reventin-Vaugris sur l’A7. Originaires de la région lyonnaise, ils ont été jugés mercredi 16…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
@@ -190,7 +209,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chamrousse-terre-de-(future)-elite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D5D9B36-1F26-4435-807C-7E6471629BE6/NW_listB/un-parcours-nerveux-des-talents-a-observer-ce-qu-il-faut-savoir-sur-les-championnats-de-france-jeunes-a-chamrousse-1797448024.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D5D9B36-1F26-4435-807C-7E6471629BE6/NW_listB/un-parcours-nerveux-des-talents-a-observer-ce-qu-il-faut-savoir-sur-les-championnats-de-france-jeunes-a-chamrousse-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Ski-alpinisme. Un parcours nerveux, des talents à observer... ce qu'il faut savoir sur les championnats de France jeunes à Chamrousse</span>
       <span class="actus-texte">Chamrousse accueille ce samedi le championnat de France individuel jeunes de ski-alpinisme (catégories U16, U18, U20, hommes et femmes), au départ de Recoin. Une Coupe de France Open (ouverte à tous) sera…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
@@ -307,25 +326,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D9D948D1-DB98-4E22-8241-6C0E5D9AE881/NW_listB/l-alpe-d-huez-a-decroche-son-premier-flocon-vert-c-est-un-point-de-depart-1797447288.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. L’Alpe d’Huez a décroché son premier Flocon vert : « C’est un point de départ »</span>
       <span class="actus-texte">Après deux ans de démarches, L’Alpe d’Huez a décroché son premier Flocon vert.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-les-ecologiste-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/NW_listB/pour-les-ecologistes-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures-1797446912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. Pour les écologistes : « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »</span>
-      <span class="actus-texte">Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
