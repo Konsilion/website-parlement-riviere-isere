@@ -74,6 +74,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/isere-voiron-debats-a-fleurets-mouchetes-autour-des-fetes-de-la-chartreuse" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39DB4F3F-7CD6-4921-921A-9A5A2A561522/NW_listB/debats-a-fleurets-mouchetes-autour-des-fetes-de-la-chartreuse-1797455536.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Débats à fleurets mouchetés autour des Fêtes de la Chartreuse</span>
+      <span class="actus-texte">Alors que le conseil municipal avait à se prononcer, ce mercredi soir, sur un cadre pluriannuel de coopération pour l’organisation des Fêtes de la Chartreuse, majorité de droite et opposition de gauche…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACD345B4-A4E0-491F-AFC2-F34CD28640EC/NW_listB/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement-1797454784.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -288,25 +307,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/NW_listB/pour-les-ecologistes-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures-1797446912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. Pour les écologistes : « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »</span>
       <span class="actus-texte">Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-en-deplacement-le-fc-annecy-et-l-asse-a-domicile-la-programmation-de-la-21e-journee-est-tombee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/14AA9F8B-A89D-4872-A074-69BA9DA10E37/NW_listB/le-gf38-en-deplacement-le-fc-annecy-et-l-asse-a-domicile-la-programmation-de-la-21e-journee-est-tombee-1797443487.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Ligue 2. Le GF38 en déplacement, le FC Annecy et l’ASSE à domicile : la programmation de la 21e journée est tombée</span>
-      <span class="actus-texte">Les supporters des clubs de la région auront plusieurs rendez-vous à cocher dans leur agenda. La programmation de la 21e journée de Ligue 2, dévoilée par la LFP, réserve en effet trois affiches au Grenoble…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
