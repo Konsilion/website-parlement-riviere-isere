@@ -78,7 +78,10 @@
         grille: "Agenda grille"
     };
 
-    var vue = "mois";
+    /* Vue d'ouverture de la page : « liste » (demande CEO du 16/12/2026).
+       Doit rester alignée sur la radio `checked` de la page Agendas. */
+    var VUE_DEFAUT = "liste";
+    var vue = VUE_DEFAUT;
     var pageCourante = 0;
     var filtreAgenda = "";
     var periode = "avenir";
@@ -1146,18 +1149,25 @@
         });
     }
 
-    /* Menu « Affichage » : quatre vues, mensuelle par défaut. Le choix n'est
-       pas mémorisé : chaque visite s'ouvre sur le mois. */
+    /* Menu « Affichage » : quatre vues, la liste par défaut. Le choix n'est
+       pas mémorisé : chaque visite s'ouvre sur la liste. */
     if (ddAffichage) {
         var radiosVue = ddAffichage.querySelectorAll("input[type=radio]");
         Array.prototype.forEach.call(radiosVue, function (radio) {
+            if (radio.checked) {
+                vue = radio.value;
+                var resumeVue = ddAffichage.querySelector(".actus-dd-resume");
+                if (resumeVue) { resumeVue.textContent = LIBELLES_VUE[vue] || ""; }
+                ddAffichage.querySelector(".actus-dd-toggle")
+                    .classList.toggle("actif", vue !== VUE_DEFAUT);
+            }
             radio.addEventListener("change", function () {
                 if (!radio.checked) { return; }
                 vue = radio.value;
                 var resume = ddAffichage.querySelector(".actus-dd-resume");
                 if (resume) { resume.textContent = LIBELLES_VUE[vue] || ""; }
                 ddAffichage.querySelector(".actus-dd-toggle")
-                    .classList.toggle("actif", vue !== "mois");
+                    .classList.toggle("actif", vue !== VUE_DEFAUT);
                 pageCourante = 0;
                 rendre();
                 menus.fermerTout();

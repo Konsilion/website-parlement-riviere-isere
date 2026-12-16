@@ -31,13 +31,13 @@ hide:
     <div class="actus-dd actus-dd--affichage agendas-dd--affichage" id="agendas-dd-affichage">
       <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="agendas-dd-affichage-menu">
         <span>Affichage</span>
-        <span class="actus-dd-resume">Agenda mensuel</span>
+        <span class="actus-dd-resume">Agenda liste</span>
         <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </button>
       <div class="actus-dd-menu" id="agendas-dd-affichage-menu" hidden>
-        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="mois" checked><span>Agenda mensuel</span></label>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="mois"><span>Agenda mensuel</span></label>
         <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="semaine"><span>Agenda hebdomadaire</span></label>
-        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="liste"><span>Agenda liste</span></label>
+        <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="liste" checked><span>Agenda liste</span></label>
         <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="grille"><span>Agenda grille</span></label>
       </div>
     </div>

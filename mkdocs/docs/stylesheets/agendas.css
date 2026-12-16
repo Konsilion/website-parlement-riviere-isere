@@ -775,6 +775,12 @@
     outline-offset: -2px;
 }
 
+/* La dernière ligne d'un mois ne trace pas de trait : le séparateur du mois
+   suivant (le titre) suffit, et un trait orphelin en bas de mois alourdit. */
+.agendas-liste-groupe .agendas-liste-ligne:last-child {
+    border-bottom: 0;
+}
+
 .md-typeset .agendas-liste-date,
 .agendas-liste-date {
     margin: 0 !important;

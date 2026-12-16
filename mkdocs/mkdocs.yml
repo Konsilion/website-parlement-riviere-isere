@@ -85,7 +85,7 @@ extra_css:
   - stylesheets/actualites.css?v=20261216g
   - stylesheets/bibliotheque.css?v=20261216e
   - stylesheets/collectifs.css?v=20261216e
-  - stylesheets/agendas.css?v=20261216g
+  - stylesheets/agendas.css?v=20261216h
 
 extra_javascript:
   - javascripts/grille.js?v=20261216e
@@ -93,7 +93,7 @@ extra_javascript:
   - javascripts/actus-accueil.js?v=20261216e
   - javascripts/bibliotheque.js?v=20261216e
   - javascripts/collectifs.js?v=20261216e
-  - javascripts/agendas.js?v=20261216h
+  - javascripts/agendas.js?v=20261216i
   - javascripts/embed.js?v=20261216e
 
 copyright: Un site web développé avec ❤ par Nicolas Brémond pour le Collectif du Parlement de la rivière Isère. Made with <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank">Material for MkDocs Insiders</a>
