@@ -74,6 +74,63 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-metropole-de-grenoble-un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4A7CDA06-0F3D-4DFB-8D50-6126E9499109/NW_listB/un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi-1797439930.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Un homme blessé par balle à Saint-Égrève dans la nuit de mardi à mercredi</span>
+      <span class="actus-texte">Les sapeurs-pompiers sont intervenus peu avant minuit dans la nuit du mardi 15 au mercredi 16 décembre rue Lucie-et-Paulette-Roche sur la commune de Saint-Égrève pour porter secours à un homme blessé par…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DC73E221-EBFD-4408-820E-F665CFD30CF4/NW_listB/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092-1774211240.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une collision frontale fait trois blessés dont un grave sur la RD 1092</span>
+      <span class="actus-texte">Une collision frontale impliquant deux voitures s’est produite ce mercredi vers 16 heures sur la RD 1092 à la hauteur de la commune de Saint-lattier.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/biopolis-la-pepiniere-d-entreprises-grenobloise-continuera-d-accompagner-des-projets-au-moins-jusqu-en-2046" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ABFC0864-00CC-4B19-AB27-76385B82EA46/NW_listB/biopolis-la-pepiniere-d-entreprises-grenobloise-continuera-d-accompagner-des-projets-au-moins-jusqu-en-2046-1797435941.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La Tronche. Biopolis : la pépinière d’entreprises grenobloise continuera d'accompagner des projets au moins jusqu'en 2046</span>
+      <span class="actus-texte">Le 15 décembre 2006, Biopolis ouvrait officiellement ses portes à La Tronche. Dédiée à l’hébergement d’entreprises et de projets innovants dans le domaine des technologies de la santé, cette structure a…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-grenoble-apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB4FBABC-0BF6-410E-8739-4CE6C5B894AE/NW_listB/apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15-1797438865.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -416,63 +473,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/deux-blesses-par-balle-a-teisseire-les-tirs-sont-consecutifs-a-une-rixe-qui-a-fait-quatre-autres-blesses" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4AAEB518-BECD-46F1-8C57-F95A00058BF6/NW_listB/deux-blesses-par-balle-dans-le-quartier-teisseire-les-tirs-sont-consecutifs-a-une-rixe-qui-a-fait-quatre-autres-blesses-1797415030.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Deux blessés par balle dans le quartier Teisseire : les tirs sont consécutifs à une rixe qui a fait quatre autres blessés</span>
-      <span class="actus-texte">Les policiers saisis de l’enquête sur les coups de feu qui - ainsi que l’a relaté Le Dauphiné Libéré - ont fait deux blessés mardi soir dans le quartier Teisseire à Grenoble ont établi que les faits se…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/apres-deux-concerts-au-stade-de-france-a-guichets-fermes-le-chanteur-congolais-fally-ipupa-au-theatre-antique-de-vienne-cet-ete" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40BF0632-B353-42E3-87D4-BAAF3FE68097/NW_listB/apres-deux-concerts-au-stade-de-france-a-guichets-fermes-le-chanteur-congolais-fally-ipupa-au-theatre-antique-de-vienne-cet-ete-1797413391.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Après deux concerts au Stade de France à guichets fermés, le chanteur congolais Fally Ipupa au Théâtre antique de Vienne cet été</span>
-      <span class="actus-texte">Le chanteur congolais Fally Ipupa sera en concert, le samedi 17 juillet à 20 h 30, au Théâtre antique.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2025/10/08/comment-bien-choisir-ses-chaussures-de-ski-flex-meta-crochets-notre-guide-complet" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/50F2DED5-5568-468D-AF76-7D9F5E26B8BD/NW_listB/avoir-mal-aux-pieds-sur-les-pistes-n-est-pas-une-fatalite-voici-comment-trouver-des-chaussures-de-ski-vraiment-confortables-1694685153.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Avoir mal aux pieds sur les pistes n'est pas une fatalité : voici comment trouver des chaussures de ski vraiment confortables</span>
-      <span class="actus-texte">Découvrez comment choisir vos chaussures de ski selon votre niveau, la morphologie de vos pieds et le maintien souhaité pour profiter des pistes sans douleur.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/les-faits-ne-sont-pas-prescrits-la-justice-demande-de-reexaminer-une-plainte-pour-viol-contre-patrick-bruel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E45EA586-9493-42D3-A694-2F5813B46EED/NW_listB/la-decision-des-juges-est-prematuree-une-plainte-pour-viol-contre-patrick-bruel-en-2000-a-grenoble-sera-reexaminee-1797411869.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -739,11 +739,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -758,11 +758,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
