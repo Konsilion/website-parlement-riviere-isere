@@ -212,7 +212,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/deux-blesses-par-balle-a-teisseire-les-tirs-sont-consecutifs-a-une-rixe-qui-a-fait-quatre-autres-blesses" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4AAEB518-BECD-46F1-8C57-F95A00058BF6/NW_listB/deux-blesses-par-balle-dans-le-quartier-teisseire-les-tirs-sont-consecutifs-a-une-rixe-qui-a-fait-quatre-autres-blesses-1797415030.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Deux blessés par balle dans le quartierTeisseire : les tirs sont consécutifs à une rixe qui a fait quatre autres blessés</span>
+      <span class="actus-titre">Grenoble. Deux blessés par balle dans le quartier Teisseire : les tirs sont consécutifs à une rixe qui a fait quatre autres blessés</span>
       <span class="actus-texte">Les policiers saisis de l’enquête sur les coups de feu qui - ainsi que l’a relaté Le Dauphiné Libéré - ont fait deux blessés mardi soir dans le quartier Teisseire à Grenoble ont établi que les faits se…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
@@ -455,6 +455,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3FADE7E0-212A-4351-A901-AC5B34996D38/NW_listB/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation-1744060230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un tas de bois s'embrase et se propage à une habitation</span>
+      <span class="actus-texte">Une vingtaine de sapeurs-pompiers ont été mobilisés pour ce feu qui s'est propagé à une habitation, dans la nuit du mardi 15 au mercredi 16 décembre, à Saint-Didier-de-la-Tour.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pour-grenoble-la-desillusion" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5C5A0353-2C50-42A3-978C-61F26643C226/NW_listB/c-est-cruel-le-recit-de-l-elimination-de-grenoble-aux-tirs-au-but-1797412542.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Coupe de France. « C’est cruel » : le récit de l’élimination de Grenoble aux tirs au but</span>
+      <span class="actus-texte">Les Brûleurs de loups se sont inclinés ce mardi à la patinoire Polesud (1-2, t.a.b.) en quart de finale de Coupe de France contre Bordeaux. Une énorme déception pour Grenoble, qui avait fait de la…</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/87/45-conseil-metropolitain-suivez-les-debats-en-direct-ce-vendredi.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-6">Grenoble-Alpes Métropole</span>
@@ -480,44 +518,6 @@ hide:
       <img class="actus-vignette" src="https://www.coeurdesavoie.fr/uploads/Actualite/f2/29665_725_roger-rinchet.jpg" alt="" data-defaut="/media/sources/cc-coeur-de-savoie.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Décès de Roger Rinchet, ancien Président de la Communauté de communes du Pays de Montmélian</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/15/deux-jeunes-gens-blesses-par-balle-au-coeur-du-quartier-teisseire" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/deux-jeunes-gens-blesses-par-balle-au-coeur-du-quartier-teisseire-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Deux jeunes gens blessés par balle au cœur du quartier Teisseire</span>
-      <span class="actus-texte">Deux personnes ont été blessées par balle ce mardi 15 décembre au cœur de la cité Teisseire, un quartier sensible de Grenoble, a appris Le Dauphiné Libéré de sources concordantes.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/15/isere-apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EC8B9144-9822-40CC-9BD3-11CB7A9E1D47/NW_listB/apres-une-tentative-de-suicide-un-eleveur-temoigne-allez-dire-a-un-agriculteur-d-aller-voir-un-psy-1797360667.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Après une tentative de suicide, un éleveur témoigne : « Allez dire à un agriculteur d’aller voir un psy… »</span>
-      <span class="actus-texte">À 42 ans, Fabien Ageron, éleveur laitier à Saint-Antoine-l’Abbaye a tenté de mettre fin à ses jours à l’été 2025. Derrière son quotidien auprès de ses vaches, il raconte l’épuisement, les difficultés…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
