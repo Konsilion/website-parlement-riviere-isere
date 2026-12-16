@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T22:32:42+01:00",
+ "genere": "2026-12-16T23:04:29+01:00",
  "total": 45,
  "agendas": [
   {
@@ -683,8 +683,8 @@
    "mois": "janv.",
    "mois_long": "janvier",
    "annee": 2027,
-   "lieu": "En ligne",
-   "texte": "Après alignement de tous les agendas, les étudiants vous présenteront le fuit de leurs travaux le 22/01 de 19h à 20h.\n\nVoici le lien : https://visio.numerique.gouv.fr/uwf-jhop-sqd",
+   "lieu": "https://visio.numerique.gouv.fr/uwf-jhop-sqd",
+   "texte": "Présentation des résultats intermédiaires de la simulation parlementaire.\n\nVendredi 22 janvier 2027, de 19h à 20h.",
    "url": "https://visio.numerique.gouv.fr/uwf-jhop-sqd",
    "uid": "e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900",
    "cree": "2026-12-14T18:26:42+01:00",
