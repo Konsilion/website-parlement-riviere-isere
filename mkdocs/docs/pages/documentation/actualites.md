@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3FADE7E0-212A-4351-A901-AC5B34996D38/NW_listB/un-tas-de-bois-s-embrase-et-se-propage-a-une-habitation-1744060230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un tas de bois s'embrase et se propage à une habitation</span>
+      <span class="actus-texte">Une vingtaine de sapeurs-pompiers ont été mobilisés pour ce feu qui s'est propagé à une habitation, dans la nuit du mardi 15 au mercredi 16 décembre, à Saint-Didier-de-la-Tour.</span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non lu</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">masquer</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pour-grenoble-la-desillusion" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5C5A0353-2C50-42A3-978C-61F26643C226/NW_listB/c-est-cruel-le-recit-de-l-elimination-de-grenoble-aux-tirs-au-but-1797376831.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -309,25 +328,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DB16EBA4-9435-4760-97F2-042D956D45B7/NW_listB/funiculaire-de-saint-hilaire-du-touvet-la-facture-des-travaux-va-doubler-1797359818.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Funiculaire de Saint-Hilaire-du-Touvet : la facture des travaux va doubler</span>
       <span class="actus-texte">Après l’accident de câble du funiculaire de Lisbonne, la remise sur rails de celui de Saint-Hilaire coûtera 11 millions d’euros HT au lieu des 6 millions initialement prévus. Le Grésivaudan a décidé de…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme lu">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non lu</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Masquer cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">masquer</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/15/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D651D90C-22F8-427A-BC16-1475A5088F79/NW_listB/roi-du-championnat-de-france-des-rallyes-yoann-bonato-va-s-attaquer-au-dakar-1797356464.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auto. Roi du championnat de France des rallyes, Yoann Bonato va s'attaquer au Dakar</span>
-      <span class="actus-texte">Le pilote des 2 Alpes Yoann Bonato, récent champion de France asphalte des rallyes pour la septième fois, va disputer son premier Dakar (rallye-raid, 9-23 janvier au Maroc) au volant d’un Taurus de…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
