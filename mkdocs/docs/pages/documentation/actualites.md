@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-salaires-et-pouvoir-d-achat-ils-etaient-quatre-pour-interpeller-le-medef" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2AE3CBF-CC97-45BD-9A95-3E4A47AF5A3C/NW_listB/salaires-et-pouvoir-d-achat-ils-etaient-quatre-pour-interpeller-le-medef-1797515944.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Salaires et pouvoir d’achat : ils étaient quatre pour interpeller le Medef</span>
+      <span class="actus-texte">Ce jeudi 17 décembre, quatre militants syndicaux se sont rassemblés sur la place Robert-Schuman, devant le World Trade Center de Grenoble, pour interpeller les organisations patronales et réclamer une…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/pourquoi-la-ville-de-vienne-doit-supprimer-127-places-de-stationnement-d-ici-le-31-decembre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/11D3420A-F113-467C-B53D-3CCAD504413D/NW_listB/pourquoi-la-ville-de-vienne-doit-supprimer-127-places-de-stationnement-d-ici-le-31-decembre-1797513649.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -556,25 +575,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C84AC93-08BE-4827-ADCB-7D37F28B8BE2/NW_listB/le-pays-voironnais-passe-tout-proche-de-l-exploit-face-a-landerneau-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Basket-ball - Coupe de France. Le Pays Voironnais passe tout proche de l'exploit face à Landerneau</span>
       <span class="actus-texte">Lors des deux dernières saisons, les Voironnaises n’étaient pas parvenues à franchir ce huitième de finale de Coupe de France. L’adage « jamais deux sans trois » s’est malheureusement une nouvelle fois…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2E9FD9D3-09D2-40FC-A358-7438737A939D/NW_listB/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. MaPrimeRénov’, concurrence… La Capeb remet sa propre proposition de loi aux parlementaires</span>
-      <span class="actus-texte">Alors que le budget de loi de finances pourrait être adopté par l’Assemblée nationale ce vendredi 18 décembre, la Confédération de l’artisanat et des petites entreprises du bâtiment (Capeb) a donné…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
