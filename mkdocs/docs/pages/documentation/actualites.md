@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/joseph-issartel-l-endurance-dans-la-peau" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39C16F7C-356E-4EC5-8DB6-686871978553/NW_listB/joseph-issartel-cet-espoir-iserois-qui-pourrait-faire-comme-emilien-jacquelin-si-son-sport-ne-revient-pas-aux-jo-en-2034-1797461656.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Combiné nordique. Joseph Issartel, cet espoir isérois qui pourrait faire comme Emilien Jacquelin si son sport ne revient pas aux JO en 2034</span>
+      <span class="actus-texte">S’il existe deux profils pour Joseph Issartel sur le site web de la Fédération internationale de ski (l’un en combiné nordique, l’autre en saut à ski), l’Autranais de 18 ans Joseph Issartel reste avant…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/pourquoi-les-elus-de-gauche-de-la-region-auvergne-rhone-alpes-ont-soudainement-quitte-l-hemicycle" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/453C605A-C464-4C22-B79A-98012BFEC7EB/NW_listB/pourquoi-les-elus-de-gauche-de-la-region-auvergne-rhone-alpes-ont-soudainement-quitte-l-hemicycle-1797507283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39DB4F3F-7CD6-4921-921A-9A5A2A561522/NW_listB/debats-a-fleurets-mouchetes-autour-des-fetes-de-la-chartreuse-1797457073.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Débats à fleurets mouchetés autour des Fêtes de la Chartreuse</span>
       <span class="actus-texte">Alors que le conseil municipal avait à se prononcer, ce mercredi soir, sur un cadre pluriannuel de coopération pour l’organisation des Fêtes de la Chartreuse, majorité de droite et opposition de gauche…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-ii-entre-formation-et-ambition" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/43401959-E496-4B2C-9D6D-D073E00360EE/NW_listB/on-prend-de-plus-en-plus-de-plaisir-deuxieme-au-classement-quel-bilan-de-la-premiere-partie-de-saison-de-la-reserve-du-gf38-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Football - Régional 1. « On prend de plus en plus de plaisir » : deuxième au classement, quel bilan de la première partie de saison de la réserve du GF38 ?</span>
-      <span class="actus-texte">La réserve du GF38 a terminé sa première partie de saison en fanfare, avec un net succès contre Craponne (3-0). C’est aussi un quatrième succès consécutif pour le groupe. Les Grenoblois restent déterminés…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
