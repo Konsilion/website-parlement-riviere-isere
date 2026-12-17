@@ -95,6 +95,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3D89C96-3A46-4E3C-A60C-C24A2DF2920E/NW_listB/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup-1797525090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Nord-Isère. « C’est une espèce qui n’a rien à faire chez nous » : des agriculteurs du territoire inquiets face au loup</span>
+      <span class="actus-texte">Retrouvé à Dizimieu il y a près d’un mois, un loup va prochainement être relâché dans le même secteur après avoir été soigné. Une situation qui inquiète un agriculteur du village mais aussi ceux des…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/isere-voiron-chaufferie-bois-parkings-ce-qu-il-faut-aussi-retenir-du-conseil-municipal" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/61A12C36-E3E7-49F3-9E71-9A28703232A3/NW_listB/chaufferie-bois-parkings-ce-qu-il-faut-aussi-retenir-du-conseil-municipal-1797521324.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -194,7 +213,7 @@ hide:
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-il-est-sauve-par-une-femme-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Un collégien de 11 ans échappe à une tentative d’enlèvement en rentrant de cours : il est sauvé par une femme</span>
-      <span class="actus-texte">C’est l’intervention d’une femme, alertée par les cris de l’enfant, qui a mis le suspect en fuite, ce mardi 15 décembre dans le quartier Chorrier-Berriat. Une enquête a été ouverte.</span>
+      <span class="actus-texte">C’est l’intervention d’une femme, alertée par les cris de l’enfant, qui a mis le suspect en fuite, ce mardi 15 décembre dans le quartier Chorier-Berriat. Une enquête a été ouverte.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -537,25 +556,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7B0417E8-6D92-4F31-9E79-B4BCB12C8FE5/NW_listB/moins-de-30-euros-le-forfait-journee-ces-stations-de-ski-des-alpes-sont-de-bons-plans-pour-les-vacances-de-noel-1797502420.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Moins de 30 euros le forfait journée : ces stations de ski des Alpes sont de bons plans pour les vacances de Noël</span>
       <span class="actus-texte">Découvrez 6 stations de ski des Alpes où profiter de 16 à 40 km de pistes pendant les vacances de Noël avec un forfait journée à moins de 30 euros.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/une-creche-de-noel-sera-installee-dans-la-mairie-de-cette-commune-la-ligue-des-droits-de-l-homme-denonce-le-maire-assume" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0AFEE4B-2207-4DF2-895A-232D7076D07D/NW_listB/une-creche-de-noel-installee-dans-la-mairie-de-cette-commune-la-ligue-des-droits-de-l-homme-denonce-le-maire-assume-1797504406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une crèche de Noël installée dans la mairie de cette commune : la Ligue des droits de l'Homme dénonce, le maire assume</span>
-      <span class="actus-texte">Une crèche a été installée cette semaine par des agents communaux dans l’entrée de la mairie de Charvieu-Chavagneux. Un choix assumé par Gérard Dézempte. « Et pourquoi pas ? », dit le maire. « C’est…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
