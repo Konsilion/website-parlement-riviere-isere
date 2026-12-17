@@ -78,9 +78,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AB3E17B-AA47-4EF1-8241-DEEFD70768BD/NW_listB/un-carton-rouge-sept-cartons-jaunes-et-une-defaite-du-fcg-pour-terminer-l-annee-1797545461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Un carton rouge, sept cartons jaunes : et une défaite du FCG pour terminer l'année</span>
-      <span class="actus-texte">Beaucoup trop indiscipliné, Grenoble s'est incliné 24-17 ce vendredi à Dax, dans le cade de la 15e journée de Pro D2. Les Grenoblois ont joué en infériorité dès la 13e minute après un carton rouge reçu par…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AB3E17B-AA47-4EF1-8241-DEEFD70768BD/NW_listB/un-carton-rouge-sept-cartons-jaunes-et-une-defaite-pour-terminer-l-annee-pour-le-fcg-a-dax-1797545461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Un carton rouge, sept cartons jaunes et une défaite pour terminer l'année pour le FCG à Dax</span>
+      <span class="actus-texte">Beaucoup trop indiscipliné, Grenoble s'est incliné 24-17 ce vendredi à Dax, dans le cadre de la 15e journée de Pro D2. Les Grenoblois ont joué en infériorité dès la 13e minute après un carton rouge reçu…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
