@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/loto-du-patrimoine-on-connait-le-montant-pour-la-restauration-de-l-eglise-abbatiale-saint-theudere-de-saint-chef" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F27477C4-DF32-4A8F-B9E7-0CC378973C27/NW_listB/loto-du-patrimoine-on-connait-le-montant-pour-la-restauration-de-l-eglise-abbatiale-saint-theudere-de-saint-chef-1797498344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Loto du patrimoine : on connaît le montant pour la restauration de l’église abbatiale Saint-Theudère de Saint-Chef</span>
+      <span class="actus-texte">On en sait plus sur le montant alloué par la Fondation du patrimoine pour l’église abbatiale Saint-Theudère , joyau de l’art roman, à Saint-Chef, dans le cadre du loto du patrimoine 2026.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/carnet-du-jour/2026/12/17/corinne-gellner-correspondante-du-dauphine-libere-est-decedee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AF89EC1A-8685-4057-990B-6CFD0AF5454D/NW_listB/corinne-gellner-correspondante-du-dauphine-libere-est-decedee-1797498280.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Lac de Paladru - Oyeu - Châbons. Corinne Gellner, correspondante du Dauphiné libéré, est décédée</span>
+      <span class="actus-texte">C’est avec une immense tristesse que Le Dauphiné libéré a appris le décès de Corinne Gellner, correspondante locale de presse, le lundi 14 décembre, à l’âge de 60 ans.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-les-ecologiste-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/NW_listB/l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures-1797446912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -285,11 +323,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACD345B4-A4E0-491F-AFC2-F34CD28640EC/NW_listB/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pont-Évêque | Vienne. Pour ses 80 ans, l’entreprise Bonneau multiplie les projets de développement</span>
-      <span class="actus-texte">L’entreprise, qui emploie une trentaine de salariés, devrait déménager dans ses futurs locaux à Pont-Évêque l’été prochain.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2E9FD9D3-09D2-40FC-A358-7438737A939D/NW_listB/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. MaPrimeRénov’, concurrence… La Capeb remet sa propre proposition de loi aux parlementaires</span>
+      <span class="actus-texte">Alors que le budget de loi de finances pourrait être adopté par l’Assemblée nationale ce vendredi 18 décembre, la Confédération de l’artisanat et des petites entreprises du bâtiment (Capeb) a donné…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -304,11 +342,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2E9FD9D3-09D2-40FC-A358-7438737A939D/NW_listB/maprimerenov-concurrence-la-capeb-remet-sa-propre-proposition-de-loi-aux-parlementaires-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. MaPrimeRénov’, concurrence… La Capeb remet sa propre proposition de loi aux parlementaires</span>
-      <span class="actus-texte">Alors que le budget de loi de finances pourrait être adopté par l’Assemblée nationale ce vendredi 18 décembre, la Confédération de l’artisanat et des petites entreprises du bâtiment (Capeb) a donné…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACD345B4-A4E0-491F-AFC2-F34CD28640EC/NW_listB/pour-ses-80-ans-l-entreprise-bonneau-multiplie-les-projets-de-developpement-1797456807.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Pont-Évêque | Vienne. Pour ses 80 ans, l’entreprise Bonneau multiplie les projets de développement</span>
+      <span class="actus-texte">L’entreprise, qui emploie une trentaine de salariés, devrait déménager dans ses futurs locaux à Pont-Évêque l’été prochain.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -379,13 +417,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Agora Strasbourg 2027 : Assemblée des rivières</span>
-      <span class="actus-texte">Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-ardeche-cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3D35DD-6E28-4FC7-B718-C578AFBF8781/NW_listB/cannabis-et-cocaine-une-ds3-controlee-sur-l-a7-truffee-de-caches-et-presentant-un-impact-de-balle-1797462283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère - Ardèche. Cannabis et cocaïne : une DS3 contrôlée sur l’A7, truffée de caches et présentant un impact de balle</span>
+      <span class="actus-texte">Deux jeunes gens ont été interceptés, mercredi 9 décembre de retour d’une livraison à Annonay, au péage de Reventin-Vaugris sur l’A7. Originaires de la région lyonnaise, ils ont été jugés mercredi 16…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -399,12 +437,31 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/16/isere-y-en-avait-au-moins-sur-10-cm-d-epaisseur-200-kg-de-poissons-morts-a-l-etang-de-fallavier-qui-a-ouvert-la-vanne" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chamrousse-terre-de-(future)-elite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32606765-8368-4F95-8166-11BFE4FDF2F4/NW_listB/y-en-avait-au-moins-sur-10-cm-d-epaisseur-200-kg-de-poissons-morts-a-l-etang-de-fallavier-qui-a-ouvert-la-vanne-1797448825.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Y en avait au moins sur 10 cm d’épaisseur ! » : 200 kg de poissons morts à l’étang de Fallavier, qui a ouvert la vanne ?</span>
-      <span class="actus-texte">Environ « 200 kg de poissons » ont été retrouvés hors de l’eau, après une « vidange non maîtrisée » du plan d’eau de Fallavier. La Communauté d’agglomération Porte de l’Isère (Capi), gestionnaire de cet…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D5D9B36-1F26-4435-807C-7E6471629BE6/NW_listB/un-parcours-nerveux-des-talents-a-observer-ce-qu-il-faut-savoir-sur-les-championnats-de-france-jeunes-a-chamrousse-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ski-alpinisme. Un parcours nerveux, des talents à observer... ce qu'il faut savoir sur les championnats de France jeunes à Chamrousse</span>
+      <span class="actus-texte">Chamrousse accueille ce samedi le championnat de France individuel jeunes de ski-alpinisme (catégories U16, U18, U20, hommes et femmes), au départ de Recoin. Une Coupe de France Open (ouverte à tous) sera…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Agora Strasbourg 2027 : Assemblée des rivières</span>
+      <span class="actus-texte">Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -462,63 +519,6 @@ hide:
       <span class="actus-titre">Formation génie végétal : Grenoble (OFB)</span>
       <span class="actus-texte">Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/16/isere-le-gresivaudan-subventions-emprunt-excedent-de-230-000-comment-le-gresivaudan-compte-financer-le-chantier-a-11-millions-du-funiculaire" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FCE061F0-09F1-485F-B920-964264DD5052/NW_listB/subventions-emprunt-excedent-de-230-000-comment-le-gresivaudan-compte-financer-le-chantier-a-11-millions-du-funiculaire-1797440430.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Le Grésivaudan. Subventions, emprunt, excédent de 230 000 € : comment le Grésivaudan compte financer le chantier à 11 millions du funiculaire</span>
-      <span class="actus-texte">Les élus du Grésivaudan ont validé, lundi 14 décembre, le doublement de la facture du chantier de remise en service du funiculaire. Mais au terme d’un débat nourri où les doutes ont souvent dominé…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DC73E221-EBFD-4408-820E-F665CFD30CF4/NW_listB/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092-1774211240.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une collision frontale fait trois blessés dont un grave sur la RD 1092</span>
-      <span class="actus-texte">Une collision frontale impliquant deux voitures s’est produite ce mercredi vers 16 heures sur la RD 1092 à la hauteur de la commune de Saint-lattier.</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-grenoble-apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB4FBABC-0BF6-410E-8739-4CE6C5B894AE/NW_listB/apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15-1797462279.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Après le décès de Morgane, mise en attente par le Samu pendant 1 h 15, une pétition lancée pour réformer le 15</span>
-      <span class="actus-texte">Les parents de Morgane, cette Grenobloise de 28 ans décédée le 2 avril dernier d’une embolie pulmonaire pendant sa mise en attente par le Samu 38, lancent une pétition nationale pour que soit engagée une…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -836,11 +836,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -855,11 +855,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
