@@ -266,6 +266,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/le-gf38-ii-entre-formation-et-ambition" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/43401959-E496-4B2C-9D6D-D073E00360EE/NW_listB/on-prend-de-plus-en-plus-de-plaisir-deuxieme-au-classement-quel-bilan-de-la-premiere-partie-de-saison-de-la-reserve-du-gf38-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Régional 1. « On prend de plus en plus de plaisir » : deuxième au classement, quel bilan de la première partie de saison de la réserve du GF38 ?</span>
+      <span class="actus-texte">La réserve du GF38 a terminé sa première partie de saison en fanfare, avec un net succès contre Craponne (3-0). C’est aussi un quatrième succès consécutif pour le groupe. Les Grenoblois restent déterminés…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/16/societe-animaux-empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D962224-FA13-4EF4-9B15-E5D1DAB2910D/NW_listB/empoisonne-puis-soigne-un-loup-va-etre-relache-en-nord-isere-la-decision-fait-polemique-1797462278.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -303,6 +322,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chamrousse-terre-de-(future)-elite" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D5D9B36-1F26-4435-807C-7E6471629BE6/NW_listB/un-parcours-nerveux-des-talents-a-observer-ce-qu-il-faut-savoir-sur-les-championnats-de-france-jeunes-a-chamrousse-1797461654.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Ski-alpinisme. Un parcours nerveux, des talents à observer... ce qu'il faut savoir sur les championnats de France jeunes à Chamrousse</span>
+      <span class="actus-texte">Chamrousse accueille ce samedi le championnat de France individuel jeunes de ski-alpinisme (catégories U16, U18, U20, hommes et femmes), au départ de Recoin. Une Coupe de France Open (ouverte à tous) sera…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -310,6 +348,25 @@ hide:
       <span class="actus-titre">Agora Strasbourg 2027 : Assemblée des rivières</span>
       <span class="actus-texte">Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/pour-que-grenoble-demeure-une-terre-d-accueil-une-table-ronde-ce-vendredi-a-l-auditorium-du-musee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8495B40F-12C8-488D-945F-7861772A9FD7/NW_listB/pour-que-grenoble-demeure-une-terre-d-accueil-une-table-ronde-ce-vendredi-a-l-auditorium-du-musee-1797450416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. “Pour que Grenoble demeure une terre d’accueil” : une table ronde ce vendredi à l’auditorium du musée</span>
+      <span class="actus-texte">Ce vendredi 18 décembre, à 20 heures, pour la Journée internationale des personnes migrantes, l’auditorium du musée de Grenoble accueillera une table ronde sur le thème “Pour que Grenoble demeure une terre…</span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -347,25 +404,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20034F57-DC62-485B-B6D0-862B838CA22C/NW_listB/l-ailier-du-fc-grenoble-nadir-megdoud-suspecte-d-avoir-eu-recours-a-une-prostituee-mineure-1797448076.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby. L’ailier du FC Grenoble Nadir Megdoud, suspecté d’avoir eu recours à une prostituée mineure</span>
       <span class="actus-texte">Trois hommes parmi lesquels Nadir Megdoud, rugbyman du FCG, ont été placés en garde à vue mardi et présentés au tribunal correctionnel de Grenoble en comparution immédiate ce mercredi. Ils ont demandé un…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/pourquoi-pas-changer-la-routine-pourquoi-le-fcg-est-parti-trois-jours-a-dax" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/900ECD66-AD95-469E-B96A-A71BFED0FA33/NW_listB/pourquoi-pas-changer-la-routine-pourquoi-le-fcg-est-parti-trois-jours-a-dax-1797444053.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. « Pourquoi pas changer la routine… » : pourquoi le FCG est parti trois jours à Dax ?</span>
-      <span class="actus-texte">En raison de contraintes logistiques et financières, le FC Grenoble est parti dès mardi de l’Isère pour disputer son match à Dax jeudi soir (21 heures). Un inconvénient, au départ, dont les Isérois…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -437,25 +475,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/isere-metropole-de-grenoble-un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4A7CDA06-0F3D-4DFB-8D50-6126E9499109/NW_listB/un-homme-blesse-par-balle-a-saint-egreve-dans-la-nuit-de-mardi-a-mercredi-1797439930.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. Un homme blessé par balle à Saint-Égrève dans la nuit de mardi à mercredi</span>
-      <span class="actus-texte">Les sapeurs-pompiers sont intervenus peu avant minuit dans la nuit du mardi 15 au mercredi 16 décembre rue Lucie-et-Paulette-Roche sur la commune de Saint-Égrève pour porter secours à un homme blessé par…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/16/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DC73E221-EBFD-4408-820E-F665CFD30CF4/NW_listB/une-collision-frontale-fait-trois-blesses-dont-un-grave-sur-la-rd-1092-1774211240.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB4FBABC-0BF6-410E-8739-4CE6C5B894AE/NW_listB/apres-le-deces-de-morgane-mise-en-attente-par-le-samu-pendant-1-h-15-une-petition-lancee-pour-reformer-le-15-1797462279.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Après le décès de Morgane, mise en attente par le Samu pendant 1 h 15, une pétition lancée pour réformer le 15</span>
       <span class="actus-texte">Les parents de Morgane, cette Grenobloise de 28 ans décédée le 2 avril dernier d’une embolie pulmonaire pendant sa mise en attente par le Samu 38, lancent une pétition nationale pour que soit engagée une…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/16/isere-grenoble-grand-corps-malade-20-ans-de-carriere-ca-commence-a-faire-je-suis-plutot-fier-de-ce-parcours" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/956DDF6E-8740-46EC-B169-8F20832E9221/NW_listB/grand-corps-malade-20-ans-de-carriere-ca-commence-a-faire-je-suis-plutot-fier-de-ce-parcours-1797444178.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Interview. Grand Corps Malade : « 20 ans de carrière ça commence à faire ! Je suis plutôt fier de ce parcours »</span>
-      <span class="actus-texte">Après deux ans de silence artistique et un exil en famille à Montréal, Grand Corps malade revient avec un nouvel album, Voir la mer, et une tournée qui débute en janvier et qui passera par Chambéry, Lyon…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
