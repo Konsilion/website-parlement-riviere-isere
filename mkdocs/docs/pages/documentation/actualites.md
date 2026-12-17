@@ -78,9 +78,28 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-indiscipline-mauvais-choix-grenoble-tres-mal-parti-dans-les-landes-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : indiscipline, mauvais choix... Grenoble très mal parti dans les Landes</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-en-inferiorite-depuis-la-13e-grenoble-va-t-il-realiser-l-exploit-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : en infériorité depuis la 13e, Grenoble va-t-il réaliser l'exploit ?</span>
       <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/stefania-gladki-en-tete-apres-le-programme-court-chez-les-dames-a-vaujany" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/08054BC2-C6A6-4822-BC07-E0F3F385D810/NW_listB/stefania-gladki-en-tete-apres-le-programme-court-chez-les-dames-a-vaujany-1797539511.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique - Championnats de France. Stefania Gladki en tête après le programme court chez les dames à Vaujany</span>
+      <span class="actus-texte">Les championnats de France de patinage artistique ont débuté ce jeudi à Vaujany (Isère). Les couples et les dames ont lancé la compétition avec les programmes courts. La double championne de France en…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -114,11 +133,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-cessieu-fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-bourgoin-jallieu-quatre-adolescents-interceptes-au-volant-d-une-voiture-volee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FB3CECB5-28A9-4F04-AD30-654CB9AC61E4/NW_listB/fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes-1797539887.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Cessieu. Fracassé à coups de pied-de-biche et de matraque : trois hommes déférés</span>
-      <span class="actus-texte">Trois jeunes gens ont été déférés, mercredi 16 décembre, pour avoir passé à tabac et dépouillé un jeune homme sur un parking, à Cessieu, dans la soirée du 13 août dernier.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/interceptes-a-bourgoin-jallieu-quatre-adolescents-sement-la-pagaille-au-volant-d-une-voiture-volee-a-romans-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Faits divers. Interceptés à Bourgoin-Jallieu, quatre adolescents sèment la pagaille au volant d’une voiture volée à Romans</span>
+      <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -133,11 +152,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-bourgoin-jallieu-quatre-adolescents-interceptes-au-volant-d-une-voiture-volee" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-cessieu-fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/interceptes-a-bourgoin-quatre-adolescents-de-14-a-17-ans-sement-la-pagaille-au-volant-d-une-voiture-volee-a-romans-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu | Romans-sur-Isère. Interceptés à Bourgoin, quatre adolescents de 14 à 17 ans sèment la pagaille au volant d’une voiture volée à Romans</span>
-      <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FB3CECB5-28A9-4F04-AD30-654CB9AC61E4/NW_listB/fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes-1797539887.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Cessieu. Fracassé à coups de pied-de-biche et de matraque : trois hommes déférés</span>
+      <span class="actus-texte">Trois jeunes gens ont été déférés, mercredi 16 décembre, pour avoir passé à tabac et dépouillé un jeune homme sur un parking, à Cessieu, dans la soirée du 13 août dernier.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Course de la Résistance 2027 : les inscriptions sont ouvertes !</span>
       <span class="actus-texte">Rendez-vous le samedi 8 mai 2027 à Autrans-Méaudre en Vercors !</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9838361C-C310-4831-B862-8E7C3F37DC17/NW_listB/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup-1797527543.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Nord-Isère. « C’est une espèce qui n’a rien à faire chez nous » : des agriculteurs du territoire inquiets face au loup</span>
-      <span class="actus-texte">Retrouvé à Dizimieu il y a près d’un mois, un loup va prochainement être relâché dans le même secteur après avoir été soigné. Une situation qui inquiète un agriculteur du village mais aussi ceux des…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
