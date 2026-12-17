@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://symbhi.fr/comite-de-rivieres-du-voironnais-des-actions-concretes-pour-preserver-leau-et-les-milieux-aquatiques/" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
+      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/IMG_20261215_133946-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Comité de rivières du Voironnais : des actions concrètes pour préserver l’eau et les milieux aquatiques</span>
+      <span class="actus-texte">Le Comité de rivières Paladru-Fure-Morge-Olon s’est réuni ce mardi 15 décembre 2026 à Saint-Cassien. À cette occasion, Laurent Ailloud, vice-président du SYMBHI pour le Pays Voironnais, a été élu président…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chabowski-le-defenseur-de-la-melee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -3369,25 +3388,6 @@ hide:
       <span class="actus-titre">Le Mag n°105 | Octobre 2026</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-21">
-    <a class="actus-card-lien" href="https://symbhi.fr/au-fil-du-drac-succes-de-notre-semaine-de-sensibilisation/" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
-      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/Media-1-1024x768.jpeg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Au Fil du Drac : succès de notre semaine de sensibilisation</span>
-      <span class="actus-texte">Du 10 au 15 octobre, le SYMBHI est allé à la rencontre des habitants pour parler prévention des inondations, fonctionnement des digues et préservation de la biodiversité sur le Drac. Retour sur cette…</span>
-      <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
