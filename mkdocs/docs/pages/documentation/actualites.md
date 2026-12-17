@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/les-tfb-a-l-epreuve-du-dauphin" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2F6FC56D-4B7C-4F1F-865A-72ED2E4622BD/NW_listB/les-terres-froides-a-l-epreuve-de-tain-tournon-le-deuxieme-du-classement-1797520385.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Nationale 3. Les Terres Froides à l'épreuve de Tain/Tournon, le deuxième du classement</span>
+      <span class="actus-texte">En s’inclinant face à Ail de Rousset (11e , 58-75) samedi dernier sur le parquet de l’Envol à Apprieu, les garçons des Terres Froides Basket n’ont pas atteint leur objectif face à un concurrent direct pour…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-saint-marcellin-miss-france-2026-hinaupoko-deveze-attendue-dimanche-a-saint-marcellin" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/53EB4A00-2F38-4037-8BE1-827176EC291E/NW_listB/miss-france-2026-hinaupoko-deveze-attendue-dimanche-a-saint-marcellin-1797519515.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Miss France 2026, Hinaupoko Devèze, attendue dimanche à Saint-Marcellin</span>
+      <span class="actus-texte">Alors qu’elle vient juste de transmettre son écharpe de Miss France en exercice à Shana Mendes, Hinaupoko Devèze, Miss France 2026, sera ce dimanche 20 décembre en visite exceptionnelle au centre E.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/17/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2CCD166C-4977-42BF-889B-9E9CDEBCC49E/NW_listB/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste-1797519040.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -537,44 +575,6 @@ hide:
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/IMG_20261215_133946-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Comité de rivières du Voironnais : des actions concrètes pour préserver l’eau et les milieux aquatiques</span>
       <span class="actus-texte">Le Comité de rivières Paladru-Fure-Morge-Olon s’est réuni ce mardi 15 décembre 2026 à Saint-Cassien. À cette occasion, Laurent Ailloud, vice-président du SYMBHI pour le Pays Voironnais, a été élu président…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/16/chabowski-le-defenseur-de-la-melee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F7B348DC-60CB-408A-8523-3EC8407A062A/NW_listB/ancien-pilier-du-xv-de-france-il-s-inquiete-pour-l-avenir-de-la-melee-il-faut-garder-cette-notion-de-combat-1797453217.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Ancien pilier du XV de France, Hervé Chabowski s'inquiète pour l'avenir de la mêlée : « Il faut garder cette notion de combat »</span>
-      <span class="actus-texte">Hervé Chabowski, ancien pilier international de 67 ans, apporte son expertise aux clubs de la région depuis des années. Il est actuellement un intervenant privilégié à l’Avignon/Le Pontet.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/je-reste-moi-meme-et-je-joue-a-l-instinct-mathis-baret-un-jeu-atypique-et-un-troisieme-ligne-tres-precieux-pour-le-fcg" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/58EE9427-F477-4F7B-B54C-416522CB7716/NW_listB/je-reste-moi-meme-et-je-joue-a-l-instinct-mathis-baret-un-jeu-atypique-et-un-troisieme-ligne-tres-precieux-pour-le-fcg-1797453059.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. « Je reste moi-même et je joue à l’instinct » : Mathis Baret, un jeu atypique et un troisième ligne très précieux pour le FCG</span>
-      <span class="actus-texte">Blessé en début de saison mais vite revenu à son niveau, depuis novembre, Mathis Baret sera encore au centre de la 3e ligne du FC Grenoble, ce jeudi soir à Dax (21h). Un atout toujours jeune, mais de plus…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
