@@ -76,11 +76,11 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C588CD4-8E1D-4DE3-A264-32D8A71A0F2A/NW_listB/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique-1797536749.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. Hausse des prix des TER en janvier : Pannekoucke assume et explique</span>
-      <span class="actus-texte">Les prix des voyages en TER et en cars régionaux augmenteront sensiblement en Auvergne-Rhône-Alpes au 1er janvier prochain. Et il en a été beaucoup question ce jeudi, lors du premier jour de l’assemblée…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-grenoble-passe-proche-de-la-correctionnelle-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : Grenoble passe proche de la correctionnelle</span>
+      <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -95,11 +95,49 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/ilona-genty-devient-la-nouvelle-maire-de-la-commune" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-les-grenoblois-vont-ils-reussir-a-boucler-l-annee-sur-le-podium-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : les Grenoblois vont-ils réussir à boucler l'année sur le podium ?</span>
-      <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/72623128-18DB-4B21-82AB-69D50193D367/NW_listB/ilona-genty-devient-la-nouvelle-maire-de-la-commune-1797538228.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La Pierre. Ilona Genty devient la nouvelle maire de la commune</span>
+      <span class="actus-texte">Huit jours après le décès du maire de La Pierre, Jean-Yves Gayet, les membres du conseil municipal se sont réunis ce jeudi, pour élire un nouvel édile. Ilona Genty, jusqu’alors deuxième adjointe, était…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/retraites-joute-entre-daragon-(lr)-et-kotarac-(rn)" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CFA7028F-530C-4713-88BF-E2057D887CA5/NW_listB/avec-vous-on-n-est-pas-a-une-hypocrisie-pres-passe-d-armes-sur-les-retraites-entre-nicolas-daragon-(lr)-et-andrea-kotarac-(rn)-1797536463.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Région Auvergne-Rhône-Alpes. « Avec vous, on n’est pas à une hypocrisie près » : passe d'armes sur les retraités entre Nicolas Daragon (LR) et Andréa Kotarac (RN)</span>
+      <span class="actus-texte">Petit “duel” ce jeudi entre le président du groupe RN Andréa Kotarac et le vice-président Nicolas Daragon (LR), lors de l’examen du budget 2027, à propos de la cohérence politique entre le national et le…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C588CD4-8E1D-4DE3-A264-32D8A71A0F2A/NW_listB/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique-1797536749.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Hausse des prix des TER en janvier : Pannekoucke assume et explique</span>
+      <span class="actus-texte">Les prix des voyages en TER et en cars régionaux augmenteront sensiblement en Auvergne-Rhône-Alpes au 1er janvier prochain. Et il en a été beaucoup question ce jeudi, lors du premier jour de l’assemblée…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -176,25 +214,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4BE5F80-ECE8-4198-A688-8E4D8EB5BEA0/NW_listB/la-prefecture-renonce-pour-le-moment-a-relacher-un-loup-dans-le-nord-isere-1797534560.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Polémique. La préfecture renonce, pour le moment, à relâcher un loup dans le Nord-Isère</span>
       <span class="actus-texte">La préfecture de l’Isère vient d’annoncer qu’elle renonce, pour le moment à relâcher un loup en Nord-Isère, comme l’avait révélé, mercredi 16 décembre, Le Dauphiné Libéré.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/retraites-joute-entre-daragon-(lr)-et-kotarac-(rn)" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CFA7028F-530C-4713-88BF-E2057D887CA5/NW_listB/avec-vous-on-n-est-pas-a-une-hypocrisie-pres-passe-d-armes-sur-les-retraites-entre-nicolas-daragon-(lr)-et-andrea-kotarac-(rn)-1797536463.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. « Avec vous, on n’est pas à une hypocrisie près » : passe d'armes sur les retraités, entre Nicolas Daragon (LR) et Andréa Kotarac (RN)</span>
-      <span class="actus-texte">Petit “duel” ce jeudi entre le président du groupe RN Andréa Kotarac et le vice-président Nicolas Daragon (LR), lors de l’examen du budget 2027, à propos de la cohérence politique entre le national et le…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -499,25 +518,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/parc-naturel-regional-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">La Fête du Bleu revient en 2027… dans le Vercors drômois</span>
       <span class="actus-texte">La Fête du Bleu revient en 2027… dans le Vercors drômois s_collavet jeu, 17/12/2026 - 16:33 Texte Prenez date dès maintenant pour un week-end mémorable autour de l’agriculture et des savoir-faire locaux !…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2C2BEE08-0DBE-4745-B9C4-51CFB6A55315/NW_listB/blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation-1797518270.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. Blocages de lycées : des dizaines de mortiers d’artifice tirés, une arrestation</span>
-      <span class="actus-texte">Des incidents ont éclaté ce jeudi matin devant trois lycées de l’agglomération grenobloise, a appris Le Dauphiné Libéré.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
