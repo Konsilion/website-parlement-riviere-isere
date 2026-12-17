@@ -76,6 +76,63 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/17/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2CCD166C-4977-42BF-889B-9E9CDEBCC49E/NW_listB/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste-1797519040.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « On est dans une situation compliquée » : comment cette commune tente d’attirer un médecin généraliste</span>
+      <span class="actus-texte">C’était une promesse de campagne lors des élections municipales 2026. Le maire Mathieu Gaget a lancé, il y a quelques mois, une “Task force santé” pour un meilleur accès aux soins à Saint-Quentin-Fallavier.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2C2BEE08-0DBE-4745-B9C4-51CFB6A55315/NW_listB/blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation-1797518270.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Blocages de lycées : des dizaines de mortiers d’artifice tirés, une arrestation</span>
+      <span class="actus-texte">Des incidents ont éclaté ce jeudi matin devant trois lycées de l’agglomération grenobloise, a appris Le Dauphiné Libéré.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/30-245-berjalliens-la-tendance-a-la-hausse-de-la-population-se-confirme" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/26D994F2-8E61-490F-AACB-EB2FC78442A4/NW_listB/30-245-berjalliens-la-tendance-a-la-hausse-de-la-population-se-confirme-1797518599.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. 30 245 Berjalliens : la tendance à la hausse de la population se confirme</span>
+      <span class="actus-texte">Les chiffres du dernier recensement de l’Institut national de la statistique et des études économiques (Insee) ont été rendus publics ce jeudi 17 décembre. Au 1er janvier 2027, la population berjallienne…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/treize-jours-apres-la-victoire-du-csbj-a-rouen-a-ete-validee-par-la-ffr" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F15EADE8-FD23-4DCC-8897-3821206B28B1/NW_listB/treize-jours-apres-la-victoire-du-csbj-a-rouen-a-ete-validee-par-la-ffr-1797516701.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -190,10 +247,10 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-de-l-avant-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Le vote unanime en faveur de l’avant-projet de Sdage clôt le mandat 2021-2026 du comité de bassin Rhône-Méditerranée</span>
+      <span class="actus-titre">Le vote unanime en faveur du projet de Sdage clôt le mandat 2021-2026 du comité de bassin Rhône-Méditerranée</span>
       <span class="actus-texte">Réuni ce jeudi 17 décembre sous la présidence de Martial Saddier, président du conseil départemental de la Haute-Savoie et en présence du préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
@@ -518,63 +575,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/58EE9427-F477-4F7B-B54C-416522CB7716/NW_listB/je-reste-moi-meme-et-je-joue-a-l-instinct-mathis-baret-un-jeu-atypique-et-un-troisieme-ligne-tres-precieux-pour-le-fcg-1797453059.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. « Je reste moi-même et je joue à l’instinct » : Mathis Baret, un jeu atypique et un troisième ligne très précieux pour le FCG</span>
       <span class="actus-texte">Blessé en début de saison mais vite revenu à son niveau, depuis novembre, Mathis Baret sera encore au centre de la 3e ligne du FC Grenoble, ce jeudi soir à Dax (21h). Un atout toujours jeune, mais de plus…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/cizeron-et-fournier-beaudry-absents-des-places-a-prendre-des-championnats-de-france-indecis-a-vaujany" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/80C4CB75-9D27-4B93-A63F-BC952B95E357/NW_listB/cizeron-et-fournier-beaudry-absents-des-places-a-prendre-des-championnats-de-france-indecis-a-vaujany-1797448677.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique. Cizeron et Fournier Beaudry absents, des places à prendre : des championnats de France indécis à Vaujany ?</span>
-      <span class="actus-texte">Les championnats de France de patinage artistique débutent ce jeudi à Vaujany (Isère). Dans cette saison post-olympique, cette compétition est un nouveau point d’étape après la première partie, soldée par…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/quand-la-crise-creuse-le-fosse-entre-patrons-et-salaries" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/19B7281B-F6A3-4FB1-9430-9EFE412F2F26/NW_listB/le-smic-a-augmente-mais-pas-mon-salaire-quand-la-crise-creuse-le-fosse-entre-patrons-et-salaries-1797447405.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Le Smic a augmenté mais pas mon salaire » : quand la crise creuse le fossé entre patrons et salariés</span>
-      <span class="actus-texte">L’année 2026 n’aura pas été florissante et se termine sur l’entrée en récession du pays. En cette période de difficultés économiques, les mouvements sociaux se multiplient, les psychologues du travail…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-metropole-de-grenoble-on-sait-que-les-clients-sont-impatients-quand-l-entrepot-de-dhl-a-sassenage-prend-des-airs-d-atelier-du-pere-noel" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C9EAA511-0A92-4A36-972D-12E519BAEDFA/NW_listB/on-sait-que-les-clients-sont-impatients-quand-l-entrepot-de-dhl-a-sassenage-prend-des-airs-d-atelier-du-pere-noel-1797457284.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. « On sait que les clients sont impatients » : quand l’entrepôt de DHL à Sassenage prend des airs d’atelier du père Noël</span>
-      <span class="actus-texte">Le mois de décembre n’est pas de tout repos pour les livreurs qui ont la responsabilité d’amener à bon port les cadeaux et attentions de chacun. L’entreprise DHL de Sassenage est en première ligne pour…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
