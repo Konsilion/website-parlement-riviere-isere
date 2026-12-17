@@ -70,7 +70,7 @@ hide:
         <label class="actus-dd-opt actus-filtre--ecartees"><input type="checkbox" class="actus-filtre-ecartees"><span>Écartées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">248</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">249</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -266,10 +266,10 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152848/fr/vote-unanime-en-faveur-de-l-avant-projet-de-sdage-rhone-mediterranee?xtor=RSS-2" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152848/fr/vote-unanime-en-faveur-du-projet-de-sdage-rhone-mediterranee?xtor=RSS-2" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Vote unanime en faveur de l’avant-projet de Sdage Rhône-Méditerranée</span>
+      <span class="actus-titre">Vote unanime en faveur du projet de Sdage Rhône-Méditerranée</span>
       <span class="actus-texte">Réuni ce jeudi 17 décembre sous la présidence de Martial Saddier, président du conseil départemental de la Haute-Savoie et en présence du préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
@@ -2913,6 +2913,25 @@ hide:
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
       <span class="actus-texte">Afin d'accompagner au mieux les acteurs des territoires face aux défis de l'eau et du changement climatique, l’agence de l’eau produit et diffuse régulièrement des guides méthodologiques, fiches de retour…</span>
       <span class="actus-pied"><span class="actus-date">9 novembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-08">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/719/45-a-lire-un-nouveau-metropole-mag-et-son-supplement-grenoble-vue-de-l-etranger.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
+      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/46/719_226_Illustration-Article-MM26-Neo-BZEZNIK-Grenoble-Alpes-Metropole-5.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">À lire : un nouveau Métropole Mag et son supplément "Grenoble vue de l'étranger"</span>
+      <span class="actus-texte">Un nouveau numéro du Métropole Mag est en cours de distribution dans vos boîtes aux lettres.</span>
+      <span class="actus-pied"><span class="actus-date">8 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
