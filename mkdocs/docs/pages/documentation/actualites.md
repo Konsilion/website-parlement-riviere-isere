@@ -95,6 +95,63 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/80-membre-du-club-des-bles-d-or-se-sont-retrouves-pour-les-fetes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E67152CF-6534-42BF-9553-3D90EC5932C5/NW_listB/80-membre-du-club-des-bles-d-or-se-sont-retrouves-pour-les-fetes-1797530234.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Sardieu. 80 membre du club des Blés d’or se sont retrouvés pour les fêtes</span>
+      <span class="actus-texte">Ce sont 80 membres du club des Blés d’or qui se sont retrouvés mardi 15 décembre à midi pour le repas de Noël.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/17/isere-grenoble-mouvement-lyceen-le-retour-au-calme-(fragile)-avant-une-rentree-incertaine" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7AAAD10C-3997-443F-BB44-C638C2EA42A0/NW_listB/mouvement-lyceen-le-retour-au-calme-(fragile)-avant-une-rentree-incertaine-1797528771.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Mouvement lycéen : le retour au calme (fragile)…avant une rentrée incertaine</span>
+      <span class="actus-texte">À l’approche des vacances de Noël, difficile de dire comment va continuer à évoluer le mouvement lycéen. Si certains espèrent que le calme relatif aperçu depuis quelques jours va perdurer, d’autres…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/un-deficit-de-plusieurs-millions-d-euros-les-salaries-de-guinet-derriaz-1912-inquiets-pour-leur-avenir" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A15C939-F7D3-4077-AF5C-9656DDAD5461/NW_listB/un-deficit-de-plusieurs-millions-d-euros-les-salaries-de-guinet-derriaz-1912-inquiets-pour-leur-avenir-1797529342.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Un déficit de plusieurs millions d’euros » : les salariés de Guinet-Derriaz 1912 inquiets pour leur avenir</span>
+      <span class="actus-texte">23 salariés du site de Guinet-Derriaz 1912, à Porcieu-Amblagnieu, sont dans l’incertitude depuis l’annonce de la cession de leur activité. Alors qu’une reprise serait envisagée le 4 janvier, les employés…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/dernier-effort-avant-la-treve" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/11EA0A74-35D5-4A13-B4F8-4B5F7FC998D7/NW_listB/le-leader-fontaine-face-aux-champions-d-europe-des-derbies-ce-qu-il-faut-savoir-sur-la-derniere-journee-de-l-annee-au-niveau-national-1796063166.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,63 +380,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-seyssinet-pariset-a-quoi-correspondent-ces-mots-de-femmes-affiches-dans-plusieurs-endroits-de-la-ville" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0BE93133-A582-4452-B576-36542CBF5B42/NW_listB/a-quoi-correspondent-ces-mots-de-femmes-affiches-dans-plusieurs-endroits-de-la-ville-1797521150.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Seyssinet-Pariset. À quoi correspondent ces mots de femmes affichés dans plusieurs endroits de la ville ?</span>
-      <span class="actus-texte">Dernièrement, à l’Arche, l’artiste Petite Poissone a donné rendez-vous pour un deuxième atelier sur la place des femmes dans l’espace public.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-pour-la-fnaim-38-les-proprietaires-sont-de-plus-en-plus-nombreux-a-se-poser-la-question-de-la-revente" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/07569C29-911E-44C8-91D7-21658238451D/NW_listB/pour-la-fnaim-38-les-proprietaires-sont-de-plus-en-plus-nombreux-a-se-poser-la-question-de-la-revente-1797520746.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Pour la Fnaim 38, « les propriétaires sont de plus en plus nombreux à se poser la question de la revente »</span>
-      <span class="actus-texte">La Fédération nationale de l’immobilier (Fnaim) de l’Isère estime que l’accumulation des contraintes réglementaires fragilise l’investissement locatif et risque de réduire encore le nombre de logements…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/nous-sommes-passes-de-200-a-1-300-m2-kryomatech-un-nouveau-siege-pour-accompagner-la-croissance" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4A43BD4C-2481-4DF8-A18D-455C083E0C2E/NW_listB/kryomatech-un-nouveau-siege-pour-accompagner-la-croissance-1797521788.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Étienne-de-Saint-Geoirs. « Nous sommes passés de 200 à 1 300 m2 » : Kryomatech, un nouveau siège pour accompagner la croissance</span>
-      <span class="actus-texte">Fondée en 2019 par Mathieu Ferrand, autour d’un service de maintenance des enceintes climatiques, Kryomatech a rapidement élargi son offre avec du reconditionnement, de la vente et de la location…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-il-est-sauve-par-une-femme-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -532,7 +532,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le vote unanime en faveur du projet de Sdage clôt le mandat 2021-2026 du comité de bassin Rhône-Méditerranée</span>
@@ -1178,7 +1178,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Parution de la plaquette "Mon mandat pour l’eau - Faire de l’eau un atout pour l’avenir de ma commune"</span>
@@ -2926,7 +2926,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
@@ -3838,7 +3838,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Réunion du comité de bassin Rhône-Méditerranée dans un contexte hydrologique dégradé</span>
@@ -4465,7 +4465,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour la préservation des ressources en eau face au changement climatique</span>
@@ -4522,7 +4522,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau et l'habitabilité des territoires</span>
@@ -4579,7 +4579,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L’agence de l’eau Rhône Méditerranée Corse dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
@@ -4617,7 +4617,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Bilan à 2 ans du plan de bassin d’adaptation au changement climatique en Rhône-Méditerranée : changer de braquet et amplifier massivement l'action</span>
