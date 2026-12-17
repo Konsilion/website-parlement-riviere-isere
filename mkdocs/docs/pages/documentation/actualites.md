@@ -75,6 +75,63 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Fermetures pendant les congés des fin d'années</span>
+      <span class="actus-texte">Pour la fin de l'année, une partie des services intercommunaux font une courte pause pour mieux vous retrouver à partir du 4 janvier 2027. Agences de l'eau Fermetures anticipées à 16h, les jeudis 24 et 31…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/56A97471-38E0-40A5-9F0B-19D7B165AC46/NW_listB/jean-marc-41-ans-pourquoi-est-on-autant-divises-1797523121.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Jean-Marc, 41 ans : « Pourquoi est-on autant divisés ? »</span>
+      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-pour-la-fnaim-38-les-proprietaires-sont-de-plus-en-plus-nombreux-a-se-poser-la-question-de-la-revente" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/07569C29-911E-44C8-91D7-21658238451D/NW_listB/pour-la-fnaim-38-les-proprietaires-sont-de-plus-en-plus-nombreux-a-se-poser-la-question-de-la-revente-1797520746.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Pour la Fnaim 38, « les propriétaires sont de plus en plus nombreux à se poser la question de la revente »</span>
+      <span class="actus-texte">La Fédération nationale de l’immobilier (Fnaim) de l’Isère estime que l’accumulation des contraintes réglementaires fragilise l’investissement locatif et risque de réduire encore le nombre de logements…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/nous-sommes-passes-de-200-a-1-300-m2-kryomatech-un-nouveau-siege-pour-accompagner-la-croissance" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -97,7 +154,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0F0561C6-E7C8-4DA8-82DA-8051E2CBD93B/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-1797521853.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Un collégien de 11 ans échappe à une tentative d’enlèvement en rentrant de cours</span>
       <span class="actus-texte">C’est l’intervention d’une femme, alertée par les cris de l’enfant, qui a mis le suspect en fuite, ce mardi 15 décembre dans le quartier Chorrier-Berriat. Une enquête a été ouverte.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
@@ -569,44 +626,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/carnet-du-jour/2026/12/17/corinne-gellner-correspondante-du-dauphine-libere-est-decedee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AF89EC1A-8685-4057-990B-6CFD0AF5454D/NW_listB/corinne-gellner-correspondante-du-dauphine-libere-est-decedee-1797498280.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Lac de Paladru - Oyeu - Châbons. Corinne Gellner, correspondante du Dauphiné libéré, est décédée</span>
-      <span class="actus-texte">C’est avec une immense tristesse que Le Dauphiné libéré a appris le décès de Corinne Gellner, correspondante locale de presse, le lundi 14 décembre, à l’âge de 60 ans.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/16/auvergne-rhone-alpes-pour-les-ecologiste-l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C70606C8-2434-4FA0-AD27-CD5609AA18DE/NW_listB/l-executif-regional-se-vante-de-ne-pas-augmenter-les-impots-mais-il-augmente-les-factures-1797446912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. « L’exécutif régional se vante de ne pas augmenter les impôts, mais il augmente les factures »</span>
-      <span class="actus-texte">Le groupe d’opposition écologiste à la Région Auvergne-Rhône-Alpes a tenu une conférence de presse, à la veille de deux jours d’assemblée plénière dédiés au budget 2027.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://symbhi.fr/comite-de-rivieres-du-voironnais-des-actions-concretes-pour-preserver-leau-et-les-milieux-aquatiques/" target="_blank" rel="noopener">
       <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
@@ -671,25 +690,6 @@ hide:
       <span class="actus-titre">Formation génie végétal : Grenoble (OFB)</span>
       <span class="actus-texte">Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-16">
-    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Séjour intergé 2027</span>
-      <span class="actus-texte">Pour les prochaines vacances d'hiver, les accueils de loisirs de Saint-Marcellin Vercors Isère communauté propose un séjour à la montagne "intergé". Un séjour "intergé" mêle plusieurs générations, de 7 à…</span>
-      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
