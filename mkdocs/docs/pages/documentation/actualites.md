@@ -76,11 +76,11 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-bourgoin-jallieu-quatre-adolescents-interceptes-au-volant-d-une-voiture-volee" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/quatre-adolescents-interceptes-au-volant-d-une-voiture-volee-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu | Romans-sur-Isère. Quatre adolescents interceptés au volant d’une voiture volée</span>
-      <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-indiscipline-mauvais-choix-grenoble-tres-mal-parti-dans-les-landes-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : indiscipline, mauvais choix... Grenoble très mal parti dans les Landes</span>
+      <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -95,11 +95,49 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/30-ans-du-festival-du-film-de-comedie-tout-ce-qui-vous-attend-dans-un-mois" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-carton-rouge-carton-jaune-essais-grenoble-boit-la-tasse-dans-les-landes-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : carton rouge, carton jaune, essais... Grenoble boit la tasse dans les Landes</span>
-      <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A69F8FF1-8B8F-48E3-BF91-265AC50C047C/NW_listB/30-ans-du-festival-du-film-de-comedie-tout-ce-qui-vous-attend-dans-un-mois-1797540713.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">L’Alpe d’Huez. 30 ans du Festival du film de comédie : tout ce qui vous attend dans un mois</span>
+      <span class="actus-texte">C’est dans un mois, du 18 au 24 janvier, que le Festival du film de comédie fêtera ses 30 ans à l’Alpe d’Huez. L’occasion de réunir des stars venues en Isère dès 1997. Voici tout ce qu’il faut savoir sur…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-cessieu-fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FB3CECB5-28A9-4F04-AD30-654CB9AC61E4/NW_listB/fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes-1797539887.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Cessieu. Fracassé à coups de pied-de-biche et de matraque : trois hommes déférés</span>
+      <span class="actus-texte">Trois jeunes gens ont été déférés, mercredi 16 décembre, pour avoir passé à tabac et dépouillé un jeune homme sur un parking, à Cessieu, dans la soirée du 13 août dernier.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-bourgoin-jallieu-quatre-adolescents-interceptes-au-volant-d-une-voiture-volee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/interceptes-a-bourgoin-quatre-adolescents-de-14-a-17-ans-sement-la-pagaille-au-volant-d-une-voiture-volee-a-romans-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu | Romans-sur-Isère. Interceptés à Bourgoin, quatre adolescents de 14 à 17 ans sèment la pagaille au volant d’une voiture volée à Romans</span>
+      <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -361,47 +399,9 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/80-membre-du-club-des-bles-d-or-se-sont-retrouves-pour-les-fetes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E67152CF-6534-42BF-9553-3D90EC5932C5/NW_listB/80-membre-du-club-des-bles-d-or-se-sont-retrouves-pour-les-fetes-1797530234.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Sardieu. 80 membre du club des Blés d’or se sont retrouvés pour les fêtes</span>
-      <span class="actus-texte">Ce sont 80 membres du club des Blés d’or qui se sont retrouvés mardi 15 décembre à midi pour le repas de Noël.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/17/isere-grenoble-mouvement-lyceen-le-retour-au-calme-(fragile)-avant-une-rentree-incertaine" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7AAAD10C-3997-443F-BB44-C638C2EA42A0/NW_listB/mouvement-lyceen-le-retour-au-calme-(fragile)-avant-une-rentree-incertaine-1797528771.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. Mouvement lycéen : le retour au calme (fragile)…avant une rentrée incertaine</span>
-      <span class="actus-texte">À l’approche des vacances de Noël, difficile de dire comment va continuer à évoluer le mouvement lycéen. Si certains espèrent que le calme relatif aperçu depuis quelques jours va perdurer, d’autres…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/un-deficit-de-plusieurs-millions-d-euros-les-salaries-de-guinet-derriaz-1912-inquiets-pour-leur-avenir" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A15C939-F7D3-4077-AF5C-9656DDAD5461/NW_listB/un-deficit-de-plusieurs-millions-d-euros-les-salaries-de-guinet-derriaz-1912-inquiets-pour-leur-avenir-1797529342.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A15C939-F7D3-4077-AF5C-9656DDAD5461/NW_listB/un-deficit-de-plusieurs-millions-d-euros-les-salaries-de-guinet-derriaz-1912-inquiets-pour-leur-avenir-1797540923.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Un déficit de plusieurs millions d’euros » : les salariés de Guinet-Derriaz 1912 inquiets pour leur avenir</span>
       <span class="actus-texte">23 salariés du site de Guinet-Derriaz 1912, à Porcieu-Amblagnieu, sont dans l’incertitude depuis l’annonce de la cession de leur activité. Alors qu’une reprise serait envisagée le 4 janvier, les employés…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
