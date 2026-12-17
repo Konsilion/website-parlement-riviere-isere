@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/une-journee-autour-de-leau-et-de-lamenagement-en-montagne/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/c-helene-taunay-1200x800-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Une journée autour de l’eau et de l’aménagement en montagne</span>
+      <span class="actus-texte">Dans le cadre du travail de notre fédération sur les enjeux relatifs à l’eau et à la neige artificielle, une journée d’échanges techniques s’est tenue le 30 novembre 2026 à la Maison de la Nature et de…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/loto-du-patrimoine-on-connait-le-montant-pour-la-restauration-de-l-eglise-abbatiale-saint-theudere-de-saint-chef" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -3444,25 +3463,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</span>
       <span class="actus-texte">dimanche 29 novembre 2026 - 16h30 - 18h30 - Cinéma-Théâtre Le Jeu de Paume Vizille - Septième et dernière soirée de ce festival sur le thème MONTAGNE ALPES, avec la projection de "2000 jours au paradis"…</span>
-      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
-    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/festival-film-nature-environnement-soiree-28-novembre/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">FNE Isère</span>
-      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">40e Festival du Film Nature &amp; Environnement : Soirée du 28 novembre</span>
-      <span class="actus-texte">samedi 28 novembre 2026 - 20h30 - 23h15 - Cinéma Le Club Grenoble - Sixième soirée de ce festival sur le thème de la "FRAGILITÉ". Ce soir, le naturalisme est à l'honneur avec trois projections traitant…</span>
       <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
