@@ -95,11 +95,30 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-saint-romans-j-aurais-pu-mourir-il-a-transforme-son-accident-d-adolescent-en-invention-recompensee-au-concours-lepine-2025" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/56A97471-38E0-40A5-9F0B-19D7B165AC46/NW_listB/jean-marc-41-ans-pourquoi-est-on-autant-divises-1797523121.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Jean-Marc, 41 ans : « Pourquoi est-on autant divisés ? »</span>
-      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4E2251CA-611F-4219-8257-4C40BC044213/NW_listB/j-aurais-pu-mourir-il-a-transforme-son-accident-d-adolescent-en-invention-recompensee-au-concours-lepine-2025-1797520796.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « J'aurais pu mourir » : il a transformé son accident d'adolescent en invention récompensée au concours Lépine 2025</span>
+      <span class="actus-texte">À Saint-Romans, l’inventeur Bruno Tronchi a consacré une partie de sa vie à concevoir une douille électrique sécurisée. Une histoire personnelle devenue un projet collectif, auquel son voisin, Jean-Michel…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-seyssinet-pariset-a-quoi-correspondent-ces-mots-de-femmes-affiches-dans-plusieurs-endroits-de-la-ville" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0BE93133-A582-4452-B576-36542CBF5B42/NW_listB/a-quoi-correspondent-ces-mots-de-femmes-affiches-dans-plusieurs-endroits-de-la-ville-1797521150.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Seyssinet-Pariset. À quoi correspondent ces mots de femmes affichés dans plusieurs endroits de la ville ?</span>
+      <span class="actus-texte">Dernièrement, à l’Arche, l’artiste Petite Poissone a donné rendez-vous pour un deuxième atelier sur la place des femmes dans l’espace public.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -594,25 +613,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/c-helene-taunay-1200x800-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Une journée autour de l’eau et de l’aménagement en montagne</span>
       <span class="actus-texte">Dans le cadre du travail de notre fédération sur les enjeux relatifs à l’eau et à la neige artificielle, une journée d’échanges techniques s’est tenue le 30 novembre 2026 à la Maison de la Nature et de…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/loto-du-patrimoine-on-connait-le-montant-pour-la-restauration-de-l-eglise-abbatiale-saint-theudere-de-saint-chef" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F27477C4-DF32-4A8F-B9E7-0CC378973C27/NW_listB/loto-du-patrimoine-on-connait-le-montant-pour-la-restauration-de-l-eglise-abbatiale-saint-theudere-de-saint-chef-1797498344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Loto du patrimoine : on connaît le montant pour la restauration de l’église abbatiale Saint-Theudère de Saint-Chef</span>
-      <span class="actus-texte">On en sait plus sur le montant alloué par la Fondation du patrimoine pour l’église abbatiale Saint-Theudère , joyau de l’art roman, à Saint-Chef, dans le cadre du loto du patrimoine 2026.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
