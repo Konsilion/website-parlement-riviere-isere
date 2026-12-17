@@ -76,6 +76,82 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/retraites-joute-entre-daragon-(lr)-et-kotarac-(rn)" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Retraités : joute entre Daragon (LR) et Kotarac (RN)</span>
+      <span class="actus-texte">Petit “duel” ce jeudi entre le président du groupe RN Andréa Kotarac et le vice-président Nicolas Daragon (LR), lors de l’examen du budget 2027, à propos de la cohérence politique entre le national et le…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/12D46873-1C8F-4639-954F-2B3C7B32D888/NW_listB/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique-1797533919.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Hausse des prix des TER en janvier : Pannekoucke assume et explique</span>
+      <span class="actus-texte">Les prix des voyages en TER et en cars régionaux augmenteront sensiblement en Auvergne-Rhône-Alpes au 1er janvier prochain. Et il en a été beaucoup question ce jeudi, lors du premier jour de l’assemblée…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/isere-bal-des-faux-culs-vs-bal-des-incompetents-pourquoi-les-senateurs-lr-ont-quitte-l-hemicycle" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE7E0CDF-89BC-44B2-9CA9-3E1F01DEE39B/NW_listB/bal-des-faux-culs-vs-bal-des-incompetents-pourquoi-les-senateurs-lr-ont-quitte-l-hemicycle-1797531951.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Bal des faux-culs » vs « bal des incompétents » : pourquoi les sénateurs LR ont quitté l’hémicycle</span>
+      <span class="actus-texte">Mercredi, une grande partie des sénateurs LR et du centre ont quitté l’hémicycle en pleine séance de questions au gouvernement, afin de manifester leur hostilité aux arbitrages budgétaires du gouvernement…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/17/comment-salomon-a-ete-choisi-pour-habiller-les-alpes-2030" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6559D016-4EE3-4760-B4A9-D44B334BE337/NW_listB/comment-salomon-a-ete-choisi-pour-habiller-les-alpes-2030-1797533285.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Jeux olympiques d’hiver. Comment Salomon a été choisi pour habiller les Alpes 2030</span>
+      <span class="actus-texte">Après une première réussie à Milan-Cortina, Salomon se replonge dans l’aventure des Jeux olympiques et paralympiques d’hiver avec les Alpes 2030. Le partenariat a été dévoilé ce jeudi 17 décembre dans son…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/linh-seule-sur-scene-a-l-auditorium-ce-vendredi-18-decembre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DB82F085-8300-4E00-BDB3-729AFB1D1BF5/NW_listB/linh-seule-sur-scene-a-l-auditorium-ce-vendredi-18-decembre-1797532949.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -98,7 +174,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/91EB92B5-C9EF-4031-B9EF-2498EFFD0C1B/NW_listB/l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade-1797531568.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Population. L'Isère reste dynamique mais Grenoble continue sa dégringolade</span>
+      <span class="actus-titre">Démographie. L'Isère reste dynamique mais Grenoble continue sa dégringolade</span>
       <span class="actus-texte">Ils sont officiels et entreront en vigueur au 1er janvier 2027 : les données des populations de référence de l’Insee ont été dévoilées ce jeudi. On y apprend que l’Isère conserve sa place de 15e…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
@@ -247,49 +323,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/ma-clientele-est-partagee-apres-pres-d-un-siecle-de-presence-le-magasin-brissaud-quitte-le-centre-ville" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F0E6738-BAE3-4C98-8484-E913CEC6CD94/NW_listB/ma-clientele-est-partagee-apres-pres-d-un-siecle-de-presence-le-magasin-brissaud-quitte-le-centre-ville-1797531619.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. « Ma clientèle est partagée » : après près d’un siècle de présence, le magasin Brissaud quitte le centre-ville</span>
-      <span class="actus-texte">Magasin des arts de la table sur plusieurs générations, Cadeaux Brissaud est devenu un magasin d’électroménager en 1991. En 1996, la famille revient rue de la République, au numéro 14, puis au 4. L’actuel…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-le-bhv-grenoble-va-encore-changer-de-nom" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/463FAE8C-5F63-4478-A9DA-12F9D7B95828/NW_listB/le-bhv-grenoble-va-encore-changer-de-nom-1797527264.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Le BHV Grenoble va encore changer de nom</span>
       <span class="actus-texte">Alors que le BHV est en redressement judiciaire, la Société des grands magasins propose de céder la marque BHV pour un euro symbolique. Une décision qui devrait entraîner un nouveau changement de nom pour…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-grenoble-le-permis-de-louer-devrait-etre-etendu-a-deux-nouveaux-secteurs" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8DA11ED9-AB7C-4C6D-B5EE-2A525185307D/NW_listB/le-permis-de-louer-devrait-etre-etendu-a-deux-nouveaux-secteurs-1797525512.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Le permis de louer devrait être étendu à deux nouveaux secteurs</span>
-      <span class="actus-texte">Après les quartiers Saint-Laurent et Gabriel-Péri, concernés depuis juillet 2024, la municipalité grenobloise veut étendre le permis de louer à deux nouvelles zones dès le premier trimestre 2027.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -309,25 +347,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Course de la Résistance 2027 : les inscriptions sont ouvertes !</span>
       <span class="actus-texte">Rendez-vous le samedi 8 mai 2027 à Autrans-Méaudre en Vercors !</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-avenir-des-agences-et-des-bureaux-de-poste-les-elus-restent-vigilants" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/712D3192-825C-4FCD-A4F9-A2A9B9F6A4A0/NW_listB/avenir-des-agences-et-des-bureaux-de-poste-les-elus-restent-vigilants-1797526672.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Trièves. Avenir des agences et des bureaux de poste : les élus restent vigilants</span>
-      <span class="actus-texte">Alertés par « des bruits de fond et rumeurs inquiétantes », les élus des communes accueillant des agences et des bureaux de poste ont voulu en savoir plus. Une rencontre avec le délégué territorial leur a…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2C2BEE08-0DBE-4745-B9C4-51CFB6A55315/NW_listB/blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation-1797518270.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. Blocages de lycées : des dizaines de mortiers d’artifice tirés, une arrestation</span>
       <span class="actus-texte">Des incidents ont éclaté ce jeudi matin devant trois lycées de l’agglomération grenobloise, a appris Le Dauphiné Libéré.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/30-245-berjalliens-la-tendance-a-la-hausse-de-la-population-se-confirme" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/26D994F2-8E61-490F-AACB-EB2FC78442A4/NW_listB/30-245-berjalliens-la-tendance-a-la-hausse-de-la-population-se-confirme-1797531634.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. 30 245 Berjalliens : la tendance à la hausse de la population se confirme</span>
-      <span class="actus-texte">Les chiffres du dernier recensement de l’Institut national de la statistique et des études économiques (Insee) ont été rendus publics ce jeudi 17 décembre. Au 1er janvier 2027, la population berjallienne…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
