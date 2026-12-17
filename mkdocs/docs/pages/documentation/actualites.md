@@ -95,11 +95,30 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/isere-voiron-chaufferie-bois-parkings-ce-qu-il-faut-aussi-retenir-du-conseil-municipal" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/61A12C36-E3E7-49F3-9E71-9A28703232A3/NW_listB/chaufferie-bois-parkings-ce-qu-il-faut-aussi-retenir-du-conseil-municipal-1797521324.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Chaufferie bois, parkings : ce qu’il faut aussi retenir du conseil municipal</span>
+      <span class="actus-texte">Au-delà du débat sur l’organisation des Fêtes de la Chartreuse, les élus du conseil municipal de Voiron ont évoqué différents autres sujets, ce mercredi soir lors de la dernière séance de l’année. En voici…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-saint-romans-j-aurais-pu-mourir-il-a-transforme-son-accident-d-adolescent-en-invention-recompensee-au-concours-lepine-2025" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4E2251CA-611F-4219-8257-4C40BC044213/NW_listB/j-aurais-pu-mourir-il-a-transforme-son-accident-d-adolescent-en-invention-recompensee-au-concours-lepine-2025-1797520796.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4E2251CA-611F-4219-8257-4C40BC044213/NW_listB/j-aurais-pu-mourir-il-a-transforme-son-accident-d-adolescent-en-invention-recompensee-au-concours-lepine-2025-1797524197.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « J'aurais pu mourir » : il a transformé son accident d'adolescent en invention récompensée au concours Lépine 2025</span>
-      <span class="actus-texte">À Saint-Romans, l’inventeur Bruno Tronchi a consacré une partie de sa vie à concevoir une douille électrique sécurisée. Une histoire personnelle devenue un projet collectif, auquel son voisin, Jean-Michel…</span>
+      <span class="actus-texte">À Saint-Romans, l’inventeur Bruno Tronchi a consacré une partie de sa vie à concevoir une douille électrique sécurisée. Une histoire personnelle devenue un projet collectif auquel son voisin, Jean-Michel…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -173,8 +192,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Un collégien de 11 ans échappe à une tentative d’enlèvement en rentrant de cours</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5478531A-7720-47C5-85CE-71DEDB48A7CB/NW_listB/un-collegien-de-11-ans-echappe-a-une-tentative-d-enlevement-en-rentrant-de-cours-il-est-sauve-par-une-femme-1783791336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Un collégien de 11 ans échappe à une tentative d’enlèvement en rentrant de cours : il est sauvé par une femme</span>
       <span class="actus-texte">C’est l’intervention d’une femme, alertée par les cris de l’enfant, qui a mis le suspect en fuite, ce mardi 15 décembre dans le quartier Chorrier-Berriat. Une enquête a été ouverte.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
@@ -575,25 +594,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Déchets et jours fériés</span>
       <span class="actus-texte">Les agents de collecte ne travaillent pas les jours fériés. Tous les jours fériés sont rattrapés le mercredi de la même semaine. Prochaines dates à retenir N’oubliez pas de sortir impérativement vos bacs…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/de-retour-du-meeting-de-david-lisnard-deux-amis-violemment-pris-a-partie-a-la-sortie-du-car-parce-qu-ils-portaient-un-drapeau-francais" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EFFCECF4-A4D0-43EC-A130-BA70855C4C6C/NW_listB/de-retour-du-meeting-de-david-lisnard-deux-amis-violemment-pris-a-partie-a-la-sortie-du-car-parce-qu-ils-portaient-un-drapeau-francais-1797501043.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. De retour du meeting de David Lisnard, deux amis violemment pris à partie à la sortie du car parce qu’ils portaient un drapeau français</span>
-      <span class="actus-texte">Deux amis qui venaient d’assister à Lyon au meeting de David Lisnard ont été menacés de mort, bousculés et traités de « fascistes » à leur descente du car à Grenoble.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
