@@ -95,6 +95,63 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-le-bhv-grenoble-va-encore-changer-de-nom" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/463FAE8C-5F63-4478-A9DA-12F9D7B95828/NW_listB/le-bhv-grenoble-va-encore-changer-de-nom-1797527264.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Le BHV Grenoble va encore changer de nom</span>
+      <span class="actus-texte">Alors que le BHV est en redressement judiciaire, la Société des grands magasins propose de céder la marque BHV pour un euro symbolique. Une décision qui devrait entraîner un nouveau changement de nom pour…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-grenoble-le-permis-de-louer-devrait-etre-etendu-a-deux-nouveaux-secteurs" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8DA11ED9-AB7C-4C6D-B5EE-2A525185307D/NW_listB/le-permis-de-louer-devrait-etre-etendu-a-deux-nouveaux-secteurs-1797525512.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Le permis de louer devrait être étendu à deux nouveaux secteurs</span>
+      <span class="actus-texte">Après les quartiers Saint-Laurent et Gabriel-Péri, concernés depuis juillet 2024, la municipalité grenobloise veut étendre le permis de louer à deux nouvelles zones dès le premier trimestre 2027.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.isere.fr/actualites/course-la-resistance-2027-les-inscriptions-sont-ouvertes" target="_blank" rel="noopener">
+      <span class="actus-tag src-0">Département de l'Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Course de la Résistance 2027 : les inscriptions sont ouvertes !</span>
+      <span class="actus-texte">Rendez-vous le samedi 8 mai 2027 à Autrans-Méaudre en Vercors !</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-avenir-des-agences-et-des-bureaux-de-poste-les-elus-restent-vigilants" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/712D3192-825C-4FCD-A4F9-A2A9B9F6A4A0/NW_listB/avenir-des-agences-et-des-bureaux-de-poste-les-elus-restent-vigilants-1797526672.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -154,7 +211,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3D89C96-3A46-4E3C-A60C-C24A2DF2920E/NW_listB/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup-1797525090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9838361C-C310-4831-B862-8E7C3F37DC17/NW_listB/c-est-une-espece-qui-n-a-rien-a-faire-chez-nous-des-agriculteurs-du-territoire-inquiets-face-au-loup-1797527543.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Nord-Isère. « C’est une espèce qui n’a rien à faire chez nous » : des agriculteurs du territoire inquiets face au loup</span>
       <span class="actus-texte">Retrouvé à Dizimieu il y a près d’un mois, un loup va prochainement être relâché dans le même secteur après avoir été soigné. Une situation qui inquiète un agriculteur du village mais aussi ceux des…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
@@ -361,25 +418,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/17/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2CCD166C-4977-42BF-889B-9E9CDEBCC49E/NW_listB/on-est-dans-une-situation-compliquee-comment-cette-commune-tente-d-attirer-un-medecin-generaliste-1797519040.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On est dans une situation compliquée » : comment cette commune tente d’attirer un médecin généraliste</span>
-      <span class="actus-texte">C’était une promesse de campagne lors des élections municipales 2026. Le maire Mathieu Gaget a lancé, il y a quelques mois, une “Task force santé” pour un meilleur accès aux soins à Saint-Quentin-Fallavier.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2C2BEE08-0DBE-4745-B9C4-51CFB6A55315/NW_listB/blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation-1797518270.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -442,25 +480,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/71F04BE0-988D-4E10-A820-D2D1B0310B30/NW_listB/coups-de-feu-et-coups-de-couteau-dans-le-quartier-estressin-cinq-interpellations-1797516848.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vienne. Coups de feu et coups de couteau dans le quartier Estressin : cinq interpellations</span>
       <span class="actus-texte">Lundi 14 décembre au matin, cinq individus ont été placés en garde à vue dans une enquête ouverte initialement pour tentative de meurtre. Dans la soirée du 22 janvier dernier, dans le quartier Estressin à…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-salaires-et-pouvoir-d-achat-ils-etaient-quatre-pour-interpeller-le-medef" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A2AE3CBF-CC97-45BD-9A95-3E4A47AF5A3C/NW_listB/salaires-et-pouvoir-d-achat-ils-etaient-quatre-pour-interpeller-le-medef-1797515944.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Salaires et pouvoir d’achat : ils étaient quatre pour interpeller le Medef</span>
-      <span class="actus-texte">Ce jeudi 17 décembre, quatre militants syndicaux se sont rassemblés sur la place Robert-Schuman, devant le World Trade Center de Grenoble, pour interpeller les organisations patronales et réclamer une…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1867,25 +1886,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Maison du Département de la Bièvre : les travaux avancent</span>
       <span class="actus-texte">Les travaux de construction de la future Maison du Département de la Bièvre située à La Côte Saint-André avancent. Le Département a organisé une visite de chantier le 27 novembre 2026 pour voir les…</span>
-      <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-11-30">
-    <a class="actus-card-lien" href="https://www.isere.fr/actualites/icope-prevenir-la-perte-dautonomie-en-isere" target="_blank" rel="noopener">
-      <span class="actus-tag src-0">Département de l'Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Is-Icope : prévenir la perte d’autonomie en Isère</span>
-      <span class="actus-texte">Repérer les premières fragilités pour mieux prévenir la perte d’autonomie : c’est l’objectif du programme Is-Icope, porté par le Département de l’Isère et ses partenaires.</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
