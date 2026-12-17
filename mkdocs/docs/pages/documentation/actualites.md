@@ -78,9 +78,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FC0622F0-AC00-415A-83FD-D4440B47A8E8/NW_listB/suivez-dax-fcg-essai-de-trouilloud-et-bagarre-generale-1797521050.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Suivez Dax - FCG : essai de Trouilloud et... bagarre générale !</span>
-      <span class="actus-texte">Après avoir renoué avec la victoire la semaine dernière contre Nevers (36-16), après la correction reçue à Oyonnax (61-5), Grenoble se déplace à Dax ce jeudi (21h). Une victoire permettra aux Grenoblois de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AB3E17B-AA47-4EF1-8241-DEEFD70768BD/NW_listB/un-carton-rouge-sept-cartons-jaunes-et-une-defaite-du-fcg-pour-terminer-l-annee-1797545461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Un carton rouge, sept cartons jaunes : et une défaite du FCG pour terminer l'année</span>
+      <span class="actus-texte">Beaucoup trop indiscipliné, Grenoble s'est incliné 24-17 ce vendredi à Dax, dans le cade de la 15e journée de Pro D2. Les Grenoblois ont joué en infériorité dès la 13e minute après un carton rouge reçu par…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -173,7 +173,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/17/isere-dizimieu-le-loup-de-dizimieu-va-finalement-etre-transfere-dans-un-nouveau-centre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C27724F8-0D21-47C2-808E-2C64E6E7F558/NW_listB/le-loup-de-dizimieu-va-finalement-etre-transfere-dans-un-nouveau-centre-1797539246.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C27724F8-0D21-47C2-808E-2C64E6E7F558/NW_listB/le-loup-de-dizimieu-va-finalement-etre-transfere-dans-un-nouveau-centre-1797545707.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Nord-Isère. Le loup de Dizimieu va finalement être transféré dans un nouveau centre</span>
       <span class="actus-texte">Après une journée de polémique, les services de l’État ont annoncé que le loup qui devait être relâché en Nord-Isère ne le sera finalement pas. Explications.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
