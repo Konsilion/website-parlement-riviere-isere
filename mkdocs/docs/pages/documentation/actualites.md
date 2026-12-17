@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/on-a-aime-on-vous-en-parle-20/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2025/02/drac.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">On a aimé on vous en parle #20</span>
+      <span class="actus-texte">Cette 20ème chronique de "On a aimé on vous en parle" nous rappelle les impacts du dérèglement climatique sur cette ressource fragile et les questionnements des citoyens face aux grands enjeux sécheresse…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/17/moins-de-30-euros-le-forfait-journee-ces-stations-de-ski-des-alpes-sont-de-bons-plans-pour-les-vacances-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -97,8 +116,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/une-creche-de-noel-sera-installee-dans-la-mairie-de-cette-commune-la-ligue-des-droits-de-l-homme-denonce-le-maire-assume" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0AFEE4B-2207-4DF2-895A-232D7076D07D/NW_listB/une-creche-de-noel-sera-installee-dans-la-mairie-de-cette-commune-la-ligue-des-droits-de-l-homme-denonce-le-maire-assume-1797504406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Une crèche de Noël sera installée dans la mairie de cette commune : la Ligue des droits de l'Homme dénonce, le maire assume</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0AFEE4B-2207-4DF2-895A-232D7076D07D/NW_listB/une-creche-de-noel-installee-dans-la-mairie-de-cette-commune-la-ligue-des-droits-de-l-homme-denonce-le-maire-assume-1797504406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une crèche de Noël installée dans la mairie de cette commune : la Ligue des droits de l'Homme dénonce, le maire assume</span>
       <span class="actus-texte">Une crèche a été installée cette semaine par des agents communaux dans l’entrée de la mairie de Charvieu-Chavagneux. Un choix assumé par Gérard Dézempte. « Et pourquoi pas ? », dit le maire. « C’est…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
@@ -3445,25 +3464,6 @@ hide:
       <span class="actus-titre">LOUP : biologie, écologie, les bases pour comprendre…. la bestiole !</span>
       <span class="actus-texte">vendredi 13 novembre 2026 - De 19h à 21h - Salle polyvalente Vérel-Pragondran - Conférence</span>
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-20">
-    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-douverture-du-40e-festival-du-film-nature-environnement-2-2/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">FNE Isère</span>
-      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/banniere-festival-gp-2026.png" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Soirée de clôture du 40e Festival du Film Nature &amp; Environnement</span>
-      <span class="actus-texte">dimanche 29 novembre 2026 - 16h30 - 18h30 - Cinéma-Théâtre Le Jeu de Paume Vizille - Septième et dernière soirée de ce festival sur le thème MONTAGNE ALPES, avec la projection de "2000 jours au paradis"…</span>
-      <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
