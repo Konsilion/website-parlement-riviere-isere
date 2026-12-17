@@ -75,6 +75,44 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/fermeture-fetes-de-fin-dannee/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Fermetures fêtes de fin d’année</span>
+      <span class="actus-texte">A l’occasion des fêtes de fin d’année, le Pays Voironnais adapte exceptionnellement ses horaires et jours d’ouverture</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/collecte-des-dechets-les-jours-feries/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Déchets et jours fériés</span>
+      <span class="actus-texte">Les agents de collecte ne travaillent pas les jours fériés. Tous les jours fériés sont rattrapés le mercredi de la même semaine. Prochaines dates à retenir N’oubliez pas de sortir impérativement vos bacs…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/de-retour-du-meeting-de-david-lisnard-deux-amis-violemment-pris-a-partie-a-la-sortie-du-car-parce-qu-ils-portaient-un-drapeau-francais" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -1101,6 +1139,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-09">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/cest-bientot-noel-sur-les-lignes-m-reso/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">C’est déjà Noël sur les lignes M réso !</span>
+      <span class="actus-texte">Avec les lignes M réso en décembre c’est Noël avant l’heure. Pour faciliter vos déplacements dans le Pays Voironnais, l’aire grenobloise et le Grésivaudan à l’occasion des courses de fin d’année, les…</span>
+      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/737/45-reconversion-de-friche-industrielle-la-metropole-lance-un-appel-aux-entreprises-pour-fabricalpe.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
@@ -1221,25 +1278,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Postes à pourvoir !</span>
       <span class="actus-texte">Arlysère et son CIAS recrutent ! Technicien mise en place des points d’apports volontaire – 26CA026 Infos &amp; candidatures…</span>
-      <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-07">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/cest-bientot-noel-sur-les-lignes-m-reso/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">C’est déjà Noël sur les lignes M réso !</span>
-      <span class="actus-texte">Avec les lignes M réso en décembre c’est Noël avant l’heure. Pour faciliter vos déplacements dans le Pays Voironnais, l’aire grenobloise et le Grésivaudan à l’occasion des courses de fin d’année, les…</span>
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2127,25 +2165,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-23">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/avec-quel-appareil-a-bois-vous-chauffez-vous/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Avec quel appareil à bois vous chauffez-vous ?</span>
-      <span class="actus-texte">Le Pays Voironnais organise une enquète téléphonique et en ligne à destination des habitants du territoire pour connaître le parc de chauffage au bois. Dans le but de dimensionner l’aide au remplacement…</span>
-      <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-22">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -2286,25 +2305,6 @@ hide:
       <span class="actus-titre">Conférence : que serait la nature sans les loups ? (FNE Savoie)</span>
       <span class="actus-texte">Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre. Lien…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-20">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/pucage-de-bacs-les-communes-en-cours/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Puçage de bacs : les communes en cours</span>
-      <span class="actus-texte">De novembre 2026 à février 2028, les bacs de collecte à roulettes vont être équipés d’une puce électronique. Les camions de collecte seront également dotés d’un système permettant de reconnaître ces puces…</span>
-      <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
