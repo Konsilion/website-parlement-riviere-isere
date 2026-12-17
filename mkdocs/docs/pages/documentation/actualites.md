@@ -95,6 +95,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/ma-clientele-est-partagee-apres-pres-d-un-siecle-de-presence-le-magasin-brissaud-quitte-le-centre-ville" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F0E6738-BAE3-4C98-8484-E913CEC6CD94/NW_listB/ma-clientele-est-partagee-apres-pres-d-un-siecle-de-presence-le-magasin-brissaud-quitte-le-centre-ville-1797528036.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. « Ma clientèle est partagée » : après près d’un siècle de présence, le magasin Brissaud quitte le centre-ville</span>
+      <span class="actus-texte">Magasin des arts de la table sur plusieurs générations, Cadeaux Brissaud est devenu un magasin d’électroménager en 1991. En 1996, la famille revient rue de la République, au numéro 14, puis au 4. L’actuel…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-le-bhv-grenoble-va-encore-changer-de-nom" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/463FAE8C-5F63-4478-A9DA-12F9D7B95828/NW_listB/le-bhv-grenoble-va-encore-changer-de-nom-1797527264.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -399,25 +418,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-saint-marcellin-miss-france-2026-hinaupoko-deveze-attendue-dimanche-a-saint-marcellin" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/53EB4A00-2F38-4037-8BE1-827176EC291E/NW_listB/miss-france-2026-hinaupoko-deveze-attendue-dimanche-a-saint-marcellin-1797519515.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Miss France 2026, Hinaupoko Devèze, attendue dimanche à Saint-Marcellin</span>
-      <span class="actus-texte">Alors qu’elle vient juste de transmettre son écharpe de Miss France en exercice à Shana Mendes, Hinaupoko Devèze, Miss France 2026, sera ce dimanche 20 décembre en visite exceptionnelle au centre E.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2C2BEE08-0DBE-4745-B9C4-51CFB6A55315/NW_listB/blocages-de-lycees-des-dizaines-de-mortiers-d-artifice-tires-une-arrestation-1797518270.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -496,7 +496,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/pourquoi-la-ville-de-vienne-doit-supprimer-127-places-de-stationnement-d-ici-le-31-decembre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/11D3420A-F113-467C-B53D-3CCAD504413D/NW_listB/pourquoi-la-ville-de-vienne-doit-supprimer-127-places-de-stationnement-d-ici-le-31-decembre-1797513649.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/11D3420A-F113-467C-B53D-3CCAD504413D/NW_listB/pourquoi-la-ville-de-vienne-doit-supprimer-127-places-de-stationnement-d-ici-le-31-decembre-1797528507.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Pourquoi la Ville de Vienne doit supprimer 127 places de stationnement d’ici le 31 décembre</span>
       <span class="actus-texte">D’ici le 31 décembre, toutes les communes de France doivent mettre en application la loi d’orientation des mobilités qui vise notamment à sécuriser les passages piétons.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
