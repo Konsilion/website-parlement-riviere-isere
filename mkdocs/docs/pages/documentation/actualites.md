@@ -75,13 +75,32 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/un-automobiliste-de-33-ans-se-tue-dans-une-sortie-de-route" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Champier. Un automobiliste de 33 ans se tue dans une sortie de route</span>
+      <span class="actus-texte">Un homme de 33 ans est décédé dans une violente sortie de route, vendredi 18 décembre au soir, à Champier.</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/grenoble-se-relance-avec-un-recital" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2741DF49-7E88-41CA-994E-2FCE53661D35/NW_listB/grenoble-se-relance-avec-un-recital-1797634553.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenoble se relance avec un récital</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2741DF49-7E88-41CA-994E-2FCE53661D35/NW_listB/apres-son-elimination-en-coupe-de-france-grenoble-s-est-relance-avec-un-recital-a-angers-1797634553.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Après son élimination en Coupe de France, Grenoble s'est relancé avec un récital à Angers</span>
       <span class="actus-texte">Éliminé de la Coupe de France mardi, Grenoble a brillamment relevé la tête ce vendredi, dans le choc de la 22e journée de Ligue Magnus, en étrillant Angers sur sa glace (2-8).</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -290,25 +309,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F35968FE-3F18-4E96-B4B8-E719D198CE48/NW_listB/la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027-1797620146.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. La CGT locale fait le bilan et se prépare pour 2027</span>
       <span class="actus-texte">L’Union locale CGT de Bourgoin-Jallieu se réunissait pour son 18e congrès ces 17 et 18 décembre. L’occasion d’élire un nouveau bureau ainsi que de revenir sur les années écoulées et celles qui arrivent.</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7017324D-7264-4F36-8C7D-DCA96BBCEBF1/NW_listB/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion-1797618321.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Conditions de travail : le désarroi des personnels du collège Champollion</span>
-      <span class="actus-texte">Ce jeudi 17 décembre, plusieurs personnels du collège Champollion ont été reçus par le rectorat. Professeurs, assistants d’éducation et AESH veulent porter un message clair : dénoncer les conditions de…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
