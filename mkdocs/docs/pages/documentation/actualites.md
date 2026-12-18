@@ -76,10 +76,29 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57734939-4FFA-4E8A-BAF4-8C20B5B1808F/NW_listB/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines-1797593704.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. “Contre la répression policière intolérable du mouvement social et lycéen”, Extinction Rebellion peint en “rouge sang” des fontaines</span>
+      <span class="actus-texte">Les activités d’Extinction Rebellion ont, dans la nuit de jeudi à vendredi, mené une action dans le centre-ville de Grenoble en peignant en “rouge sang” trois fontaines pour dénoncer “la répression…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/notre-region-est-la-moins-endettee-de-france-par-habitant-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/56D678D7-909D-4FB3-BF60-7F78FF5FF7C8/NW_listB/notre-region-est-la-moins-endettee-de-france-par-habitant-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche-1797592846.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. « Notre région est la moins endettée de France par habitant » : quand Wauquiez a envie de donner une leçon de gestion à la gauche</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/56D678D7-909D-4FB3-BF60-7F78FF5FF7C8/NW_listB/ils-ont-des-reves-de-pere-noel-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche-1797592846.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. « Ils ont des rêves de père Noël » : quand Wauquiez a envie de donner une leçon de gestion à la gauche</span>
       <span class="actus-texte">À l’occasion du vote du budget 2027 à la Région, le conseiller spécial Laurent Wauquiez (LR) a pris longuement la parole pour fustiger les positions de la gauche et des écologistes, en mettant le focus sur…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/interceptes-a-bourgoin-jallieu-quatre-adolescents-sement-la-pagaille-au-volant-d-une-voiture-volee-a-romans-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Faits divers. Interceptés à Bourgoin-Jallieu, quatre adolescents sèment la pagaille au volant d’une voiture volée à Romans</span>
       <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/17/la-prefecture-de-l-isere-renonce-pour-le-moment-a-relacher-un-loup-dans-le-nord-isere" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4BE5F80-ECE8-4198-A688-8E4D8EB5BEA0/NW_listB/la-prefecture-renonce-pour-le-moment-a-relacher-un-loup-dans-le-nord-isere-1797534560.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Polémique. La préfecture renonce, pour le moment, à relâcher un loup dans le Nord-Isère</span>
-      <span class="actus-texte">La préfecture de l’Isère vient d’annoncer qu’elle renonce, pour le moment à relâcher un loup en Nord-Isère, comme l’avait révélé, mercredi 16 décembre, Le Dauphiné Libéré.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
