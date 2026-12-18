@@ -71,6 +71,50 @@
         proceedingsTitle: "Actes"
     };
 
+    /* Types d'item Zotero -> libellé français. Table reprise du script
+       bibliotheque_zotero.py (TYPES), complétée des types courants. */
+    var TYPES_FR = {
+        report: "Rapport",
+        document: "Document",
+        webpage: "Page web",
+        journalArticle: "Article de revue",
+        newspaperArticle: "Article de presse",
+        magazineArticle: "Article de magazine",
+        map: "Carte",
+        presentation: "Présentation",
+        statute: "Texte juridique",
+        podcast: "Audio",
+        audioRecording: "Audio",
+        letter: "Lettre",
+        thesis: "Thèse",
+        book: "Livre",
+        email: "Newsletter",
+        bookSection: "Chapitre",
+        conferencePaper: "Communication",
+        encyclopediaArticle: "Article d'encyclopédie",
+        dictionaryEntry: "Entrée de dictionnaire",
+        blogPost: "Billet de blog",
+        forumPost: "Message de forum",
+        preprint: "Prépublication",
+        dataset: "Jeu de données",
+        standard: "Norme",
+        patent: "Brevet",
+        artwork: "Illustration",
+        film: "Film",
+        videoRecording: "Vidéo",
+        computerProgram: "Logiciel",
+        manuscript: "Manuscrit",
+        attachment: "Pièce jointe",
+        note: "Note",
+        interview: "Entretien",
+        case: "Décision de justice",
+        bill: "Proposition de loi",
+        hearing: "Audition",
+        instantMessage: "Message instantané",
+        tvBroadcast: "Émission",
+        radioBroadcast: "Émission de radio"
+    };
+
     var ACTIONS = {
         "item.create": "Création",
         "item.copy": "Copie",
@@ -141,6 +185,7 @@
         q: "",
         itemTypes: null,
         itemTypesParType: {},
+        tagsParLib: {},
         detail: null,
         creation: null,
         onglet: "biblio",
@@ -266,6 +311,7 @@
 
     function fermerPanneauDetail() {
         etat.detail = null;
+        etat.creation = null;
         panneauDetail(false);
     }
 
@@ -368,6 +414,7 @@
         etat.selectedCollectionObj = null;
         etat.detail = null;
         etat.creation = null;
+        etat.tagsParLib = {};
         etat.expanded = {};
         vider(libSelect);
         vider(collectionsEl);
@@ -572,8 +619,15 @@
     }
 
     function libelleType(itemType) {
+        if (TYPES_FR[itemType]) { return TYPES_FR[itemType]; }
         var t = etat.itemTypesParType[itemType];
         return (t && t.localized) ? t.localized : itemType;
+    }
+
+    function trierTypes(types) {
+        return (types || []).slice().sort(function (a, b) {
+            return String(libelleType(a.itemType)).localeCompare(String(libelleType(b.itemType)), "fr");
+        });
     }
 
     function chargerTableauDeBord() {
@@ -1109,33 +1163,205 @@
         return { racine: racine, ajouterLigne: ajouterLigne, collecter: collecter };
     }
 
-    /* --- Étiquettes ------------------------------------------------ */
-    function creerChampEtiquettes(etiquettes, idInput, options) {
-        options = options || {};
-        var popup = !!options.popup;
+    /* --- Étiquettes en pastilles + suggestions --------------------- */
+    /* Comparaison sans casse ni accents (pour filtrer les suggestions). */
+    function normaliserRecherche(texte) {
+        var s = String(texte || "");
+        try {
+            if (s.normalize) { s = s.normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+        } catch (e) { /* navigateur ancien : comparaison sans accents */ }
+        return s.toLowerCase();
+    }
+
+    /* Tags existants de la bibliothèque active, mis en cache par
+       bibliothèque. Repli silencieux : toute erreur laisse la liste vide,
+       sans message affiché. */
+    function suggestionsTags(lib, suite) {
+        if (!lib) { suite([]); return; }
+        var entree = etat.tagsParLib[lib];
+        if (entree && entree.liste) { suite(entree.liste); return; }
+        if (entree && entree.promesse) {
+            entree.promesse.then(suite, function () { suite([]); });
+            return;
+        }
+        entree = { liste: null, promesse: null };
+        etat.tagsParLib[lib] = entree;
+        entree.promesse = requete("/api/v1/libraries/" + encoder(lib) + "/tags").then(function (data) {
+            var brut = (data && data.tags) || [];
+            var liste = [];
+            brut.forEach(function (t) {
+                var texte = (typeof t === "string") ? t : ((t && t.tag) ? t.tag : "");
+                texte = String(texte).trim();
+                if (texte && liste.indexOf(texte) === -1) { liste.push(texte); }
+            });
+            liste.sort(function (a, b) { return a.localeCompare(b, "fr"); });
+            entree.liste = liste;
+            return liste;
+        }).catch(function () {
+            entree.liste = [];
+            return entree.liste;
+        });
+        entree.promesse.then(suite, function () { suite([]); });
+    }
+
+    function creerChampEtiquettes(etiquettes, idInput) {
+        var tags = [];
+        (etiquettes || []).forEach(function (t) {
+            var texte = (typeof t === "string") ? t : ((t && t.tag) ? t.tag : "");
+            texte = String(texte).trim();
+            if (!texte) { return; }
+            var doublon = tags.some(function (x) { return x.toLowerCase() === texte.toLowerCase(); });
+            if (!doublon) { tags.push(texte); }
+        });
+
+        var zone = el("div", { className: "ksln-popup-champ biblio-plus-tags" });
         var input = el("input", {
             type: "text",
             id: idInput,
-            placeholder: "Tags, séparés par des virgules",
-            className: popup ? "ksln-popup-champ" : null
+            placeholder: "Tags",
+            className: "biblio-plus-tags-input",
+            "aria-label": "Tags",
+            autocomplete: "off"
         });
-        input.value = (etiquettes || []).map(function (t) {
-            if (typeof t === "string") { return t; }
-            return (t && t.tag) ? t.tag : "";
-        }).filter(function (t) { return t.length > 0; }).join(", ");
-        var racine = popup
-            ? el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [input])
-            : el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large biblio-plus-bloc" }, [
-                el("label", { for: idInput, text: "Étiquettes (séparées par des virgules)" }),
-                input
-            ]);
-        return { racine: racine, input: input };
-    }
+        var menu = el("div", { className: "ksln-popup-tags-menu", hidden: true });
+        var racine = el("div", {
+            className: "biblio-plus-champ-popup biblio-plus-champ-popup--large biblio-plus-tags-racine"
+        }, [zone, menu]);
+        zone.appendChild(input);
 
-    function collecterEtiquettes(input) {
-        return String(input.value || "").split(",").map(function (s) {
-            return s.trim();
-        }).filter(function (s) { return s.length > 0; });
+        var menuAutorise = false;
+
+        function rendrePastilles() {
+            var anciennes = zone.querySelectorAll(".biblio-plus-tag");
+            Array.prototype.forEach.call(anciennes, function (n) {
+                if (n.parentNode) { n.parentNode.removeChild(n); }
+            });
+            tags.forEach(function (texte, i) {
+                var suppr = el("button", {
+                    type: "button",
+                    className: "biblio-plus-tag-suppr",
+                    "aria-label": "Retirer le tag " + texte,
+                    title: "Retirer le tag " + texte,
+                    text: "×"
+                });
+                suppr.addEventListener("click", function (ev) {
+                    ev.stopPropagation();
+                    retirer(i);
+                });
+                var pastille = el("span", { className: "biblio-plus-tag" }, [
+                    el("span", { className: "biblio-plus-tag-texte", text: texte }),
+                    suppr
+                ]);
+                zone.insertBefore(pastille, input);
+            });
+        }
+
+        function ajouter(texte) {
+            var valeur = String(texte || "").trim();
+            if (!valeur) { return false; }
+            var doublon = tags.some(function (x) { return x.toLowerCase() === valeur.toLowerCase(); });
+            if (doublon) { return false; }
+            tags.push(valeur);
+            rendrePastilles();
+            return true;
+        }
+
+        function retirer(index) {
+            if (index < 0 || index >= tags.length) { return; }
+            tags.splice(index, 1);
+            rendrePastilles();
+        }
+
+        function fermerMenu() {
+            menuAutorise = false;
+            menu.hidden = true;
+        }
+
+        function majMenu() {
+            if (!menuAutorise) { return; }
+            var cle = normaliserRecherche(String(input.value || "").trim());
+            var lib = etat.lib;
+            suggestionsTags(lib, function (liste) {
+                if (!menuAutorise || etat.lib !== lib) { return; }
+                var deja = {};
+                tags.forEach(function (t) { deja[t.toLowerCase()] = true; });
+                var filtres = liste.filter(function (texte) {
+                    if (deja[texte.toLowerCase()]) { return false; }
+                    if (!cle) { return true; }
+                    return normaliserRecherche(texte).indexOf(cle) !== -1;
+                }).slice(0, 8);
+                vider(menu);
+                if (!filtres.length) {
+                    menu.hidden = true;
+                    return;
+                }
+                filtres.forEach(function (texte) {
+                    var opt = el("button", {
+                        type: "button",
+                        className: "ksln-popup-tags-opt",
+                        text: texte
+                    });
+                    opt.addEventListener("mousedown", function (ev) { ev.preventDefault(); });
+                    opt.addEventListener("click", function (ev) {
+                        ev.stopPropagation();
+                        ajouter(texte);
+                        input.value = "";
+                        majMenu();
+                        try { input.focus(); } catch (e) { /* rien */ }
+                    });
+                    menu.appendChild(opt);
+                });
+                menu.hidden = false;
+            });
+        }
+
+        function ouvrirMenu() {
+            menuAutorise = true;
+            majMenu();
+        }
+
+        input.addEventListener("focus", ouvrirMenu);
+        input.addEventListener("input", ouvrirMenu);
+        input.addEventListener("keydown", function (ev) {
+            if (ev.key === "Enter") {
+                ev.preventDefault();
+                ajouter(input.value);
+                input.value = "";
+                ouvrirMenu();
+                return;
+            }
+            if (ev.key === "Backspace" && input.value === "") {
+                if (tags.length) {
+                    ev.preventDefault();
+                    retirer(tags.length - 1);
+                    majMenu();
+                }
+                return;
+            }
+            if (ev.key === "Escape" || ev.key === "Esc") {
+                if (!menu.hidden) {
+                    ev.preventDefault();
+                    ev.stopPropagation();
+                    fermerMenu();
+                }
+            }
+        });
+        input.addEventListener("blur", function () {
+            window.setTimeout(function () {
+                if (!racine.contains(document.activeElement)) { fermerMenu(); }
+            }, 120);
+        });
+        zone.addEventListener("click", function (ev) {
+            if (ev.target === zone) {
+                try { input.focus(); } catch (e) { /* rien */ }
+            }
+        });
+
+        rendrePastilles();
+
+        function collecter() { return tags.slice(); }
+
+        return { racine: racine, input: input, collecter: collecter, ajouter: ajouter, fermerMenu: fermerMenu };
     }
 
     /* --- Pop-up de la fiche : champs essentiels --------------------- */
@@ -1291,7 +1517,7 @@
     }
 
     function fermerMenusPopup() {
-        var menus = document.querySelectorAll(".ksln-popup-dd-menu");
+        var menus = document.querySelectorAll(".ksln-popup-dd-menu, .ksln-popup-tags-menu");
         var ferme = false;
         Array.prototype.forEach.call(menus, function (menu) {
             if (menu.hidden) { return; }
@@ -1327,6 +1553,7 @@
     function rendreDetail() {
         if (!detailEl) { return; }
         vider(detailEl);
+        detailEl.setAttribute("aria-label", "Fiche de l'item");
         var d = etat.detail;
         if (!d) { return; }
         var item = d.item;
@@ -1397,14 +1624,10 @@
             className: "ksln-popup-champ", id: prefix + "-type",
             "aria-label": "Type d'item", title: "Type d'item"
         });
-        var types = (etat.itemTypes || []).slice().sort(function (a, b) {
-            var la = a.localized || a.itemType || "";
-            var lb = b.localized || b.itemType || "";
-            return String(la).localeCompare(String(lb), "fr");
-        });
+        var types = trierTypes(etat.itemTypes);
         var trouve = false;
         types.forEach(function (t) {
-            var opt = el("option", { value: t.itemType, text: t.localized || t.itemType });
+            var opt = el("option", { value: t.itemType, text: libelleType(t.itemType) });
             if (t.itemType === itemType) { opt.selected = true; trouve = true; }
             typeSel.appendChild(opt);
         });
@@ -1498,8 +1721,8 @@
         });
         d.createursUi = createursUi;
 
-        var tagsUi = creerChampEtiquettes(item.tags || [], prefix + "-tags", { popup: true });
-        d.tagsInput = tagsUi.input;
+        var tagsUi = creerChampEtiquettes(item.tags || [], prefix + "-tags");
+        d.tagsUi = tagsUi;
 
         var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-detail-statut" });
         statut.hidden = true;
@@ -1557,7 +1780,7 @@
             version: d.item.version,
             fields: fields,
             creators: d.createursUi.collecter(),
-            tags: collecterEtiquettes(d.tagsInput),
+            tags: d.tagsUi.collecter(),
             collections: collections
         };
         if (d.typeChoisi && d.typeChoisi !== d.typeActuel) {
@@ -1620,143 +1843,200 @@
     }
 
 
-    /* --- Création d'item ------------------------------------------- */
+    /* --- Création d'item : même pop-up que la fiche ---------------- */
+    /* « Ajouter un item » ouvre la MÊME fenêtre que la fiche (mêmes
+       classes, même voile, même en-tête sticky), avec les champs
+       essentiels sans libellé. Le bloc en page #biblio-plus-creation
+       n'est plus utilisé. */
     function ouvrirCreation() {
         if (!etat.lib) { return; }
         erreurEffacer();
-        fermerPanneauDetail();
-        montrer(creationEl, true);
-        if (!etat.itemTypes || !etat.itemTypes.length) {
-            chargerMetaTypes().then(function () {
-                rendreCreation();
-            }).catch(gererErreur);
-        } else {
+        var ancre = null;
+        if (ajouterItemBtn) {
+            var rect = ajouterItemBtn.getBoundingClientRect();
+            ancre = rect.top + window.pageYOffset + Math.min(rect.height / 2, 80);
+        }
+        etat.detail = null;
+        etat.creation = null;
+        var afficher = function () {
             rendreCreation();
+            panneauDetail(true, ancre);
+        };
+        if (!etat.itemTypes || !etat.itemTypes.length) {
+            chargerMetaTypes().then(afficher).catch(gererErreur);
+        } else {
+            afficher();
         }
     }
 
     function rendreCreation() {
-        if (!creationEl) { return; }
-        vider(creationEl);
+        if (!detailEl) { return; }
+        vider(detailEl);
+        detailEl.setAttribute("aria-label", "Ajouter un item");
+        var prefix = "biblio-plus-creation";
         var lib = etat.lib;
         var groupe = !!lib && lib.indexOf("group-") === 0;
 
+        var titreEntete = el("h3", { className: "ksln-popup-titre", text: "Ajouter un item" });
+        var fermerXBtn = el("button", {
+            type: "button", className: "biblio-plus-fermer-x",
+            id: "biblio-plus-fermer-creation-haut",
+            "aria-label": "Fermer", title: "Fermer", text: "×"
+        });
+        fermerXBtn.addEventListener("click", fermerPanneauDetail);
+        var entete = el("div", { className: "biblio-plus-detail-entete" }, [titreEntete, fermerXBtn]);
+
+        var zone = el("div", { className: "biblio-plus-formulaire" });
+
+        var titreInput = el("input", {
+            type: "text", className: "ksln-popup-champ", id: prefix + "-champ-title",
+            placeholder: "Nom", "aria-label": "Nom", autocomplete: "off"
+        });
+        var wrapNom = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [titreInput]);
+
+        var collectionsUi = construireDropdownCollections([], prefix);
+        var wrapCollections = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [collectionsUi.racine]);
+
         var typeSel = el("select", {
-            className: "biblio-plus-select",
-            id: "biblio-plus-creation-type",
-            "aria-label": "Type d'item"
+            className: "ksln-popup-champ", id: prefix + "-type",
+            "aria-label": "Type d'item", title: "Type d'item"
         });
-        var types = (etat.itemTypes || []).slice().sort(function (a, b) {
-            var la = a.localized || a.itemType || "";
-            var lb = b.localized || b.itemType || "";
-            return String(la).localeCompare(String(lb), "fr");
-        });
+        var types = trierTypes(etat.itemTypes);
         types.forEach(function (t) {
-            typeSel.appendChild(el("option", { value: t.itemType, text: t.localized || t.itemType }));
+            typeSel.appendChild(el("option", { value: t.itemType, text: libelleType(t.itemType) }));
+        });
+        if (!typeSel.value && types.length) { typeSel.value = types[0].itemType; }
+        var wrapType = el("div", { className: "biblio-plus-champ-popup" }, [typeSel]);
+
+        var creation = {
+            typeSel: typeSel,
+            titreInput: titreInput,
+            collectionsUi: collectionsUi,
+            champs: [{ name: "title", input: titreInput }],
+            meta: null,
+            typeChoisi: typeSel.value,
+            createursUi: null,
+            tagsUi: null,
+            statutEl: null,
+            dynWraps: {},
+            groupe: groupe
+        };
+        etat.creation = creation;
+
+        function majChampsDynamiques(vals) {
+            Object.keys(creation.dynWraps).forEach(function (cle) {
+                var w = creation.dynWraps[cle];
+                if (w && w.parentNode) { w.parentNode.removeChild(w); }
+            });
+            creation.dynWraps = {};
+            creation.champs = [{ name: "title", input: titreInput }];
+            var meta = creation.meta;
+            if (!meta) { return; }
+            var dispo = champsDisponibles(meta);
+
+            function ajouterChamp(slot, nom, placeholder) {
+                var input = el("input", {
+                    type: "text", className: "ksln-popup-champ",
+                    id: prefix + "-champ-" + nom, placeholder: placeholder,
+                    "aria-label": placeholder, autocomplete: "off"
+                });
+                input.value = vals[slot] || "";
+                creation.dynWraps[slot] = el("div", { className: "biblio-plus-champ-popup" }, [input]);
+                creation.champs.push({ name: nom, input: input });
+            }
+
+            if (dispo.indexOf("date") !== -1) { ajouterChamp("date", "date", "Année"); }
+            var cleInst = cleInstitution(meta);
+            if (cleInst) { ajouterChamp("institution", cleInst, "Institution"); }
+            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL"); }
+            if (dispo.indexOf("abstractNote") !== -1) {
+                var zoneTexte = el("textarea", {
+                    className: "ksln-popup-champ", id: prefix + "-champ-abstractNote",
+                    placeholder: "Résumé", "aria-label": "Résumé", rows: "4"
+                });
+                zoneTexte.value = vals.abstractNote || "";
+                creation.dynWraps.abstractNote = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [zoneTexte]);
+                creation.champs.push({ name: "abstractNote", input: zoneTexte });
+            }
+
+            vider(zone);
+            zone.appendChild(wrapNom);
+            zone.appendChild(wrapCollections);
+            zone.appendChild(wrapType);
+            ["date", "institution", "url", "abstractNote"].forEach(function (slot) {
+                if (creation.dynWraps[slot]) { zone.appendChild(creation.dynWraps[slot]); }
+            });
+        }
+
+        function chargerModele(vals) {
+            var type = typeSel.value;
+            if (!type) { return; }
+            typeSel.disabled = true;
+            statutCreation("Chargement du modèle...");
+            requete("/api/v1/meta/itemtypes/" + encoder(type)).then(function (meta) {
+                if (etat.creation !== creation || typeSel.value !== type) { return; }
+                creation.meta = meta;
+                creation.typeChoisi = type;
+                typeSel.disabled = false;
+                majChampsDynamiques(vals || {});
+                statutCreation("");
+            }).catch(function (err) {
+                if (etat.creation !== creation) { return; }
+                typeSel.disabled = false;
+                if (err.status !== 401) {
+                    statutCreation("");
+                    gererErreur(err);
+                }
+            });
+        }
+
+        typeSel.addEventListener("change", function () {
+            var vals = { title: titreInput.value };
+            var cleInst = creation.meta ? cleInstitution(creation.meta) : null;
+            creation.champs.forEach(function (c) {
+                if (c.name === "date") { vals.date = c.input.value; }
+                else if (c.name === "url") { vals.url = c.input.value; }
+                else if (c.name === "abstractNote") { vals.abstractNote = c.input.value; }
+                else if (cleInst && c.name === cleInst) { vals.institution = c.input.value; }
+            });
+            chargerModele(vals);
         });
 
-        var titreInput = el("input", { type: "text", id: "biblio-plus-creation-titre", placeholder: "Titre de l'item" });
-        var colSel = el("select", {
-            className: "biblio-plus-select",
-            id: "biblio-plus-creation-collection",
-            "aria-label": "Collection cible"
+        var createursUi = creerEditeurCreateurs([], {
+            sansTitre: true,
+            classeChamp: "ksln-popup-champ",
+            boutonSuppr: true
         });
-        colSel.appendChild(el("option", {
-            value: "",
-            text: groupe ? "Choisir une collection" : "Hors collection"
-        }));
-        etat.collections.forEach(function (col) {
-            colSel.appendChild(el("option", { value: col.key, text: col.name }));
-        });
+        creation.createursUi = createursUi;
 
-        var champsZone = el("div", {});
-        var createursUi = creerEditeurCreateurs([]);
-        var tagsUi = creerChampEtiquettes([], "biblio-plus-creation-tags");
+        var tagsUi = creerChampEtiquettes([], prefix + "-tags");
+        creation.tagsUi = tagsUi;
+
         var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-creation-statut" });
         statut.hidden = true;
+        creation.statutEl = statut;
 
         var creerBtn = el("button", {
             type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
             id: "biblio-plus-creation-valider", text: "Créer l'item"
         });
+        creerBtn.addEventListener("click", creerItem);
         var annulerBtn = el("button", {
             type: "button", className: "biblio-plus-btn",
             id: "biblio-plus-creation-annuler", text: "Annuler"
         });
+        annulerBtn.addEventListener("click", fermerPanneauDetail);
 
-        var creation = {
-            typeSel: typeSel,
-            titreInput: titreInput,
-            colSel: colSel,
-            champsZone: champsZone,
-            champs: [],
-            meta: null,
-            createursUi: createursUi,
-            tagsInput: tagsUi.input,
-            statutEl: statut,
-            groupe: groupe
-        };
-        etat.creation = creation;
+        detailEl.appendChild(entete);
+        detailEl.appendChild(zone);
+        detailEl.appendChild(createursUi.racine);
+        detailEl.appendChild(tagsUi.racine);
+        detailEl.appendChild(el("div", { className: "biblio-plus-actions" }, [
+            creerBtn, annulerBtn
+        ]));
+        detailEl.appendChild(statut);
 
-        var grille = el("div", { className: "biblio-plus-formulaire" }, [
-            el("div", { className: "biblio-plus-champ-detail" }, [
-                el("label", { for: "biblio-plus-creation-type", text: "Type" }),
-                typeSel
-            ]),
-            el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large" }, [
-                el("label", { for: "biblio-plus-creation-titre", text: "Titre" }),
-                titreInput
-            ]),
-            el("div", { className: "biblio-plus-champ-detail" }, [
-                el("label", {
-                    for: "biblio-plus-creation-collection",
-                    text: groupe ? "Collection cible (obligatoire)" : "Collection cible (facultative)"
-                }),
-                colSel
-            ])
-        ]);
-
-        typeSel.addEventListener("change", function () { chargerModeleCreation(creation); });
-        creerBtn.addEventListener("click", creerItem);
-        annulerBtn.addEventListener("click", function () {
-            montrer(creationEl, false);
-            etat.creation = null;
-        });
-
-        creationEl.appendChild(el("h3", { className: "biblio-plus-sous-titre", text: "Ajouter un item" }));
-        creationEl.appendChild(grille);
-        creationEl.appendChild(champsZone);
-        creationEl.appendChild(createursUi.racine);
-        creationEl.appendChild(tagsUi.racine);
-        creationEl.appendChild(el("div", { className: "biblio-plus-actions" }, [creerBtn, annulerBtn]));
-        creationEl.appendChild(statut);
-
-        chargerModeleCreation(creation);
-    }
-
-    function chargerModeleCreation(creation) {
-        if (!creation) { return; }
-        var type = creation.typeSel.value;
-        if (!type) { return; }
-        vider(creation.champsZone);
-        creation.champsZone.appendChild(el("p", { className: "biblio-plus-chargement", text: "Chargement du modèle..." }));
-        requete("/api/v1/meta/itemtypes/" + encoder(type)).then(function (meta) {
-            if (etat.creation !== creation || creation.typeSel.value !== type) { return; }
-            vider(creation.champsZone);
-            var champsUi = construireFormulaireChamps(meta, {}, {
-                exclureTitre: true,
-                idPrefix: "biblio-plus-creation"
-            });
-            creation.champs = champsUi.champs;
-            creation.meta = meta;
-            creation.champsZone.appendChild(champsUi.racine);
-        }).catch(function (err) {
-            if (err.status === 401) { return; }
-            if (etat.creation === creation) {
-                vider(creation.champsZone);
-                statutCreation(err.message);
-            }
-        });
+        chargerModele({});
     }
 
     function creerItem() {
@@ -1767,7 +2047,10 @@
             statutCreation("Le titre est obligatoire.");
             return;
         }
-        if (c.groupe && !c.colSel.value) {
+        var collections = c.collectionsUi.cases.filter(function (col) {
+            return col.input.checked;
+        }).map(function (col) { return col.key; });
+        if (c.groupe && !collections.length) {
             statutCreation("Un item du groupe doit appartenir à une collection.");
             return;
         }
@@ -1789,8 +2072,8 @@
             itemType: c.typeSel.value,
             fields: fields,
             creators: c.createursUi.collecter(),
-            tags: collecterEtiquettes(c.tagsInput),
-            collections: c.colSel.value ? [c.colSel.value] : []
+            tags: c.tagsUi.collecter(),
+            collections: collections
         };
         statutCreation("Création...");
         requete("/api/v1/libraries/" + encoder(etat.lib) + "/items", {
@@ -1798,7 +2081,7 @@
             body: payload
         }).then(function (data) {
             var nouvel = data && data.item ? data.item : null;
-            montrer(creationEl, false);
+            fermerPanneauDetail();
             etat.creation = null;
             erreurEffacer();
             chargerCollections();
@@ -1911,7 +2194,7 @@
     }
 
     document.addEventListener("click", function (ev) {
-        var menus = document.querySelectorAll(".ksln-popup-dd-menu");
+        var menus = document.querySelectorAll(".ksln-popup-dd-menu, .ksln-popup-tags-menu");
         Array.prototype.forEach.call(menus, function (menu) {
             if (menu.hidden) { return; }
             var racine = menu.parentNode;
@@ -1933,7 +2216,7 @@
 
     document.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape" || ev.key === "Esc") {
-            if (!fermerMenusPopup() && !fermerBullesAide() && etat.detail) {
+            if (!fermerMenusPopup() && !fermerBullesAide() && (etat.detail || etat.creation)) {
                 fermerPanneauDetail();
             }
         }

@@ -441,6 +441,11 @@
 /* --- Barre de la liste d'items ---------------------------------- */
 .biblio-plus-principal {
     min-width: 0;
+    /* Conteneur de requête : la grille des items choisit son nombre de
+       colonnes sur la largeur RÉELLE de cette colonne (règles @container
+       plus bas). */
+    container-name: biblio-plus-principal;
+    container-type: inline-size;
 }
 
 .biblio-plus-barre-items {
@@ -462,15 +467,49 @@
     white-space: nowrap;
 }
 
-/* Grille des items : cartes de 450 px AU MINIMUM et JAMAIS plus de
-   4 colonnes (demande CEO). Le minimum de colonne vaut le quart de la
-   grille dès que ce quart dépasse 450 px : auto-fill ne peut alors pas
-   ouvrir une 5e colonne. En dessous de 450 px de place, la carte prend
-   toute la largeur (min(450px, 100%)) au lieu de déborder. */
+/* Grille des items : cartes de 550 px AU MAXIMUM, jusqu'à 5 colonnes.
+   Règle produit : pour une grille de largeur W et N colonnes séparées de
+   20 px, la largeur de carte vaut (W - (N - 1) * 20) / N ; on retient le
+   plus petit N (1 à 5) tel qu'elle ne dépasse pas 550 px, soit
+   N = ceil((W + 20) / 570). Seuils : 1 colonne jusqu'à 570 px de grille,
+   2 jusqu'à 1120, 3 jusqu'à 1690, 4 jusqu'à 2260, 5 au-delà. Colonnes de
+   largeur égale (repeat(N, minmax(0, 1fr))).
+   Repli sans container query : auto-fill à 550 px minimum. Les règles
+   @container, qui mesurent la largeur réelle de .biblio-plus-principal,
+   prennent ensuite le relais. */
 .biblio-plus-items {
-    grid-template-columns: repeat(auto-fill,
-        minmax(max(min(450px, 100%), calc((100% - 3 * 20px) / 4)), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(550px, 100%), 1fr));
     gap: 20px;
+}
+
+@container biblio-plus-principal (max-width: 550px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 551px) and (max-width: 1120px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 1121px) and (max-width: 1690px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 1691px) and (max-width: 2260px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 2261px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
 }
 
 /* --- Cartes d'items --------------------------------------------- */
@@ -730,6 +769,92 @@
 
 .biblio-plus-champ-popup--large {
     grid-column: 1 / -1;
+}
+
+/* Champ Tags en pastilles : le cadre imite .ksln-popup-champ (bordure
+   #CCC, coins 5 px, fond blanc), en flex-wrap ; les pastilles portent
+   le texte et une croix de retrait, l'input inline prend le reste de la
+   ligne. Le menu de suggestions (.ksln-popup-tags-menu) est dessiné
+   comme le dropdown du socle (grille.css). */
+.biblio-plus-tags-racine {
+    position: relative;
+}
+
+.md-typeset .ksln-popup-champ.biblio-plus-tags,
+.ksln-popup-champ.biblio-plus-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 42px;
+    padding: 6px 9px;
+    cursor: text;
+}
+
+.biblio-plus-tags:focus-within {
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+.biblio-plus-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    max-width: 100%;
+    padding: 2px 4px 2px 10px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--actus-titre);
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 999px;
+}
+
+.biblio-plus-tag-texte {
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-tag-suppr {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.biblio-plus-tag-suppr:hover {
+    color: #8a1f1f;
+    background: #fbeaea;
+}
+
+.biblio-plus-tag-suppr:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 1px;
+}
+
+.md-typeset .biblio-plus-tags-input,
+.biblio-plus-tags-input {
+    flex: 1 1 90px;
+    min-width: 90px;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 3px 4px;
+    font: inherit;
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--actus-titre);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    outline: none;
 }
 
 .biblio-plus-detail > .biblio-plus-champ-popup {

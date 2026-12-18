@@ -873,11 +873,13 @@ textarea.ksln-popup-champ {
 }
 
 
-.ksln-popup-dd-toggle {
+.ksln-popup-dd-toggle,
+.md-typeset .ksln-popup-champ.ksln-popup-dd-toggle {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
+    width: 100%;
     text-align: left;
     cursor: pointer;
 }
@@ -899,13 +901,16 @@ textarea.ksln-popup-champ {
 
 
 .ksln-popup-dd-resume {
+    flex: 1 1 auto;
+    min-width: 0;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
 }
 
 
-.ksln-popup-dd-menu {
+.ksln-popup-dd-menu,
+.ksln-popup-tags-menu {
     position: absolute;
     z-index: 8;
     top: calc(100% + 6px);
@@ -954,4 +959,29 @@ textarea.ksln-popup-champ {
     font-size: 0.85rem !important;
     line-height: 1.4 !important;
     color: var(--actus-doux) !important;
+}
+
+
+/* Suggestions du champ Tags : même menu que le dropdown, options
+   cliquables (une suggestion = un tag existant de la bibliothèque). */
+.ksln-popup-tags-opt {
+    display: block;
+    width: 100%;
+    padding: 7px 9px;
+    font: inherit;
+    font-size: 17px;
+    line-height: 1.35;
+    text-align: left;
+    color: var(--actus-titre);
+    background: none;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.ksln-popup-tags-opt:hover,
+.ksln-popup-tags-opt:focus-visible {
+    background: #f4f7fc;
+    outline: none;
 }
