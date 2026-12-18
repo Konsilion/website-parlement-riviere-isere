@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/ne-pas-avoir-le-regret-de-ne-pas-s-etre-investi-a-200-un-match-decisif-pour-le-fcg-a-oyonnax" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/353C31C7-C8EE-468A-8AA9-2D60CED12484/NW_listB/ne-pas-avoir-le-regret-de-ne-pas-s-etre-investi-a-200-un-match-decisif-pour-le-fcg-a-oyonnax-1797630459.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Reichel Espoirs Élite. « Ne pas avoir le regret de ne pas s’être investi à 200 % » : un match décisif pour le FCG à Oyonnax</span>
+      <span class="actus-texte">Pour la 10e et dernière journée de la phase aller, le FC Grenoble (5e, 19 pts) se rend samedi (15 heures) à Oyonnax (4e, 21 pts). Seul le vainqueur jouera la phase haute du championnat de France.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/aymoz-premier-apres-le-programme-court-gladki-championne-de-france-chez-les-dames-ce-qu-il-faut-retenir-de-la-2e-journee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CF069053-D205-496B-8A54-3B0B3B10E541/NW_listB/aymoz-premier-apres-le-programme-court-gladki-championne-de-france-chez-les-dames-ce-qu-il-faut-retenir-de-la-2e-journee-1797629349.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -309,25 +328,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A43F49B-831A-4F2D-B6A5-E953BF73BFAE/NW_listB/apres-les-polemiques-du-canon-francais-le-maire-de-charvieu-chavagneux-imagine-un-banquet-gaulois-obelix-1797616643.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Après les polémiques du Canon français, le maire de Charvieu-Chavagneux imagine un « banquet gaulois Obélix »</span>
       <span class="actus-texte">Alors que le Canon français tiendra ses premières agapes en Isère les 16 et 17 avril 2027 à Alpexpo à Grenoble, Gérard Dézempte, le maire de Charvieu-Chavagneux, réfléchit à organiser un banquet gaulois en…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/videos/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-3flpzq5" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/312F0950-9188-4CF4-B945-DB67E23A3AEE/NW_listB/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-1797615858.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vidéo. $content.TitleNoTags</span>
-      <span class="actus-texte">Plusieurs commerçants du centre-ville de Grenoble avouent leur crainte avant la manifestation de samedi 19 décembre et, plus particulièrement, les différents appels au pillage sur les réseaux sociaux. Deux…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
