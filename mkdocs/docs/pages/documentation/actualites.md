@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/gf38-un-derby-pour-terminer-l-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EC50A44B-BF20-4CB7-A380-3173F7BA4F7B/NW_listB/gf38-un-derby-face-a-l-asse-pour-terminer-l-annee-1797627318.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Seconde Ligue. GF38 : un derby face à l'ASSE pour terminer l’année</span>
+      <span class="actus-texte">Ce samedi (15h), les joueuses du GF38 reçoivent leur voisin de l’AS Saint-Étienne, au stade Roger-Garcin, pour le compte de la dixième journée de Seconde Ligue. Un gros morceau face au leader pour les…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/isere-chasse-sur-rhone-le-voleur-de-vetements-retourne-derriere-les-barreaux" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5C09DBF4-CEAA-4A4C-B615-0D8FBFC8AE35/NW_listB/le-voleur-de-vetements-retourne-derriere-les-barreaux-1797625479.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -347,25 +366,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA76D052-437A-4701-842F-4EDFE72E9801/NW_listB/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires-1797618280.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. « Grenoble n’est pas uniquement la capitale de la rébellion » : l’argent public doit-il financer les salons du tourisme d’affaires ?</span>
       <span class="actus-texte">Les élus du conseil métropolitain ont débattu ce vendredi de l’attribution de 80 000 € de subventions à des salons professionnels qui se tiendront sur le territoire en 2027. Et ça a chahuté dans les…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/science-et-technologie/2026/12/18/mobilisation-au-cnrs-priver-la-recherche-publique-de-moyens-met-en-danger-l-avenir" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/383DCEDA-B07B-4C4E-B3BA-6BA30787160A/NW_listB/mobilisation-au-cnrs-priver-la-recherche-publique-de-moyens-met-en-danger-l-avenir-1797614110.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Mobilisation au CNRS : « Priver la recherche publique de moyens met en danger l’avenir »</span>
-      <span class="actus-texte">Plus d’une centaine de personnes se sont rassemblées ce vendredi 18 décembre, dans la matinée, devant le Centre national de la recherche scientifique (CNRS) de Grenoble pour dénoncer les restrictions…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
