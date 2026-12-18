@@ -1,0 +1,679 @@
+/* ------------------------------------------------------------------
+   Page « Bibliothèque Plus » — styles propres à l'application.
+
+   Le socle commun (stylesheets/grille.css et actualites.css, chargés
+   avant) porte les variables --actus-* et les blocs .actus-* (barre,
+   compteur, vide, cartes). Ce fichier ne redéfinit aucun sélecteur du
+   socle : il n'ajoute que les blocs .biblio-plus-*. Thème clair unique,
+   accent #0b4387 (variable --actus-bleu).
+   ------------------------------------------------------------------ */
+
+.biblio-plus {
+    margin-top: 0;
+}
+
+/* --- En-tête de l'application ----------------------------------- */
+.biblio-plus-tete {
+    margin: 0 0 18px;
+}
+
+.md-typeset .biblio-plus-titre,
+.biblio-plus-titre {
+    margin: 0 0 8px !important;
+    font-size: 1.5rem !important;
+    line-height: 1.25 !important;
+    font-weight: 700;
+    color: var(--actus-titre);
+}
+
+.md-typeset .biblio-plus-intro,
+.biblio-plus-intro {
+    margin: 0 0 18px !important;
+    max-width: 46em;
+    font-size: 0.95rem !important;
+    line-height: 1.55 !important;
+    color: var(--actus-texte);
+}
+
+/* --- Messages et chargement ------------------------------------- */
+.md-typeset .biblio-plus-erreur,
+.biblio-plus-erreur {
+    margin: 0 0 16px !important;
+    padding: 11px 16px;
+    font-size: 0.9rem !important;
+    line-height: 1.45 !important;
+    color: #8a1f1f !important;
+    background: #fdf0f0;
+    border: 1px solid #efc4c4;
+    border-radius: 8px;
+}
+
+.md-typeset .biblio-plus-chargement,
+.biblio-plus-chargement {
+    margin: 8px 0 14px !important;
+    font-size: 0.88rem !important;
+    color: var(--actus-doux) !important;
+}
+
+.md-typeset .biblio-plus-message,
+.biblio-plus-message {
+    margin: 10px 0 !important;
+    padding: 8px 12px;
+    font-size: 0.88rem !important;
+    line-height: 1.45 !important;
+    color: var(--actus-bleu) !important;
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 8px;
+}
+
+/* --- Écran de connexion ----------------------------------------- */
+.biblio-plus-connexion {
+    max-width: 640px;
+    padding: 24px 26px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+}
+
+.md-typeset .biblio-plus-connexion-titre,
+.biblio-plus-connexion-titre {
+    margin: 0 0 10px !important;
+    font-size: 1.1rem !important;
+    color: var(--actus-titre);
+}
+
+.md-typeset .biblio-plus-connexion p,
+.biblio-plus-connexion p {
+    font-size: 0.92rem !important;
+    line-height: 1.55 !important;
+    color: var(--actus-texte) !important;
+    margin: 0 0 14px !important;
+}
+
+.md-typeset .biblio-plus-repli a,
+.biblio-plus-repli a {
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+/* --- Boutons et contrôles --------------------------------------- */
+.biblio-plus-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.biblio-plus-btn:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    background: #f4f8fd;
+}
+
+.biblio-plus-btn:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.biblio-plus-btn--principal {
+    color: #fff;
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+}
+
+.biblio-plus-btn--principal:hover {
+    background: #09386f;
+    border-color: #09386f;
+}
+
+.biblio-plus-btn--danger {
+    color: #8a1f1f;
+    border-color: #e3b5b5;
+    background: #fff7f7;
+}
+
+.biblio-plus-btn--danger:hover {
+    background: #fbeaea;
+    border-color: #c98c8c;
+}
+
+.biblio-plus-select,
+.biblio-plus-recherche,
+.biblio-plus-champ-detail,
+.biblio-plus-champ-detail textarea {
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+}
+
+.biblio-plus-select {
+    height: 36px;
+    padding: 0 10px;
+}
+
+.biblio-plus-recherche {
+    width: 100%;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+}
+
+.biblio-plus-recherche:focus,
+.biblio-plus-select:focus,
+.biblio-plus-champ-detail:focus {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+/* --- Barre du tableau de bord ----------------------------------- */
+.biblio-plus-barre {
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.biblio-plus-lib-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-utilisateur {
+    font-size: 0.82rem;
+    color: var(--actus-doux);
+}
+
+.biblio-plus-onglets {
+    display: inline-flex;
+    gap: 4px;
+    margin-left: 4px;
+    padding: 3px;
+    background: #f1f5fa;
+    border-radius: 999px;
+}
+
+.biblio-plus-onglet {
+    padding: 6px 14px;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.biblio-plus-onglet.actif {
+    color: #fff;
+    background: var(--actus-bleu-fond);
+}
+
+.biblio-plus-onglet:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.md-typeset .biblio-plus-lien,
+.biblio-plus-lien {
+    font-size: 0.82rem;
+    color: var(--actus-bleu);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.biblio-plus-barre #biblio-plus-deconnexion {
+    margin-left: auto;
+}
+
+/* --- Corps : collections à gauche, items à droite --------------- */
+.biblio-plus-corps {
+    display: grid;
+    grid-template-columns: minmax(210px, 260px) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+    margin-top: 18px;
+}
+
+.biblio-plus-cote {
+    min-width: 0;
+    padding: 16px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+}
+
+.biblio-plus-cote-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.biblio-plus-collection-form {
+    margin: 0 0 12px;
+    padding: 12px;
+    background: #f7fafd;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+}
+
+.biblio-plus-collection-form label {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-collection-form input,
+.biblio-plus-collection-form select {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 7px 10px;
+    font: inherit;
+    font-size: 0.84rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 7px;
+}
+
+.biblio-plus-collection-form-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* --- Arbre des collections -------------------------------------- */
+.biblio-plus-collections ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.biblio-plus-collections ul ul {
+    margin-left: 14px;
+    padding-left: 8px;
+    border-left: 1px solid #edf1f6;
+}
+
+.biblio-plus-arbre-ligne {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    margin: 1px 0;
+}
+
+.biblio-plus-arbre-toggle {
+    flex: none;
+    width: 20px;
+    height: 24px;
+    padding: 0;
+    font: inherit;
+    font-size: 0.7rem;
+    line-height: 1;
+    color: var(--actus-doux);
+    background: none;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.biblio-plus-arbre-toggle:hover {
+    background: #eef3fb;
+    color: var(--actus-bleu);
+}
+
+.biblio-plus-arbre-toggle--vide {
+    visibility: hidden;
+}
+
+.biblio-plus-arbre-nom {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 5px 8px;
+    font: inherit;
+    font-size: 0.84rem;
+    line-height: 1.3;
+    text-align: left;
+    color: var(--actus-titre);
+    background: none;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-arbre-nom:hover {
+    background: #eef3fb;
+}
+
+.biblio-plus-arbre-nom.actif {
+    color: var(--actus-bleu);
+    background: #eaf1fa;
+    font-weight: 700;
+}
+
+.biblio-plus-arbre-nom:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+.biblio-plus-arbre-nb {
+    flex: none;
+    font-size: 0.72rem;
+    color: var(--actus-doux);
+}
+
+/* --- Barre de la liste d'items ---------------------------------- */
+.biblio-plus-principal {
+    min-width: 0;
+}
+
+.biblio-plus-barre-items {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.biblio-plus-champ {
+    display: flex;
+    flex: 1 1 220px;
+    min-width: 180px;
+}
+
+.biblio-plus-barre-items .actus-compteur {
+    margin: 0 !important;
+    white-space: nowrap;
+}
+
+.biblio-plus-items {
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 14px;
+}
+
+/* --- Cartes d'items --------------------------------------------- */
+.biblio-plus-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.biblio-plus-item:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    box-shadow: 0 4px 14px rgba(11, 67, 135, 0.08);
+}
+
+.biblio-plus-item:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-item-type {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--actus-bleu);
+}
+
+.biblio-plus-item-titre {
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.35;
+    color: var(--actus-titre);
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-item-pied {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: auto;
+    font-size: 0.76rem;
+    color: var(--actus-doux);
+}
+
+.biblio-plus-item-date {
+    margin-left: auto;
+    white-space: nowrap;
+}
+
+.biblio-plus-pastille {
+    display: inline-block;
+    padding: 1px 8px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #8a1f1f;
+    background: #fbeaea;
+    border: 1px solid #efc4c4;
+    border-radius: 999px;
+}
+
+/* --- Pagination ------------------------------------------------- */
+.biblio-plus-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.biblio-plus-page {
+    font-size: 0.82rem;
+    color: var(--actus-doux);
+}
+
+/* --- Fiche item ------------------------------------------------- */
+.biblio-plus-detail,
+.biblio-plus-creation {
+    grid-column: 1 / -1;
+    padding: 20px 22px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+}
+
+.biblio-plus-creation {
+    margin-top: 18px;
+}
+
+.biblio-plus-sous-titre {
+    margin: 0 0 14px !important;
+    font-size: 1.05rem !important;
+    color: var(--actus-titre);
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-formulaire {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px 18px;
+    margin-bottom: 16px;
+}
+
+.biblio-plus-champ-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.biblio-plus-champ-detail label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-champ-detail input,
+.biblio-plus-champ-detail textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 7px;
+}
+
+.biblio-plus-champ-detail textarea {
+    min-height: 96px;
+    resize: vertical;
+    line-height: 1.45;
+}
+
+.biblio-plus-champ-detail--large {
+    grid-column: 1 / -1;
+}
+
+.biblio-plus-bloc {
+    margin: 0 0 16px;
+}
+
+.biblio-plus-bloc-titre {
+    margin: 0 0 8px !important;
+    font-size: 0.78rem !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-createur-ligne {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 8px;
+}
+
+.biblio-plus-createur-ligne select,
+.biblio-plus-createur-ligne input {
+    box-sizing: border-box;
+    flex: 1 1 130px;
+    min-width: 0;
+    padding: 7px 9px;
+    font: inherit;
+    font-size: 0.82rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 7px;
+}
+
+.biblio-plus-collections-cases {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 4px 16px;
+}
+
+.biblio-plus-collections-cases label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 0.84rem;
+    color: var(--actus-titre);
+    cursor: pointer;
+}
+
+.biblio-plus-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 12px 0 0;
+}
+
+.biblio-plus-copie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 14px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid #edf1f6;
+}
+
+.biblio-plus-detail-statut {
+    margin: 10px 0 0 !important;
+    font-size: 0.86rem !important;
+    line-height: 1.45 !important;
+    color: var(--actus-bleu) !important;
+}
+
+/* --- Journal d'activité ----------------------------------------- */
+.biblio-plus-activite {
+    margin-top: 18px;
+}
+
+.biblio-plus-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+}
+
+.biblio-plus-table th,
+.biblio-plus-table td {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f6;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-table th {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+    background: #f7fafd;
+}
+
+/* --- Téléphone -------------------------------------------------- */
+@media screen and (max-width: 760px) {
+    .biblio-plus-corps {
+        grid-template-columns: 1fr;
+    }
+
+    .biblio-plus-barre #biblio-plus-deconnexion {
+        margin-left: 0;
+    }
+
+    .biblio-plus-detail,
+    .biblio-plus-creation {
+        padding: 16px;
+    }
+}
