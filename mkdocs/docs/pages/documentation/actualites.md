@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/le-gf38-entre-dans-l-univers-des-stickers-panini" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/46BB747F-DA16-4560-8335-31C08E048DD3/NW_listB/le-gf38-entre-dans-l-univers-des-stickers-panini-1797585269.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. Le GF38 entre dans l’univers des stickers Panini</span>
+      <span class="actus-texte">C’est une nouveauté pour les amateurs de stickers et de football.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.fne-aura.org/publications/isere/livret-daccompagnement-du-sentier-thematique-faune-au-parc-hubert-dubedout/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">FNE Isère</span>
@@ -461,25 +480,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32A41FE0-326E-403B-A654-FBACCF8D5B0D/NW_listB/un-mauvais-depart-et-une-fin-insuffisante-comment-le-fcg-a-laisse-passer-sa-chance-a-dax-1797546545.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. Un mauvais départ et une fin insuffisante : comment le FCG a laissé passer sa chance à Dax</span>
       <span class="actus-texte">Beaucoup trop indiscipliné et pas assez réaliste, le FC Grenoble a laissé passer sa chance, jeudi à Dax (24-17). Il termine l’année 2026 sur une défaite et sans bonus, pourtant mérité.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/30-ans-du-festival-du-film-de-comedie-tout-ce-qui-vous-attend-dans-un-mois" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A69F8FF1-8B8F-48E3-BF91-265AC50C047C/NW_listB/30-ans-du-festival-du-film-de-comedie-tout-ce-qui-vous-attend-dans-un-mois-1797540713.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">L’Alpe d’Huez. 30 ans du Festival du film de comédie : tout ce qui vous attend dans un mois</span>
-      <span class="actus-texte">C’est dans un mois, du 18 au 24 janvier, que le Festival du film de comédie fêtera ses 30 ans à l’Alpe d’Huez. L’occasion de réunir des stars venues en Isère dès 1997. Voici tout ce qu’il faut savoir sur…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
