@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D1245056-60A6-4E91-BA6D-DE2AF2629F47/NW_listB/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court-1797619924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique - Championnats de France. « Dégoûté de ne pas avoir brisé la barre des 100 points » : Kevin Aymoz en tête après le programme court</span>
+      <span class="actus-texte">Kevin Aymoz a pris la tête du concours messieurs des championnats de France, après le programme court. Solide leader avec 99,40 points, le Grenoblois a réalisé une très belle performance à Vaujany (Isère)…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/isere-bourgoin-jallieu-la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F35968FE-3F18-4E96-B4B8-E719D198CE48/NW_listB/la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027-1797620146.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. La CGT locale fait le bilan et se prépare pour 2027</span>
+      <span class="actus-texte">L’Union locale CGT de Bourgoin-Jallieu se réunissait pour son 18e congrès ces 17 et 18 décembre. L’occasion d’élire un nouveau bureau ainsi que de revenir sur les années écoulées et celles qui arrivent.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7017324D-7264-4F36-8C7D-DCA96BBCEBF1/NW_listB/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion-1797618321.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -173,7 +211,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/climat-des-decisions-prisent-par-la-majorite-interrogent-l-opposition" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0A3DB1D9-DAA9-4820-B193-FCCF91C26523/NW_listB/climat-des-decisions-prisent-par-la-majorite-interrogent-l-opposition-1797615461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0A3DB1D9-DAA9-4820-B193-FCCF91C26523/NW_listB/climat-des-decisions-prisent-par-la-majorite-interrogent-l-opposition-1797620199.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Saint-Égrève. Climat : des décisions prisent par la majorité interrogent l’opposition</span>
       <span class="actus-texte">L’installation de stores de protection solaire sur l'ensemble des ouvertures vitrées de la crèche du Néron a fait réagir l’opposition, lors du conseil municipal, mercredi 16 décembre. Et a questionné la…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -211,7 +249,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/auvergne-rhone-alpes-la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3DAB5C3-B1F4-4C1C-AA0F-AC5D9095862E/NW_listB/la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter-1797614187.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3DAB5C3-B1F4-4C1C-AA0F-AC5D9095862E/NW_listB/la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter-1797619550.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. « La Région a fait une bêtise » : tout comprendre à la polémique autour des nouveaux tarifs des TER</span>
       <span class="actus-texte">Les élus régionaux ont validé une nouvelle tarification des cars et trains en Auvergne-Rhône-Alpes ce 17 décembre. Les associations d’usagers et les oppositions sont vent debout : de nombreux utilisateurs…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -380,49 +418,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/les-policiers-decouvrent-50-g-de-resine-de-cannabis-chez-lui-six-mois-avec-sursis" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6CCBB7F2-4349-40A9-85B8-B49ADE749569/NW_listB/les-policiers-decouvrent-50-g-de-resine-de-cannabis-chez-lui-six-mois-avec-sursis-1797613005.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Les policiers découvrent 50 g de résine de cannabis chez lui : six mois avec sursis</span>
-      <span class="actus-texte">Le 6 décembre, ce Grenoblois de 22 ans avait été contrôlé avec un ami à lui alors qu’il se trouvait dans un véhicule dans lequel 78 bonbonnes de protoxyde d’azote étaient stockées. Il n’avait pas été mis…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/18/isere-250-pneus-abandonnes-en-pleine-nature-un-nouveau-depot-sauvage-a-cessieu" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41B2B537-3520-4C46-9B3B-7BE918548785/NW_listB/250-pneus-abandonnes-en-pleine-nature-un-nouveau-depot-sauvage-a-cessieu-1797612504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. 250 pneus abandonnés en pleine nature : un nouveau dépôt sauvage à Cessieu</span>
       <span class="actus-texte">La municipalité de Cessieu a été récemment avisée d’un dépôt sauvage dans la commune.</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D294CC40-B8A5-4FDF-8C4D-0674B0691071/NW_listB/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage-1797614513.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Chœur des jeunes de Voiron : l’amour du chant choral en partage</span>
-      <span class="actus-texte">À l’occasion de son concert sur le thème de Noël, joué ce samedi 19 décembre à Grenoble, nous avons assisté à une répétition du Chœur des Jeunes de Voiron à la Maison Saint-Pierre. Créé et dirigé par…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
