@@ -117,6 +117,15 @@
     var creationEl = $("biblio-plus-creation");
     var activiteEl = $("biblio-plus-activite");
 
+    /* Voile du panneau latéral de la fiche (créé ici, ferme au clic). */
+    var voileEl = el("div", { className: "biblio-plus-voile", hidden: true });
+    voileEl.addEventListener("click", fermerPanneauDetail);
+    document.body.appendChild(voileEl);
+    if (detailEl) {
+        detailEl.setAttribute("role", "dialog");
+        detailEl.setAttribute("aria-label", "Fiche de l'item");
+    }
+
     /* --- État local ------------------------------------------------ */
     var etat = {
         session: null,
@@ -140,6 +149,8 @@
         popup: null,
         popupTimer: null,
         rechercheTimer: null,
+        minuteurPanneau: null,
+        ancreDetail: null,
         chargements: 0
     };
 
@@ -186,6 +197,77 @@
     function montrer(node, visible) {
         if (!node) { return; }
         node.hidden = !visible;
+    }
+
+    /* --- Panneau latéral de la fiche item --------------------------- */
+    /* La fiche s'ouvre dans un tiroir qui glisse depuis le bord droit
+       (classe --ouvert) par-dessus la liste, voile compris. Le retrait
+       de `hidden` est différé de la durée de la glissade à la fermeture. */
+    function positionnerPanneauEmbarque(ancreY) {
+        /* Mode embarqué (iframe WordPress à hauteur automatique) : la boîte
+           de référence de position:fixed est l'iframe elle-même, qui a la
+           hauteur du contenu. Le panneau doit donc tenir DANS le cadre,
+           calé sur la carte cliquée (ancreY, coordonnées du document),
+           sinon son en-tête part hors du cadre avec le défilement du site
+           hôte. */
+        var hauteurCadre = window.innerHeight || document.documentElement.clientHeight;
+        var hauteurPanneau = Math.min(640, hauteurCadre);
+        var haut;
+        if (typeof ancreY === "number") {
+            haut = Math.round(ancreY - Math.round(hauteurPanneau * 0.35));
+        } else {
+            haut = parseFloat(detailEl.style.top) || 0;
+        }
+        haut = Math.max(0, Math.min(haut, Math.max(0, hauteurCadre - hauteurPanneau)));
+        detailEl.style.top = haut + "px";
+        detailEl.style.height = hauteurPanneau + "px";
+        detailEl.style.bottom = "auto";
+    }
+
+    function panneauDetail(visible, ancreY) {
+        if (!detailEl) { return; }
+        if (etat.minuteurPanneau) {
+            window.clearTimeout(etat.minuteurPanneau);
+            etat.minuteurPanneau = null;
+        }
+        if (visible) {
+            if (typeof ancreY === "number") {
+                etat.ancreDetail = ancreY;
+            }
+            if (document.body.classList.contains("ksln-embed")) {
+                positionnerPanneauEmbarque(ancreY);
+            } else {
+                detailEl.style.top = "";
+                detailEl.style.height = "";
+                detailEl.style.bottom = "";
+            }
+            detailEl.hidden = false;
+            void detailEl.offsetWidth;
+            detailEl.classList.add("biblio-plus-detail--ouvert");
+            detailEl.scrollTop = 0;
+            if (voileEl) {
+                voileEl.hidden = false;
+                void voileEl.offsetWidth;
+                voileEl.classList.add("biblio-plus-voile--visible");
+            }
+            return;
+        }
+        detailEl.classList.remove("biblio-plus-detail--ouvert");
+        if (voileEl) {
+            voileEl.classList.remove("biblio-plus-voile--visible");
+            voileEl.hidden = true;
+        }
+        etat.minuteurPanneau = window.setTimeout(function () {
+            etat.minuteurPanneau = null;
+            if (detailEl && !detailEl.classList.contains("biblio-plus-detail--ouvert")) {
+                detailEl.hidden = true;
+            }
+        }, 220);
+    }
+
+    function fermerPanneauDetail() {
+        etat.detail = null;
+        panneauDetail(false);
     }
 
     function encoder(valeur) {
@@ -468,7 +550,7 @@
         montrer(dashboardEl, false);
         montrer(creationEl, false);
         montrer(activiteEl, false);
-        montrer(detailEl, false);
+        panneauDetail(false);
         montrer(connexionEl, true);
         etat.onglet = "biblio";
     }
@@ -648,8 +730,7 @@
         });
         construireArbre();
         majBoutonRenommer();
-        montrer(detailEl, false);
-        etat.detail = null;
+        fermerPanneauDetail();
         erreurEffacer();
         chargerItems();
     }
@@ -786,11 +867,17 @@
                 ])
             ]);
             carte.setAttribute("data-cle", item.key);
-            carte.addEventListener("click", function () { ouvrirItem(item.key); });
+            /* Ancre du panneau latéral en mode embarqué : milieu de la
+               carte cliquée, en coordonnées du document. */
+            function ancreCarte() {
+                var rect = carte.getBoundingClientRect();
+                return rect.top + window.pageYOffset + Math.min(rect.height / 2, 80);
+            }
+            carte.addEventListener("click", function () { ouvrirItem(item.key, ancreCarte()); });
             carte.addEventListener("keydown", function (ev) {
                 if (ev.key === "Enter" || ev.key === " ") {
                     ev.preventDefault();
-                    ouvrirItem(item.key);
+                    ouvrirItem(item.key, ancreCarte());
                 }
             });
             itemsEl.appendChild(carte);
@@ -1005,7 +1092,7 @@
     }
 
     /* --- Fiche item ------------------------------------------------ */
-    function ouvrirItem(cle) {
+    function ouvrirItem(cle, ancreY) {
         if (!etat.lib) { return; }
         erreurEffacer();
         requete("/api/v1/libraries/" + encoder(etat.lib) + "/items/" + encoder(cle)).then(function (data) {
@@ -1013,12 +1100,7 @@
             return requete("/api/v1/meta/itemtypes/" + encoder(item.itemType)).then(function (meta) {
                 etat.detail = { item: item, meta: meta };
                 rendreDetail();
-                montrer(detailEl, true);
-                try {
-                    detailEl.scrollIntoView({ behavior: "smooth", block: "start" });
-                } catch (e) {
-                    try { detailEl.scrollIntoView(); } catch (e2) { /* rien */ }
-                }
+                panneauDetail(true, ancreY);
             });
         }).catch(function (err) {
             if (err.status === 404) {
@@ -1088,10 +1170,7 @@
             type: "button", className: "biblio-plus-btn",
             id: "biblio-plus-fermer-detail", text: "Fermer la fiche"
         });
-        fermerBtn.addEventListener("click", function () {
-            montrer(detailEl, false);
-            etat.detail = null;
-        });
+        fermerBtn.addEventListener("click", fermerPanneauDetail);
 
         var cibleSel = el("select", {
             className: "biblio-plus-select",
@@ -1108,7 +1187,6 @@
         });
         copierBtn.addEventListener("click", function () { copierItem(d, cibleSel); });
 
-        detailEl.appendChild(titre);
         var aide = el("p", {
             className: "biblio-plus-aide",
             text: "Clé " + item.key + " · version " + item.version
@@ -1134,8 +1212,18 @@
         });
         d.aideBulle = aideBulle;
         d.aideBtn = aideBtn;
+        var fermerXBtn = el("button", {
+            type: "button",
+            className: "biblio-plus-fermer-x",
+            id: "biblio-plus-fermer-detail-haut",
+            "aria-label": "Fermer la fiche",
+            title: "Fermer la fiche",
+            text: "×"
+        });
+        fermerXBtn.addEventListener("click", fermerPanneauDetail);
+
         detailEl.appendChild(el("div", { className: "biblio-plus-detail-entete" }, [
-            titre, aideBtn, aideBulle
+            titre, aideBtn, fermerXBtn, aideBulle
         ]));
         detailEl.appendChild(champsUi.racine);
         detailEl.appendChild(createursUi.racine);
@@ -1206,8 +1294,7 @@
             body: { version: d.item.version, deleted: 1 }
         }).then(function () {
             statutDetail("Item mis à la corbeille.");
-            montrer(detailEl, false);
-            etat.detail = null;
+            fermerPanneauDetail();
             erreurEffacer();
             chargerItems();
             chargerCollections();
@@ -1255,8 +1342,7 @@
     function ouvrirCreation() {
         if (!etat.lib) { return; }
         erreurEffacer();
-        montrer(detailEl, false);
-        etat.detail = null;
+        fermerPanneauDetail();
         montrer(creationEl, true);
         if (!etat.itemTypes || !etat.itemTypes.length) {
             chargerMetaTypes().then(function () {
@@ -1463,7 +1549,7 @@
         ongletActivite.classList.add("actif");
         montrer(vueBiblioEl, false);
         montrer(creationEl, false);
-        montrer(detailEl, false);
+        fermerPanneauDetail();
         montrer(activiteEl, true);
         erreurEffacer();
         vider(activiteEl);
@@ -1530,13 +1616,16 @@
     /* --- Fermeture de la pop-up d'aide de la fiche ------------------ */
     function fermerBullesAide() {
         var bulles = document.querySelectorAll(".biblio-plus-aide-bulle");
+        var fermee = false;
         Array.prototype.forEach.call(bulles, function (bulle) {
             if (bulle.hidden) { return; }
             bulle.hidden = true;
+            fermee = true;
             var entete = bulle.parentNode;
             var btn = entete ? entete.querySelector(".biblio-plus-aide-btn") : null;
             if (btn) { btn.setAttribute("aria-expanded", "false"); }
         });
+        return fermee;
     }
 
     document.addEventListener("click", function (ev) {
@@ -1553,13 +1642,20 @@
 
     document.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape" || ev.key === "Esc") {
-            fermerBullesAide();
+            if (!fermerBullesAide() && etat.detail) {
+                fermerPanneauDetail();
+            }
         }
     });
 
     /* --- Branchements ---------------------------------------------- */
     if (loginBtn) { loginBtn.addEventListener("click", demarrerConnexion); }
     window.addEventListener("message", surMessage);
+    window.addEventListener("resize", function () {
+        if (detailEl && !detailEl.hidden && document.body.classList.contains("ksln-embed")) {
+            positionnerPanneauEmbarque(etat.ancreDetail);
+        }
+    });
 
     if (deconnexionBtn) { deconnexionBtn.addEventListener("click", deconnexion); }
 
@@ -1571,9 +1667,8 @@
             etat.start = 0;
             etat.q = "";
             if (rechercheEl) { rechercheEl.value = ""; }
-            etat.detail = null;
+            fermerPanneauDetail();
             etat.creation = null;
-            montrer(detailEl, false);
             montrer(creationEl, false);
             montrer(collectionFormEl, false);
             erreurEffacer();
