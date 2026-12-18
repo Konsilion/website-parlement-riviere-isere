@@ -76,11 +76,49 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/isere-echirolles-c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0163D911-1FFC-4590-9AFB-3D91A766826D/NW_listB/c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface-1797620991.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « C’est tellement inattendu et original » : un concert de gospel au milieu des allées d’une grande surface</span>
+      <span class="actus-texte">Moment insolite ce vendredi 18 décembre quand une soixantaine de chanteurs de gospel s’est mise à chanter au milieu des rayons de Carrefour Grand’Place à Échirolles. Une scène a été installée au coin des…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D1245056-60A6-4E91-BA6D-DE2AF2629F47/NW_listB/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court-1797619924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D1245056-60A6-4E91-BA6D-DE2AF2629F47/NW_listB/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court-1797621127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Patinage artistique - Championnats de France. « Dégoûté de ne pas avoir brisé la barre des 100 points » : Kevin Aymoz en tête après le programme court</span>
       <span class="actus-texte">Kevin Aymoz a pris la tête du concours messieurs des championnats de France, après le programme court. Solide leader avec 99,40 points, le Grenoblois a réalisé une très belle performance à Vaujany (Isère)…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/isere-grenoble-on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797620213.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « On n’a jamais eu un mois de décembre comme celui-ci » : les commerçants inquiets avant la manifestation ce samedi</span>
+      <span class="actus-texte">À la veille de la manifestation annoncée ce samedi 19 décembre à Grenoble, les commerçants du centre-ville redoutent une nouvelle journée de tensions. Deux mois après les pillages du 17 octobre, certains…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -342,49 +380,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAE28584-0C1C-4BB8-8309-2876E284F1CC/NW_listB/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants-1797613592.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Violences sexistes et sexuelles : un questionnaire inadapté pour libérer la parole des enfants ?</span>
-      <span class="actus-texte">Dans une tribune commune, le Planning familial de l’Isère et plusieurs organisations alertent sur les limites d’un questionnaire sur les violences sexistes et sexuelles (VSS) distribué en classe et…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/99B30CE1-EF11-4600-BD9A-CCB0F821135D/NW_listB/c-est-une-reduction-des-services-publics-fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants-1797618222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « C’est une réduction des services publics » : fermeture de bureaux de Poste, le combat d’un collectif d’habitants</span>
       <span class="actus-texte">Ils multiplient les actions depuis des semaines. Entre mobilisation, tractage et diffusion d’une pétition, le collectif d’habitants “J’aime ma Poste” se mobilise pour empêcher la fermeture de quatre…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/pays-viennois-dernier-gros-test-pour-finir-l-annee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CECB1897-CE22-49E9-91FC-C66D442F1792/NW_listB/pour-le-pays-viennois-un-dernier-gros-test-contre-orleans-pour-finir-l-annee-1797613222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Volley-ball - Elite féminine. Pour le Pays viennois, un dernier gros test contre Orléans pour finir l’année</span>
-      <span class="actus-texte">Les Viennoises bouclent l’année civile contre Orléans, ce samedi (20h30). Un sacré défi face au leader du championnat qui débarquera avec de sérieux arguments.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -854,13 +854,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-15">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/87/45-conseil-metropolitain-suivez-les-debats-en-direct-ce-vendredi.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/05/87_158_5Conseil-Metropolitain-30-avril-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Conseil métropolitain : suivez les débats en direct ce vendredi</span>
       <span class="actus-texte">Vendredi 18 décembre à partir de 10h, suivez les échanges au sein du conseil métropolitain.</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -930,13 +930,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-14">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/740/45-la-nouvelle-decheterie-de-fontaine-a-ouvert-ses-portes.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/1b/740_936_Ouverture-Decheterie-Fontaine-Neo-BZEZNIK-Grenoble-Alpes-Metropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La nouvelle déchèterie de Fontaine a ouvert ses portes</span>
       <span class="actus-texte">Plus spacieuse, plus pratique et plus sûre, la nouvelle déchèterie métropolitaine de Fontaine a accueilli ses premiers usagers.</span>
-      <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -1386,13 +1386,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/737/45-reconversion-de-friche-industrielle-la-metropole-lance-un-appel-aux-entreprises-pour-fabricalpe.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/2d/737_833_060470VisiteGrandAlpe-ClaraGoubaultAlpesMetropole-13.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Reconversion de friche industrielle : la Métropole lance un appel aux entreprises pour FabricAlpe</span>
       <span class="actus-texte">Sur le site de l'ancienne usine Allibert, au sud de Grenoble, la Métropole pilote FabricAlpe, un projet de reconversion industrielle de 10 hectares. Un appel à manifestation d'intérêt vient d'être lancé…</span>
-      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -1462,13 +1462,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-07">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/735/45-destinations-neige-des-bus-pour-monter-en-station.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/de/735_501_056105Chamechaude-LaraBalaisGrenobleAlpesMetropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">"Destinations neige" : des bus pour monter en station</span>
       <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
-      <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -1481,13 +1481,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-07">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/725/45-marches-de-noel-des-communes-de-la-metropole-quand-et-ou.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/bf/725_932_056019MarchedenoelClaix-LaraBalaisGrenobleAlpesMetropole-11.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Marchés de Noël des communes de la métropole : quand et où ?</span>
       <span class="actus-texte">Ho Ho Ho ! Retrouvez ici tous les jours et horaires des marchés de Noël des communes de Grenoble Alpes Métropole.</span>
-      <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -1690,13 +1690,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-02">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/736/45-prix-icapital-la-metropole-de-grenoble-passe-le-relais-a-valence.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/39/736_972_IMG_1774.jpeg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Prix iCapital : la Métropole de Grenoble passe le relais à Valence</span>
       <span class="actus-texte">Le Conseil européen de l'innovation a désigné la ville espagnole Capitale européenne de l'innovation 2027. Elle succède à la Métropole de Grenoble.</span>
-      <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -1918,13 +1918,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-30">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/733/45-heures-creuses-heures-pleines-ce-qui-change-au-1er-decembre-2026.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/3a/733_700_facture-eco-info-energie-Isere.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Heures creuses, heures pleines : ce qui change au 1er décembre 2026</span>
       <span class="actus-texte">Depuis un an, le dispositif heures pleines / heures creuses évolue pour s’adapter au changement des modes de vie et à l’essor des énergies renouvelables. La nouvelle phase du déploiement intègre une…</span>
-      <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2222,13 +2222,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-26">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/728/45-transports-et-parkings-gratuits-animations-pour-les-fetes-priorite-au-commerce-de-proximite.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/ed/728_792_Marche-de-noel-Neo-BZEZNIK-Grenoble-Alpes-Metropole-9-1-.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Transports et parkings gratuits, animations : pour les fêtes, priorité au commerce de proximité</span>
       <span class="actus-texte">À l'approche des fêtes, la Métropole, la Ville de Grenoble et le Smmag se mobilisent pour soutenir les commerces de proximité : stationnement gratuit, transports en accès libre, animations pour toute la…</span>
-      <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2241,13 +2241,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-26">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/724/45-poubelles-les-jours-et-horaires-de-collecte-changent-dans-plusieurs-communes.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/4c/724_565_018637_collecte_rurale_dechets-1-.JPG" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Poubelles : les jours et horaires de collecte changent dans plusieurs communes</span>
       <span class="actus-texte">À partir du lundi 30 novembre, afin d’optimiser les tournées de collecte des déchets, les jours et horaires de ramassage des poubelles sont modifiés dans 21 communes.</span>
-      <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2298,13 +2298,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/730/45-transition-ecologique-la-metropole-realise-un-double-inedit-en-france.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/d7/730_222_042818PoleR-GrenobleAlpesMetropoleLucasFrangella7.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Transition écologique : la Métropole réalise un doublé inédit en France</span>
       <span class="actus-texte">Déjà labellisée par l'Ademe 5 étoiles climat-air-énergie, la Métropole de Grenoble a obtenu le label 5 étoiles économie circulaire. Elle devient la première en France à cumuler les deux distinctions.</span>
-      <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2317,13 +2317,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/723/45-combattre-le-masculinisme-pour-faire-reculer-les-violences-faites-aux-femmes.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/cc/723_073_1200x800-actu-siteGAM.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Combattre le masculinisme pour faire reculer les violences faites aux femmes</span>
       <span class="actus-texte">La lutte contre le masculinisme est mise en lumière à l'occasion de la journée internationale de lutte contre les violences faites aux femmes.</span>
-      <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2355,13 +2355,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-23">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/727/45-semaine-de-l-industrie-quand-des-collegiens-decouvrent-le-monde-de-l-entreprise.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/0d/727_536_Visite-CERG-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Semaine de l'industrie : quand des collégiens découvrent le monde de l'entreprise</span>
       <span class="actus-texte">À Pont-de-Claix, une trentaine d'élèves ont découvert les coulisses de l'entreprise CERG, un centre d'études spécialisé en mécanique des fluides, dans le cadre de la Semaine de l'industrie.</span>
-      <span class="actus-pied"><span class="actus-date">23 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -2887,13 +2887,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-15">
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/715/45-ici-le-parking-est-presque-gratuit.htm" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/69/715_764_12P-R-Seyssins-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Ici, le parking est (presque) gratuit !</span>
       <span class="actus-texte">Garer sa voiture en ville sans se ruiner, ça existe... à condition de finir le trajet en tram ou en bus. L'option la plus économique, c'est de stationner dans les P+R. Mode d’emploi.</span>
-      <span class="actus-pied"><span class="actus-date">15 novembre 2026</span></span>
+      <span class="actus-pied"><span class="actus-date">16 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
