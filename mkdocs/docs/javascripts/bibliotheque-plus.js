@@ -1025,7 +1025,10 @@
     }
 
     /* --- Éditeur de créateurs -------------------------------------- */
-    function creerEditeurCreateurs(createurs) {
+    function creerEditeurCreateurs(createurs, options) {
+        options = options || {};
+        var sansTitre = !!options.sansTitre;
+        var classeChamp = options.classeChamp || null;
         var lignesEl = el("div", { className: "biblio-plus-createurs-lignes" });
         var lignes = [];
 
@@ -1036,20 +1039,25 @@
             var mode = (c.name && !c.lastName) ? "name" : "lastName";
             var typeValeur = c.creatorType || "author";
 
-            var typeSel = el("select", { "aria-label": "Type de créateur" });
-            var options = CREATOR_TYPES.slice();
-            var connu = options.some(function (o) { return o[0] === typeValeur; });
-            if (!connu) { options.push([typeValeur, typeValeur]); }
-            options.forEach(function (o) {
+            var typeSel = el("select", { "aria-label": "Type de créateur", className: classeChamp });
+            var types = CREATOR_TYPES.slice();
+            var connu = types.some(function (o) { return o[0] === typeValeur; });
+            if (!connu) { types.push([typeValeur, typeValeur]); }
+            types.forEach(function (o) {
                 var opt = el("option", { value: o[0], text: o[1] });
                 if (o[0] === typeValeur) { opt.selected = true; }
                 typeSel.appendChild(opt);
             });
-            var nomInput = el("input", { type: "text", placeholder: "Nom" });
+            var nomInput = el("input", { type: "text", placeholder: "Nom", className: classeChamp });
             nomInput.value = nomValeur;
-            var prenomInput = el("input", { type: "text", placeholder: "Prénom" });
+            var prenomInput = el("input", { type: "text", placeholder: "Prénom", className: classeChamp });
             prenomInput.value = prenomValeur;
-            var supprBtn = el("button", { type: "button", className: "biblio-plus-btn", text: "Supprimer" });
+            var supprBtn = options.boutonSuppr
+                ? el("button", {
+                    type: "button", className: "biblio-plus-createur-suppr",
+                    "aria-label": "Supprimer cet auteur", title: "Supprimer cet auteur", text: "×"
+                })
+                : el("button", { type: "button", className: "biblio-plus-btn", text: "Supprimer" });
             var ligne = {
                 typeSel: typeSel,
                 nomInput: nomInput,
@@ -1068,7 +1076,7 @@
 
         (createurs || []).forEach(ajouterLigne);
 
-        var ajouterBtn = el("button", { type: "button", className: "biblio-plus-btn", text: "Ajouter un créateur" });
+        var ajouterBtn = el("button", { type: "button", className: "biblio-plus-btn", text: "Ajouter un auteur" });
         ajouterBtn.addEventListener("click", function () { ajouterLigne({}); });
 
         function collecter() {
@@ -1091,25 +1099,36 @@
             return sortie;
         }
 
-        var racine = el("div", { className: "biblio-plus-bloc" }, [
-            el("h4", { className: "biblio-plus-bloc-titre", text: "Créateurs" }),
-            lignesEl,
-            ajouterBtn
-        ]);
+        var racine = sansTitre
+            ? el("div", { className: "biblio-plus-bloc" }, [lignesEl, ajouterBtn])
+            : el("div", { className: "biblio-plus-bloc" }, [
+                el("h4", { className: "biblio-plus-bloc-titre", text: "Créateurs" }),
+                lignesEl,
+                ajouterBtn
+            ]);
         return { racine: racine, ajouterLigne: ajouterLigne, collecter: collecter };
     }
 
     /* --- Étiquettes ------------------------------------------------ */
-    function creerChampEtiquettes(etiquettes, idInput) {
-        var input = el("input", { type: "text", id: idInput, placeholder: "Étiquette 1, Étiquette 2" });
+    function creerChampEtiquettes(etiquettes, idInput, options) {
+        options = options || {};
+        var popup = !!options.popup;
+        var input = el("input", {
+            type: "text",
+            id: idInput,
+            placeholder: "Tags, séparés par des virgules",
+            className: popup ? "ksln-popup-champ" : null
+        });
         input.value = (etiquettes || []).map(function (t) {
             if (typeof t === "string") { return t; }
             return (t && t.tag) ? t.tag : "";
         }).filter(function (t) { return t.length > 0; }).join(", ");
-        var racine = el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large biblio-plus-bloc" }, [
-            el("label", { for: idInput, text: "Étiquettes (séparées par des virgules)" }),
-            input
-        ]);
+        var racine = popup
+            ? el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [input])
+            : el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large biblio-plus-bloc" }, [
+                el("label", { for: idInput, text: "Étiquettes (séparées par des virgules)" }),
+                input
+            ]);
         return { racine: racine, input: input };
     }
 
@@ -1119,22 +1138,170 @@
         }).filter(function (s) { return s.length > 0; });
     }
 
-    /* --- Cases des collections ------------------------------------- */
-    function construireCasesCollections(selection, prefix) {
-        var wrap = el("div", { className: "biblio-plus-collections-cases" });
-        var cases = [];
-        if (!etat.collections.length) {
-            wrap.appendChild(el("p", { text: "Aucune collection dans cette bibliothèque." }));
+    /* --- Pop-up de la fiche : champs essentiels --------------------- */
+    /* La fiche ne montre que l'essentiel (demande CEO du 19/12/2026) :
+       nom, collections, type d'item, résumé, url, année, institution,
+       auteurs, tags. Aucun libellé : le placeholder porte le nom du
+       champ. Le dessin du pop-up et des champs vient du socle
+       (grille.css : .ksln-popup*, bordure #CCC, coins arrondis 5 px,
+       titre de la taille des titres de la page). */
+
+    var CHAMPS_INSTITUTION = ["institution", "university", "publisher", "studio", "meetingName"];
+
+    function champsDisponibles(meta) {
+        if (meta && meta.fields && meta.fields.length) { return meta.fields; }
+        return ["title", "date", "abstractNote"];
+    }
+
+    function cleInstitution(meta) {
+        var dispo = champsDisponibles(meta);
+        for (var i = 0; i < CHAMPS_INSTITUTION.length; i += 1) {
+            if (dispo.indexOf(CHAMPS_INSTITUTION[i]) !== -1) { return CHAMPS_INSTITUTION[i]; }
         }
+        return null;
+    }
+
+    function valeurChamp(fields, nom) {
+        if (!fields || fields[nom] === null || fields[nom] === undefined) { return ""; }
+        return String(fields[nom]);
+    }
+
+    function valeursEssentielles(item, meta) {
+        var f = item.fields || {};
+        var cleInst = cleInstitution(meta);
+        return {
+            title: valeurChamp(f, "title") || (item.title || ""),
+            date: valeurChamp(f, "date"),
+            abstractNote: valeurChamp(f, "abstractNote"),
+            url: valeurChamp(f, "url"),
+            institution: cleInst ? valeurChamp(f, cleInst) : ""
+        };
+    }
+
+    function chevronPopup() {
+        var ns = "http://www.w3.org/2000/svg";
+        var svg = document.createElementNS(ns, "svg");
+        svg.setAttribute("class", "actus-dd-chevron");
+        svg.setAttribute("viewBox", "0 0 12 12");
+        svg.setAttribute("aria-hidden", "true");
+        var chemin = document.createElementNS(ns, "path");
+        chemin.setAttribute("d", "M1 3.5 6 8.5l5-5");
+        chemin.setAttribute("fill", "none");
+        chemin.setAttribute("stroke", "currentColor");
+        chemin.setAttribute("stroke-width", "1.8");
+        chemin.setAttribute("stroke-linecap", "round");
+        chemin.setAttribute("stroke-linejoin", "round");
+        svg.appendChild(chemin);
+        return svg;
+    }
+
+    /* Collections dans l'ordre de l'arbre (parents avant enfants,
+       alphabetique) : le menu du pop-up suit l'arborescence. */
+    function collectionsOrdonnees() {
+        var parCle = {};
+        etat.collections.forEach(function (col) { parCle[col.key] = { col: col, enfants: [] }; });
+        var racines = [];
         etat.collections.forEach(function (col) {
-            var id = prefix + "-" + col.key;
+            if (col.parent && parCle[col.parent]) {
+                parCle[col.parent].enfants.push(parCle[col.key]);
+            } else {
+                racines.push(parCle[col.key]);
+            }
+        });
+        function trier(a, b) {
+            return String(a.col.name || "").localeCompare(String(b.col.name || ""), "fr");
+        }
+        racines.sort(trier);
+        Object.keys(parCle).forEach(function (cle) { parCle[cle].enfants.sort(trier); });
+        var sortie = [];
+        function descendre(noeud, prof) {
+            sortie.push({ col: noeud.col, prof: prof });
+            noeud.enfants.forEach(function (enfant) { descendre(enfant, prof + 1); });
+        }
+        racines.forEach(function (r) { descendre(r, 0); });
+        var vues = {};
+        sortie.forEach(function (n) { vues[n.col.key] = true; });
+        etat.collections.forEach(function (col) {
+            if (!vues[col.key]) { sortie.push({ col: col, prof: 0 }); }
+        });
+        return sortie;
+    }
+
+    function construireDropdownCollections(selection, prefix) {
+        var racine = el("div", { className: "ksln-popup-dd" });
+        var resume = el("span", { className: "ksln-popup-dd-resume" });
+        var toggle = el("button", {
+            type: "button",
+            className: "ksln-popup-champ ksln-popup-dd-toggle",
+            id: prefix + "-collections-toggle",
+            "aria-haspopup": "true",
+            "aria-expanded": "false"
+        }, [resume, chevronPopup()]);
+        var menu = el("div", {
+            className: "ksln-popup-dd-menu",
+            id: prefix + "-collections-menu",
+            hidden: true
+        });
+        var cases = [];
+        var noeuds = collectionsOrdonnees();
+        if (!noeuds.length) {
+            menu.appendChild(el("p", { className: "ksln-popup-dd-vide", text: "Aucune collection dans cette bibliothèque." }));
+        }
+        noeuds.forEach(function (noeud) {
+            var col = noeud.col;
+            var id = prefix + "-col-" + col.key;
             var cb = el("input", { type: "checkbox", id: id, value: col.key });
             cb.checked = (selection || []).indexOf(col.key) !== -1;
-            var label = el("label", { for: id }, [cb, el("span", { text: col.name })]);
-            wrap.appendChild(label);
-            cases.push({ key: col.key, input: cb });
+            var opt = el("label", { className: "ksln-popup-dd-opt", for: id }, [
+                cb, el("span", { text: col.name })
+            ]);
+            opt.style.paddingLeft = (9 + noeud.prof * 16) + "px";
+            menu.appendChild(opt);
+            cases.push({ key: col.key, nom: col.name, input: cb });
         });
-        return { racine: wrap, cases: cases };
+
+        function majResume() {
+            var noms = cases.filter(function (c) { return c.input.checked; }).map(function (c) { return c.nom; });
+            if (!noms.length) {
+                resume.textContent = "Collections";
+                toggle.setAttribute("data-vide", "1");
+                toggle.title = "Choisir une ou plusieurs collections";
+            } else {
+                resume.textContent = noms.join(", ");
+                toggle.removeAttribute("data-vide");
+                toggle.title = noms.join(", ");
+            }
+        }
+        cases.forEach(function (c) { c.input.addEventListener("change", majResume); });
+        majResume();
+
+        function ouvrir(visible) {
+            menu.hidden = !visible;
+            toggle.setAttribute("aria-expanded", visible ? "true" : "false");
+        }
+        toggle.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            ouvrir(menu.hidden);
+        });
+        menu.addEventListener("click", function (ev) { ev.stopPropagation(); });
+
+        racine.appendChild(toggle);
+        racine.appendChild(menu);
+        return { racine: racine, cases: cases, menu: menu, toggle: toggle };
+    }
+
+    function fermerMenusPopup() {
+        var menus = document.querySelectorAll(".ksln-popup-dd-menu");
+        var ferme = false;
+        Array.prototype.forEach.call(menus, function (menu) {
+            if (menu.hidden) { return; }
+            menu.hidden = true;
+            ferme = true;
+            var racine = menu.parentNode;
+            var toggle = racine ? racine.querySelector(".ksln-popup-dd-toggle") : null;
+            if (toggle) { toggle.setAttribute("aria-expanded", "false"); }
+        });
+        return ferme;
     }
 
     /* --- Fiche item ------------------------------------------------ */
@@ -1165,73 +1332,15 @@
         var item = d.item;
         var meta = d.meta;
         var prefix = "biblio-plus-detail";
+        var itemType = item.itemType || "";
+        d.typeActuel = itemType;
+        d.typeChoisi = itemType;
 
         var titre = el("h3", {
-            className: "biblio-plus-sous-titre",
-            text: "Fiche item : " + (item.title || "(Sans titre)")
+            className: "ksln-popup-titre biblio-plus-detail-titre",
+            text: item.title || "(Sans titre)"
         });
-
-        var champsUi = construireFormulaireChamps(meta, item.fields || {}, {
-            exclureTitre: false,
-            idPrefix: prefix
-        });
-        d.champs = champsUi.champs;
-
-        var createursUi = creerEditeurCreateurs(item.creators || []);
-        d.createursUi = createursUi;
-
-        var tagsUi = creerChampEtiquettes(item.tags || [], prefix + "-tags");
-        d.tagsInput = tagsUi.input;
-
-        var casesUi = construireCasesCollections(item.collections || [], prefix + "-col");
-        d.collectionsUi = casesUi;
-
-        var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-detail-statut" });
-        statut.hidden = true;
-        d.statutEl = statut;
-
-        var rechargerBtn = el("button", {
-            type: "button", className: "biblio-plus-btn",
-            id: "biblio-plus-recharger", text: "Recharger"
-        });
-        rechargerBtn.hidden = true;
-        rechargerBtn.addEventListener("click", function () {
-            if (etat.detail) { ouvrirItem(etat.detail.item.key); }
-        });
-        d.rechargerBtn = rechargerBtn;
-
-        var enregistrerBtn = el("button", {
-            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
-            id: "biblio-plus-enregistrer", text: "Enregistrer"
-        });
-        enregistrerBtn.addEventListener("click", enregistrerDetail);
-
-        var corbeilleBtn = el("button", {
-            type: "button", className: "biblio-plus-btn biblio-plus-btn--danger",
-            id: "biblio-plus-corbeille", text: "Mettre à la corbeille"
-        });
-        corbeilleBtn.addEventListener("click", mettreCorbeille);
-
-        var fermerBtn = el("button", {
-            type: "button", className: "biblio-plus-btn",
-            id: "biblio-plus-fermer-detail", text: "Fermer la fiche"
-        });
-        fermerBtn.addEventListener("click", fermerPanneauDetail);
-
-        var cibleSel = el("select", {
-            className: "biblio-plus-select",
-            id: "biblio-plus-copie-cible",
-            "aria-label": "Collection cible"
-        });
-        cibleSel.appendChild(el("option", { value: "", text: "Choisir une collection cible" }));
-        etat.collections.forEach(function (col) {
-            cibleSel.appendChild(el("option", { value: col.key, text: col.name }));
-        });
-        var copierBtn = el("button", {
-            type: "button", className: "biblio-plus-btn",
-            id: "biblio-plus-copier", text: "Copier vers une collection"
-        });
-        copierBtn.addEventListener("click", function () { copierItem(d, cibleSel); });
+        d.titreEl = titre;
 
         var aide = el("p", {
             className: "biblio-plus-aide",
@@ -1268,20 +1377,165 @@
         });
         fermerXBtn.addEventListener("click", fermerPanneauDetail);
 
+        /* --- Champs essentiels : nom, collections, type, année,
+               institution, url, résumé (pas de libellé visible). --- */
+        var zone = el("div", { className: "biblio-plus-formulaire" });
+        var valeurs = valeursEssentielles(item, meta);
+
+        var titreInput = el("input", {
+            type: "text", className: "ksln-popup-champ", id: prefix + "-champ-title",
+            placeholder: "Nom", "aria-label": "Nom", autocomplete: "off"
+        });
+        titreInput.value = valeurs.title;
+        var wrapNom = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [titreInput]);
+
+        var collectionsUi = construireDropdownCollections(item.collections || [], prefix);
+        d.collectionsUi = collectionsUi;
+        var wrapCollections = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [collectionsUi.racine]);
+
+        var typeSel = el("select", {
+            className: "ksln-popup-champ", id: prefix + "-type",
+            "aria-label": "Type d'item", title: "Type d'item"
+        });
+        var types = (etat.itemTypes || []).slice().sort(function (a, b) {
+            var la = a.localized || a.itemType || "";
+            var lb = b.localized || b.itemType || "";
+            return String(la).localeCompare(String(lb), "fr");
+        });
+        var trouve = false;
+        types.forEach(function (t) {
+            var opt = el("option", { value: t.itemType, text: t.localized || t.itemType });
+            if (t.itemType === itemType) { opt.selected = true; trouve = true; }
+            typeSel.appendChild(opt);
+        });
+        if (!trouve && itemType) {
+            typeSel.appendChild(el("option", { value: itemType, text: libelleType(itemType) }));
+            typeSel.value = itemType;
+        }
+        var wrapType = el("div", { className: "biblio-plus-champ-popup" }, [typeSel]);
+
+        var champs = [{ name: "title", input: titreInput }];
+        var dynWraps = {};
+
+        function majChampsDynamiques(vals) {
+            Object.keys(dynWraps).forEach(function (cle) {
+                var w = dynWraps[cle];
+                if (w && w.parentNode) { w.parentNode.removeChild(w); }
+            });
+            dynWraps = {};
+            champs = [{ name: "title", input: titreInput }];
+            var dispo = champsDisponibles(meta);
+
+            function ajouterChamp(slot, nom, placeholder) {
+                var input = el("input", {
+                    type: "text", className: "ksln-popup-champ",
+                    id: prefix + "-champ-" + nom, placeholder: placeholder,
+                    "aria-label": placeholder, autocomplete: "off"
+                });
+                input.value = vals[slot] || "";
+                dynWraps[slot] = el("div", { className: "biblio-plus-champ-popup" }, [input]);
+                champs.push({ name: nom, input: input });
+            }
+
+            if (dispo.indexOf("date") !== -1) { ajouterChamp("date", "date", "Année"); }
+            var cleInst = cleInstitution(meta);
+            if (cleInst) { ajouterChamp("institution", cleInst, "Institution"); }
+            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL"); }
+            if (dispo.indexOf("abstractNote") !== -1) {
+                var zoneTexte = el("textarea", {
+                    className: "ksln-popup-champ", id: prefix + "-champ-abstractNote",
+                    placeholder: "Résumé", "aria-label": "Résumé", rows: "4"
+                });
+                zoneTexte.value = vals.abstractNote || "";
+                dynWraps.abstractNote = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [zoneTexte]);
+                champs.push({ name: "abstractNote", input: zoneTexte });
+            }
+
+            vider(zone);
+            zone.appendChild(wrapNom);
+            zone.appendChild(wrapCollections);
+            zone.appendChild(wrapType);
+            ["date", "institution", "url", "abstractNote"].forEach(function (slot) {
+                if (dynWraps[slot]) { zone.appendChild(dynWraps[slot]); }
+            });
+        }
+        majChampsDynamiques(valeurs);
+        d.champs = champs;
+
+        typeSel.addEventListener("change", function () {
+            var nouveau = typeSel.value;
+            if (!nouveau || nouveau === d.typeChoisi) { return; }
+            var vals = { title: titreInput.value };
+            var cleInst = cleInstitution(meta);
+            champs.forEach(function (c) {
+                if (c.name === "date") { vals.date = c.input.value; }
+                else if (c.name === "url") { vals.url = c.input.value; }
+                else if (c.name === "abstractNote") { vals.abstractNote = c.input.value; }
+                else if (cleInst && c.name === cleInst) { vals.institution = c.input.value; }
+            });
+            typeSel.disabled = true;
+            statutDetail("Chargement du nouveau type...");
+            requete("/api/v1/meta/itemtypes/" + encoder(nouveau)).then(function (nouveauMeta) {
+                if (etat.detail !== d) { return; }
+                meta = nouveauMeta;
+                d.meta = nouveauMeta;
+                d.typeChoisi = nouveau;
+                typeSel.disabled = false;
+                majChampsDynamiques(vals);
+                d.champs = champs;
+                statutDetail("");
+            }).catch(function (err) {
+                typeSel.disabled = false;
+                typeSel.value = d.typeChoisi;
+                if (err.status !== 401) { statutDetail(err.message); }
+            });
+        });
+
+        var createursUi = creerEditeurCreateurs(item.creators || [], {
+            sansTitre: true,
+            classeChamp: "ksln-popup-champ",
+            boutonSuppr: true
+        });
+        d.createursUi = createursUi;
+
+        var tagsUi = creerChampEtiquettes(item.tags || [], prefix + "-tags", { popup: true });
+        d.tagsInput = tagsUi.input;
+
+        var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-detail-statut" });
+        statut.hidden = true;
+        d.statutEl = statut;
+
+        var rechargerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-recharger", text: "Recharger"
+        });
+        rechargerBtn.hidden = true;
+        rechargerBtn.addEventListener("click", function () {
+            if (etat.detail) { ouvrirItem(etat.detail.item.key); }
+        });
+        d.rechargerBtn = rechargerBtn;
+
+        var enregistrerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
+            id: "biblio-plus-enregistrer", text: "Enregistrer"
+        });
+        enregistrerBtn.addEventListener("click", enregistrerDetail);
+
+        var corbeilleBtn = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--danger",
+            id: "biblio-plus-corbeille", text: "Mettre à la corbeille"
+        });
+        corbeilleBtn.addEventListener("click", mettreCorbeille);
+
         detailEl.appendChild(el("div", { className: "biblio-plus-detail-entete" }, [
             titre, aideBtn, fermerXBtn, aideBulle
         ]));
-        detailEl.appendChild(champsUi.racine);
+        detailEl.appendChild(zone);
         detailEl.appendChild(createursUi.racine);
         detailEl.appendChild(tagsUi.racine);
-        detailEl.appendChild(el("div", { className: "biblio-plus-bloc" }, [
-            el("h4", { className: "biblio-plus-bloc-titre", text: "Collections" }),
-            casesUi.racine
-        ]));
         detailEl.appendChild(el("div", { className: "biblio-plus-actions" }, [
-            enregistrerBtn, corbeilleBtn, rechargerBtn, fermerBtn
+            enregistrerBtn, corbeilleBtn, rechargerBtn
         ]));
-        detailEl.appendChild(el("div", { className: "biblio-plus-copie" }, [cibleSel, copierBtn]));
         detailEl.appendChild(statut);
     }
 
@@ -1292,15 +1546,23 @@
         d.champs.forEach(function (champ) {
             fields[champ.name] = champ.input.value;
         });
+        var collections = d.collectionsUi.cases.filter(function (c) {
+            return c.input.checked;
+        }).map(function (c) { return c.key; });
+        if (etat.lib && etat.lib.indexOf("group-") === 0 && !collections.length) {
+            statutDetail("Un item du groupe doit appartenir à une collection.");
+            return;
+        }
         var payload = {
             version: d.item.version,
             fields: fields,
             creators: d.createursUi.collecter(),
             tags: collecterEtiquettes(d.tagsInput),
-            collections: d.collectionsUi.cases.filter(function (c) {
-                return c.input.checked;
-            }).map(function (c) { return c.key; })
+            collections: collections
         };
+        if (d.typeChoisi && d.typeChoisi !== d.typeActuel) {
+            payload.itemType = d.typeChoisi;
+        }
         statutDetail("Enregistrement...");
         requete("/api/v1/libraries/" + encoder(etat.lib) + "/items/" + encoder(d.item.key), {
             method: "PATCH",
@@ -1309,6 +1571,8 @@
             if (etat.detail === d && data && data.item) {
                 d.item = data.item;
                 etat.detail.item = data.item;
+                d.typeActuel = data.item.itemType || d.typeChoisi;
+                if (d.titreEl) { d.titreEl.textContent = data.item.title || "(Sans titre)"; }
                 statutDetail("Item enregistré.");
                 montrer(d.rechargerBtn, false);
                 if (d.aideEl) {
@@ -1355,34 +1619,6 @@
         });
     }
 
-    function copierItem(d, select) {
-        var cible = select ? select.value : "";
-        if (!cible) {
-            statutDetail("Choisissez une collection cible.");
-            return;
-        }
-        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items", {
-            method: "POST",
-            body: {
-                mode: "copy",
-                from: { library: etat.lib, key: d.item.key },
-                collections: [cible]
-            }
-        }).then(function () {
-            statutDetail("Item copié vers la collection.");
-            erreurEffacer();
-            chargerCollections();
-            chargerItems();
-        }).catch(function (err) {
-            if (err.status === 401) { return; }
-            if (err.status === 412) {
-                statutDetail("Cet item a été modifié ailleurs. Rechargez la fiche.");
-                if (d.rechargerBtn) { montrer(d.rechargerBtn, true); }
-                return;
-            }
-            gererErreur(err);
-        });
-    }
 
     /* --- Création d'item ------------------------------------------- */
     function ouvrirCreation() {
@@ -1675,6 +1911,15 @@
     }
 
     document.addEventListener("click", function (ev) {
+        var menus = document.querySelectorAll(".ksln-popup-dd-menu");
+        Array.prototype.forEach.call(menus, function (menu) {
+            if (menu.hidden) { return; }
+            var racine = menu.parentNode;
+            if (racine && racine.contains(ev.target)) { return; }
+            menu.hidden = true;
+            var toggle = racine ? racine.querySelector(".ksln-popup-dd-toggle") : null;
+            if (toggle) { toggle.setAttribute("aria-expanded", "false"); }
+        });
         var bulles = document.querySelectorAll(".biblio-plus-aide-bulle");
         Array.prototype.forEach.call(bulles, function (bulle) {
             if (bulle.hidden) { return; }
@@ -1688,7 +1933,7 @@
 
     document.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape" || ev.key === "Esc") {
-            if (!fermerBullesAide() && etat.detail) {
+            if (!fermerMenusPopup() && !fermerBullesAide() && etat.detail) {
                 fermerPanneauDetail();
             }
         }

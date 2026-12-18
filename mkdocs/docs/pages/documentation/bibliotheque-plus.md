@@ -60,7 +60,7 @@ hide:
       </main>
     </div>
 
-    <section id="biblio-plus-detail" class="biblio-plus-detail" aria-live="polite" hidden></section>
+    <section id="biblio-plus-detail" class="biblio-plus-detail ksln-popup" aria-live="polite" hidden></section>
     <section id="biblio-plus-creation" class="biblio-plus-creation" aria-live="polite" hidden></section>
     <section id="biblio-plus-activite" class="biblio-plus-activite" aria-live="polite" hidden></section>
   </section>

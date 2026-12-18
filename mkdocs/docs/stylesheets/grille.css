@@ -796,3 +796,162 @@
 .actus-card .actus-titre {
     font-size: 19px !important;
 }
+
+
+/* ------------------------------------------------------------------
+   Pop-up (fiche) et champs de formulaire — socle commun.
+   ------------------------------------------------------------------
+   Toute application mkdocs qui ouvre une fiche en pop-up reprend ces
+   classes : .ksln-popup (la fenêtre), .ksln-popup-titre (son titre),
+   .ksln-popup-champ (champs de valeur et menus) et .ksln-popup-dd*
+   (menu déroulant à cases). Même dessin que les cartes : bordure #CCC,
+   coins arrondis 5 px (demande CEO du 19/12/2026). Le titre du pop-up
+   a la taille et la graisse des titres de la page (19 px, 700).
+   L'application ne pose que son positionnement (fixed, largeur, voile).
+   ------------------------------------------------------------------ */
+.ksln-popup {
+    box-sizing: border-box;
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    box-shadow: 0 20px 54px rgba(11, 35, 60, 0.3);
+}
+
+
+.md-typeset .ksln-popup-titre,
+.ksln-popup-titre {
+    margin: 0 !important;
+    font-size: 19px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+    color: var(--actus-titre) !important;
+    overflow-wrap: anywhere;
+}
+
+
+.md-typeset .ksln-popup-champ,
+.ksln-popup-champ {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 9px 12px;
+    font: inherit;
+    font-size: 17px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+}
+
+
+textarea.ksln-popup-champ {
+    min-height: 96px;
+    resize: vertical;
+}
+
+
+.ksln-popup-champ::placeholder {
+    color: var(--actus-doux);
+    opacity: 1;
+}
+
+
+.ksln-popup-champ:focus,
+.ksln-popup-champ:focus-visible {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+
+/* Menu déroulant du pop-up : même bordure et mêmes coins que les champs. */
+.ksln-popup-dd {
+    position: relative;
+    min-width: 0;
+}
+
+
+.ksln-popup-dd-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    text-align: left;
+    cursor: pointer;
+}
+
+
+.ksln-popup-dd-toggle .actus-dd-chevron {
+    flex: none;
+}
+
+
+.ksln-popup-dd-toggle[aria-expanded="true"] .actus-dd-chevron {
+    transform: rotate(180deg);
+}
+
+
+.ksln-popup-dd-toggle[data-vide="1"] .ksln-popup-dd-resume {
+    color: var(--actus-doux);
+}
+
+
+.ksln-popup-dd-resume {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+.ksln-popup-dd-menu {
+    position: absolute;
+    z-index: 8;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    max-height: 240px;
+    overflow-y: auto;
+    padding: 6px;
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    box-shadow: 0 12px 30px -12px rgba(16, 38, 68, 0.35);
+}
+
+
+.ksln-popup-dd-opt {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 7px 9px;
+    border-radius: 5px;
+    font-size: 17px;
+    line-height: 1.35;
+    color: var(--actus-titre);
+    cursor: pointer;
+}
+
+
+.ksln-popup-dd-opt:hover {
+    background: #f4f7fc;
+}
+
+
+.ksln-popup-dd-opt input {
+    flex: none;
+    width: 15px;
+    height: 15px;
+    margin: 0;
+    accent-color: var(--actus-bleu-fond);
+    cursor: pointer;
+}
+
+
+.ksln-popup-dd-vide {
+    margin: 4px 6px !important;
+    font-size: 0.85rem !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+}

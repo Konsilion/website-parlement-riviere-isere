@@ -532,7 +532,7 @@
     left: 50%;
     z-index: 60;
     box-sizing: border-box;
-    width: min(760px, calc(100vw - 32px));
+    width: min(720px, calc(100vw - 32px));
     max-width: calc(100vw - 32px);
     max-height: min(86vh, 900px);
     margin: 0;
@@ -540,10 +540,8 @@
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
-    background: #fff;
-    border: 1px solid #CCC;
-    border-radius: 3px;
-    box-shadow: 0 20px 54px rgba(11, 35, 60, 0.3);
+    /* Fond, bordure #CCC, coins arrondis 5 px et ombre : classe .ksln-popup
+       du socle (grille.css), commune aux applications mkdocs. */
     transform: translate(-50%, -46%);
     opacity: 0;
     transition: transform 0.2s ease, opacity 0.2s ease;
@@ -632,14 +630,10 @@
     margin: -18px -20px 14px;
     padding: 18px 20px 10px;
     background: #fff;
-    border-bottom: 1px solid #edf1f6;
 }
 
-.biblio-plus-detail-entete .biblio-plus-sous-titre {
+.biblio-plus-detail-entete .biblio-plus-detail-titre {
     flex: 1 1 200px;
-    margin: 0 !important;
-    font-size: 0.98rem !important;
-    line-height: 1.3 !important;
 }
 
 .biblio-plus-aide-btn {
@@ -726,6 +720,60 @@
     grid-column: 1 / -1;
 }
 
+/* Champs essentiels de la fiche (pop-up) : pas de libellé, le placeholder
+   porte le nom du champ ; le dessin vient de .ksln-popup-champ (grille.css). */
+.biblio-plus-champ-popup {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.biblio-plus-champ-popup--large {
+    grid-column: 1 / -1;
+}
+
+.biblio-plus-detail > .biblio-plus-champ-popup {
+    margin: 0 0 12px;
+}
+
+.biblio-plus-detail .biblio-plus-bloc {
+    margin: 0 0 12px;
+}
+
+.biblio-plus-detail .biblio-plus-createur-ligne select,
+.biblio-plus-detail .biblio-plus-createur-ligne input {
+    padding: 8px 10px;
+    font-size: 17px;
+    border-color: #CCC;
+    border-radius: 5px;
+}
+
+.biblio-plus-createur-suppr {
+    flex: none;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    font: inherit;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--actus-texte);
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.biblio-plus-createur-suppr:hover {
+    color: #8a1f1f;
+    background: #fbeaea;
+    border-color: #c98c8c;
+}
+
+.biblio-plus-createur-suppr:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
 .biblio-plus-bloc {
     margin: 0 0 16px;
 }
@@ -760,37 +808,12 @@
     border-radius: 7px;
 }
 
-.biblio-plus-collections-cases {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 4px 16px;
-}
-
-.biblio-plus-collections-cases label {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 0.84rem;
-    color: var(--actus-titre);
-    cursor: pointer;
-}
-
 .biblio-plus-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
     align-items: center;
     margin: 12px 0 0;
-}
-
-.biblio-plus-copie {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    align-items: center;
-    margin: 14px 0 0;
-    padding-top: 14px;
-    border-top: 1px solid #edf1f6;
 }
 
 .biblio-plus-detail-statut {
