@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7017324D-7264-4F36-8C7D-DCA96BBCEBF1/NW_listB/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion-1797618321.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Conditions de travail : le désarroi des personnels du collège Champollion</span>
+      <span class="actus-texte">Ce jeudi 17 décembre, plusieurs personnels du collège Champollion ont été reçus par le rectorat. Professeurs, assistants d’éducation et AESH veulent porter un message clair : dénoncer les conditions de…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/programme-nucleaire-vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-epr2" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E4F2181F-8889-4AF3-9893-C847D30EB867/NW_listB/programme-nucleaire-vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-epr2-1797617843.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Énergie. Programme nucléaire : Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs EPR2</span>
+      <span class="actus-texte">Le contrat de ces mégachantiers porte sur la réalisation des travaux de génie civil principal, a précisé EDF ce vendredi.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/le-hbc2e-veut-eviter-le-piege-vauclusien" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C1F703DB-5C05-426E-9131-E23FBE3083DF/NW_listB/ca-va-permettre-de-garder-les-filles-motivees-le-hbc2e-veut-eviter-le-piege-vauclusien-1797612919.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -192,7 +230,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA76D052-437A-4701-842F-4EDFE72E9801/NW_listB/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires-1797614517.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA76D052-437A-4701-842F-4EDFE72E9801/NW_listB/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires-1797618280.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. « Grenoble n’est pas uniquement la capitale de la rébellion » : l’argent public doit-il financer les salons du tourisme d’affaires ?</span>
       <span class="actus-texte">Les élus du conseil métropolitain ont débattu ce vendredi de l’attribution de 80 000 € de subventions à des salons professionnels qui se tiendront sur le territoire en 2027. Et ça a chahuté dans les…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -287,7 +325,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/99B30CE1-EF11-4600-BD9A-CCB0F821135D/NW_listB/c-est-une-reduction-des-services-publics-fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants-1797613499.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/99B30CE1-EF11-4600-BD9A-CCB0F821135D/NW_listB/c-est-une-reduction-des-services-publics-fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants-1797618222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « C’est une réduction des services publics » : fermeture de bureaux de Poste, le combat d’un collectif d’habitants</span>
       <span class="actus-texte">Ils multiplient les actions depuis des semaines. Entre mobilisation, tractage et diffusion d’une pétition, le collectif d’habitants “J’aime ma Poste” se mobilise pour empêcher la fermeture de quatre…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -385,44 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D294CC40-B8A5-4FDF-8C4D-0674B0691071/NW_listB/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage-1797614513.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Chœur des jeunes de Voiron : l’amour du chant choral en partage</span>
       <span class="actus-texte">À l’occasion de son concert sur le thème de Noël, joué ce samedi 19 décembre à Grenoble, nous avons assisté à une répétition du Chœur des Jeunes de Voiron à la Maison Saint-Pierre. Créé et dirigé par…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1133B48A-6239-41B3-A223-A7D62A7B8C21/NW_listB/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet-1797615253.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voreppe. Centre de loisirs à l’école Debelle : la municipalité remanie le projet</span>
-      <span class="actus-texte">L’aménagement du centre de loisirs sans hébergement au sein de l’école élémentaire Debelle, lancé par l’ancienne majorité voreppine, verra bien le jour. Mais le projet a été remanié par souci d’économies…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/837C54B2-5FF4-4388-B255-785F179EE0C4/NW_listB/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel-1797598133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Énergie. « Ouvrir son cerveau, son cœur à d’autres manières d’adresser le problème » : Delfina Muñoz (CEA) a reçu le prix Becquerel</span>
-      <span class="actus-texte">Chercheuse et directrice de recherche au CEA dans les technologies photovoltaïques, Delfina Muñoz a vu ses travaux récompensés par le prix Becquerel. Elle est la 4 e femme à recevoir cette distinction…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
