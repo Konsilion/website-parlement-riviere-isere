@@ -75,6 +75,158 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/traitement-contre-la-grippe-ais-biotech-soutenue-pour-faire-avancer-son-candidat-medicament" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C7B04828-96D4-4C15-B320-7A94CACA7E37/NW_listB/traitement-contre-la-grippe-ais-biotech-soutenue-pour-faire-avancer-son-candidat-medicament-1797514180.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Traitement contre la grippe : AIS Biotech soutenue pour faire avancer son candidat-médicament</span>
+      <span class="actus-texte">Née en 2023, l’entreprise grenobloise AIS Biotech s’apprête à franchir une étape importante pour démontrer la faisabilité et l’efficacité de son candidat-médicament, le Glycoflu, un spray nasal destiné à…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/sur-une-serie-negative-en-championnat-et-elimines-de-la-coupe-de-france-les-bruleurs-de-loups-en-quete-de-rebond-a-angers" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86AF0EEF-1C26-4548-AEEA-D415E9C93E01/NW_listB/sur-une-serie-negative-en-championnat-et-elimine-de-la-coupe-de-france-grenoble-en-quete-de-rebond-a-angers-1797546931.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Sur une série négative en championnat et éliminé de la Coupe de France, Grenoble en quête de rebond à Angers</span>
+      <span class="actus-texte">Ce vendredi, les Brûleurs de loups se déplacent sur la glace des Ducs d’Angers. Éliminés de la Coupe de France mardi soir (1-2, tab), les Grenoblois ont la nécessité de répondre sur la glace. Parce qu’en…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F110337-05B8-4689-AA4F-0A0455063A61/NW_listB/tous-les-candidats-sont-deconnectes-savent-ils-seulement-comment-vivent-les-francais-1797530120.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Jean-Marc, 41 ans. « Tous les candidats sont déconnectés. Savent-ils seulement comment vivent les Français ? »</span>
+      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/tops-flops-fcg" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BE61D27A-81CB-403A-9A7D-8B43AB722CAD/NW_listB/baptiste-abescat-leroy-epatant-steven-david-defaillant-les-tops-et-les-flops-du-fcg-a-dax-1797551736.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Baptiste Abescat Leroy épatant, Steven David défaillant : les tops et les flops du FCG à Dax</span>
+      <span class="actus-texte">En match avancé de la 15e journée de Pro D2, le FC Grenoble s’est incliné jeudi soir à Dax (24-17) au terme d’une partie jalonnée de huit cartons au total (un rouge et sept jaunes). Voici les principales…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/isere-grenoble-rassemblements-sauvages-blocages-vers-un-samedi-de-tous-les-dangers" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/23927FBB-E173-4235-836B-D28FEB0D255A/NW_listB/rassemblements-sauvages-blocages-vers-un-samedi-de-tous-les-dangers-1797540705.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. Rassemblements sauvages, blocages : vers un samedi de tous les dangers ?</span>
+      <span class="actus-texte">En marge de la manifestation inter-luttes prévue ce samedi 19 décembre à 14 heures à Grenoble, de nombreux appels à des blocages routiers et à des manifestations non déclarées dans le centre-ville ont…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/walibi-rhone-alpes-ouvre-sa-saison-de-noel-ce-samedi-19-decembre" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/19656C5E-0393-4EFE-AA45-3FA49E5410B0/NW_listB/walibi-rhone-alpes-ouvre-sa-saison-de-noel-ce-samedi-19-decembre-1797532948.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Walibi Rhône-Alpes ouvre sa saison de Noël ce samedi 19 décembre</span>
+      <span class="actus-texte">Walibi Rhône-Alpes lance sa saison de Noël avec la cinquième édition de Merry ChristWAAAs, du 19 décembre au 3 janvier prochain, aux Avenières-Veyrins-Thuellin. Le programme réunit 29 attractions, des…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/dpe-ce-qui-va-changer-pour-une-passoire-thermique-sur-huit" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7247367C-7530-4CFA-A349-0BEBC6DE6A5E/NW_listB/dpe-ce-qui-va-changer-pour-une-passoire-thermique-sur-huit-1797271543.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La rédaction déchiffre. DPE : ce qui va changer pour une passoire thermique sur huit</span>
+      <span class="actus-texte">L’année prochaine, près de 13 % des diagnostics de passoires thermiques en France, estampillés F ou G, devraient voir leur note s’améliorer. Pas grâce à des travaux coûteux, mais par un simple…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/interdictions-de-louer-les-passoires-thermiques-derogations-ou-abrogation" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9A21E8D6-95C2-48D0-B743-BC40C8387A0D/NW_listB/interdictions-de-louer-les-passoires-thermiques-bientot-de-nombreuses-derogations-1797261787.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La rédaction déchiffre. Interdictions de louer les passoires thermiques : bientôt de nombreuses dérogations</span>
+      <span class="actus-texte">Progressivement interdits à la location, les logements énergivores vont-ils bientôt bénéficier de dérogations ? Une loi est en cours d'examen par les parlementaires.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/suivez-dax-fcg-assurer-le-top-3-avant-d-ouvrir-les-cadeaux-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -228,63 +380,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/retraites-joute-entre-daragon-(lr)-et-kotarac-(rn)" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CFA7028F-530C-4713-88BF-E2057D887CA5/NW_listB/avec-vous-on-n-est-pas-a-une-hypocrisie-pres-passe-d-armes-sur-les-retraites-entre-nicolas-daragon-(lr)-et-andrea-kotarac-(rn)-1797536463.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Région Auvergne-Rhône-Alpes. « Avec vous, on n’est pas à une hypocrisie près » : passe d'armes sur les retraités entre Nicolas Daragon (LR) et Andréa Kotarac (RN)</span>
-      <span class="actus-texte">Petit “duel” ce jeudi entre le président du groupe RN Andréa Kotarac et le vice-président Nicolas Daragon (LR), lors de l’examen du budget 2027, à propos de la cohérence politique entre le national et le…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/17/isere-grenoble-mobilisation-du-19-decembre-personne-ne-sait-ce-qu-il-va-se-passer" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3CAF9EAD-233E-43E3-BFC1-FF5511BED8E6/NW_listB/mobilisation-du-19-decembre-personne-ne-sait-ce-qu-il-va-se-passer-1797549860.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Mobilisation du 19 décembre : « Personne ne sait ce qu’il va se passer »</span>
-      <span class="actus-texte">En se baladant dans les rues de Grenoble, certaines façades sont taguées en rouge vif : “19/12”.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/17/la-dechetterie-ouverte-en-continu-les-jeudis-24-et-31-decembre" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Échirolles. La déchetterie ouverte en continu les jeudis 24 et 31 décembre</span>
-      <span class="actus-texte">La Métropole de Grenoble, qui gère les déchetteries du territoire, va adapter les horaires d’ouverture les jeudis 24 et jeudi 31 décembre, à l’occasion des fêtes de fin d’année.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-deux-manifestations-declarees-le-19-decembre-la-prefete-prend-plusieurs-arretes-d-interdiction" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/328D3125-E3DE-42C3-B3BD-019D592B9357/NW_listB/deux-manifestations-declarees-le-19-decembre-la-prefete-prend-plusieurs-arretes-d-interdiction-1797238982.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,87 +418,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/isere-bal-des-faux-culs-vs-bal-des-incompetents-pourquoi-les-senateurs-lr-ont-quitte-l-hemicycle" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE7E0CDF-89BC-44B2-9CA9-3E1F01DEE39B/NW_listB/bal-des-faux-culs-vs-bal-des-incompetents-pourquoi-les-senateurs-lr-ont-quitte-l-hemicycle-1797531951.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Bal des faux-culs » vs « bal des incompétents » : pourquoi les sénateurs LR ont quitté l’hémicycle</span>
-      <span class="actus-texte">Mercredi, une grande partie des sénateurs LR et du centre ont quitté l’hémicycle en pleine séance de questions au gouvernement, afin de manifester leur hostilité aux arbitrages budgétaires du gouvernement…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/17/comment-salomon-a-ete-choisi-pour-habiller-les-alpes-2030" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6559D016-4EE3-4760-B4A9-D44B334BE337/NW_listB/comment-salomon-a-ete-choisi-pour-habiller-les-alpes-2030-1797533285.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Jeux olympiques d’hiver. Comment Salomon a été choisi pour habiller les Alpes 2030</span>
-      <span class="actus-texte">Après une première réussie à Milan-Cortina, Salomon se replonge dans l’aventure des Jeux olympiques et paralympiques d’hiver avec les Alpes 2030. Le partenariat a été dévoilé ce jeudi 17 décembre dans son…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/17/linh-seule-sur-scene-a-l-auditorium-ce-vendredi-18-decembre" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DB82F085-8300-4E00-BDB3-729AFB1D1BF5/NW_listB/linh-seule-sur-scene-a-l-auditorium-ce-vendredi-18-decembre-1797532949.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Linh, seule sur scène à l’Auditorium ce vendredi 18 décembre</span>
-      <span class="actus-texte">Après avoir conquis le cœur du public avec son premier single ( Je pense à vous ) et son EP ( Signé, Linh ), Linh part à la rencontre de son public pour une première tournée dans toute la France.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/91EB92B5-C9EF-4031-B9EF-2498EFFD0C1B/NW_listB/l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade-1797531568.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Démographie. L'Isère reste dynamique mais Grenoble continue sa dégringolade</span>
       <span class="actus-texte">Ils sont officiels et entreront en vigueur au 1er janvier 2027 : les données des populations de référence de l’Insee ont été dévoilées ce jeudi. On y apprend que l’Isère conserve sa place de 15e…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/isere-saint-martin-d-heres-budget-2027-un-contexte-contraint-mais-un-service-public-preserve" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/208F2233-AC2B-40D7-AB83-6297F5541F7C/NW_listB/budget-2027-un-contexte-contraint-mais-un-service-public-preserve-1797539400.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Martin-d’Hères. Budget 2027 : un contexte contraint mais un service public « préservé »</span>
-      <span class="actus-texte">Le dernier conseil municipal avant la trêve de fin d’année s’est déroulé ce mercredi soir avec le vote du budget pour l’exercice 2027. Non sans débat.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -423,25 +442,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Fermetures pendant les congés des fin d'années</span>
       <span class="actus-texte">Pour la fin de l'année, une partie des services intercommunaux font une courte pause pour mieux vous retrouver à partir du 4 janvier 2027. Agences de l'eau Fermetures anticipées à 16h, les jeudis 24 et 31…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/17/isere-grenoble-le-bhv-grenoble-va-encore-changer-de-nom" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/463FAE8C-5F63-4478-A9DA-12F9D7B95828/NW_listB/le-bhv-grenoble-va-encore-changer-de-nom-1797527264.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Le BHV Grenoble va encore changer de nom</span>
-      <span class="actus-texte">Alors que le BHV est en redressement judiciaire, la Société des grands magasins propose de céder la marque BHV pour un euro symbolique. Une décision qui devrait entraîner un nouveau changement de nom pour…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
