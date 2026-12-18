@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/grenoble-se-relance-avec-un-recital" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2741DF49-7E88-41CA-994E-2FCE53661D35/NW_listB/grenoble-se-relance-avec-un-recital-1797634553.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenoble se relance avec un récital</span>
+      <span class="actus-texte">Éliminé de la Coupe de France mardi, Grenoble a brillamment relevé la tête ce vendredi, dans le choc de la 22e journée de Ligue Magnus, en étrillant Angers sur sa glace (2-8).</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/chamonix-intraitable-face-a-gap-grenoble-se-reprend-a-angers-briancon-s-incline-de-peu-les-resultats-de-ce-vendredi" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40F99AB3-89B4-4445-A649-81F89DEDF918/NW_listB/chamonix-intraitable-face-a-gap-grenoble-se-reprend-a-angers-briancon-s-incline-de-peu-les-resultats-de-ce-vendredi-1797631549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -249,7 +268,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/isere-grenoble-on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797620213.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797633787.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « On n’a jamais eu un mois de décembre comme celui-ci » : les commerçants inquiets avant la manifestation ce samedi</span>
       <span class="actus-texte">À la veille de la manifestation annoncée ce samedi 19 décembre à Grenoble, les commerçants du centre-ville redoutent une nouvelle journée de tensions. Deux mois après les pillages du 17 octobre, certains…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -290,25 +309,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7017324D-7264-4F36-8C7D-DCA96BBCEBF1/NW_listB/conditions-de-travail-le-desarroi-des-personnels-du-college-champollion-1797618321.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Conditions de travail : le désarroi des personnels du collège Champollion</span>
       <span class="actus-texte">Ce jeudi 17 décembre, plusieurs personnels du collège Champollion ont été reçus par le rectorat. Professeurs, assistants d’éducation et AESH veulent porter un message clair : dénoncer les conditions de…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/programme-nucleaire-vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-epr2" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E4F2181F-8889-4AF3-9893-C847D30EB867/NW_listB/programme-nucleaire-vinci-bouygues-et-eiffage-charges-par-edf-de-construire-les-six-premiers-reacteurs-epr2-1797617843.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Énergie. Programme nucléaire : Vinci, Bouygues et Eiffage chargés par EDF de construire les six premiers réacteurs EPR2</span>
-      <span class="actus-texte">Le contrat de ces mégachantiers porte sur la réalisation des travaux de génie civil principal, a précisé EDF ce vendredi.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
