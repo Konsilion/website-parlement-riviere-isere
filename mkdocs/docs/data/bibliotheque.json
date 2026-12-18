@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-16T18:52:13+01:00",
+ "genere_le": "2026-12-18T16:07:39+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 108,
+ "count": 109,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -12,8 +12,8 @@
    "chemin": [
     "Etudes & Rapports"
    ],
-   "items": 16,
-   "items_total": 64
+   "items": 17,
+   "items_total": 65
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -197,6 +197,34 @@
   }
  ],
  "items": [
+  {
+   "cle": "6VZCZ5ZN",
+   "titre": "(sans titre)",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-18"
+  },
   {
    "cle": "MGH3Z57B",
    "titre": "Carte du bassin versant de l'Isère",
