@@ -195,6 +195,51 @@
     gap: 10px;
     align-items: center;
     flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Gauche : filtre de bibliotheque + onglets Bibliotheque/Activite.
+   Droite : connecte : nom, gerer mes cles, se deconnecter, groupes.
+   Une seule ligne sur grand ecran : le select de bibliotheque est le
+   seul element qui cede de la place (flex-shrink), sinon le groupe de
+   droite passe a la ligne des que les noms de bibliotheque sont longs. */
+.biblio-plus-barre-gauche,
+.biblio-plus-barre-droite {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-width: 0;
+}
+
+.biblio-plus-barre-gauche {
+    flex: 1 1 0;
+    flex-wrap: nowrap;
+}
+
+.biblio-plus-barre-gauche .biblio-plus-select {
+    flex: 0 1 auto;
+    min-width: 200px;
+}
+
+.biblio-plus-barre-gauche .biblio-plus-lib-label,
+.biblio-plus-barre-gauche .biblio-plus-onglets {
+    flex: none;
+}
+
+.biblio-plus-barre-droite {
+    flex: none;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-left: auto;
+    max-width: 100%;
+}
+
+.biblio-plus-barre-droite .biblio-plus-utilisateur,
+.biblio-plus-barre-droite .biblio-plus-lien,
+.biblio-plus-barre-droite .biblio-plus-btn {
+    flex: none;
+    white-space: nowrap;
 }
 
 .biblio-plus-lib-label {
@@ -247,10 +292,6 @@
     color: var(--actus-bleu);
     text-decoration: underline;
     text-underline-offset: 2px;
-}
-
-.biblio-plus-barre #biblio-plus-deconnexion {
-    margin-left: auto;
 }
 
 /* --- Corps : collections à gauche, items à droite --------------- */
@@ -976,6 +1017,19 @@
     background: #f7fafd;
 }
 
+/* Sous 1150 px de largeur d'ecran, la barre passe sur DEUX lignes :
+   filtre + onglets au-dessus, compte + cles + deconnexion dessous. */
+@media screen and (max-width: 1149px) {
+    .biblio-plus-barre-gauche {
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+    }
+
+    .biblio-plus-barre-droite {
+        margin-left: 0;
+    }
+}
+
 /* --- Écran étroit : l'arborescence passe AU-DESSUS de la grille --- */
 /* Sous 950 px de largeur d'écran (demande CEO), une seule colonne :
    l'arborescence en haut, les items dessous. Plus de grossissement au
@@ -995,7 +1049,12 @@
 
 /* --- Téléphone -------------------------------------------------- */
 @media screen and (max-width: 600px) {
-    .biblio-plus-barre #biblio-plus-deconnexion {
+    .biblio-plus-barre-gauche,
+    .biblio-plus-barre-droite {
+        flex-wrap: wrap;
+    }
+
+    .biblio-plus-barre-droite {
         margin-left: 0;
     }
 

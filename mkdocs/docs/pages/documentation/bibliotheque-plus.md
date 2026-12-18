@@ -24,15 +24,19 @@ hide:
 
   <section id="biblio-plus-tableau-de-bord" hidden>
     <div class="actus-bar biblio-plus-barre">
-      <label class="biblio-plus-lib-label" for="biblio-plus-lib">Bibliothèque</label>
-      <select id="biblio-plus-lib" class="biblio-plus-select" aria-label="Bibliothèque"></select>
-      <span id="biblio-plus-utilisateur" class="biblio-plus-utilisateur"></span>
-      <nav class="biblio-plus-onglets" aria-label="Onglets">
-        <button type="button" id="biblio-plus-onglet-biblio" class="biblio-plus-onglet actif">Bibliothèque</button>
-        <button type="button" id="biblio-plus-onglet-activite" class="biblio-plus-onglet">Activité</button>
-      </nav>
-      <a class="biblio-plus-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
-      <button type="button" id="biblio-plus-deconnexion" class="biblio-plus-btn">Se déconnecter</button>
+      <div class="biblio-plus-barre-gauche">
+        <label class="biblio-plus-lib-label" for="biblio-plus-lib">Bibliothèque</label>
+        <select id="biblio-plus-lib" class="biblio-plus-select" aria-label="Bibliothèque"></select>
+        <nav class="biblio-plus-onglets" aria-label="Onglets">
+          <button type="button" id="biblio-plus-onglet-biblio" class="biblio-plus-onglet actif">Bibliothèque</button>
+          <button type="button" id="biblio-plus-onglet-activite" class="biblio-plus-onglet">Activité</button>
+        </nav>
+      </div>
+      <div class="biblio-plus-barre-droite">
+        <span id="biblio-plus-utilisateur" class="biblio-plus-utilisateur"></span>
+        <a class="biblio-plus-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
+        <button type="button" id="biblio-plus-deconnexion" class="biblio-plus-btn">Se déconnecter</button>
+      </div>
     </div>
 
     <div id="biblio-plus-vue-biblio" class="biblio-plus-corps">
