@@ -1114,7 +1114,29 @@
             text: "Clé " + item.key + " · version " + item.version
         });
         d.aideEl = aide;
-        detailEl.appendChild(aide);
+        var aideBtn = el("button", {
+            type: "button",
+            className: "biblio-plus-aide-btn",
+            "aria-label": "Détails techniques de l'item",
+            "aria-expanded": "false",
+            text: "i"
+        });
+        var aideBulle = el(
+            "div",
+            { className: "biblio-plus-aide-bulle", role: "dialog", hidden: true },
+            [aide]
+        );
+        aideBtn.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            var ouvrir = aideBulle.hidden;
+            aideBulle.hidden = !ouvrir;
+            aideBtn.setAttribute("aria-expanded", ouvrir ? "true" : "false");
+        });
+        d.aideBulle = aideBulle;
+        d.aideBtn = aideBtn;
+        detailEl.appendChild(el("div", { className: "biblio-plus-detail-entete" }, [
+            titre, aideBtn, aideBulle
+        ]));
         detailEl.appendChild(champsUi.racine);
         detailEl.appendChild(createursUi.racine);
         detailEl.appendChild(tagsUi.racine);
@@ -1504,6 +1526,36 @@
             messageConnexion("Vous êtes déconnecté.");
         });
     }
+
+    /* --- Fermeture de la pop-up d'aide de la fiche ------------------ */
+    function fermerBullesAide() {
+        var bulles = document.querySelectorAll(".biblio-plus-aide-bulle");
+        Array.prototype.forEach.call(bulles, function (bulle) {
+            if (bulle.hidden) { return; }
+            bulle.hidden = true;
+            var entete = bulle.parentNode;
+            var btn = entete ? entete.querySelector(".biblio-plus-aide-btn") : null;
+            if (btn) { btn.setAttribute("aria-expanded", "false"); }
+        });
+    }
+
+    document.addEventListener("click", function (ev) {
+        var bulles = document.querySelectorAll(".biblio-plus-aide-bulle");
+        Array.prototype.forEach.call(bulles, function (bulle) {
+            if (bulle.hidden) { return; }
+            var entete = bulle.parentNode;
+            if (entete && entete.contains(ev.target)) { return; }
+            bulle.hidden = true;
+            var btn = entete ? entete.querySelector(".biblio-plus-aide-btn") : null;
+            if (btn) { btn.setAttribute("aria-expanded", "false"); }
+        });
+    });
+
+    document.addEventListener("keydown", function (ev) {
+        if (ev.key === "Escape" || ev.key === "Esc") {
+            fermerBullesAide();
+        }
+    });
 
     /* --- Branchements ---------------------------------------------- */
     if (loginBtn) { loginBtn.addEventListener("click", demarrerConnexion); }

@@ -6,12 +6,11 @@ hide:
     - toc
 ---
 
-<div id="biblio-plus-app" class="actus biblio-plus">
-  <div class="biblio-plus-tete">
-    <h2 class="biblio-plus-titre">Bibliothèque Plus</h2>
-    <p class="biblio-plus-intro">Consultez et modifiez la bibliothèque Zotero du Parlement et votre bibliothèque personnelle. Classez les documents par collection, recherchez un item et suivez les dernières actions.</p>
-  </div>
+<div class="biblio-plus-marque">
+  <img class="biblio-plus-logo" src="/media/zotero-logo.svg" alt="Zotero" width="108" height="32">
+</div>
 
+<div id="biblio-plus-app" class="actus biblio-plus">
   <div id="biblio-plus-erreur" class="biblio-plus-erreur" role="alert" hidden></div>
   <div id="biblio-plus-chargement" class="biblio-plus-chargement" role="status" aria-live="polite" hidden>Chargement...</div>
 

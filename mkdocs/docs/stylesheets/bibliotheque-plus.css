@@ -12,27 +12,23 @@
     margin-top: 0;
 }
 
-/* --- En-tête de l'application ----------------------------------- */
-.biblio-plus-tete {
-    margin: 0 0 18px;
+/* --- Marque : logo Zotero en haut à gauche ---------------------- */
+/* Le titre h1 de la page mkdocs n'est pas affiché : l'application
+   commence la page (règle limitée à cette page par :has). */
+.md-content__inner:has(#biblio-plus-app) > h1 {
+    display: none;
 }
 
-.md-typeset .biblio-plus-titre,
-.biblio-plus-titre {
-    margin: 0 0 8px !important;
-    font-size: 1.5rem !important;
-    line-height: 1.25 !important;
-    font-weight: 700;
-    color: var(--actus-titre);
+.biblio-plus-marque {
+    margin: 0 0 14px;
 }
 
-.md-typeset .biblio-plus-intro,
-.biblio-plus-intro {
-    margin: 0 0 18px !important;
-    max-width: 46em;
-    font-size: 0.95rem !important;
-    line-height: 1.55 !important;
-    color: var(--actus-texte);
+.md-typeset .biblio-plus-logo,
+.biblio-plus-logo {
+    display: block;
+    height: 32px;
+    width: auto;
+    margin: 0;
 }
 
 /* --- Messages et chargement ------------------------------------- */
@@ -259,11 +255,26 @@
 }
 
 .biblio-plus-cote {
+    position: relative;
+    z-index: 3;
+    box-sizing: border-box;
     min-width: 0;
-    padding: 16px;
+    width: 100%;
+    padding: 12px;
     background: #fff;
     border: 1px solid var(--actus-bord);
     border-radius: 10px;
+    transition: width 0.16s ease, box-shadow 0.16s ease;
+}
+
+/* Survol du cadre des collections : il s'élargit au-dessus du contenu
+   pour laisser les noms tenir sur une ligne, puis revient à sa taille
+   au départ de la souris. focus-within couvre la navigation clavier. */
+.biblio-plus-cote:hover,
+.biblio-plus-cote:focus-within {
+    width: 460px;
+    max-width: calc(100vw - 32px);
+    box-shadow: 0 10px 26px rgba(11, 67, 135, 0.16);
 }
 
 .biblio-plus-cote-actions {
@@ -316,21 +327,21 @@
 }
 
 .biblio-plus-collections ul ul {
-    margin-left: 14px;
-    padding-left: 8px;
+    margin-left: 7px;
+    padding-left: 5px;
     border-left: 1px solid #edf1f6;
 }
 
 .biblio-plus-arbre-ligne {
     display: flex;
     align-items: center;
-    gap: 4px;
+    gap: 2px;
     margin: 1px 0;
 }
 
 .biblio-plus-arbre-toggle {
     flex: none;
-    width: 20px;
+    width: 16px;
     height: 24px;
     padding: 0;
     font: inherit;
@@ -355,7 +366,7 @@
 .biblio-plus-arbre-nom {
     flex: 1 1 auto;
     min-width: 0;
-    padding: 5px 8px;
+    padding: 4px 6px;
     font: inherit;
     font-size: 0.84rem;
     line-height: 1.3;
@@ -521,6 +532,65 @@
     overflow-wrap: anywhere;
 }
 
+/* --- En-tête de la fiche : titre + aide en pop-up --------------- */
+.biblio-plus-detail-entete {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 14px;
+}
+
+.biblio-plus-detail-entete .biblio-plus-sous-titre {
+    margin: 0 !important;
+}
+
+.biblio-plus-aide-btn {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    font: inherit;
+    font-size: 0.8rem;
+    line-height: 1;
+    color: var(--actus-bleu);
+    background: #f1f6fc;
+    border: 1px solid var(--actus-bord);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.biblio-plus-aide-btn:hover {
+    background: #e3edfa;
+}
+
+.biblio-plus-aide-btn:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-aide-bulle {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 6;
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgba(11, 67, 135, 0.16);
+}
+
+.md-typeset .biblio-plus-aide,
+.biblio-plus-aide {
+    margin: 0 !important;
+    font-size: 0.78rem !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+    white-space: nowrap;
+}
+
 .biblio-plus-formulaire {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -666,6 +736,14 @@
 @media screen and (max-width: 760px) {
     .biblio-plus-corps {
         grid-template-columns: 1fr;
+    }
+
+    /* Pas de grossissement au survol sur téléphone : la colonne est déjà pleine. */
+    .biblio-plus-cote:hover,
+    .biblio-plus-cote:focus-within {
+        width: 100%;
+        max-width: none;
+        box-shadow: none;
     }
 
     .biblio-plus-barre #biblio-plus-deconnexion {
