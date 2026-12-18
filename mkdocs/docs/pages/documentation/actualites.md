@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1133B48A-6239-41B3-A223-A7D62A7B8C21/NW_listB/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet-1797611202.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voreppe. Centre de loisirs à l’école Debelle : la municipalité remanie le projet</span>
+      <span class="actus-texte">L’aménagement du centre de loisirs sans hébergement au sein de l’école élémentaire Debelle, lancé par l’ancienne majorité voreppine, verra bien le jour. Mais le projet a été remanié par souci d’économies…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/837C54B2-5FF4-4388-B255-785F179EE0C4/NW_listB/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel-1797598133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -518,25 +537,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Baisse des tarifs Cars Région</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/un-duel-aymoz-siao-him-fa-une-bataille-a-trois-pour-le-podium-pourquoi-le-championnat-de-france-s-annonce-serre-chez-les-hommes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9200C95B-5EEE-4738-8D14-D5192A9D00FE/NW_listB/un-duel-aymoz-siao-him-fa-une-bataille-a-trois-pour-le-podium-pourquoi-le-championnat-de-france-s-annonce-serre-chez-les-hommes-1797539346.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique. Un duel Aymoz - Siao Him Fa, une bataille à trois pour le podium : pourquoi le championnat de France s'annonce serré chez les hommes</span>
-      <span class="actus-texte">Les championnats de France ont débuté ce jeudi à Vaujany et se poursuivent jusqu’à samedi. Ce vendredi, les hommes se lancent dans la bataille. En raison des états de forme de chacun, la compétition…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
