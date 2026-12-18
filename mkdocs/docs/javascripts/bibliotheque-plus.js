@@ -1,0 +1,1578 @@
+/* Page « Bibliothèque Plus » : pilotage de la bibliothèque Zotero du
+   Parlement (groupe 6610185) et de la bibliothèque personnelle du membre,
+   via l'API JSON de https://biblio.parlement-isere.org.
+
+   IIFE, zéro dépendance externe, fetch natif. Tout le contenu Zotero est
+   écrit avec textContent (jamais innerHTML) : un titre piégé reste du texte.
+   Le socle grille.css / actualites.css fournit les variables et les blocs
+   .actus-* réutilisés par stylesheets/bibliotheque-plus.css. */
+(function () {
+    "use strict";
+
+    var app = document.getElementById("biblio-plus-app");
+    if (!app) { return; }
+
+    /* --- Base d'API et origine autorisée --------------------------- */
+    var API = "https://biblio.parlement-isere.org";
+    try {
+        var paramsPage = new URLSearchParams(window.location.search);
+        var apiParam = paramsPage.get("api");
+        /* Surcharge de test uniquement : 127.0.0.1, toute autre valeur est ignorée. */
+        if (apiParam && /^http:\/\/127\.0\.0\.1:\d+$/.test(apiParam)) {
+            API = apiParam.replace(/\/+$/, "");
+        }
+    } catch (e) {
+        /* navigateur sans URLSearchParams : on garde la base de production */
+    }
+    var ALLOWED_ORIGIN = new URL(API).origin;
+
+    var CLE_SESSION = "biblio-plus:session";
+    var CLE_STATE = "biblio-plus:state";
+    var PAR_PAGE = 25;
+
+    var CREATOR_TYPES = [
+        ["author", "Auteur"],
+        ["editor", "Éditeur"],
+        ["translator", "Traducteur"],
+        ["contributor", "Contributeur"],
+        ["director", "Réalisateur"],
+        ["other", "Autre"]
+    ];
+
+    var LABELS_CHAMPS = {
+        title: "Titre",
+        date: "Date",
+        abstractNote: "Résumé",
+        publisher: "Éditeur",
+        place: "Lieu",
+        edition: "Édition",
+        ISBN: "ISBN",
+        ISSN: "ISSN",
+        DOI: "DOI",
+        url: "URL",
+        publicationTitle: "Revue",
+        volume: "Volume",
+        issue: "Numéro",
+        pages: "Pages",
+        extra: "Notes",
+        language: "Langue",
+        shortTitle: "Titre court",
+        institution: "Institution",
+        reportType: "Type de rapport",
+        reportNumber: "Numéro de rapport",
+        websiteTitle: "Site",
+        accessDate: "Date de consultation",
+        university: "Université",
+        thesisType: "Type de thèse",
+        series: "Série",
+        seriesNumber: "Numéro de série",
+        rights: "Droits",
+        conferenceName: "Conférence",
+        proceedingsTitle: "Actes"
+    };
+
+    var ACTIONS = {
+        "item.create": "Création",
+        "item.copy": "Copie",
+        "item.update": "Modification",
+        "item.move": "Déplacement",
+        "item.trash": "Mise à la corbeille",
+        "collection.create": "Création de collection",
+        "collection.rename": "Renommage de collection",
+        "login": "Connexion",
+        "logout": "Déconnexion"
+    };
+
+    /* --- Références DOM stables ------------------------------------ */
+    function $(id) { return document.getElementById(id); }
+
+    var erreurEl = $("biblio-plus-erreur");
+    var chargementEl = $("biblio-plus-chargement");
+    var connexionEl = $("biblio-plus-connexion");
+    var connexionMessageEl = $("biblio-plus-connexion-message");
+    var repliEl = $("biblio-plus-repli");
+    var repliLienEl = $("biblio-plus-repli-lien");
+    var loginBtn = $("biblio-plus-login");
+    var dashboardEl = $("biblio-plus-tableau-de-bord");
+    var libSelect = $("biblio-plus-lib");
+    var utilisateurEl = $("biblio-plus-utilisateur");
+    var ongletBiblio = $("biblio-plus-onglet-biblio");
+    var ongletActivite = $("biblio-plus-onglet-activite");
+    var deconnexionBtn = $("biblio-plus-deconnexion");
+    var vueBiblioEl = $("biblio-plus-vue-biblio");
+    var nouvelleCollectionBtn = $("biblio-plus-nouvelle-collection");
+    var renommerCollectionBtn = $("biblio-plus-renommer-collection");
+    var collectionFormEl = $("biblio-plus-collection-form");
+    var collectionsMessageEl = $("biblio-plus-collections-message");
+    var collectionsEl = $("biblio-plus-collections");
+    var compteurEl = $("biblio-plus-compteur");
+    var rechercheEl = $("biblio-plus-recherche");
+    var ajouterItemBtn = $("biblio-plus-ajouter-item");
+    var itemsEl = $("biblio-plus-items");
+    var itemsVideEl = $("biblio-plus-items-vide");
+    var precBtn = $("biblio-plus-prec");
+    var pageEl = $("biblio-plus-page");
+    var suivBtn = $("biblio-plus-suiv");
+    var detailEl = $("biblio-plus-detail");
+    var creationEl = $("biblio-plus-creation");
+    var activiteEl = $("biblio-plus-activite");
+
+    /* --- État local ------------------------------------------------ */
+    var etat = {
+        session: null,
+        user: null,
+        libraries: [],
+        lib: null,
+        collections: [],
+        collectionActive: "all",
+        selectedCollectionObj: null,
+        items: [],
+        total: 0,
+        start: 0,
+        hasMore: false,
+        q: "",
+        itemTypes: null,
+        itemTypesParType: {},
+        detail: null,
+        creation: null,
+        onglet: "biblio",
+        expanded: {},
+        popup: null,
+        popupTimer: null,
+        rechercheTimer: null,
+        chargements: 0
+    };
+
+    /* --- Petits outils --------------------------------------------- */
+    function el(tag, attributs, enfants) {
+        var node = document.createElement(tag);
+        if (attributs) {
+            Object.keys(attributs).forEach(function (k) {
+                var v = attributs[k];
+                if (v === null || v === undefined || v === false) { return; }
+                if (k === "text") {
+                    node.textContent = String(v);
+                } else if (k === "className") {
+                    node.className = v;
+                } else if (k === "value") {
+                    node.value = v;
+                } else if (k === "checked") {
+                    node.checked = !!v;
+                } else if (k.indexOf("on") === 0 && typeof v === "function") {
+                    node.addEventListener(k.slice(2), v);
+                } else if (v === true) {
+                    node.setAttribute(k, "");
+                } else {
+                    node.setAttribute(k, String(v));
+                }
+            });
+        }
+        (enfants || []).forEach(function (enfant) {
+            if (enfant === null || enfant === undefined) { return; }
+            if (typeof enfant === "string") {
+                node.appendChild(document.createTextNode(enfant));
+            } else {
+                node.appendChild(enfant);
+            }
+        });
+        return node;
+    }
+
+    function vider(node) {
+        if (!node) { return; }
+        while (node.firstChild) { node.removeChild(node.firstChild); }
+    }
+
+    function montrer(node, visible) {
+        if (!node) { return; }
+        node.hidden = !visible;
+    }
+
+    function encoder(valeur) {
+        return encodeURIComponent(String(valeur));
+    }
+
+    function effacerChamp(formulaire) {
+        var inputs = formulaire.querySelectorAll("input, textarea, select");
+        Array.prototype.forEach.call(inputs, function (champ) {
+            var type = (champ.getAttribute("type") || "").toLowerCase();
+            if (type === "checkbox" || type === "radio") {
+                champ.checked = false;
+            } else if (champ.tagName !== "SELECT") {
+                champ.value = "";
+            }
+        });
+    }
+
+    /* --- Messages et chargement ------------------------------------ */
+    function erreurAfficher(message) {
+        if (!erreurEl) { return; }
+        erreurEl.textContent = message || "";
+        erreurEl.hidden = !message;
+    }
+
+    function erreurEffacer() {
+        if (!erreurEl) { return; }
+        erreurEl.textContent = "";
+        erreurEl.hidden = true;
+    }
+
+    function chargementDebut() {
+        etat.chargements += 1;
+        montrer(chargementEl, true);
+    }
+
+    function chargementFin() {
+        etat.chargements = Math.max(0, etat.chargements - 1);
+        if (etat.chargements === 0) { montrer(chargementEl, false); }
+    }
+
+    function messageConnexion(texte) {
+        if (!connexionMessageEl) { return; }
+        connexionMessageEl.textContent = texte || "";
+        connexionMessageEl.hidden = !texte;
+    }
+
+    function messageCollections(texte) {
+        if (!collectionsMessageEl) { return; }
+        collectionsMessageEl.textContent = texte || "";
+        collectionsMessageEl.hidden = !texte;
+    }
+
+    function statutDetail(texte) {
+        var d = etat.detail;
+        if (!d || !d.statutEl) { return; }
+        d.statutEl.textContent = texte || "";
+        d.statutEl.hidden = !texte;
+    }
+
+    function statutCreation(texte) {
+        var c = etat.creation;
+        if (!c || !c.statutEl) { return; }
+        c.statutEl.textContent = texte || "";
+        c.statutEl.hidden = !texte;
+    }
+
+    /* --- Session --------------------------------------------------- */
+    function lireSession() {
+        try { return sessionStorage.getItem(CLE_SESSION) || ""; } catch (e) { return ""; }
+    }
+
+    function ecrireSession(jeton) {
+        etat.session = jeton;
+        try { sessionStorage.setItem(CLE_SESSION, jeton); } catch (e) { /* stockage bloqué */ }
+    }
+
+    function effacerSession() {
+        etat.session = null;
+        try {
+            sessionStorage.removeItem(CLE_SESSION);
+            sessionStorage.removeItem(CLE_STATE);
+        } catch (e) { /* stockage bloqué */ }
+        if (etat.popupTimer) {
+            window.clearInterval(etat.popupTimer);
+            etat.popupTimer = null;
+        }
+        etat.popup = null;
+        etat.user = null;
+        etat.libraries = [];
+        etat.collections = [];
+        etat.items = [];
+        etat.total = 0;
+        etat.start = 0;
+        etat.hasMore = false;
+        etat.q = "";
+        etat.lib = null;
+        etat.collectionActive = "all";
+        etat.selectedCollectionObj = null;
+        etat.detail = null;
+        etat.creation = null;
+        etat.expanded = {};
+        vider(libSelect);
+        vider(collectionsEl);
+        vider(itemsEl);
+        vider(detailEl);
+        vider(creationEl);
+        vider(activiteEl);
+        vider(collectionFormEl);
+        if (utilisateurEl) { utilisateurEl.textContent = ""; }
+        if (rechercheEl) { rechercheEl.value = ""; }
+        if (compteurEl) { compteurEl.textContent = "0 items"; }
+        montrer(collectionFormEl, false);
+        messageCollections("");
+        if (repliEl) { repliEl.hidden = true; }
+    }
+
+    function sessionExpiree() {
+        effacerSession();
+        afficherConnexion();
+        messageConnexion("Votre session a expiré, reconnectez-vous.");
+    }
+
+    /* --- Requêtes API ---------------------------------------------- */
+    function requete(chemin, options) {
+        options = options || {};
+        var method = options.method || "GET";
+        var headers = {};
+        if (etat.session) { headers["Authorization"] = "Bearer " + etat.session; }
+        var init = { method: method, headers: headers };
+        if (options.body !== undefined) {
+            headers["Content-Type"] = "application/json";
+            init.body = JSON.stringify(options.body);
+        }
+        chargementDebut();
+        return window.fetch(API + chemin, init).then(function (reponse) {
+            if (reponse.status === 401) {
+                sessionExpiree();
+                var e401 = new Error("Votre session a expiré, reconnectez-vous.");
+                e401.status = 401;
+                throw e401;
+            }
+            if (reponse.status === 204) { return null; }
+            return reponse.text().then(function (texte) {
+                var donnees = null;
+                if (texte) {
+                    try { donnees = JSON.parse(texte); } catch (e) { donnees = null; }
+                }
+                if (!reponse.ok) {
+                    var message = (donnees && donnees.error && donnees.error.message)
+                        ? donnees.error.message
+                        : "Le serveur a renvoyé une erreur (" + reponse.status + ").";
+                    var err = new Error(message);
+                    err.status = reponse.status;
+                    err.code = (donnees && donnees.error && donnees.error.code) || "";
+                    throw err;
+                }
+                return donnees;
+            });
+        }).catch(function (err) {
+            if (err && err.status) { throw err; }
+            var reseau = new Error("Le serveur est injoignable. Vérifiez votre connexion et réessayez.");
+            reseau.status = 0;
+            throw reseau;
+        }).then(function (resultat) {
+            chargementFin();
+            return resultat;
+        }, function (err) {
+            chargementFin();
+            throw err;
+        });
+    }
+
+    function gererErreur(err) {
+        if (!err || err.status === 401) { return; }
+        erreurAfficher(err.message || "Une erreur est survenue.");
+    }
+
+    /* --- Connexion OAuth ------------------------------------------- */
+    function genererState() {
+        var octets = new Uint8Array(24);
+        if (window.crypto && window.crypto.getRandomValues) {
+            window.crypto.getRandomValues(octets);
+        } else {
+            for (var i = 0; i < octets.length; i += 1) {
+                octets[i] = Math.floor(Math.random() * 256);
+            }
+        }
+        var sortie = "";
+        for (var j = 0; j < octets.length; j += 1) {
+            sortie += ("0" + octets[j].toString(16)).slice(-2);
+        }
+        return sortie;
+    }
+
+    function urlOAuth(state) {
+        var url = API + "/oauth/start?state=" + encoder(state);
+        /* En test local seulement : le faux backend a besoin de connaître
+           l'origine vers laquelle poster le message. */
+        if (/^http:\/\/127\.0\.0\.1/.test(API)) {
+            url += "&test_origin=" + encoder(window.location.origin);
+        }
+        return url;
+    }
+
+    function masquerRepli() {
+        if (repliEl) { repliEl.hidden = true; }
+        if (repliLienEl) { repliLienEl.removeAttribute("href"); }
+    }
+
+    function demarrerConnexion() {
+        erreurEffacer();
+        messageConnexion("");
+        masquerRepli();
+        var state = genererState();
+        try { sessionStorage.setItem(CLE_STATE, state); } catch (e) { /* stockage bloqué */ }
+        var url = urlOAuth(state);
+        var popup = null;
+        try {
+            popup = window.open(url, "biblio-plus-oauth", "width=520,height=720");
+        } catch (e) {
+            popup = null;
+        }
+        if (!popup) {
+            messageConnexion("La fenêtre de connexion a été bloquée par le navigateur. Cliquez sur le lien ci-dessous pour ouvrir la fenêtre.");
+            if (repliEl && repliLienEl) {
+                repliLienEl.setAttribute("href", url);
+                repliLienEl.setAttribute("target", "_blank");
+                repliLienEl.removeAttribute("rel");
+                repliLienEl.textContent = "Ouvrir la fenêtre de connexion";
+                repliEl.hidden = false;
+            }
+            return;
+        }
+        etat.popup = popup;
+        if (etat.popupTimer) { window.clearInterval(etat.popupTimer); }
+        etat.popupTimer = window.setInterval(function () {
+            if (!etat.popup || etat.popup.closed) {
+                window.clearInterval(etat.popupTimer);
+                etat.popupTimer = null;
+                etat.popup = null;
+                if (!etat.session) {
+                    var stateEncore = null;
+                    try { stateEncore = sessionStorage.getItem(CLE_STATE); } catch (e) { stateEncore = null; }
+                    if (stateEncore) {
+                        try { sessionStorage.removeItem(CLE_STATE); } catch (e) { /* rien */ }
+                        messageConnexion("La fenêtre Zotero s'est fermée sans terminer la connexion. Réessayez.");
+                    }
+                }
+            }
+        }, 500);
+    }
+
+    function surMessage(event) {
+        if (event.origin !== ALLOWED_ORIGIN) { return; }
+        var data = event.data;
+        if (!data || typeof data !== "object") { return; }
+        if (data.type !== "biblio-plus-session") { return; }
+        var attendu = null;
+        try { attendu = sessionStorage.getItem(CLE_STATE); } catch (e) { attendu = null; }
+        if (!attendu || data.state !== attendu) { return; }
+        if (typeof data.session !== "string" || !data.session.length) { return; }
+
+        try { sessionStorage.removeItem(CLE_STATE); } catch (e) { /* rien */ }
+        ecrireSession(data.session);
+        if (etat.popupTimer) {
+            window.clearInterval(etat.popupTimer);
+            etat.popupTimer = null;
+        }
+        if (etat.popup) {
+            try { etat.popup.close(); } catch (e) { /* déjà fermée */ }
+            etat.popup = null;
+        }
+        messageConnexion("");
+        masquerRepli();
+        chargerTableauDeBord();
+    }
+
+    function afficherConnexion() {
+        montrer(dashboardEl, false);
+        montrer(creationEl, false);
+        montrer(activiteEl, false);
+        montrer(detailEl, false);
+        montrer(connexionEl, true);
+        etat.onglet = "biblio";
+    }
+
+    /* --- Tableau de bord ------------------------------------------- */
+    function chargerMetaTypes() {
+        if (etat.itemTypes) { return Promise.resolve(etat.itemTypes); }
+        return requete("/api/v1/meta/itemtypes").then(function (data) {
+            etat.itemTypes = (data && data.itemTypes) || [];
+            etat.itemTypesParType = {};
+            etat.itemTypes.forEach(function (t) {
+                etat.itemTypesParType[t.itemType] = t;
+            });
+            return etat.itemTypes;
+        }).catch(function (err) {
+            if (err.status === 401) { throw err; }
+            etat.itemTypes = [];
+            return etat.itemTypes;
+        });
+    }
+
+    function libelleType(itemType) {
+        var t = etat.itemTypesParType[itemType];
+        return (t && t.localized) ? t.localized : itemType;
+    }
+
+    function chargerTableauDeBord() {
+        if (!etat.session) { afficherConnexion(); return; }
+        erreurEffacer();
+        montrer(connexionEl, false);
+        montrer(dashboardEl, true);
+        montrer(creationEl, false);
+        montrer(activiteEl, false);
+        montrer(vueBiblioEl, true);
+        ongletBiblio.classList.add("actif");
+        ongletActivite.classList.remove("actif");
+
+        Promise.all([
+            requete("/api/v1/me"),
+            requete("/api/v1/libraries")
+        ]).then(function (resultats) {
+            etat.user = resultats[0].user;
+            etat.libraries = resultats[1].libraries || [];
+            utilisateurEl.textContent = "Connecté : " + (etat.user && etat.user.username ? etat.user.username : "");
+            vider(libSelect);
+            etat.libraries.forEach(function (lib) {
+                var suffixe = "";
+                if (lib.type === "group") { suffixe = " (groupe)"; }
+                else if (lib.type === "user") { suffixe = " (personnelle)"; }
+                libSelect.appendChild(el("option", { value: lib.id, text: lib.name + suffixe }));
+            });
+            var defaut = null;
+            etat.libraries.forEach(function (lib) {
+                if (!defaut && lib.type === "group") { defaut = lib.id; }
+            });
+            if (!defaut && etat.libraries.length) { defaut = etat.libraries[0].id; }
+            if (!defaut) { defaut = "user"; }
+            var existe = etat.libraries.some(function (lib) { return lib.id === etat.lib; });
+            if (!etat.lib || !existe) { etat.lib = defaut; }
+            libSelect.value = etat.lib;
+            return chargerMetaTypes();
+        }).then(function () {
+            return chargerCollections();
+        }).then(function () {
+            return chargerItems();
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            gererErreur(err);
+        });
+    }
+
+    /* --- Collections ----------------------------------------------- */
+    function chargerCollections() {
+        if (!etat.lib || !etat.session) { return Promise.resolve(); }
+        return requete("/api/v1/libraries/" + encoder(etat.lib) + "/collections").then(function (data) {
+            etat.collections = (data && data.collections) || [];
+            etat.selectedCollectionObj = null;
+            if (etat.collectionActive !== "all") {
+                etat.collections.forEach(function (col) {
+                    if (col.key === etat.collectionActive) { etat.selectedCollectionObj = col; }
+                });
+                if (!etat.selectedCollectionObj) { etat.collectionActive = "all"; }
+            }
+            construireArbre();
+            majBoutonRenommer();
+        }).catch(function (err) {
+            gererErreur(err);
+        });
+    }
+
+    function construireArbre() {
+        if (!collectionsEl) { return; }
+        vider(collectionsEl);
+        var parCle = {};
+        etat.collections.forEach(function (col) {
+            parCle[col.key] = { col: col, enfants: [] };
+        });
+        var racines = [];
+        etat.collections.forEach(function (col) {
+            var noeud = parCle[col.key];
+            if (col.parent && parCle[col.parent]) {
+                parCle[col.parent].enfants.push(noeud);
+            } else {
+                racines.push(noeud);
+            }
+        });
+        function trier(a, b) {
+            return String(a.col.name || "").localeCompare(String(b.col.name || ""), "fr");
+        }
+        racines.sort(trier);
+        Object.keys(parCle).forEach(function (cle) { parCle[cle].enfants.sort(trier); });
+
+        function liPour(cle, nom, nb, noeudsEnfants, aEnfants, ouvert) {
+            var actif = etat.collectionActive === cle;
+            var toggle = el("button", {
+                type: "button",
+                className: "biblio-plus-arbre-toggle" + (aEnfants ? "" : " biblio-plus-arbre-toggle--vide"),
+                "aria-label": aEnfants ? (ouvert ? "Replier" : "Déplier") : "Feuille",
+                "aria-expanded": aEnfants ? (ouvert ? "true" : "false") : "false",
+                text: aEnfants ? (ouvert ? "▾" : "▸") : "▸"
+            });
+            if (aEnfants) {
+                toggle.addEventListener("click", function (ev) {
+                    ev.stopPropagation();
+                    etat.expanded[cle] = !etat.expanded[cle];
+                    construireArbre();
+                });
+            }
+            var nomBtn = el("button", {
+                type: "button",
+                className: "biblio-plus-arbre-nom" + (actif ? " actif" : ""),
+                text: nom
+            });
+            nomBtn.setAttribute("data-cle", cle);
+            nomBtn.addEventListener("click", function () { selectionnerCollection(cle); });
+            var nbSpan = el("span", { className: "biblio-plus-arbre-nb", text: nb });
+            nbSpan.setAttribute("data-nb-cle", cle);
+            var ligne = el("div", { className: "biblio-plus-arbre-ligne" }, [toggle, nomBtn, nbSpan]);
+            var li = el("li", {}, [ligne]);
+            if (aEnfants) {
+                var ulEnfants = el("ul", {}, noeudsEnfants.map(rendreNoeud));
+                ulEnfants.hidden = !ouvert;
+                li.appendChild(ulEnfants);
+            }
+            return li;
+        }
+
+        function rendreNoeud(noeud) {
+            var col = noeud.col;
+            var nb = String(col.num_items === undefined || col.num_items === null ? 0 : col.num_items);
+            var aEnfants = noeud.enfants.length > 0;
+            var ouvert = !!etat.expanded[col.key];
+            return liPour(col.key, col.name, nb, noeud.enfants, aEnfants, ouvert);
+        }
+
+        var nbAll = etat.total ? String(etat.total) : "";
+        var liTout = liPour("all", "Toute la bibliothèque", nbAll, [], false, false);
+        var tous = [liTout].concat(racines.map(rendreNoeud));
+        collectionsEl.appendChild(el("ul", { className: "biblio-plus-arbre" }, tous));
+    }
+
+    function majBoutonRenommer() {
+        if (!renommerCollectionBtn) { return; }
+        var visible = !!etat.selectedCollectionObj;
+        renommerCollectionBtn.hidden = !visible;
+        if (!visible && !collectionFormEl.hidden) {
+            montrer(collectionFormEl, false);
+        }
+    }
+
+    function selectionnerCollection(cle) {
+        etat.collectionActive = cle;
+        etat.start = 0;
+        etat.selectedCollectionObj = null;
+        etat.collections.forEach(function (col) {
+            if (col.key === cle) { etat.selectedCollectionObj = col; }
+        });
+        construireArbre();
+        majBoutonRenommer();
+        montrer(detailEl, false);
+        etat.detail = null;
+        erreurEffacer();
+        chargerItems();
+    }
+
+    function ouvrirFormNouvelleCollection() {
+        if (!collectionFormEl) { return; }
+        vider(collectionFormEl);
+        montrer(collectionFormEl, true);
+        messageCollections("");
+        var nom = el("input", { type: "text", id: "biblio-plus-nouvelle-collection-nom", placeholder: "Nom de la collection" });
+        var parent = el("select", { id: "biblio-plus-nouvelle-collection-parent" });
+        parent.appendChild(el("option", { value: "", text: "Aucune (racine)" }));
+        etat.collections.forEach(function (col) {
+            parent.appendChild(el("option", { value: col.key, text: col.name }));
+        });
+        var valider = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
+            id: "biblio-plus-nouvelle-collection-valider", text: "Créer"
+        });
+        var annuler = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-nouvelle-collection-annuler", text: "Annuler"
+        });
+        valider.addEventListener("click", function () {
+            var name = nom.value.trim();
+            if (!name) {
+                messageCollections("Le nom de la collection est obligatoire.");
+                return;
+            }
+            requete("/api/v1/libraries/" + encoder(etat.lib) + "/collections", {
+                method: "POST",
+                body: { name: name, parent: parent.value || null }
+            }).then(function () {
+                messageCollections("Collection créée.");
+                montrer(collectionFormEl, false);
+                erreurEffacer();
+                return chargerCollections();
+            }).catch(function (err) {
+                if (err.status === 401) { return; }
+                messageCollections("La création a échoué : " + err.message);
+                gererErreur(err);
+            });
+        });
+        annuler.addEventListener("click", function () { montrer(collectionFormEl, false); });
+        collectionFormEl.appendChild(el("label", { for: "biblio-plus-nouvelle-collection-nom", text: "Nom de la collection" }));
+        collectionFormEl.appendChild(nom);
+        collectionFormEl.appendChild(el("label", { for: "biblio-plus-nouvelle-collection-parent", text: "Collection parente (facultative)" }));
+        collectionFormEl.appendChild(parent);
+        collectionFormEl.appendChild(el("div", { className: "biblio-plus-collection-form-actions" }, [valider, annuler]));
+        try { nom.focus(); } catch (e) { /* rien */ }
+    }
+
+    function ouvrirFormRenommerCollection() {
+        var col = etat.selectedCollectionObj;
+        if (!col || !collectionFormEl) { return; }
+        vider(collectionFormEl);
+        montrer(collectionFormEl, true);
+        messageCollections("");
+        var nom = el("input", { type: "text", id: "biblio-plus-renommer-collection-nom", placeholder: "Nouveau nom" });
+        nom.value = col.name;
+        var valider = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
+            id: "biblio-plus-renommer-collection-valider", text: "Valider"
+        });
+        var annuler = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-renommer-collection-annuler", text: "Annuler"
+        });
+        valider.addEventListener("click", function () {
+            var name = nom.value.trim();
+            if (!name) {
+                messageCollections("Le nom de la collection est obligatoire.");
+                return;
+            }
+            requete("/api/v1/libraries/" + encoder(etat.lib) + "/collections/" + encoder(col.key), {
+                method: "PUT",
+                body: { version: col.version, name: name }
+            }).then(function () {
+                messageCollections("Collection renommée.");
+                montrer(collectionFormEl, false);
+                erreurEffacer();
+                return chargerCollections();
+            }).catch(function (err) {
+                if (err.status === 401) { return; }
+                messageCollections("Le renommage a échoué : " + err.message);
+                gererErreur(err);
+            });
+        });
+        annuler.addEventListener("click", function () { montrer(collectionFormEl, false); });
+        collectionFormEl.appendChild(el("label", { for: "biblio-plus-renommer-collection-nom", text: "Nouveau nom de la collection" }));
+        collectionFormEl.appendChild(nom);
+        collectionFormEl.appendChild(el("div", { className: "biblio-plus-collection-form-actions" }, [valider, annuler]));
+        try { nom.focus(); } catch (e) { /* rien */ }
+    }
+
+    /* --- Liste des items ------------------------------------------- */
+    function chargerItems() {
+        if (!etat.lib || !etat.session) { return Promise.resolve(); }
+        var chemin = "/api/v1/libraries/" + encoder(etat.lib)
+            + "/collections/" + encoder(etat.collectionActive)
+            + "/items?limit=" + PAR_PAGE + "&start=" + etat.start
+            + "&q=" + encoder(etat.q);
+        return requete(chemin).then(function (data) {
+            etat.items = (data && data.items) || [];
+            etat.total = data && typeof data.total === "number" ? data.total : etat.items.length;
+            etat.hasMore = !!(data && data.has_more);
+            rendreItems();
+            majPagination();
+            var nbAll = collectionsEl ? collectionsEl.querySelector('[data-nb-cle="all"]') : null;
+            if (nbAll) { nbAll.textContent = String(etat.total); }
+        }).catch(function (err) {
+            gererErreur(err);
+        });
+    }
+
+    function rendreItems() {
+        if (!itemsEl) { return; }
+        vider(itemsEl);
+        if (compteurEl) {
+            compteurEl.textContent = etat.total + (etat.total === 1 ? " item" : " items");
+        }
+        etat.items.forEach(function (item) {
+            var carte = el("article", {
+                className: "actus-card biblio-plus-item",
+                tabindex: "0",
+                role: "button"
+            }, [
+                el("span", { className: "biblio-plus-item-type", text: libelleType(item.itemType) }),
+                el("span", { className: "biblio-plus-item-titre", text: item.title || "(Sans titre)" }),
+                item.deleted ? el("span", { className: "biblio-plus-pastille", text: "Corbeille" }) : null,
+                el("span", { className: "biblio-plus-item-pied" }, [
+                    el("span", { className: "biblio-plus-item-auteurs", text: item.creators_summary || "" }),
+                    el("span", { className: "biblio-plus-item-date", text: item.date || "" })
+                ])
+            ]);
+            carte.setAttribute("data-cle", item.key);
+            carte.addEventListener("click", function () { ouvrirItem(item.key); });
+            carte.addEventListener("keydown", function (ev) {
+                if (ev.key === "Enter" || ev.key === " ") {
+                    ev.preventDefault();
+                    ouvrirItem(item.key);
+                }
+            });
+            itemsEl.appendChild(carte);
+        });
+        montrer(itemsVideEl, etat.items.length === 0);
+    }
+
+    function majPagination() {
+        if (precBtn) { precBtn.disabled = etat.start <= 0; }
+        if (suivBtn) { suivBtn.disabled = !etat.hasMore; }
+        if (pageEl) {
+            var page = Math.floor(etat.start / PAR_PAGE) + 1;
+            pageEl.textContent = "Page " + page;
+        }
+    }
+
+    /* --- Formulaire des champs (fiche et création) ----------------- */
+    function listeChampsModele(meta) {
+        var exclus = {
+            itemType: 1, creators: 1, tags: 1, collections: 1, relations: 1,
+            key: 1, version: 1, dateAdded: 1, dateModified: 1, deleted: 1
+        };
+        var champs = [];
+        function ajouter(nom) {
+            if (!nom || exclus[nom] || champs.indexOf(nom) !== -1) { return; }
+            champs.push(nom);
+        }
+        if (meta && meta.fields && meta.fields.length) {
+            meta.fields.forEach(ajouter);
+        } else if (meta && meta.template && typeof meta.template === "object") {
+            Object.keys(meta.template).forEach(function (nom) {
+                var valeur = meta.template[nom];
+                if (valeur !== null && typeof valeur === "object") { return; }
+                ajouter(nom);
+            });
+        }
+        ["title", "date", "abstractNote"].forEach(ajouter);
+        return champs;
+    }
+
+    function libelleChamp(nom) {
+        return LABELS_CHAMPS[nom] || nom;
+    }
+
+    function construireFormulaireChamps(meta, valeurs, options) {
+        options = options || {};
+        var prefix = options.idPrefix || "biblio-plus-champ";
+        var exclureTitre = !!options.exclureTitre;
+        var grille = el("div", { className: "biblio-plus-formulaire" });
+        var champs = [];
+        var masques = [];
+
+        listeChampsModele(meta).forEach(function (nom) {
+            if (exclureTitre && nom === "title") { return; }
+            var valeur = "";
+            if (valeurs && valeurs[nom] !== null && valeurs[nom] !== undefined) {
+                valeur = String(valeurs[nom]);
+            }
+            var libelle = libelleChamp(nom);
+            var id = prefix + "-champ-" + nom;
+            var input;
+            if (nom === "abstractNote") {
+                input = el("textarea", { id: id, name: nom });
+                input.value = valeur;
+            } else {
+                input = el("input", { type: "text", id: id, name: nom });
+                input.value = valeur;
+            }
+            var wrapper = el("div", {
+                className: "biblio-plus-champ-detail" + (nom === "abstractNote" ? " biblio-plus-champ-detail--large" : "")
+            }, [
+                el("label", { for: id, text: libelle }),
+                input
+            ]);
+            var toujoursVisible = (nom === "title" || nom === "date" || nom === "abstractNote");
+            if (!toujoursVisible && valeur === "") {
+                wrapper.hidden = true;
+                masques.push(wrapper);
+            }
+            grille.appendChild(wrapper);
+            champs.push({ name: nom, input: input, wrapper: wrapper });
+        });
+
+        var racine = el("div", {}, [grille]);
+        if (masques.length) {
+            var plusBtn = el("button", {
+                type: "button",
+                className: "biblio-plus-btn",
+                id: prefix + "-plus-champs",
+                text: "Plus de champs"
+            });
+            plusBtn.addEventListener("click", function () {
+                masques.forEach(function (w) { w.hidden = false; });
+                plusBtn.hidden = true;
+            });
+            racine.appendChild(plusBtn);
+        }
+        return { racine: racine, champs: champs };
+    }
+
+    /* --- Éditeur de créateurs -------------------------------------- */
+    function creerEditeurCreateurs(createurs) {
+        var lignesEl = el("div", { className: "biblio-plus-createurs-lignes" });
+        var lignes = [];
+
+        function ajouterLigne(createur) {
+            var c = createur || {};
+            var nomValeur = c.lastName !== undefined ? (c.lastName || "") : (c.name || "");
+            var prenomValeur = c.firstName || "";
+            var mode = (c.name && !c.lastName) ? "name" : "lastName";
+            var typeValeur = c.creatorType || "author";
+
+            var typeSel = el("select", { "aria-label": "Type de créateur" });
+            var options = CREATOR_TYPES.slice();
+            var connu = options.some(function (o) { return o[0] === typeValeur; });
+            if (!connu) { options.push([typeValeur, typeValeur]); }
+            options.forEach(function (o) {
+                var opt = el("option", { value: o[0], text: o[1] });
+                if (o[0] === typeValeur) { opt.selected = true; }
+                typeSel.appendChild(opt);
+            });
+            var nomInput = el("input", { type: "text", placeholder: "Nom" });
+            nomInput.value = nomValeur;
+            var prenomInput = el("input", { type: "text", placeholder: "Prénom" });
+            prenomInput.value = prenomValeur;
+            var supprBtn = el("button", { type: "button", className: "biblio-plus-btn", text: "Supprimer" });
+            var ligne = {
+                typeSel: typeSel,
+                nomInput: nomInput,
+                prenomInput: prenomInput,
+                mode: mode
+            };
+            var rangee = el("div", { className: "biblio-plus-createur-ligne" }, [typeSel, nomInput, prenomInput, supprBtn]);
+            supprBtn.addEventListener("click", function () {
+                var idx = lignes.indexOf(ligne);
+                if (idx !== -1) { lignes.splice(idx, 1); }
+                if (rangee.parentNode) { rangee.parentNode.removeChild(rangee); }
+            });
+            lignes.push(ligne);
+            lignesEl.appendChild(rangee);
+        }
+
+        (createurs || []).forEach(ajouterLigne);
+
+        var ajouterBtn = el("button", { type: "button", className: "biblio-plus-btn", text: "Ajouter un créateur" });
+        ajouterBtn.addEventListener("click", function () { ajouterLigne({}); });
+
+        function collecter() {
+            var sortie = [];
+            lignes.forEach(function (l) {
+                var nom = l.nomInput.value.trim();
+                var prenom = l.prenomInput.value.trim();
+                if (!nom && !prenom) { return; }
+                var obj = { creatorType: l.typeSel.value };
+                if (prenom) {
+                    obj.firstName = prenom;
+                    obj.lastName = nom;
+                } else if (l.mode === "name") {
+                    obj.name = nom;
+                } else {
+                    obj.lastName = nom;
+                }
+                sortie.push(obj);
+            });
+            return sortie;
+        }
+
+        var racine = el("div", { className: "biblio-plus-bloc" }, [
+            el("h4", { className: "biblio-plus-bloc-titre", text: "Créateurs" }),
+            lignesEl,
+            ajouterBtn
+        ]);
+        return { racine: racine, ajouterLigne: ajouterLigne, collecter: collecter };
+    }
+
+    /* --- Étiquettes ------------------------------------------------ */
+    function creerChampEtiquettes(etiquettes, idInput) {
+        var input = el("input", { type: "text", id: idInput, placeholder: "Étiquette 1, Étiquette 2" });
+        input.value = (etiquettes || []).map(function (t) {
+            if (typeof t === "string") { return t; }
+            return (t && t.tag) ? t.tag : "";
+        }).filter(function (t) { return t.length > 0; }).join(", ");
+        var racine = el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large biblio-plus-bloc" }, [
+            el("label", { for: idInput, text: "Étiquettes (séparées par des virgules)" }),
+            input
+        ]);
+        return { racine: racine, input: input };
+    }
+
+    function collecterEtiquettes(input) {
+        return String(input.value || "").split(",").map(function (s) {
+            return s.trim();
+        }).filter(function (s) { return s.length > 0; });
+    }
+
+    /* --- Cases des collections ------------------------------------- */
+    function construireCasesCollections(selection, prefix) {
+        var wrap = el("div", { className: "biblio-plus-collections-cases" });
+        var cases = [];
+        if (!etat.collections.length) {
+            wrap.appendChild(el("p", { text: "Aucune collection dans cette bibliothèque." }));
+        }
+        etat.collections.forEach(function (col) {
+            var id = prefix + "-" + col.key;
+            var cb = el("input", { type: "checkbox", id: id, value: col.key });
+            cb.checked = (selection || []).indexOf(col.key) !== -1;
+            var label = el("label", { for: id }, [cb, el("span", { text: col.name })]);
+            wrap.appendChild(label);
+            cases.push({ key: col.key, input: cb });
+        });
+        return { racine: wrap, cases: cases };
+    }
+
+    /* --- Fiche item ------------------------------------------------ */
+    function ouvrirItem(cle) {
+        if (!etat.lib) { return; }
+        erreurEffacer();
+        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items/" + encoder(cle)).then(function (data) {
+            var item = data.item;
+            return requete("/api/v1/meta/itemtypes/" + encoder(item.itemType)).then(function (meta) {
+                etat.detail = { item: item, meta: meta };
+                rendreDetail();
+                montrer(detailEl, true);
+                try {
+                    detailEl.scrollIntoView({ behavior: "smooth", block: "start" });
+                } catch (e) {
+                    try { detailEl.scrollIntoView(); } catch (e2) { /* rien */ }
+                }
+            });
+        }).catch(function (err) {
+            if (err.status === 404) {
+                erreurAfficher("Item introuvable.");
+            } else {
+                gererErreur(err);
+            }
+        });
+    }
+
+    function rendreDetail() {
+        if (!detailEl) { return; }
+        vider(detailEl);
+        var d = etat.detail;
+        if (!d) { return; }
+        var item = d.item;
+        var meta = d.meta;
+        var prefix = "biblio-plus-detail";
+
+        var titre = el("h3", {
+            className: "biblio-plus-sous-titre",
+            text: "Fiche item : " + (item.title || "(Sans titre)")
+        });
+
+        var champsUi = construireFormulaireChamps(meta, item.fields || {}, {
+            exclureTitre: false,
+            idPrefix: prefix
+        });
+        d.champs = champsUi.champs;
+
+        var createursUi = creerEditeurCreateurs(item.creators || []);
+        d.createursUi = createursUi;
+
+        var tagsUi = creerChampEtiquettes(item.tags || [], prefix + "-tags");
+        d.tagsInput = tagsUi.input;
+
+        var casesUi = construireCasesCollections(item.collections || [], prefix + "-col");
+        d.collectionsUi = casesUi;
+
+        var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-detail-statut" });
+        statut.hidden = true;
+        d.statutEl = statut;
+
+        var rechargerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-recharger", text: "Recharger"
+        });
+        rechargerBtn.hidden = true;
+        rechargerBtn.addEventListener("click", function () {
+            if (etat.detail) { ouvrirItem(etat.detail.item.key); }
+        });
+        d.rechargerBtn = rechargerBtn;
+
+        var enregistrerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
+            id: "biblio-plus-enregistrer", text: "Enregistrer"
+        });
+        enregistrerBtn.addEventListener("click", enregistrerDetail);
+
+        var corbeilleBtn = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--danger",
+            id: "biblio-plus-corbeille", text: "Mettre à la corbeille"
+        });
+        corbeilleBtn.addEventListener("click", mettreCorbeille);
+
+        var fermerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-fermer-detail", text: "Fermer la fiche"
+        });
+        fermerBtn.addEventListener("click", function () {
+            montrer(detailEl, false);
+            etat.detail = null;
+        });
+
+        var cibleSel = el("select", {
+            className: "biblio-plus-select",
+            id: "biblio-plus-copie-cible",
+            "aria-label": "Collection cible"
+        });
+        cibleSel.appendChild(el("option", { value: "", text: "Choisir une collection cible" }));
+        etat.collections.forEach(function (col) {
+            cibleSel.appendChild(el("option", { value: col.key, text: col.name }));
+        });
+        var copierBtn = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-copier", text: "Copier vers une collection"
+        });
+        copierBtn.addEventListener("click", function () { copierItem(d, cibleSel); });
+
+        detailEl.appendChild(titre);
+        var aide = el("p", {
+            className: "biblio-plus-aide",
+            text: "Clé " + item.key + " · version " + item.version
+        });
+        d.aideEl = aide;
+        detailEl.appendChild(aide);
+        detailEl.appendChild(champsUi.racine);
+        detailEl.appendChild(createursUi.racine);
+        detailEl.appendChild(tagsUi.racine);
+        detailEl.appendChild(el("div", { className: "biblio-plus-bloc" }, [
+            el("h4", { className: "biblio-plus-bloc-titre", text: "Collections" }),
+            casesUi.racine
+        ]));
+        detailEl.appendChild(el("div", { className: "biblio-plus-actions" }, [
+            enregistrerBtn, corbeilleBtn, rechargerBtn, fermerBtn
+        ]));
+        detailEl.appendChild(el("div", { className: "biblio-plus-copie" }, [cibleSel, copierBtn]));
+        detailEl.appendChild(statut);
+    }
+
+    function enregistrerDetail() {
+        var d = etat.detail;
+        if (!d) { return; }
+        var fields = {};
+        d.champs.forEach(function (champ) {
+            fields[champ.name] = champ.input.value;
+        });
+        var payload = {
+            version: d.item.version,
+            fields: fields,
+            creators: d.createursUi.collecter(),
+            tags: collecterEtiquettes(d.tagsInput),
+            collections: d.collectionsUi.cases.filter(function (c) {
+                return c.input.checked;
+            }).map(function (c) { return c.key; })
+        };
+        statutDetail("Enregistrement...");
+        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items/" + encoder(d.item.key), {
+            method: "PATCH",
+            body: payload
+        }).then(function (data) {
+            if (etat.detail === d && data && data.item) {
+                d.item = data.item;
+                etat.detail.item = data.item;
+                statutDetail("Item enregistré.");
+                montrer(d.rechargerBtn, false);
+                if (d.aideEl) {
+                    d.aideEl.textContent = "Clé " + data.item.key + " · version " + data.item.version;
+                }
+            }
+            erreurEffacer();
+            chargerItems();
+            chargerCollections();
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            if (err.status === 412) {
+                statutDetail("Cet item a été modifié ailleurs. Rechargez la fiche.");
+                if (d.rechargerBtn) { montrer(d.rechargerBtn, true); }
+                return;
+            }
+            statutDetail("");
+            gererErreur(err);
+        });
+    }
+
+    function mettreCorbeille() {
+        var d = etat.detail;
+        if (!d) { return; }
+        var titre = d.item.title || "(Sans titre)";
+        if (!window.confirm("Mettre « " + titre + " » à la corbeille ?")) { return; }
+        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items/" + encoder(d.item.key), {
+            method: "PATCH",
+            body: { version: d.item.version, deleted: 1 }
+        }).then(function () {
+            statutDetail("Item mis à la corbeille.");
+            montrer(detailEl, false);
+            etat.detail = null;
+            erreurEffacer();
+            chargerItems();
+            chargerCollections();
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            if (err.status === 412) {
+                statutDetail("Cet item a été modifié ailleurs. Rechargez la fiche.");
+                if (d.rechargerBtn) { montrer(d.rechargerBtn, true); }
+                return;
+            }
+            gererErreur(err);
+        });
+    }
+
+    function copierItem(d, select) {
+        var cible = select ? select.value : "";
+        if (!cible) {
+            statutDetail("Choisissez une collection cible.");
+            return;
+        }
+        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items", {
+            method: "POST",
+            body: {
+                mode: "copy",
+                from: { library: etat.lib, key: d.item.key },
+                collections: [cible]
+            }
+        }).then(function () {
+            statutDetail("Item copié vers la collection.");
+            erreurEffacer();
+            chargerCollections();
+            chargerItems();
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            if (err.status === 412) {
+                statutDetail("Cet item a été modifié ailleurs. Rechargez la fiche.");
+                if (d.rechargerBtn) { montrer(d.rechargerBtn, true); }
+                return;
+            }
+            gererErreur(err);
+        });
+    }
+
+    /* --- Création d'item ------------------------------------------- */
+    function ouvrirCreation() {
+        if (!etat.lib) { return; }
+        erreurEffacer();
+        montrer(detailEl, false);
+        etat.detail = null;
+        montrer(creationEl, true);
+        if (!etat.itemTypes || !etat.itemTypes.length) {
+            chargerMetaTypes().then(function () {
+                rendreCreation();
+            }).catch(gererErreur);
+        } else {
+            rendreCreation();
+        }
+    }
+
+    function rendreCreation() {
+        if (!creationEl) { return; }
+        vider(creationEl);
+        var lib = etat.lib;
+        var groupe = !!lib && lib.indexOf("group-") === 0;
+
+        var typeSel = el("select", {
+            className: "biblio-plus-select",
+            id: "biblio-plus-creation-type",
+            "aria-label": "Type d'item"
+        });
+        var types = (etat.itemTypes || []).slice().sort(function (a, b) {
+            var la = a.localized || a.itemType || "";
+            var lb = b.localized || b.itemType || "";
+            return String(la).localeCompare(String(lb), "fr");
+        });
+        types.forEach(function (t) {
+            typeSel.appendChild(el("option", { value: t.itemType, text: t.localized || t.itemType }));
+        });
+
+        var titreInput = el("input", { type: "text", id: "biblio-plus-creation-titre", placeholder: "Titre de l'item" });
+        var colSel = el("select", {
+            className: "biblio-plus-select",
+            id: "biblio-plus-creation-collection",
+            "aria-label": "Collection cible"
+        });
+        colSel.appendChild(el("option", {
+            value: "",
+            text: groupe ? "Choisir une collection" : "Hors collection"
+        }));
+        etat.collections.forEach(function (col) {
+            colSel.appendChild(el("option", { value: col.key, text: col.name }));
+        });
+
+        var champsZone = el("div", {});
+        var createursUi = creerEditeurCreateurs([]);
+        var tagsUi = creerChampEtiquettes([], "biblio-plus-creation-tags");
+        var statut = el("p", { className: "biblio-plus-detail-statut", id: "biblio-plus-creation-statut" });
+        statut.hidden = true;
+
+        var creerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn biblio-plus-btn--principal",
+            id: "biblio-plus-creation-valider", text: "Créer l'item"
+        });
+        var annulerBtn = el("button", {
+            type: "button", className: "biblio-plus-btn",
+            id: "biblio-plus-creation-annuler", text: "Annuler"
+        });
+
+        var creation = {
+            typeSel: typeSel,
+            titreInput: titreInput,
+            colSel: colSel,
+            champsZone: champsZone,
+            champs: [],
+            meta: null,
+            createursUi: createursUi,
+            tagsInput: tagsUi.input,
+            statutEl: statut,
+            groupe: groupe
+        };
+        etat.creation = creation;
+
+        var grille = el("div", { className: "biblio-plus-formulaire" }, [
+            el("div", { className: "biblio-plus-champ-detail" }, [
+                el("label", { for: "biblio-plus-creation-type", text: "Type" }),
+                typeSel
+            ]),
+            el("div", { className: "biblio-plus-champ-detail biblio-plus-champ-detail--large" }, [
+                el("label", { for: "biblio-plus-creation-titre", text: "Titre" }),
+                titreInput
+            ]),
+            el("div", { className: "biblio-plus-champ-detail" }, [
+                el("label", {
+                    for: "biblio-plus-creation-collection",
+                    text: groupe ? "Collection cible (obligatoire)" : "Collection cible (facultative)"
+                }),
+                colSel
+            ])
+        ]);
+
+        typeSel.addEventListener("change", function () { chargerModeleCreation(creation); });
+        creerBtn.addEventListener("click", creerItem);
+        annulerBtn.addEventListener("click", function () {
+            montrer(creationEl, false);
+            etat.creation = null;
+        });
+
+        creationEl.appendChild(el("h3", { className: "biblio-plus-sous-titre", text: "Ajouter un item" }));
+        creationEl.appendChild(grille);
+        creationEl.appendChild(champsZone);
+        creationEl.appendChild(createursUi.racine);
+        creationEl.appendChild(tagsUi.racine);
+        creationEl.appendChild(el("div", { className: "biblio-plus-actions" }, [creerBtn, annulerBtn]));
+        creationEl.appendChild(statut);
+
+        chargerModeleCreation(creation);
+    }
+
+    function chargerModeleCreation(creation) {
+        if (!creation) { return; }
+        var type = creation.typeSel.value;
+        if (!type) { return; }
+        vider(creation.champsZone);
+        creation.champsZone.appendChild(el("p", { className: "biblio-plus-chargement", text: "Chargement du modèle..." }));
+        requete("/api/v1/meta/itemtypes/" + encoder(type)).then(function (meta) {
+            if (etat.creation !== creation || creation.typeSel.value !== type) { return; }
+            vider(creation.champsZone);
+            var champsUi = construireFormulaireChamps(meta, {}, {
+                exclureTitre: true,
+                idPrefix: "biblio-plus-creation"
+            });
+            creation.champs = champsUi.champs;
+            creation.meta = meta;
+            creation.champsZone.appendChild(champsUi.racine);
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            if (etat.creation === creation) {
+                vider(creation.champsZone);
+                statutCreation(err.message);
+            }
+        });
+    }
+
+    function creerItem() {
+        var c = etat.creation;
+        if (!c) { return; }
+        var titre = c.titreInput.value.trim();
+        if (!titre) {
+            statutCreation("Le titre est obligatoire.");
+            return;
+        }
+        if (c.groupe && !c.colSel.value) {
+            statutCreation("Un item du groupe doit appartenir à une collection.");
+            return;
+        }
+        if (!c.typeSel.value) {
+            statutCreation("Choisissez un type d'item.");
+            return;
+        }
+        if (!c.meta) {
+            statutCreation("Le modèle de champs n'est pas encore chargé.");
+            return;
+        }
+        var fields = { title: titre };
+        c.champs.forEach(function (champ) {
+            fields[champ.name] = champ.input.value;
+        });
+        fields.title = titre;
+        var payload = {
+            mode: "create",
+            itemType: c.typeSel.value,
+            fields: fields,
+            creators: c.createursUi.collecter(),
+            tags: collecterEtiquettes(c.tagsInput),
+            collections: c.colSel.value ? [c.colSel.value] : []
+        };
+        statutCreation("Création...");
+        requete("/api/v1/libraries/" + encoder(etat.lib) + "/items", {
+            method: "POST",
+            body: payload
+        }).then(function (data) {
+            var nouvel = data && data.item ? data.item : null;
+            montrer(creationEl, false);
+            etat.creation = null;
+            erreurEffacer();
+            chargerCollections();
+            chargerItems();
+            if (nouvel && nouvel.key) { ouvrirItem(nouvel.key); }
+        }).catch(function (err) {
+            if (err.status === 401) { return; }
+            statutCreation("");
+            gererErreur(err);
+        });
+    }
+
+    /* --- Activité -------------------------------------------------- */
+    function formaterDate(ts) {
+        var d = new Date(Number(ts) * 1000);
+        if (isNaN(d.getTime())) { return ""; }
+        try {
+            return d.toLocaleString("fr-FR", {
+                year: "numeric", month: "2-digit", day: "2-digit",
+                hour: "2-digit", minute: "2-digit"
+            });
+        } catch (e) {
+            return d.toLocaleString();
+        }
+    }
+
+    function afficherActivite() {
+        etat.onglet = "activite";
+        ongletBiblio.classList.remove("actif");
+        ongletActivite.classList.add("actif");
+        montrer(vueBiblioEl, false);
+        montrer(creationEl, false);
+        montrer(detailEl, false);
+        montrer(activiteEl, true);
+        erreurEffacer();
+        vider(activiteEl);
+        activiteEl.appendChild(el("h3", { className: "biblio-plus-sous-titre", text: "Activité récente" }));
+        requete("/api/v1/activity").then(function (data) {
+            if (etat.onglet !== "activite") { return; }
+            rendreActivite((data && data.activity) || []);
+        }).catch(function (err) {
+            gererErreur(err);
+        });
+    }
+
+    function rendreActivite(lignes) {
+        var zone = el("div", {});
+        if (!lignes.length) {
+            zone.appendChild(el("p", { className: "biblio-plus-message", text: "Aucune activité enregistrée." }));
+        } else {
+            var thead = el("thead", {}, [
+                el("tr", {}, [
+                    el("th", { text: "Date" }),
+                    el("th", { text: "Utilisateur" }),
+                    el("th", { text: "Action" }),
+                    el("th", { text: "Item" }),
+                    el("th", { text: "Détails" })
+                ])
+            ]);
+            var tbody = el("tbody", {});
+            lignes.forEach(function (ligne) {
+                var libelle = ACTIONS[ligne.action] || ligne.action || "";
+                var cible = ligne.item || ligne.collection || "";
+                tbody.appendChild(el("tr", {}, [
+                    el("td", { text: formaterDate(ligne.ts) }),
+                    el("td", { text: ligne.user || "" }),
+                    el("td", { text: libelle }),
+                    el("td", { text: cible }),
+                    el("td", { text: ligne.details || "" })
+                ]));
+            });
+            zone.appendChild(el("table", { className: "biblio-plus-table" }, [thead, tbody]));
+        }
+        activiteEl.appendChild(zone);
+    }
+
+    function afficherVueBiblio() {
+        etat.onglet = "biblio";
+        ongletBiblio.classList.add("actif");
+        ongletActivite.classList.remove("actif");
+        montrer(activiteEl, false);
+        montrer(vueBiblioEl, true);
+    }
+
+    /* --- Déconnexion ----------------------------------------------- */
+    function deconnexion() {
+        var promesse = etat.session
+            ? requete("/api/v1/logout", { method: "POST" })
+            : Promise.resolve();
+        promesse.catch(function () { /* on efface quand même la session locale */ }).then(function () {
+            effacerSession();
+            afficherConnexion();
+            messageConnexion("Vous êtes déconnecté.");
+        });
+    }
+
+    /* --- Branchements ---------------------------------------------- */
+    if (loginBtn) { loginBtn.addEventListener("click", demarrerConnexion); }
+    window.addEventListener("message", surMessage);
+
+    if (deconnexionBtn) { deconnexionBtn.addEventListener("click", deconnexion); }
+
+    if (libSelect) {
+        libSelect.addEventListener("change", function () {
+            etat.lib = libSelect.value;
+            etat.collectionActive = "all";
+            etat.selectedCollectionObj = null;
+            etat.start = 0;
+            etat.q = "";
+            if (rechercheEl) { rechercheEl.value = ""; }
+            etat.detail = null;
+            etat.creation = null;
+            montrer(detailEl, false);
+            montrer(creationEl, false);
+            montrer(collectionFormEl, false);
+            erreurEffacer();
+            messageCollections("");
+            chargerCollections().then(function () { return chargerItems(); });
+        });
+    }
+
+    if (nouvelleCollectionBtn) {
+        nouvelleCollectionBtn.addEventListener("click", ouvrirFormNouvelleCollection);
+    }
+    if (renommerCollectionBtn) {
+        renommerCollectionBtn.addEventListener("click", ouvrirFormRenommerCollection);
+    }
+    if (ajouterItemBtn) { ajouterItemBtn.addEventListener("click", ouvrirCreation); }
+    if (ongletBiblio) { ongletBiblio.addEventListener("click", afficherVueBiblio); }
+    if (ongletActivite) { ongletActivite.addEventListener("click", afficherActivite); }
+
+    if (precBtn) {
+        precBtn.addEventListener("click", function () {
+            if (etat.start <= 0) { return; }
+            etat.start = Math.max(0, etat.start - PAR_PAGE);
+            chargerItems();
+        });
+    }
+    if (suivBtn) {
+        suivBtn.addEventListener("click", function () {
+            if (!etat.hasMore) { return; }
+            etat.start += PAR_PAGE;
+            chargerItems();
+        });
+    }
+    if (rechercheEl) {
+        rechercheEl.addEventListener("input", function () {
+            window.clearTimeout(etat.rechercheTimer);
+            etat.rechercheTimer = window.setTimeout(function () {
+                etat.q = rechercheEl.value.trim();
+                etat.start = 0;
+                chargerItems();
+            }, 350);
+        });
+    }
+
+    /* --- Démarrage ------------------------------------------------- */
+    (function demarrer() {
+        var session = lireSession();
+        if (session) {
+            etat.session = session;
+            chargerTableauDeBord();
+        } else {
+            afficherConnexion();
+        }
+    }());
+}());

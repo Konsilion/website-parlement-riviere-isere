@@ -18,6 +18,7 @@ nav:
         - Actualités : pages/documentation/actualites.md
         - Agendas : pages/documentation/agendas.md
         - Annuaire : pages/documentation/collectifs.md
+        - Bibliothèque Plus : pages/documentation/bibliotheque-plus.md
     - Contact : pages/contact.md
 
 site_name: Parlement de la rivière Isère
@@ -86,6 +87,7 @@ extra_css:
   - stylesheets/bibliotheque.css?v=20261216e
   - stylesheets/collectifs.css?v=20261216e
   - stylesheets/agendas.css?v=20261216h
+  - stylesheets/bibliotheque-plus.css?v=20261218a
 
 extra_javascript:
   - javascripts/grille.js?v=20261216e
@@ -95,5 +97,6 @@ extra_javascript:
   - javascripts/collectifs.js?v=20261216e
   - javascripts/agendas.js?v=20261216i
   - javascripts/embed.js?v=20261216e
+  - javascripts/bibliotheque-plus.js?v=20261218a
 
 copyright: Un site web développé avec ❤ par Nicolas Brémond pour le Collectif du Parlement de la rivière Isère. Made with <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank">Material for MkDocs Insiders</a>
