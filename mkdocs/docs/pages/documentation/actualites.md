@@ -75,6 +75,44 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
+      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Séjour intergé 2027</span>
+      <span class="actus-texte">Pour les prochaines vacances d'hiver, les accueils de loisirs de Saint-Marcellin Vercors Isère communauté propose un séjour à la montagne "intergé". Un séjour "intergé" mêle plusieurs générations, de 7 à…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/une-serie-de-car-jackings-a-quelques-heures-d-intervalle-une-seule-et-meme-equipe-de-malfaiteurs-a-la-manoeuvre" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8555CD2F-E95D-45DB-88AF-A594846F7E47/NW_listB/une-serie-de-car-jackings-a-quelques-heures-d-intervalle-une-seule-et-meme-equipe-de-malfaiteurs-a-la-manoeuvre-1797587178.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Une série de car-jackings à quelques heures d'intervalle : une seule et même équipe de malfaiteurs à la manœuvre ?</span>
+      <span class="actus-texte">Si les éléments d'enquête ne permettent pas pour le moment d'établir que cet enchaînement de faits est à l'actif d'une même équipe, tout semble le croire.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/le-gf38-entre-dans-l-univers-des-stickers-panini" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -100,25 +138,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-site.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Livret d’accompagnement du sentier thématique « faune » au parc Hubert Dubedout</span>
       <span class="actus-texte">Ce livret s’inscrit dans un projet plus global de renouvellement de l’arboretum du parc Hubert Dubedout (site géré par Grenoble-Alpes-Métropole). En effet, sur l’année scolaire 2022-2023, une centaine…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
-      <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Séjour intergé 2027</span>
-      <span class="actus-texte">Pour les prochaines vacances d'hiver, les accueils de loisirs de Saint-Marcellin Vercors Isère communauté propose un séjour à la montagne "intergé". Un séjour "intergé" mêle plusieurs générations, de 7 à…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -499,25 +518,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FE2CD037-2E3F-4523-A36F-4A42984D05C8/NW_listB/interceptes-a-bourgoin-jallieu-quatre-adolescents-sement-la-pagaille-au-volant-d-une-voiture-volee-a-romans-1797540315.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Faits divers. Interceptés à Bourgoin-Jallieu, quatre adolescents sèment la pagaille au volant d’une voiture volée à Romans</span>
       <span class="actus-texte">Le périple des quatre adolescents a été suivi en temps réel, grâce à l’intervention de plusieurs automobilistes.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C588CD4-8E1D-4DE3-A264-32D8A71A0F2A/NW_listB/hausse-des-prix-des-ter-en-janvier-le-president-fabrice-pannekoucke-assume-et-explique-1797538996.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. Hausse des prix des TER en janvier : le président Fabrice Pannekoucke assume et explique</span>
-      <span class="actus-texte">Les prix des voyages en TER et en cars régionaux augmenteront sensiblement en Auvergne-Rhône-Alpes au 1er janvier prochain. Et il en a été beaucoup question ce jeudi, lors du premier jour de l’assemblée…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
