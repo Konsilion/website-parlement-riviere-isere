@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/ferme-administrativement-le-boris-bistro-va-rouvrir-plus-tot-que-prevu" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D1683D7-876E-408B-8C36-29620914B52C/NW_listB/ferme-administrativement-le-boris-bistro-va-rouvrir-plus-tot-que-prevu-1797599122.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les Deux-Alpes. Fermé administrativement, le Boris bistro va rouvrir plus tôt que prévu</span>
+      <span class="actus-texte">Alors qu’il devait rester fermé jusqu’à début janvier , pour avoir dépassé à quatre reprises en 2026 son heure de fermeture légale, le Boris bistro va reprendre son activité dès le 23 décembre.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57734939-4FFA-4E8A-BAF4-8C20B5B1808F/NW_listB/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines-1797593704.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -499,25 +518,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/23927FBB-E173-4235-836B-D28FEB0D255A/NW_listB/rassemblements-sauvages-blocages-vers-un-samedi-de-tous-les-dangers-1797540705.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Métropole de Grenoble. Rassemblements sauvages, blocages : vers un samedi de tous les dangers ?</span>
       <span class="actus-texte">En marge de la manifestation inter-luttes prévue ce samedi 19 décembre à 14 heures à Grenoble, de nombreux appels à des blocages routiers et à des manifestations non déclarées dans le centre-ville ont…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/walibi-rhone-alpes-ouvre-sa-saison-de-noel-ce-samedi-19-decembre" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/19656C5E-0393-4EFE-AA45-3FA49E5410B0/NW_listB/walibi-rhone-alpes-ouvre-sa-saison-de-noel-ce-samedi-19-decembre-1797532948.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Walibi Rhône-Alpes ouvre sa saison de Noël ce samedi 19 décembre</span>
-      <span class="actus-texte">Walibi Rhône-Alpes lance sa saison de Noël avec la cinquième édition de Merry ChristWAAAs, du 19 décembre au 3 janvier prochain, aux Avenières-Veyrins-Thuellin. Le programme réunit 29 attractions, des…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
