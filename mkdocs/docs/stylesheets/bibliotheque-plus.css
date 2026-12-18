@@ -12,6 +12,14 @@
     margin-top: 0;
 }
 
+/* En mode embarqué (iframe WordPress), la marge basse de 40 px héritée de
+   .actus (actualites.css) dépasse du dernier enfant mesuré par embed.js :
+   la page annonçait 40 px de moins que sa hauteur réelle, d'où une barre
+   de défilement dans l'iframe. On l'annule dans le cadre seulement. */
+.ksln-embed .biblio-plus {
+    margin-bottom: 0;
+}
+
 /* --- Marque : logo Zotero en haut à gauche ---------------------- */
 /* Le titre h1 de la page mkdocs n'est pas affiché : l'application
    commence la page (règle limitée à cette page par :has). */
