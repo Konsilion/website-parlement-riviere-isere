@@ -94,6 +94,44 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/dates-de-collecte-des-ordures-menageres-noel-et-nouvel-an-2026-2027/" target="_blank" rel="noopener">
+      <span class="actus-tag src-3">CC Bièvre Est</span>
+      <img class="actus-vignette" src="https://www.bievre-est.fr/wp-content/uploads/2026/12/Calendrier_Bevenais-1024x722.png" alt="" data-defaut="/media/sources/cc-bievre-est.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Dates de collecte des ordures ménagères Noël et Nouvel An 2026-2027</span>
+      <span class="actus-texte">À l’approche des fêtes de fin d’année, nous souhaitons vous informer des changements concernant la collecte des ordures ménagères. En raison des jours fériés de Noël et du Nouvel An, qui tombent…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2023/06/30/materiel-de-ski-vaut-il-mieux-louer-ou-acheter" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A59FD62-E91F-473C-BD6A-F8E590A26D21/NW_listB/location-ou-achat-de-materiel-de-ski-cette-regle-des-trois-semaines-par-an-peut-vous-aider-a-faire-le-bon-choix-1687787140.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Location ou achat de matériel de ski : cette règle des trois semaines par an peut vous aider à faire le bon choix</span>
+      <span class="actus-texte">Location ou achat ? Découvrez comment choisir votre matériel de ski selon votre pratique, votre budget et le nombre de semaines skiées chaque hiver.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/je-me-sentais-coupable" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -437,30 +475,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-cessieu-fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/hausse-des-prix-des-ter-en-janvier-pannekoucke-assume-et-explique" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FB3CECB5-28A9-4F04-AD30-654CB9AC61E4/NW_listB/fracasse-a-coups-de-pied-de-biche-et-de-matraque-trois-hommes-deferes-1797548872.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Cessieu. Fracassé à coups de pied-de-biche et de matraque : trois hommes déférés</span>
-      <span class="actus-texte">Trois jeunes gens ont été déférés, mercredi 16 décembre, pour avoir passé à tabac et dépouillé un jeune homme sur un parking, à Cessieu, dans la soirée du 13 août dernier.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/17/isere-dizimieu-le-loup-de-dizimieu-va-finalement-etre-transfere-dans-un-nouveau-centre" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C27724F8-0D21-47C2-808E-2C64E6E7F558/NW_listB/le-loup-de-dizimieu-va-finalement-etre-transfere-dans-un-nouveau-centre-1797545707.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Nord-Isère. Le loup de Dizimieu va finalement être transféré dans un nouveau centre</span>
-      <span class="actus-texte">Après une journée de polémique, les services de l’État ont annoncé que le loup qui devait être relâché en Nord-Isère ne le sera finalement pas. Explications.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C588CD4-8E1D-4DE3-A264-32D8A71A0F2A/NW_listB/hausse-des-prix-des-ter-en-janvier-le-president-fabrice-pannekoucke-assume-et-explique-1797538996.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Hausse des prix des TER en janvier : le président Fabrice Pannekoucke assume et explique</span>
+      <span class="actus-texte">Les prix des voyages en TER et en cars régionaux augmenteront sensiblement en Auvergne-Rhône-Alpes au 1er janvier prochain. Et il en a été beaucoup question ce jeudi, lors du premier jour de l’assemblée…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -4262,25 +4281,6 @@ hide:
       <span class="actus-titre">Atelier facturation électronique</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">9 septembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-09-07">
-    <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/ticket-culture-2026/" target="_blank" rel="noopener">
-      <span class="actus-tag src-3">CC Bièvre Est</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-bievre-est.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Ticket Culture 2026</span>
-      <span class="actus-texte">Le festival Ticket culture approche à grands pas ! La billetterie du Ticket culture ouvrira le samedi 3 octobre en ligne et sur place à partir de 14h à la médiathèque La Fée verte. Pour bien débuter ce…</span>
-      <span class="actus-pied"><span class="actus-date">7 septembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
