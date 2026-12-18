@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/837C54B2-5FF4-4388-B255-785F179EE0C4/NW_listB/ouvrir-son-cerveau-son-coeur-a-d-autres-manieres-d-adresser-le-probleme-delfina-munoz-(cea)-a-recu-le-prix-becquerel-1797598133.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Énergie. « Ouvrir son cerveau, son cœur à d’autres manières d’adresser le problème » : Delfina Muñoz (CEA) a reçu le prix Becquerel</span>
+      <span class="actus-texte">Chercheuse et directrice de recherche au CEA dans les technologies photovoltaïques, Delfina Muñoz a vu ses travaux récompensés par le prix Becquerel. Elle est la 4 e femme à recevoir cette distinction…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
@@ -537,25 +556,6 @@ hide:
       <img class="actus-vignette" src="https://www.bievre-est.fr/wp-content/uploads/2026/12/Calendrier_Bevenais-1024x722.png" alt="" data-defaut="/media/sources/cc-bievre-est.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Dates de collecte des ordures ménagères Noël et Nouvel An 2026-2027</span>
       <span class="actus-texte">À l’approche des fêtes de fin d’année, nous souhaitons vous informer des changements concernant la collecte des ordures ménagères. En raison des jours fériés de Noël et du Nouvel An, qui tombent…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2023/06/30/materiel-de-ski-vaut-il-mieux-louer-ou-acheter" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3A59FD62-E91F-473C-BD6A-F8E590A26D21/NW_listB/location-ou-achat-de-materiel-de-ski-cette-regle-des-trois-semaines-par-an-peut-vous-aider-a-faire-le-bon-choix-1687787140.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Location ou achat de matériel de ski : cette règle des trois semaines par an peut vous aider à faire le bon choix</span>
-      <span class="actus-texte">Location ou achat ? Découvrez comment choisir votre matériel de ski selon votre pratique, votre budget et le nombre de semaines skiées chaque hiver.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
