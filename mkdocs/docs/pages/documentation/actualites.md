@@ -95,6 +95,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/a-grenoble-ce-qui-m-a-surtout-frappe-c-est-la-structuration-de-la-criminalite-organisee-a-l-heure-de-son-depart-le-patron-de-la-police-iseroise-dresse-le-bilan" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/51D00A4A-83F2-4208-AEB8-189CC753A171/NW_listB/a-grenoble-ce-qui-m-a-surtout-frappe-c-est-la-structuration-de-la-criminalite-organisee-le-patron-de-la-police-iseroise-dresse-le-bilan-1797608674.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « À Grenoble, ce qui m’a surtout frappé, c’est la structuration de la criminalité organisée » : le patron de la police iséroise dresse le bilan</span>
+      <span class="actus-texte">Nommé inspecteur général, Jérôme Chappa va prendre la direction interdépartementale de la police nationale (DIPN) du Rhône à partir de ce lundi 21 décembre. Avant son départ pour Lyon, il revient sur ses…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/porte-de-l-isere-malgre-l-impact-du-nouveau-budget-de-l-etat-la-capi-a-vote-le-sien" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6547B2AD-B05E-4EF5-A293-E7794F4DCBB7/NW_listB/malgre-l-impact-du-nouveau-budget-de-l-etat-la-capi-a-vote-le-sien-1797607569.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Porte de l’Isère. Malgré l’impact du nouveau budget de l’État, la Capi a voté le sien</span>
+      <span class="actus-texte">Le conseil communautaire de la Capi se réunissait pour la dernière fois de l’année civile ce jeudi 17 décembre. Le budget 2027 était encore une fois au centre de toutes les attentions et a livré ses…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/18/puces-et-ia-dans-les-poubelles-le-recours-rejete-par-la-justice" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/91C25DC8-6E79-472B-9C85-6CAAC40997A9/NW_listB/puces-et-ia-dans-les-poubelles-le-recours-rejete-par-la-justice-1797607142.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -270,7 +308,7 @@ hide:
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57734939-4FFA-4E8A-BAF4-8C20B5B1808F/NW_listB/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines-1797593704.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. “Contre la répression policière intolérable du mouvement social et lycéen”, Extinction Rebellion peint en “rouge sang” des fontaines</span>
-      <span class="actus-texte">Les activités d’Extinction Rebellion ont, dans la nuit de jeudi à vendredi, mené une action dans le centre-ville de Grenoble en peignant en “rouge sang” trois fontaines pour dénoncer “la répression…</span>
+      <span class="actus-texte">Les activitistes d’Extinction Rebellion ont, dans la nuit de jeudi à vendredi, mené une action dans le centre-ville de Grenoble en peignant en “rouge sang” trois fontaines pour dénoncer “la répression…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -531,50 +569,12 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/je-me-sentais-coupable" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5E4BCF75-8A6A-420E-A1AB-507C441523AA/NW_listB/au-coeur-de-la-saison-de-la-tronche-meylan-avec-tilise-boisseron-la-saison-d-apres-est-toujours-plus-difficile-1797546933.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Basket-ball - Wonderligue. Au coeur de la saison de La Tronche/Meylan avec Tilise Boisseron : « La saison d’après est toujours plus difficile »</span>
-      <span class="actus-texte">Pour la première fois dans l’histoire du basket isérois, une équipe va disputer une saison de Boulangère Wonderligue, le plus haut niveau du basket féminin français. De septembre 2026 au printemps 2027, le…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/d%C3%A9couvrez-le-programme-dactivados-pour-janvier-et-f%C3%A9vrier-2027/" target="_blank" rel="noopener">
       <span class="actus-tag src-6">CC du Massif du Vercors</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Découvrez le programme d'Activ'ados pour janvier et février 2027</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/18/connaissez-vous-le-cocktail-comme-en-isere" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AB63FD8E-F1BF-483B-9AB5-AB874BBBD98E/NW_listB/connaissez-vous-le-cocktail-comme-en-isere-1797580039.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">A Table. Connaissez-vous le cocktail « Comme en Isère » ?</span>
-      <span class="actus-texte">1) Remplir entièrement un verre de type « Old Fashioned » de glaçons en cubes.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
