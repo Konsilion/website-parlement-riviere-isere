@@ -76,9 +76,28 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-l-impregnation-du-loup-a-l-homme-est-anterieure-a-son-arrivee-polemique-autour-du-loup-de-dizimieu-le-directeur-du-centre-replique" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D0CEE758-3F0C-4E92-B7E4-9CFBB82A981E/NW_listB/polemique-autour-du-loup-de-dizimieu-le-directeur-du-centre-replique-l-impregnation-du-loup-a-l-homme-est-anterieure-a-son-arrivee-1797621599.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Polémique autour du loup de Dizimieu, le directeur du centre réplique : « L’imprégnation du loup à l’homme est antérieure à son arrivée »</span>
+      <span class="actus-texte">Après trois semaines de soins à L’Hirondelle dans le Rhône, le loup capturé à Dizimieu devait être relâché. Mais ce jeudi 17 décembre, la préfecture de l’Isère a changé d’avis, en raison selon elle de…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/isere-echirolles-c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0163D911-1FFC-4590-9AFB-3D91A766826D/NW_listB/c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface-1797620991.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0163D911-1FFC-4590-9AFB-3D91A766826D/NW_listB/c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface-1797621583.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « C’est tellement inattendu et original » : un concert de gospel au milieu des allées d’une grande surface</span>
       <span class="actus-texte">Moment insolite ce vendredi 18 décembre quand une soixantaine de chanteurs de gospel s’est mise à chanter au milieu des rayons de Carrefour Grand’Place à Échirolles. Une scène a été installée au coin des…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -380,6 +399,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAE28584-0C1C-4BB8-8309-2876E284F1CC/NW_listB/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants-1797613592.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Violences sexistes et sexuelles : un questionnaire inadapté pour libérer la parole des enfants ?</span>
+      <span class="actus-texte">Dans une tribune commune, le Planning familial de l’Isère et plusieurs organisations alertent sur les limites d’un questionnaire sur les violences sexistes et sexuelles (VSS) distribué en classe et…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/99B30CE1-EF11-4600-BD9A-CCB0F821135D/NW_listB/c-est-une-reduction-des-services-publics-fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants-1797618222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -399,28 +437,9 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/apres-une-annee-noire-sur-les-routes-les-gendarmes-rappellent-l-obligation-des-equipements-speciaux-en-montagne" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0B1F4972-78BA-4A76-A603-DD249699CCB6/NW_listB/apres-une-annee-noire-sur-les-routes-les-gendarmes-rappellent-l-obligation-des-equipements-speciaux-en-montagne-1797613052.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Oisans. Après une année noire sur les routes, les gendarmes rappellent l’obligation des équipements spéciaux en montagne</span>
-      <span class="actus-texte">Une opération de contrôle a été menée, en cette veille de vacances de fin d’année sur la RD 1091 au Péage-de-Vizille, pour sensibiliser les usagers de la route des stations à la nécessité de disposer des…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/18/isere-250-pneus-abandonnes-en-pleine-nature-un-nouveau-depot-sauvage-a-cessieu" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41B2B537-3520-4C46-9B3B-7BE918548785/NW_listB/250-pneus-abandonnes-en-pleine-nature-un-nouveau-depot-sauvage-a-cessieu-1797612504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/41B2B537-3520-4C46-9B3B-7BE918548785/NW_listB/250-pneus-abandonnes-en-pleine-nature-un-nouveau-depot-sauvage-a-cessieu-1797622208.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. 250 pneus abandonnés en pleine nature : un nouveau dépôt sauvage à Cessieu</span>
       <span class="actus-texte">La municipalité de Cessieu a été récemment avisée d’un dépôt sauvage dans la commune.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Fermetures pendant les congés des fin d'années</span>
       <span class="actus-texte">Pour la fin de l'année, une partie des services intercommunaux font une courte pause pour mieux vous retrouver à partir du 4 janvier 2027. Agences de l'eau Fermetures anticipées à 16h, les jeudis 24 et 31…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/a-grenoble-ce-qui-m-a-surtout-frappe-c-est-la-structuration-de-la-criminalite-organisee-a-l-heure-de-son-depart-le-patron-de-la-police-iseroise-dresse-le-bilan" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/51D00A4A-83F2-4208-AEB8-189CC753A171/NW_listB/a-grenoble-ce-qui-m-a-surtout-frappe-c-est-la-structuration-de-la-criminalite-organisee-le-patron-de-la-police-iseroise-dresse-le-bilan-1797608674.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « À Grenoble, ce qui m’a surtout frappé, c’est la structuration de la criminalité organisée » : le patron de la police iséroise dresse le bilan</span>
-      <span class="actus-texte">Nommé inspecteur général, Jérôme Chappa va prendre la direction interdépartementale de la police nationale (DIPN) du Rhône à partir de ce lundi 21 décembre. Avant son départ pour Lyon, il revient sur ses…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
