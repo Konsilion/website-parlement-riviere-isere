@@ -75,6 +75,63 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-saint-savin-gendarmerie-le-chef-d-escadron-jeremy-wattre-officiellement-installe" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/294B44E5-6D9A-43AB-9AC3-2A3F2C61A161/NW_listB/gendarmerie-le-chef-d-escadron-jeremy-wattre-officiellement-installe-1797603381.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Savin. Gendarmerie : le chef d’escadron Jérémy Wattré officiellement installé</span>
+      <span class="actus-texte">La prise de commandement du nouveau commandant de la compagnie de Bourgoin-Jallieu s’est déroulée, pour la première fois de l’histoire, à l’extérieur de la caserne. Et la commune de Saint-Savin a été…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/l-avenir-du-teleski-au-menu-du-dernier-conseil-municipal-de-l-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5238DF90-A6F4-44A1-94C2-FE5B5A936F4C/NW_listB/l-avenir-du-teleski-au-menu-du-dernier-conseil-municipal-de-l-annee-1797603866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Nizier-du-Moucherotte. L’avenir du téléski au menu du dernier conseil municipal de l’année</span>
+      <span class="actus-texte">À Saint-Nizier-du-Moucherotte, le dernier conseil municipal de l’année avait lieu lundi 14 décembre. Parmi les décisions prises lors de la séance, l’ouverture du téléski a été suspendue pour la saison à…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20034F57-DC62-485B-B6D0-862B838CA22C/NW_listB/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse-1797603386.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Nadir Megdoud, joueur du FCG, exerce son droit de réponse</span>
+      <span class="actus-texte">À la suite de notre article “L’ailier du FC Grenoble Nadir Megdoud, suspecté d’avoir eu recours à une prostituée mineure”, l’avocate de M. Megdoud, Alice Berthet, a souhaité réagir à l’occasion d’un droit…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/le-comite-de-concertation-du-bassin-versant-de-lisere-reuni-pour-la-deuxieme-fois/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">EPTB Isère</span>
@@ -518,63 +575,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C7B04828-96D4-4C15-B320-7A94CACA7E37/NW_listB/traitement-contre-la-grippe-ais-biotech-soutenue-pour-faire-avancer-son-candidat-medicament-1797514180.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Traitement contre la grippe : AIS Biotech soutenue pour faire avancer son candidat-médicament</span>
       <span class="actus-texte">Née en 2023, l’entreprise grenobloise AIS Biotech s’apprête à franchir une étape importante pour démontrer la faisabilité et l’efficacité de son candidat-médicament, le Glycoflu, un spray nasal destiné à…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F110337-05B8-4689-AA4F-0A0455063A61/NW_listB/tous-les-candidats-sont-deconnectes-savent-ils-seulement-comment-vivent-les-francais-1797530120.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Jean-Marc, 41 ans. « Tous les candidats sont déconnectés. Savent-ils seulement comment vivent les Français ? »</span>
-      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/sur-une-serie-negative-en-championnat-et-elimines-de-la-coupe-de-france-les-bruleurs-de-loups-en-quete-de-rebond-a-angers" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86AF0EEF-1C26-4548-AEEA-D415E9C93E01/NW_listB/sur-une-serie-negative-en-championnat-et-elimine-de-la-coupe-de-france-grenoble-en-quete-de-rebond-a-angers-1797546931.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Sur une série négative en championnat et éliminé de la Coupe de France, Grenoble en quête de rebond à Angers</span>
-      <span class="actus-texte">Ce vendredi, les Brûleurs de loups se déplacent sur la glace des Ducs d’Angers. Éliminés de la Coupe de France mardi soir (1-2, tab), les Grenoblois ont la nécessité de répondre sur la glace. Parce qu’en…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/isere-grenoble-rassemblements-sauvages-blocages-vers-un-samedi-de-tous-les-dangers" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/23927FBB-E173-4235-836B-D28FEB0D255A/NW_listB/rassemblements-sauvages-blocages-vers-un-samedi-de-tous-les-dangers-1797540705.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. Rassemblements sauvages, blocages : vers un samedi de tous les dangers ?</span>
-      <span class="actus-texte">En marge de la manifestation inter-luttes prévue ce samedi 19 décembre à 14 heures à Grenoble, de nombreux appels à des blocages routiers et à des manifestations non déclarées dans le centre-ville ont…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
