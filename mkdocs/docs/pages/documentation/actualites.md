@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/videos/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-3flpzq5" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/312F0950-9188-4CF4-B945-DB67E23A3AEE/NW_listB/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-1797615858.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vidéo. $content.TitleNoTags</span>
+      <span class="actus-texte">Plusieurs commerçants du centre-ville de Grenoble avouent leur crainte avant la manifestation de samedi 19 décembre et, plus particulièrement, les différents appels au pillage sur les réseaux sociaux. Deux…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/climat-des-decisions-prisent-par-la-majorite-interrogent-l-opposition" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0A3DB1D9-DAA9-4820-B193-FCCF91C26523/NW_listB/climat-des-decisions-prisent-par-la-majorite-interrogent-l-opposition-1797615461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Égrève. Climat : des décisions prisent par la majorité interrogent l’opposition</span>
+      <span class="actus-texte">L’installation de stores de protection solaire sur l'ensemble des ouvertures vitrées de la crèche du Néron a fait réagir l’opposition, lors du conseil municipal, mercredi 16 décembre. Et a questionné la…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/pvbc-un-dernier-defi-a-nice" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A22CBEC9-F0C0-4FD5-8C73-276AF2C9033B/NW_listB/sur-une-serie-de-huit-victoires-en-championnat-voiron-a-un-dernier-defi-a-relever-a-nice-1797612185.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -325,7 +363,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1133B48A-6239-41B3-A223-A7D62A7B8C21/NW_listB/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet-1797611202.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1133B48A-6239-41B3-A223-A7D62A7B8C21/NW_listB/centre-de-loisirs-a-l-ecole-debelle-la-municipalite-remanie-le-projet-1797615253.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voreppe. Centre de loisirs à l’école Debelle : la municipalité remanie le projet</span>
       <span class="actus-texte">L’aménagement du centre de loisirs sans hébergement au sein de l’école élémentaire Debelle, lancé par l’ancienne majorité voreppine, verra bien le jour. Mais le projet a été remanié par souci d’économies…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -385,44 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/51D00A4A-83F2-4208-AEB8-189CC753A171/NW_listB/a-grenoble-ce-qui-m-a-surtout-frappe-c-est-la-structuration-de-la-criminalite-organisee-le-patron-de-la-police-iseroise-dresse-le-bilan-1797608674.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « À Grenoble, ce qui m’a surtout frappé, c’est la structuration de la criminalité organisée » : le patron de la police iséroise dresse le bilan</span>
       <span class="actus-texte">Nommé inspecteur général, Jérôme Chappa va prendre la direction interdépartementale de la police nationale (DIPN) du Rhône à partir de ce lundi 21 décembre. Avant son départ pour Lyon, il revient sur ses…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/porte-de-l-isere-malgre-l-impact-du-nouveau-budget-de-l-etat-la-capi-a-vote-le-sien" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6547B2AD-B05E-4EF5-A293-E7794F4DCBB7/NW_listB/malgre-l-impact-du-nouveau-budget-de-l-etat-la-capi-a-vote-le-sien-1797607569.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Porte de l’Isère. Malgré l’impact du nouveau budget de l’État, la Capi a voté le sien</span>
-      <span class="actus-texte">Le conseil communautaire de la Capi se réunissait pour la dernière fois de l’année civile ce jeudi 17 décembre. Le budget 2027 était encore une fois au centre de toutes les attentions et a livré ses…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/18/puces-et-ia-dans-les-poubelles-le-recours-rejete-par-la-justice" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/91C25DC8-6E79-472B-9C85-6CAAC40997A9/NW_listB/puces-et-ia-dans-les-poubelles-le-recours-rejete-par-la-justice-1797607142.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pays voironnais. Puces et IA dans les poubelles : le recours rejeté par la justice</span>
-      <span class="actus-texte">Le tribunal administratif de Grenoble a rejeté la requête déposée par un habitant du Pays voironnais contre le projet de la communauté d’agglomération de traitement des déchets par un système…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
