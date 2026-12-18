@@ -95,6 +95,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-le-programme-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Le programme du week-end</span>
+      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/une-serie-de-car-jackings-a-quelques-heures-d-intervalle-une-seule-et-meme-equipe-de-malfaiteurs-a-la-manoeuvre" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8555CD2F-E95D-45DB-88AF-A594846F7E47/NW_listB/une-serie-de-car-jackings-a-quelques-heures-d-intervalle-une-seule-et-meme-equipe-de-malfaiteurs-a-la-manoeuvre-1797587178.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6AB3E17B-AA47-4EF1-8241-DEEFD70768BD/NW_listB/on-est-tombe-un-peu-dans-le-panneau-trop-indiscipline-le-fcg-termine-l-annee-par-une-defaite-a-dax-1797545461.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. « On est tombé un peu dans le panneau » : trop indiscipliné, le FCG termine l'année par une défaite à Dax</span>
       <span class="actus-texte">Beaucoup trop indiscipliné, Grenoble s'est incliné 24-17 ce vendredi à Dax, dans le cadre de la 15e journée de Pro D2. Les Grenoblois ont joué en infériorité dès la 13e minute après un carton rouge reçu…</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/le-fcg-a-eu-trop-de-manques" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32A41FE0-326E-403B-A654-FBACCF8D5B0D/NW_listB/un-mauvais-depart-et-une-fin-insuffisante-comment-le-fcg-a-laisse-passer-sa-chance-a-dax-1797546545.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Un mauvais départ et une fin insuffisante : comment le FCG a laissé passer sa chance à Dax</span>
-      <span class="actus-texte">Beaucoup trop indiscipliné et pas assez réaliste, le FC Grenoble a laissé passer sa chance, jeudi à Dax (24-17). Il termine l’année 2026 sur une défaite et sans bonus, pourtant mérité.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1083,11 +1083,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -1102,11 +1102,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
