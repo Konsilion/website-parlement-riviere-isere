@@ -95,11 +95,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/sur-une-serie-negative-en-championnat-et-elimines-de-la-coupe-de-france-les-bruleurs-de-loups-en-quete-de-rebond-a-angers" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86AF0EEF-1C26-4548-AEEA-D415E9C93E01/NW_listB/sur-une-serie-negative-en-championnat-et-elimine-de-la-coupe-de-france-grenoble-en-quete-de-rebond-a-angers-1797546931.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Sur une série négative en championnat et éliminé de la Coupe de France, Grenoble en quête de rebond à Angers</span>
-      <span class="actus-texte">Ce vendredi, les Brûleurs de loups se déplacent sur la glace des Ducs d’Angers. Éliminés de la Coupe de France mardi soir (1-2, tab), les Grenoblois ont la nécessité de répondre sur la glace. Parce qu’en…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F110337-05B8-4689-AA4F-0A0455063A61/NW_listB/tous-les-candidats-sont-deconnectes-savent-ils-seulement-comment-vivent-les-francais-1797530120.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Jean-Marc, 41 ans. « Tous les candidats sont déconnectés. Savent-ils seulement comment vivent les Français ? »</span>
+      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -114,11 +114,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/17/jean-marc-41-ans-pourquoi-est-on-autant-divises" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/sur-une-serie-negative-en-championnat-et-elimines-de-la-coupe-de-france-les-bruleurs-de-loups-en-quete-de-rebond-a-angers" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9F110337-05B8-4689-AA4F-0A0455063A61/NW_listB/tous-les-candidats-sont-deconnectes-savent-ils-seulement-comment-vivent-les-francais-1797530120.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Jean-Marc, 41 ans. « Tous les candidats sont déconnectés. Savent-ils seulement comment vivent les Français ? »</span>
-      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, rencontre avec Jean-Marc Dejean à Grenoble, où son grand frère Lilian, agent municipal, a été tué par balle en 2024. On a bien sûr parlé de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86AF0EEF-1C26-4548-AEEA-D415E9C93E01/NW_listB/sur-une-serie-negative-en-championnat-et-elimine-de-la-coupe-de-france-grenoble-en-quete-de-rebond-a-angers-1797546931.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Sur une série négative en championnat et éliminé de la Coupe de France, Grenoble en quête de rebond à Angers</span>
+      <span class="actus-texte">Ce vendredi, les Brûleurs de loups se déplacent sur la glace des Ducs d’Angers. Éliminés de la Coupe de France mardi soir (1-2, tab), les Grenoblois ont la nécessité de répondre sur la glace. Parce qu’en…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -380,11 +380,30 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/17/isere-grenoble-deux-manifestations-declarees-le-19-decembre-la-prefete-prend-plusieurs-arretes-d-interdiction" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/17/retraites-joute-entre-daragon-(lr)-et-kotarac-(rn)" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/328D3125-E3DE-42C3-B3BD-019D592B9357/NW_listB/deux-manifestations-declarees-le-19-decembre-la-prefete-prend-plusieurs-arretes-d-interdiction-1797238982.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Deux manifestations déclarées le 19 décembre, la préfète prend plusieurs arrêtés d’interdiction</span>
-      <span class="actus-texte">Deux manifestations ont été déclarées en préfecture pour la journée de ce samedi 19 décembre.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CFA7028F-530C-4713-88BF-E2057D887CA5/NW_listB/avec-vous-on-n-est-pas-a-une-hypocrisie-pres-passe-d-armes-sur-les-retraites-entre-nicolas-daragon-(lr)-et-andrea-kotarac-(rn)-1797536463.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Région Auvergne-Rhône-Alpes. « Avec vous, on n’est pas à une hypocrisie près » : passe d'armes sur les retraités entre Nicolas Daragon (LR) et Andréa Kotarac (RN)</span>
+      <span class="actus-texte">Petit “duel” ce jeudi entre le président du groupe RN Andréa Kotarac et le vice-président Nicolas Daragon (LR), lors de l’examen du budget 2027, à propos de la cohérence politique entre le national et le…</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/17/isere-grenoble-mobilisation-du-19-decembre-personne-ne-sait-ce-qu-il-va-se-passer" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3CAF9EAD-233E-43E3-BFC1-FF5511BED8E6/NW_listB/mobilisation-du-19-decembre-personne-ne-sait-ce-qu-il-va-se-passer-1797549860.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Mobilisation du 19 décembre : « Personne ne sait ce qu’il va se passer »</span>
+      <span class="actus-texte">En se baladant dans les rues de Grenoble, certaines façades sont taguées en rouge vif : “19/12”.</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -404,25 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4BE5F80-ECE8-4198-A688-8E4D8EB5BEA0/NW_listB/la-prefecture-renonce-pour-le-moment-a-relacher-un-loup-dans-le-nord-isere-1797534560.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Polémique. La préfecture renonce, pour le moment, à relâcher un loup dans le Nord-Isère</span>
       <span class="actus-texte">La préfecture de l’Isère vient d’annoncer qu’elle renonce, pour le moment à relâcher un loup en Nord-Isère, comme l’avait révélé, mercredi 16 décembre, Le Dauphiné Libéré.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/17/isere-l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/91EB92B5-C9EF-4031-B9EF-2498EFFD0C1B/NW_listB/l-isere-reste-dynamique-mais-grenoble-continue-sa-degringolade-1797531568.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Démographie. L'Isère reste dynamique mais Grenoble continue sa dégringolade</span>
-      <span class="actus-texte">Ils sont officiels et entreront en vigueur au 1er janvier 2027 : les données des populations de référence de l’Insee ont été dévoilées ce jeudi. On y apprend que l’Isère conserve sa place de 15e…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
