@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/le-hbc2e-veut-eviter-le-piege-vauclusien" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C1F703DB-5C05-426E-9131-E23FBE3083DF/NW_listB/ca-va-permettre-de-garder-les-filles-motivees-le-hbc2e-veut-eviter-le-piege-vauclusien-1797612919.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Handball - Coupe de France fédérale féminine. « Ça va permettre de garder les filles motivées » : le HBC2E veut éviter le piège vauclusien</span>
+      <span class="actus-texte">C’est un match piège qui attend les handballeuses du HBC Échirolles-Eybens (Nationale 1), en déplacement dans le Vaucluse pour défier Mazan/Sorgues (Nationale 2) lors du deuxième tour de Coupe de France…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-apres-les-polemiques-du-canon-francais-le-maire-de-charvieu-chavagneux-imagine-un-banquet-gaulois-obelix" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A43F49B-831A-4F2D-B6A5-E953BF73BFAE/NW_listB/apres-les-polemiques-du-canon-francais-le-maire-de-charvieu-chavagneux-imagine-un-banquet-gaulois-obelix-1797616643.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Après les polémiques du Canon français, le maire de Charvieu-Chavagneux imagine un « banquet gaulois Obélix »</span>
+      <span class="actus-texte">Alors que le Canon français tiendra ses premières agapes en Isère les 16 et 17 avril 2027 à Alpexpo à Grenoble, Gérard Dézempte, le maire de Charvieu-Chavagneux, réfléchit à organiser un banquet gaulois en…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/videos/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-3flpzq5" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/312F0950-9188-4CF4-B945-DB67E23A3AEE/NW_listB/les-commercants-en-ont-plein-le-c-grenoble-se-barricade-avant-les-risques-de-pillage-du-19-decembre-1797615858.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -436,25 +474,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20034F57-DC62-485B-B6D0-862B838CA22C/NW_listB/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse-1797603386.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Nadir Megdoud, joueur du FCG, exerce son droit de réponse</span>
-      <span class="actus-texte">À la suite de notre article “L’ailier du FC Grenoble Nadir Megdoud, suspecté d’avoir eu recours à une prostituée mineure”, l’avocate de M. Megdoud, Alice Berthet, a souhaité réagir à l’occasion d’un droit…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/le-comite-de-concertation-du-bassin-versant-de-lisere-reuni-pour-la-deuxieme-fois/" target="_blank" rel="noopener">
       <span class="actus-tag src-1">EPTB Isère</span>
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/vincent-plauchu-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Hommage à Vincent PLAUCHU</span>
       <span class="actus-texte">Triste nouvelle, Vincent PLAUCHU est décédé subitement début décembre.</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/ferme-administrativement-le-boris-bistro-va-rouvrir-plus-tot-que-prevu" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D1683D7-876E-408B-8C36-29620914B52C/NW_listB/ferme-administrativement-le-boris-bistro-va-rouvrir-plus-tot-que-prevu-1797599122.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Les Deux-Alpes. Fermé administrativement, le Boris bistro va rouvrir plus tôt que prévu</span>
-      <span class="actus-texte">Alors qu’il devait rester fermé jusqu’à début janvier , pour avoir dépassé à quatre reprises en 2026 son heure de fermeture légale, le Boris bistro va reprendre son activité dès le 23 décembre.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
