@@ -75,10 +75,29 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.eptb-isere.fr/le-comite-de-concertation-du-bassin-versant-de-lisere-reuni-pour-la-deuxieme-fois/" target="_blank" rel="noopener">
+      <span class="actus-tag src-1">EPTB Isère</span>
+      <img class="actus-vignette" src="https://www.eptb-isere.fr/wp-content/uploads/2026/12/comite_concertation_Isere_26_2-scaled.jpg" alt="" data-defaut="/media/sources/eptb-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le comité de concertation du bassin versant de l’Isère réuni pour la deuxième fois</span>
+      <span class="actus-texte">Le comité de concertation du bassin versant de l’Isère s’est réuni pour la deuxième fois mercredi 9 décembre, à l’Hôtel du Département de l’Isère. Environ trente structures issues des quatre départements…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/hommage-a-vincent-plauchu/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">FNE Isère</span>
-      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/vincent-plauchu-849x1200.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/12/vincent-plauchu-1.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Hommage à Vincent PLAUCHU</span>
       <span class="actus-texte">Triste nouvelle, Vincent PLAUCHU est décédé subitement début décembre.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -4775,25 +4794,6 @@ hide:
       <span class="actus-titre">La Déclaration des droits de la rivière Isère</span>
       <span class="actus-texte">Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</span>
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span><span class="actus-sous-tag">Communiqués</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="EPTB Isère" data-jour="2025-02-02">
-    <a class="actus-card-lien" href="https://www.eptb-isere.fr/installation-de-leptb-isere-le-21-janvier-2025/" target="_blank" rel="noopener">
-      <span class="actus-tag src-1">EPTB Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/eptb-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Installation de l’EPTB Isère le 21 janvier 2025</span>
-      <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
-      <span class="actus-pied"><span class="actus-date">2 février 2025</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
