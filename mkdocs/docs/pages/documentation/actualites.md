@@ -75,12 +75,69 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.fne-aura.org/publications/isere/livret-daccompagnement-du-sentier-thematique-faune-au-parc-hubert-dubedout/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">FNE Isère</span>
+      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/11/banniere-site.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Livret d’accompagnement du sentier thématique « faune » au parc Hubert Dubedout</span>
+      <span class="actus-texte">Ce livret s’inscrit dans un projet plus global de renouvellement de l’arboretum du parc Hubert Dubedout (site géré par Grenoble-Alpes-Métropole). En effet, sur l’année scolaire 2022-2023, une centaine…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Saint-Marcellin Vercors Isère Communauté</span>
       <img class="actus-vignette actus-vignette--defaut actus-vignette--sombre" src="/media/sources/saint-marcellin-vercors-isere-communaute.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Séjour intergé 2027</span>
       <span class="actus-texte">Pour les prochaines vacances d'hiver, les accueils de loisirs de Saint-Marcellin Vercors Isère communauté propose un séjour à la montagne "intergé". Un séjour "intergé" mêle plusieurs générations, de 7 à…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://vercors.org/fr/actualites/baisse-des-tarifs-cars-r%C3%A9gion/" target="_blank" rel="noopener">
+      <span class="actus-tag src-6">CC du Massif du Vercors</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Baisse des tarifs Cars Région</span>
+      <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/un-duel-aymoz-siao-him-fa-une-bataille-a-trois-pour-le-podium-pourquoi-le-championnat-de-france-s-annonce-serre-chez-les-hommes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9200C95B-5EEE-4738-8D14-D5192A9D00FE/NW_listB/un-duel-aymoz-siao-him-fa-une-bataille-a-trois-pour-le-podium-pourquoi-le-championnat-de-france-s-annonce-serre-chez-les-hommes-1797539346.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique. Un duel Aymoz - Siao Him Fa, une bataille à trois pour le podium : pourquoi le championnat de France s'annonce serré chez les hommes</span>
+      <span class="actus-texte">Les championnats de France ont débuté ce jeudi à Vaujany et se poursuivent jusqu’à samedi. Ce vendredi, les hommes se lancent dans la bataille. En raison des états de forme de chacun, la compétition…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -404,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/32A41FE0-326E-403B-A654-FBACCF8D5B0D/NW_listB/un-mauvais-depart-et-une-fin-insuffisante-comment-le-fcg-a-laisse-passer-sa-chance-a-dax-1797546545.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. Un mauvais départ et une fin insuffisante : comment le FCG a laissé passer sa chance à Dax</span>
       <span class="actus-texte">Beaucoup trop indiscipliné et pas assez réaliste, le FC Grenoble a laissé passer sa chance, jeudi à Dax (24-17). Il termine l’année 2026 sur une défaite et sans bonus, pourtant mérité.</span>
-      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/17/stefania-gladki-en-tete-apres-le-programme-court-chez-les-dames-a-vaujany" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/08054BC2-C6A6-4822-BC07-E0F3F385D810/NW_listB/stefania-gladki-en-tete-apres-le-programme-court-chez-les-dames-a-vaujany-1797539511.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique - Championnats de France. Stefania Gladki en tête après le programme court chez les dames à Vaujany</span>
-      <span class="actus-texte">Les championnats de France de patinage artistique ont débuté ce jeudi à Vaujany (Isère). Les couples et les dames ont lancé la compétition avec les programmes courts. La double championne de France en…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -3495,25 +3533,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-26">
-    <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/chantier-participatif-en-chartreuse-des-plantations-pour-les-bourdons/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">FNE Isère</span>
-      <img class="actus-vignette" src="https://www.fne-aura.org/uploads/2026/10/img_20260603_093512026_hdr-1200x900.jpg" alt="" data-defaut="https://www.fne-aura.org/uploads/2019/08/logo-header-isere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Chantier participatif en Chartreuse : des plantations pour les bourdons !</span>
-      <span class="actus-texte">mardi 10 novembre 2026 - 9h-17h Le Sappey en Chartreuse - Envie de participer de façon concrète pour préserver les pollinisateurs en Chartreuse ? Rejoignez-nous pour une journée de chantier participatif au…</span>
-      <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/a-partir-du-26-octobre-2026-les-decheteries-passent-a-lheure-dhiver/" target="_blank" rel="noopener">
       <span class="actus-tag src-3">CC Bièvre Est</span>
@@ -3654,25 +3673,6 @@ hide:
       <span class="actus-titre">Création de compte accès déchetterie</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-16">
-    <a class="actus-card-lien" href="https://vercors.org/fr/actualites/cet-hiver-habillez-votre-compteur-deau/" target="_blank" rel="noopener">
-      <span class="actus-tag src-6">CC du Massif du Vercors</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-du-massif-du-vercors.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Cet hiver, habillez votre compteur d'eau !</span>
-      <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
-      <span class="actus-pied"><span class="actus-date">16 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
