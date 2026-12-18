@@ -254,9 +254,12 @@
 }
 
 /* --- Corps : collections à gauche, items à droite --------------- */
+/* Arborescence à GAUCHE dès qu'il y a de la place ; sous 950 px de
+   largeur d'écran, elle passe EN HAUT de la grille (une seule colonne).
+   Elle tient au minimum 400 px sur grand écran (demande CEO). */
 .biblio-plus-corps {
     display: grid;
-    grid-template-columns: minmax(210px, 260px) minmax(0, 1fr);
+    grid-template-columns: minmax(400px, 400px) minmax(0, 1fr);
     gap: 22px;
     align-items: start;
     margin-top: 18px;
@@ -276,7 +279,8 @@
 }
 
 /* Survol du cadre des collections : il s'élargit au-dessus du contenu
-   pour laisser les noms tenir sur une ligne, puis revient à sa taille
+   pour laisser les noms se déplier entièrement (dans la colonne de
+   400 px, un nom trop long est coupé par « … »), puis revient à sa taille
    au départ de la souris. focus-within couvre la navigation clavier. */
 .biblio-plus-cote:hover,
 .biblio-plus-cote:focus-within {
@@ -394,7 +398,23 @@
     border: 0;
     border-radius: 6px;
     cursor: pointer;
-    overflow-wrap: anywhere;
+    /* Titre trop long pour la colonne : une seule ligne, coupée par « … »
+       (demande CEO). Le nom entier reste dans l'attribut title (survol). */
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Colonne élargie au survol (grand écran seulement) : le nom se déplie
+   alors sur plusieurs lignes, plus aucune coupure. */
+@media screen and (min-width: 951px) {
+    .biblio-plus-cote:hover .biblio-plus-arbre-nom,
+    .biblio-plus-cote:focus-within .biblio-plus-arbre-nom {
+        white-space: normal;
+        overflow: visible;
+        overflow-wrap: anywhere;
+    }
 }
 
 .biblio-plus-arbre-nom:hover {
@@ -442,64 +462,30 @@
     white-space: nowrap;
 }
 
+/* Grille des items : cartes de 450 px AU MINIMUM et JAMAIS plus de
+   4 colonnes (demande CEO). Le minimum de colonne vaut le quart de la
+   grille dès que ce quart dépasse 450 px : auto-fill ne peut alors pas
+   ouvrir une 5e colonne. En dessous de 450 px de place, la carte prend
+   toute la largeur (min(450px, 100%)) au lieu de déborder. */
 .biblio-plus-items {
-    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(auto-fill,
+        minmax(max(min(450px, 100%), calc((100% - 3 * 20px) / 4)), 1fr));
+    gap: 20px;
 }
 
 /* --- Cartes d'items --------------------------------------------- */
+/* Même carte que l'application « Bibliothèque » (demande CEO) : le socle
+   .actus-card / .biblio-card de grille.css et bibliotheque.css porte tout
+   (bordure #CCC, coins, halo au survol, pavé de type, titre, résumé coupé
+   à 3 lignes, pied auteurs + année). Ici, seule l'invitation au clic :
+   la carte entière ouvre la fiche (pas de lien <a> dans la carte). */
 .biblio-plus-item {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    box-sizing: border-box;
-    padding: 14px 16px;
-    background: #fff;
-    border: 1px solid var(--actus-bord);
-    border-radius: 10px;
     cursor: pointer;
-    transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-.biblio-plus-item:hover {
-    border-color: rgba(11, 67, 135, 0.45);
-    box-shadow: 0 4px 14px rgba(11, 67, 135, 0.08);
 }
 
 .biblio-plus-item:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: 2px;
-}
-
-.biblio-plus-item-type {
-    font-size: 0.68rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
-    color: var(--actus-bleu);
-}
-
-.biblio-plus-item-titre {
-    font-size: 0.92rem;
-    font-weight: 700;
-    line-height: 1.35;
-    color: var(--actus-titre);
-    overflow-wrap: anywhere;
-}
-
-.biblio-plus-item-pied {
-    display: flex;
-    align-items: baseline;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-top: auto;
-    font-size: 0.76rem;
-    color: var(--actus-doux);
-}
-
-.biblio-plus-item-date {
-    margin-left: auto;
-    white-space: nowrap;
 }
 
 .biblio-plus-pastille {
@@ -516,28 +502,21 @@
 }
 
 /* --- Pagination ------------------------------------------------- */
-.biblio-plus-pagination {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-top: 18px;
-}
+/* Le dessin et la mécanique viennent du socle (grille.css :
+   .actus-pagination, .actus-page-btn, .actus-page-num ; grille.js :
+   KslnGrille.pagination) — identique aux autres applications mkdocs.
+   Rien à redéfinir ici. */
 
-.biblio-plus-page {
-    font-size: 0.82rem;
-    color: var(--actus-doux);
-}
-
-/* --- Fiche item : panneau latéral droit ------------------------- */
-/* La fiche de l'item s'ouvre dans un panneau qui glisse depuis le bord
-   droit, PAR-DESSUS la liste : la page ne bouge pas, tout le formulaire
-   est dans le tiroir (demande CEO du 18/12/2026). Le voile, posé par le
-   script, ferme le panneau d'un clic à côté.
+/* --- Fiche item : fenêtre au centre de l'écran ------------------- */
+/* La fiche de l'item s'ouvre dans une fenêtre (pop-up) AU CENTRE de
+   l'écran, bords arrondis à 3 px (demande CEO du 18/12/2026), PAR-DESSUS
+   la liste : la page ne bouge pas. Le voile posé par le script ferme la
+   fenêtre d'un clic à côté ; Échap aussi.
    Mode embarqué (iframe WordPress à hauteur automatique) : le cadre a la
-   hauteur du contenu, donc position:fixed couvre toute la page ; le
-   script borne alors le panneau à la fenêtre du visiteur (top et height
-   en style en ligne, bottom remis à auto). */
+   hauteur du contenu, donc position:fixed se rapporte à toute la page
+   et non à ce que voit le visiteur ; le script pose alors la classe
+   --embarque et cale la fenêtre sur la carte cliquée (top et max-height
+   en style en ligne), centrée horizontalement. */
 .biblio-plus-creation {
     grid-column: 1 / -1;
     padding: 20px 22px;
@@ -549,28 +528,40 @@
 
 .biblio-plus-detail {
     position: fixed;
-    top: 0;
-    right: 0;
-    bottom: 0;
+    top: 50%;
+    left: 50%;
     z-index: 60;
     box-sizing: border-box;
-    width: min(460px, 100vw);
-    max-width: 100vw;
+    width: min(760px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    max-height: min(86vh, 900px);
     margin: 0;
-    padding: 18px 20px 28px;
+    padding: 18px 20px 24px;
     overflow-x: hidden;
     overflow-y: auto;
     overscroll-behavior: contain;
     background: #fff;
-    border: 0;
-    border-left: 1px solid var(--actus-bord);
-    box-shadow: -14px 0 36px rgba(11, 67, 135, 0.18);
-    transform: translateX(102%);
-    transition: transform 0.22s ease;
+    border: 1px solid #CCC;
+    border-radius: 3px;
+    box-shadow: 0 20px 54px rgba(11, 35, 60, 0.3);
+    transform: translate(-50%, -46%);
+    opacity: 0;
+    transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .biblio-plus-detail--ouvert {
-    transform: translateX(0);
+    transform: translate(-50%, -50%);
+    opacity: 1;
+}
+
+/* Mode embarqué : centrage horizontal seulement (top et hauteur posés
+   par le script sur la carte cliquée). */
+.biblio-plus-detail--embarque {
+    transform: translateX(-50%);
+}
+
+.biblio-plus-detail--embarque.biblio-plus-detail--ouvert {
+    transform: translateX(-50%);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -837,20 +828,25 @@
     background: #f7fafd;
 }
 
-/* --- Téléphone -------------------------------------------------- */
-@media screen and (max-width: 760px) {
+/* --- Écran étroit : l'arborescence passe AU-DESSUS de la grille --- */
+/* Sous 950 px de largeur d'écran (demande CEO), une seule colonne :
+   l'arborescence en haut, les items dessous. Plus de grossissement au
+   survol : la colonne occupe déjà toute la largeur. */
+@media screen and (max-width: 950px) {
     .biblio-plus-corps {
         grid-template-columns: 1fr;
     }
 
-    /* Pas de grossissement au survol sur téléphone : la colonne est déjà pleine. */
     .biblio-plus-cote:hover,
     .biblio-plus-cote:focus-within {
         width: 100%;
         max-width: none;
         box-shadow: none;
     }
+}
 
+/* --- Téléphone -------------------------------------------------- */
+@media screen and (max-width: 600px) {
     .biblio-plus-barre #biblio-plus-deconnexion {
         margin-left: 0;
     }
@@ -860,8 +856,9 @@
     }
 
     .biblio-plus-detail {
-        width: 100vw;
-        padding: 14px 16px 24px;
+        width: calc(100vw - 20px);
+        max-width: calc(100vw - 20px);
+        padding: 14px 16px 20px;
     }
 
     .biblio-plus-detail-entete {

@@ -110,19 +110,18 @@
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
     var itemsEl = $("biblio-plus-items");
     var itemsVideEl = $("biblio-plus-items-vide");
-    var precBtn = $("biblio-plus-prec");
-    var pageEl = $("biblio-plus-page");
-    var suivBtn = $("biblio-plus-suiv");
+    var paginationEl = $("biblio-plus-pagination");
     var detailEl = $("biblio-plus-detail");
     var creationEl = $("biblio-plus-creation");
     var activiteEl = $("biblio-plus-activite");
 
-    /* Voile du panneau latéral de la fiche (créé ici, ferme au clic). */
+    /* Voile de la fenêtre de la fiche (créé ici, ferme au clic). */
     var voileEl = el("div", { className: "biblio-plus-voile", hidden: true });
     voileEl.addEventListener("click", fermerPanneauDetail);
     document.body.appendChild(voileEl);
     if (detailEl) {
         detailEl.setAttribute("role", "dialog");
+        detailEl.setAttribute("aria-modal", "true");
         detailEl.setAttribute("aria-label", "Fiche de l'item");
     }
 
@@ -199,29 +198,28 @@
         node.hidden = !visible;
     }
 
-    /* --- Panneau latéral de la fiche item --------------------------- */
-    /* La fiche s'ouvre dans un tiroir qui glisse depuis le bord droit
-       (classe --ouvert) par-dessus la liste, voile compris. Le retrait
-       de `hidden` est différé de la durée de la glissade à la fermeture. */
-    function positionnerPanneauEmbarque(ancreY) {
+    /* --- Fenêtre centrale de la fiche item -------------------------- */
+    /* La fiche s'ouvre dans une fenêtre AU CENTRE de l'écran (classe
+       --ouvert), par-dessus la liste, voile compris. Le retrait de
+       `hidden` est différé de la durée du fondu à la fermeture. */
+    function positionnerFenetreEmbarquee(ancreY) {
         /* Mode embarqué (iframe WordPress à hauteur automatique) : la boîte
            de référence de position:fixed est l'iframe elle-même, qui a la
-           hauteur du contenu. Le panneau doit donc tenir DANS le cadre,
-           calé sur la carte cliquée (ancreY, coordonnées du document),
-           sinon son en-tête part hors du cadre avec le défilement du site
-           hôte. */
+           hauteur du contenu. La fenêtre doit donc tenir DANS le cadre,
+           calée sur la carte cliquée (ancreY, coordonnées du document),
+           sinon elle s'ouvrirait au milieu de toute la page, hors de ce
+           que voit le visiteur. */
         var hauteurCadre = window.innerHeight || document.documentElement.clientHeight;
-        var hauteurPanneau = Math.min(640, hauteurCadre);
+        var hauteurMax = Math.min(720, hauteurCadre);
         var haut;
         if (typeof ancreY === "number") {
-            haut = Math.round(ancreY - Math.round(hauteurPanneau * 0.35));
+            haut = Math.round(ancreY - Math.round(hauteurMax * 0.35));
         } else {
             haut = parseFloat(detailEl.style.top) || 0;
         }
-        haut = Math.max(0, Math.min(haut, Math.max(0, hauteurCadre - hauteurPanneau)));
+        haut = Math.max(0, Math.min(haut, Math.max(0, hauteurCadre - hauteurMax)));
         detailEl.style.top = haut + "px";
-        detailEl.style.height = hauteurPanneau + "px";
-        detailEl.style.bottom = "auto";
+        detailEl.style.maxHeight = hauteurMax + "px";
     }
 
     function panneauDetail(visible, ancreY) {
@@ -235,11 +233,12 @@
                 etat.ancreDetail = ancreY;
             }
             if (document.body.classList.contains("ksln-embed")) {
-                positionnerPanneauEmbarque(ancreY);
+                detailEl.classList.add("biblio-plus-detail--embarque");
+                positionnerFenetreEmbarquee(ancreY);
             } else {
+                detailEl.classList.remove("biblio-plus-detail--embarque");
                 detailEl.style.top = "";
-                detailEl.style.height = "";
-                detailEl.style.bottom = "";
+                detailEl.style.maxHeight = "";
             }
             detailEl.hidden = false;
             void detailEl.offsetWidth;
@@ -682,6 +681,7 @@
             var nomBtn = el("button", {
                 type: "button",
                 className: "biblio-plus-arbre-nom" + (actif ? " actif" : ""),
+                title: nom,
                 text: nom
             });
             nomBtn.setAttribute("data-cle", cle);
@@ -846,6 +846,31 @@
         });
     }
 
+    /* Chemin de l'item dans l'arbre des collections : le bandeau de tête
+       de la carte (signet) porte le dossier de PREMIER NIVEAU, son title
+       le chemin complet — comme les cartes de « Bibliothèque ».
+       Les clés de collections viennent du résumé d'item ; l'arbre de la
+       bibliothèque active donne les noms et la chaîne des parents. */
+    function cheminItem(item) {
+        var cles = item.collections || [];
+        if (!cles.length || !etat.collections.length) { return null; }
+        var parCle = {};
+        etat.collections.forEach(function (c) { parCle[c.key] = c; });
+        for (var i = 0; i < cles.length; i += 1) {
+            var col = parCle[cles[i]];
+            if (!col) { continue; }
+            var noms = [col.name];
+            var garde = 0;
+            while (col.parent && parCle[col.parent] && garde < 50) {
+                col = parCle[col.parent];
+                noms.unshift(col.name);
+                garde += 1;
+            }
+            return { racine: noms[0], chemin: noms.join(" \u203a ") };
+        }
+        return null;
+    }
+
     function rendreItems() {
         if (!itemsEl) { return; }
         vider(itemsEl);
@@ -853,22 +878,43 @@
             compteurEl.textContent = etat.total + (etat.total === 1 ? " item" : " items");
         }
         etat.items.forEach(function (item) {
-            var carte = el("article", {
-                className: "actus-card biblio-plus-item",
-                tabindex: "0",
-                role: "button"
-            }, [
-                el("span", { className: "biblio-plus-item-type", text: libelleType(item.itemType) }),
-                el("span", { className: "biblio-plus-item-titre", text: item.title || "(Sans titre)" }),
+            var signet = cheminItem(item);
+            var corps = el("div", { className: "actus-card-lien" }, [
+                el("span", { className: "biblio-type", text: libelleType(item.itemType) }),
+                el("span", { className: "actus-titre", text: item.title || "(Sans titre)" }),
                 item.deleted ? el("span", { className: "biblio-plus-pastille", text: "Corbeille" }) : null,
-                el("span", { className: "biblio-plus-item-pied" }, [
-                    el("span", { className: "biblio-plus-item-auteurs", text: item.creators_summary || "" }),
-                    el("span", { className: "biblio-plus-item-date", text: item.date || "" })
+                item.abstractNote
+                    ? el("span", { className: "actus-texte", text: item.abstractNote })
+                    : null,
+                el("span", { className: "actus-pied" }, [
+                    item.creators_summary
+                        ? el("span", {
+                            className: "biblio-authors",
+                            title: item.creators_summary,
+                            text: item.creators_summary
+                        })
+                        : null,
+                    el("span", { className: "actus-date", text: item.date || "" })
                 ])
             ]);
+            var carte = el("article", {
+                className: "actus-card biblio-card biblio-plus-item",
+                tabindex: "0",
+                role: "button",
+                "aria-label": item.title || "(Sans titre)"
+            }, [
+                signet
+                    ? el("span", {
+                        className: "biblio-signet",
+                        title: signet.chemin,
+                        text: signet.racine
+                    })
+                    : null,
+                corps
+            ]);
             carte.setAttribute("data-cle", item.key);
-            /* Ancre du panneau latéral en mode embarqué : milieu de la
-               carte cliquée, en coordonnées du document. */
+            /* Ancre de la fenêtre en mode embarqué : milieu de la carte
+               cliquée, en coordonnées du document. */
             function ancreCarte() {
                 var rect = carte.getBoundingClientRect();
                 return rect.top + window.pageYOffset + Math.min(rect.height / 2, 80);
@@ -885,13 +931,13 @@
         montrer(itemsVideEl, etat.items.length === 0);
     }
 
+    /* Pagination : même barre numérotée que les autres applications
+       mkdocs (grille.css + KslnGrille.pagination dans grille.js). */
     function majPagination() {
-        if (precBtn) { precBtn.disabled = etat.start <= 0; }
-        if (suivBtn) { suivBtn.disabled = !etat.hasMore; }
-        if (pageEl) {
-            var page = Math.floor(etat.start / PAR_PAGE) + 1;
-            pageEl.textContent = "Page " + page;
-        }
+        if (!paginationEl) { return; }
+        var totalPages = Math.max(1, Math.ceil(etat.total / PAR_PAGE));
+        var page = Math.min(totalPages - 1, Math.floor(etat.start / PAR_PAGE));
+        paginationEl.innerHTML = KslnGrille.pagination.html(page, totalPages);
     }
 
     /* --- Formulaire des champs (fiche et création) ----------------- */
@@ -1653,7 +1699,7 @@
     window.addEventListener("message", surMessage);
     window.addEventListener("resize", function () {
         if (detailEl && !detailEl.hidden && document.body.classList.contains("ksln-embed")) {
-            positionnerPanneauEmbarque(etat.ancreDetail);
+            positionnerFenetreEmbarquee(etat.ancreDetail);
         }
     });
 
@@ -1687,18 +1733,13 @@
     if (ongletBiblio) { ongletBiblio.addEventListener("click", afficherVueBiblio); }
     if (ongletActivite) { ongletActivite.addEventListener("click", afficherActivite); }
 
-    if (precBtn) {
-        precBtn.addEventListener("click", function () {
-            if (etat.start <= 0) { return; }
-            etat.start = Math.max(0, etat.start - PAR_PAGE);
-            chargerItems();
-        });
-    }
-    if (suivBtn) {
-        suivBtn.addEventListener("click", function () {
-            if (!etat.hasMore) { return; }
-            etat.start += PAR_PAGE;
-            chargerItems();
+    if (paginationEl && window.KslnGrille) {
+        KslnGrille.pagination.brancher(paginationEl, {
+            page: function () { return Math.floor(etat.start / PAR_PAGE); },
+            aller: function (numero) {
+                etat.start = Math.max(0, numero * PAR_PAGE);
+                chargerItems();
+            }
         });
     }
     if (rechercheEl) {

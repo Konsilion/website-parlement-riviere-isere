@@ -56,16 +56,11 @@ hide:
         </div>
         <div id="biblio-plus-items" class="actus-grid biblio-plus-items" aria-live="polite"></div>
         <p id="biblio-plus-items-vide" class="actus-vide" hidden>Aucun item ne correspond à cette recherche.</p>
-        <nav id="biblio-plus-pagination" class="biblio-plus-pagination" aria-label="Pagination des items">
-          <button type="button" id="biblio-plus-prec" class="biblio-plus-btn">Précédent</button>
-          <span id="biblio-plus-page" class="biblio-plus-page">Page 1</span>
-          <button type="button" id="biblio-plus-suiv" class="biblio-plus-btn">Suivant</button>
-        </nav>
+        <nav id="biblio-plus-pagination" class="actus-pagination" aria-label="Pagination des items"></nav>
       </main>
-
-      <section id="biblio-plus-detail" class="biblio-plus-detail" aria-live="polite" hidden></section>
     </div>
 
+    <section id="biblio-plus-detail" class="biblio-plus-detail" aria-live="polite" hidden></section>
     <section id="biblio-plus-creation" class="biblio-plus-creation" aria-live="polite" hidden></section>
     <section id="biblio-plus-activite" class="biblio-plus-activite" aria-live="polite" hidden></section>
   </section>
