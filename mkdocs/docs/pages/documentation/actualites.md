@@ -76,11 +76,125 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/pvbc-un-dernier-defi-a-nice" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A22CBEC9-F0C0-4FD5-8C73-276AF2C9033B/NW_listB/sur-une-serie-de-huit-victoires-en-championnat-voiron-a-un-dernier-defi-a-relever-a-nice-1797612185.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Ligue féminine 2. Sur une série de huit victoires en championnat, le PVBC a un dernier défi à relever à Nice</span>
+      <span class="actus-texte">Après son intermède Coupe de France et son élimination en huitièmes de finale (60-67) par Landerneau (LFB), l’équipe voironnaise retrouve ce samedi (20h) le championnat de Ligue féminine 2 avec un…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/auvergne-rhone-alpes-la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3DAB5C3-B1F4-4C1C-AA0F-AC5D9095862E/NW_listB/la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter-1797614187.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. « La Région a fait une bêtise » : tout comprendre à la polémique autour des nouveaux tarifs des TER</span>
+      <span class="actus-texte">Les élus régionaux ont validé une nouvelle tarification des cars et trains en Auvergne-Rhône-Alpes ce 17 décembre. Les associations d’usagers et les oppositions sont vent debout : de nombreux utilisateurs…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA76D052-437A-4701-842F-4EDFE72E9801/NW_listB/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires-1797614517.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Métropole de Grenoble. « Grenoble n’est pas uniquement la capitale de la rébellion » : l’argent public doit-il financer les salons du tourisme d’affaires ?</span>
+      <span class="actus-texte">Les élus du conseil métropolitain ont débattu ce vendredi de l’attribution de 80 000 € de subventions à des salons professionnels qui se tiendront sur le territoire en 2027. Et ça a chahuté dans les…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/science-et-technologie/2026/12/18/mobilisation-au-cnrs-priver-la-recherche-publique-de-moyens-met-en-danger-l-avenir" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/383DCEDA-B07B-4C4E-B3BA-6BA30787160A/NW_listB/mobilisation-au-cnrs-priver-la-recherche-publique-de-moyens-met-en-danger-l-avenir-1797614110.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Mobilisation au CNRS : « Priver la recherche publique de moyens met en danger l’avenir »</span>
+      <span class="actus-texte">Plus d’une centaine de personnes se sont rassemblées ce vendredi 18 décembre, dans la matinée, devant le Centre national de la recherche scientifique (CNRS) de Grenoble pour dénoncer les restrictions…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/un-homme-agresse-a-coups-de-barre-de-fer-pres-d-une-ecole" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E6BF42E2-502D-4526-A802-EAC75014982C/NW_listB/un-homme-agresse-a-coups-de-barre-de-fer-pres-d-une-ecole-1797613874.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Un homme agressé à coups de barre de fer près d’une école</span>
       <span class="actus-texte">Les policiers ont été requis à proximité de l’école des Frênes, à La Villeneuve, ce vendredi 18 décembre vers 11h15 après qu’une rixe a éclaté.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/insolite/2026/12/18/le-convoi-exceptionnel-bloque-un-mois-dans-cette-petite-commune-est-arrive-a-destination" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E8706CE0-601D-4D33-9159-DF65384B403E/NW_listB/bloque-depuis-un-mois-dans-cette-petite-commune-le-convoi-exceptionnel-est-enfin-arrive-a-destination-1797614655.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Bloqué depuis un mois dans cette petite commune, le convoi exceptionnel est enfin arrivé à destination</span>
+      <span class="actus-texte">Mi-novembre, un camion transportant un imposant transformateur électrique s’arrêtait à Séchilienne après une panne. Un mois plus tard, il a quitté la commune pour rallier sa destination initiale, une…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/18/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAE28584-0C1C-4BB8-8309-2876E284F1CC/NW_listB/violences-sexistes-et-sexuelles-un-questionnaire-inadapte-pour-liberer-la-parole-des-enfants-1797613592.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Violences sexistes et sexuelles : un questionnaire inadapté pour libérer la parole des enfants ?</span>
+      <span class="actus-texte">Dans une tribune commune, le Planning familial de l’Isère et plusieurs organisations alertent sur les limites d’un questionnaire sur les violences sexistes et sexuelles (VSS) distribué en classe et…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -192,7 +306,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D294CC40-B8A5-4FDF-8C4D-0674B0691071/NW_listB/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage-1797611516.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D294CC40-B8A5-4FDF-8C4D-0674B0691071/NW_listB/choeur-des-jeunes-de-voiron-l-amour-du-chant-choral-en-partage-1797614513.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Chœur des jeunes de Voiron : l’amour du chant choral en partage</span>
       <span class="actus-texte">À l’occasion de son concert sur le thème de Noël, joué ce samedi 19 décembre à Grenoble, nous avons assisté à une répétition du Chœur des Jeunes de Voiron à la Maison Saint-Pierre. Créé et dirigé par…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
@@ -323,82 +437,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/18/j-ai-garde-plein-de-choses-en-memoire-sa-famille-etait-dans-la-resistance-italienne-il-raconte" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0EB40B93-7FF1-4131-B29D-FAF5F0927052/NW_listB/j-ai-garde-plein-de-choses-en-memoire-sa-famille-etait-dans-la-resistance-italienne-il-raconte-1797606457.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « J’ai gardé plein de choses en mémoire » : sa famille était dans la Résistance italienne, il raconte</span>
-      <span class="actus-texte">Le roman s’appelle Happés par la guerre. Alain Toffoli, habitant des Saillants, y raconte un pan de l’histoire de la Seconde Guerre mondiale, abordé via le prisme des souvenirs familiaux. Ni ouvrage…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/chambrages-insultes-cartons-nerfs-a-vif-le-fcg-a-t-il-ete-victime-ou-fautif-a-dax" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24BA54EA-7437-4726-B8B7-EF1CB75F359D/NW_listB/chambrages-insultes-cartons-nerfs-a-vif-le-fcg-a-t-il-ete-victime-ou-fautif-a-dax-1797605283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Chambrages, insultes, cartons, nerfs à vif… le FCG a-t-il été victime, ou fautif, à Dax ?</span>
-      <span class="actus-texte">Le quinzième match de la phase aller du FC Grenoble, jeudi à Dax (24-17), a été émaillé de très nombreux accrochages et d’un total de huit cartons, dont cinq contre les Dauphinois. Ont-ils été abusivement…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-saint-savin-gendarmerie-le-chef-d-escadron-jeremy-wattre-officiellement-installe" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/294B44E5-6D9A-43AB-9AC3-2A3F2C61A161/NW_listB/gendarmerie-le-chef-d-escadron-jeremy-wattre-officiellement-installe-1797603381.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Savin. Gendarmerie : le chef d’escadron Jérémy Wattré officiellement installé</span>
-      <span class="actus-texte">La prise de commandement du nouveau commandant de la compagnie de Bourgoin-Jallieu s’est déroulée, pour la première fois de l’histoire, à l’extérieur de la caserne. Et la commune de Saint-Savin a été…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/l-avenir-du-teleski-au-menu-du-dernier-conseil-municipal-de-l-annee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5238DF90-A6F4-44A1-94C2-FE5B5A936F4C/NW_listB/l-avenir-du-teleski-au-menu-du-dernier-conseil-municipal-de-l-annee-1797603866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Nizier-du-Moucherotte. L’avenir du téléski au menu du dernier conseil municipal de l’année</span>
-      <span class="actus-texte">À Saint-Nizier-du-Moucherotte, le dernier conseil municipal de l’année avait lieu lundi 14 décembre. Parmi les décisions prises lors de la séance, l’ouverture du téléski a été suspendue pour la saison à…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20034F57-DC62-485B-B6D0-862B838CA22C/NW_listB/nadir-megdoud-joueur-du-fcg-exerce-son-droit-de-reponse-1797603386.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -461,44 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D1683D7-876E-408B-8C36-29620914B52C/NW_listB/ferme-administrativement-le-boris-bistro-va-rouvrir-plus-tot-que-prevu-1797599122.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Les Deux-Alpes. Fermé administrativement, le Boris bistro va rouvrir plus tôt que prévu</span>
       <span class="actus-texte">Alors qu’il devait rester fermé jusqu’à début janvier , pour avoir dépassé à quatre reprises en 2026 son heure de fermeture légale, le Boris bistro va reprendre son activité dès le 23 décembre.</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57734939-4FFA-4E8A-BAF4-8C20B5B1808F/NW_listB/contre-la-repression-policiere-intolerable-du-mouvement-social-et-lyceen-extinction-rebellion-peint-en-rouge-sang-des-fontaines-1797593704.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. “Contre la répression policière intolérable du mouvement social et lycéen”, Extinction Rebellion peint en “rouge sang” des fontaines</span>
-      <span class="actus-texte">Les activitistes d’Extinction Rebellion ont, dans la nuit de jeudi à vendredi, mené une action dans le centre-ville de Grenoble en peignant en “rouge sang” trois fontaines pour dénoncer “la répression…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/notre-region-est-la-moins-endettee-de-france-par-habitant-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/56D678D7-909D-4FB3-BF60-7F78FF5FF7C8/NW_listB/ils-ont-des-reves-de-pere-noel-quand-wauquiez-a-envie-de-donner-une-lecon-de-gestion-a-la-gauche-1797592846.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. « Ils ont des rêves de père Noël » : quand Wauquiez a envie de donner une leçon de gestion à la gauche</span>
-      <span class="actus-texte">À l’occasion du vote du budget 2027 à la Région, le conseiller spécial Laurent Wauquiez (LR) a pris longuement la parole pour fustiger les positions de la gauche et des écologistes, en mettant le focus sur…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
