@@ -76,49 +76,30 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/isere-jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D8B3BD3-BFB1-4DFB-9719-00B92ED8E7D2/NW_listB/jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles-1797676140.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Jusqu’à sept ans de prison pour une double « jambisation » à Échirolles</span>
-      <span class="actus-texte">Un homme de 21 ans a été condamné à cinq ans de prison pour avoir, en décembre 2024, tiré dans les jambes de deux dealers du quartier de la Luire, à Échirolles. Une femme de 21 ans a quant à elle été…</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/d-espoir-du-handball-a-petite-main-du-trafic-le-parcours-de-l-une-des-victimes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">D’espoir du handball à petite main du trafic, le parcours de l’une des victimes</span>
-      <span class="actus-texte">Elle avait 18 ans.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/19/premier-week-end-des-vacances-de-noel-de-nombreux-bouchons-sur-l-a43-en-direction-des-stations-de-ski" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-de-nombreux-bouchons-sur-l-a43-en-direction-des-stations-de-ski-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : de nombreux bouchons sur l'A43 en direction des stations de ski</span>
       <span class="actus-texte">Les grands départs pour les vacances de Noël, c'est parti ! Ce samedi 19 décembre, de nombreuses perturbations sont attendues sur nos routes. Suivez notre direct pour connaître l'évolution de la situation…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/isere-jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D8B3BD3-BFB1-4DFB-9719-00B92ED8E7D2/NW_listB/jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles-1797676140.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Jusqu’à sept ans de prison pour une double « jambisation » à Échirolles</span>
+      <span class="actus-texte">Un homme de 21 ans a été condamné à cinq ans de prison pour avoir, en décembre 2024, tiré dans les jambes de deux dealers du quartier de la Luire, à Échirolles. Une femme de 21 ans a quant à elle été…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -366,6 +347,25 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40F99AB3-89B4-4445-A649-81F89DEDF918/NW_listB/chamonix-intraitable-face-a-gap-grenoble-se-reprend-a-angers-briancon-s-incline-de-peu-les-resultats-de-ce-vendredi-1797631549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Hockey sur glace - Ligue Magnus. Chamonix intraitable face à Gap, Grenoble se reprend à Angers, Briançon s'incline de peu... Les résultats de ce vendredi</span>
       <span class="actus-texte">Les quatre équipes régionales de la Ligue Magnus étaient sur le pont ce vendredi soir pour le compte de la 22e journée du championnat. Découvrez les résultats de nos équipes régionales.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/ne-pas-avoir-le-regret-de-ne-pas-s-etre-investi-a-200-un-match-decisif-pour-le-fcg-a-oyonnax" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/353C31C7-C8EE-468A-8AA9-2D60CED12484/NW_listB/ne-pas-avoir-le-regret-de-ne-pas-s-etre-investi-a-200-un-match-decisif-pour-le-fcg-a-oyonnax-1797635910.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Reichel Espoirs Élite. « Ne pas avoir le regret de ne pas s’être investi à 200 % » : un match décisif pour le FCG à Oyonnax</span>
+      <span class="actus-texte">Pour la 10e et dernière journée de la phase aller, le FC Grenoble (5e, 19 pts) se rend samedi (15 heures) à Oyonnax (4e, 21 pts). Seul le vainqueur jouera la phase haute du championnat de France.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
