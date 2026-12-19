@@ -380,11 +380,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/auvergne-rhone-alpes-la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/isere-bourgoin-jallieu-la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3DAB5C3-B1F4-4C1C-AA0F-AC5D9095862E/NW_listB/la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter-1797619550.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. « La Région a fait une bêtise » : tout comprendre à la polémique autour des nouveaux tarifs des TER</span>
-      <span class="actus-texte">Les élus régionaux ont validé une nouvelle tarification des cars et trains en Auvergne-Rhône-Alpes ce 17 décembre. Les associations d’usagers et les oppositions sont vent debout : de nombreux utilisateurs…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F35968FE-3F18-4E96-B4B8-E719D198CE48/NW_listB/la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027-1797620146.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. La CGT locale fait le bilan et se prépare pour 2027</span>
+      <span class="actus-texte">L’Union locale CGT de Bourgoin-Jallieu se réunissait pour son 18e congrès ces 17 et 18 décembre. L’occasion d’élire un nouveau bureau ainsi que de revenir sur les années écoulées et celles qui arrivent.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -399,11 +399,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/auvergne-rhone-alpes-la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AA76D052-437A-4701-842F-4EDFE72E9801/NW_listB/grenoble-n-est-pas-uniquement-la-capitale-de-la-rebellion-l-argent-public-doit-il-financer-les-salons-du-tourisme-d-affaires-1797618280.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. « Grenoble n’est pas uniquement la capitale de la rébellion » : l’argent public doit-il financer les salons du tourisme d’affaires ?</span>
-      <span class="actus-texte">Les élus du conseil métropolitain ont débattu ce vendredi de l’attribution de 80 000 € de subventions à des salons professionnels qui se tiendront sur le territoire en 2027. Et ça a chahuté dans les…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F3DAB5C3-B1F4-4C1C-AA0F-AC5D9095862E/NW_listB/la-region-a-fait-une-betise-tout-comprendre-a-la-polemique-autour-des-nouveaux-tarifs-des-ter-1797619550.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. « La Région a fait une bêtise » : tout comprendre à la polémique autour des nouveaux tarifs des TER</span>
+      <span class="actus-texte">Les élus régionaux ont validé une nouvelle tarification des cars et trains en Auvergne-Rhône-Alpes ce 17 décembre. Les associations d’usagers et les oppositions sont vent debout : de nombreux utilisateurs…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1121,11 +1121,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -1140,11 +1140,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
