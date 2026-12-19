@@ -76,6 +76,63 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/19/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5CA6750-5C97-49EE-A081-C1CB098C997C/NW_listB/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine-1797693830.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Cinéma. Billel Sakhri a tourné son autobiographie en Isère : « C’est ma dernière chance de percer dans le ciné »</span>
+      <span class="actus-texte">Le comédien et réalisateur heyriard Billel Sakhri vient de monter le long-métrage Une nouvelle chance tourné en grande partie en Nord-Isère et à Lyon. Le trentenaire vise une sortie en salle de son…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/19/isere-mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3A4102-4BAF-41BF-BC35-31B82153B578/NW_listB/mobilisation-du-19-decembre-25-personnes-interpellees-a-grenoble-ou-le-calme-est-revenu-1797698114.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Mobilisation du 19 décembre : 25 personnes interpellées à Grenoble, où le calme est revenu</span>
+      <span class="actus-texte">En Isère, deux manifestations ont été déclarées en préfecture pour la journée de ce samedi 19 décembre : une à Grenoble, l'autre à Bourgoin-Jallieu. De nombreux appels à manifester ont circulé sur les…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-le-programme-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Le programme du week-end</span>
+      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/une-lourde-chute-puis-un-abandon-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/930F8E91-A14B-4583-8F3F-7A406930F3A6/NW_listB/une-lourde-chute-puis-un-forfait-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany-1797699420.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -119,25 +176,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBF442DD-392A-4A4A-B6B7-6029F88D753C/NW_listB/ils-protegent-votre-cadre-de-vie-steve-chapelin-remporte-les-petites-victoires-1797679776.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ils protègent votre cadre de vie : Steve Chapelin remporte les Petites Victoires</span>
       <span class="actus-texte">Dans le cadre des Petites Victoires, la catégorie “Ils protègent votre cadre de vie” a désormais son lauréat isérois.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/19/isere-mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB3A4102-4BAF-41BF-BC35-31B82153B578/NW_listB/mobilisation-du-19-decembre-des-pillages-dans-un-magasin-franprix-a-grenoble-la-circulation-a-ete-retablie-dans-le-sens-vallier-foch-1797698114.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Mobilisation du 19 décembre : des pillages dans un magasin Franprix à Grenoble, la circulation a été rétablie dans le sens Vallier-Foch</span>
-      <span class="actus-texte">En Isère, deux manifestations ont été déclarées en préfecture pour la journée de ce samedi 19 décembre : une à Grenoble, l'autre à Bourgoin-Jallieu. De nombreux appels à manifester ont circulé sur les…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -247,44 +285,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-le-programme-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Le programme du week-end</span>
-      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/crock-radio-le-studio-rebaptise-en-hommage-a-jean-michel-lebreux-qui-aurait-eu-60-ans-cette-semaine" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44FF93FB-7F1F-4729-A547-55B4267B8A00/NW_listB/crock-radio-le-studio-rebaptise-en-hommage-a-jean-michel-lebreux-qui-aurait-eu-60-ans-cette-semaine-1797702866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne. Crock radio : le studio rebaptisé en hommage à Jean-Michel Lebreux, qui aurait eu 60 ans cette semaine</span>
-      <span class="actus-texte">Une plaque donnant désormais le nom au studio de Jean-Michel Lebreux, directeur des programmes de Crock radio, décédé en juillet dernier, a été dévoilée vendredi.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/744A50FD-1833-4C73-8C79-417D44D852F8/NW_listB/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert-1797685939.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -325,8 +325,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/19/premier-week-end-des-vacances-de-noel-de-nombreux-bouchons-sur-l-a43-en-direction-des-stations-de-ski" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-plusieurs-dizaine-de-kilometres-de-bouchons-sur-l-a43-et-l-a40-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : plusieurs dizaine de kilomètres de bouchons sur l'A43 et l'A40</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-un-retour-a-la-normal-sur-la-route-des-stations-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : un retour à la normal sur la route des stations</span>
       <span class="actus-texte">Les grands départs pour les vacances de Noël, c'est parti ! Ce samedi 19 décembre, de nombreuses perturbations sont attendues sur nos routes. Suivez notre direct pour connaître l'évolution de la situation…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
