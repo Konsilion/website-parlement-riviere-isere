@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/une-lourde-chute-puis-un-abandon-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/930F8E91-A14B-4583-8F3F-7A406930F3A6/NW_listB/une-lourde-chute-puis-un-forfait-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany-1797699420.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique - Championnats de France. Une lourde chute, puis un forfait : la mésaventure du Haut-Savoyard Corentin Spinar à Vaujany</span>
+      <span class="actus-texte">Le Haut-Savoyard Corentin Spinar (23 ans), licencié au club d’Annecy patinage, nourrissait de réelles ambitions lors des championnats de France Élite. Blessé après le programme court vendredi, il s’est…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/19/les-grands-chiffres-de-nos-stations" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797699999.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -135,7 +154,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8B4ED8BA-CAE2-43B8-AA3A-A3555DBBAF10/NW_listB/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps-1797693090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8B4ED8BA-CAE2-43B8-AA3A-A3555DBBAF10/NW_listB/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps-1797701855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La Tour-du-Pin. Les conscrits de la classe 73, une amitié à l’épreuve du temps</span>
       <span class="actus-texte">Tradition populaire et festive, les conscrits font partie intégrante de la vie de notre territoire et traversent les générations. À l’approche des fêtes, la rédaction du Dauphiné libéré souhaite mettre à…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -173,7 +192,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/19/crise-des-toilettes-au-college-des-mattons-l-accalmie" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB400EE8-1FE0-45BC-AB2B-5E1BC1247E31/NW_listB/crise-des-toilettes-au-college-des-mattons-l-accalmie-1797692032.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EB400EE8-1FE0-45BC-AB2B-5E1BC1247E31/NW_listB/crise-des-toilettes-au-college-des-mattons-l-accalmie-1797702941.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vizille. “Crise des toilettes” au collège des Mattons : l’accalmie ?</span>
       <span class="actus-texte">Les représentants du collectif des parents d’élèves du collège des Mattons ont discuté avec les membres du conseil d’administration et des professeurs pour résoudre la problématique d’accès aux toilettes.</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -192,7 +211,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/19/orientations-budgetaires-il-va-falloir-changer-de-logiciel-de-pensee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5E3512B-98D2-4CF0-9BB1-689ED4EF2793/NW_listB/orientations-budgetaires-il-va-falloir-changer-de-logiciel-de-pensee-1797689666.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5E3512B-98D2-4CF0-9BB1-689ED4EF2793/NW_listB/orientations-budgetaires-il-va-falloir-changer-de-logiciel-de-pensee-1797701924.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Entre Bièvre et Rhône. Orientations budgétaires : il va falloir changer de logiciel de pensée</span>
       <span class="actus-texte">Face aux difficultés budgétaires qui s’accumulent d’année en année sur le plan national, et même si la communauté de communes demeure riche, elle devra probablement à l’avenir faire des choix drastiques…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -211,7 +230,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/19/commerces-malgre-la-crise-les-clients-ne-se-priveront-pas-pour-les-fetes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D8D78DF-FB4F-4A22-9A8C-9078BA8D5560/NW_listB/commerces-malgre-la-crise-les-clients-ne-se-priveront-pas-pour-les-fetes-1797689230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D8D78DF-FB4F-4A22-9A8C-9078BA8D5560/NW_listB/commerces-malgre-la-crise-les-clients-ne-se-priveront-pas-pour-les-fetes-1797701437.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Commerces : malgré la crise, les clients ne se priveront pas pour les fêtes</span>
       <span class="actus-texte">À l’approche des fêtes de fin d’année, les Français préparent leurs repas malgré la baisse de leur pouvoir d’achat. Dans les commerces de bouche berjalliens, les premières perspectives de vente sont plutôt…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -249,28 +268,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/crock-radio-le-studio-rebaptise-en-hommage-a-jean-michel-lebreux-qui-aurait-eu-60-ans-cette-semaine" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44FF93FB-7F1F-4729-A547-55B4267B8A00/NW_listB/crock-radio-le-studio-rebaptise-en-hommage-a-jean-michel-lebreux-qui-aurait-eu-60-ans-cette-semaine-1797689070.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44FF93FB-7F1F-4729-A547-55B4267B8A00/NW_listB/crock-radio-le-studio-rebaptise-en-hommage-a-jean-michel-lebreux-qui-aurait-eu-60-ans-cette-semaine-1797702866.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vienne. Crock radio : le studio rebaptisé en hommage à Jean-Michel Lebreux, qui aurait eu 60 ans cette semaine</span>
       <span class="actus-texte">Une plaque donnant désormais le nom au studio de Jean-Michel Lebreux, directeur des programmes de Crock radio, décédé en juillet dernier, a été dévoilée vendredi.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/19/isere-voreppe-cinema-restos-du-coeur-tri-ce-qu-il-faut-encore-retenir-du-conseil" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BFAD428D-3B9A-4F97-A97A-10E81A3BDDFA/NW_listB/cinema-restos-du-coeur-tri-ce-qu-il-faut-encore-retenir-du-conseil-1797691248.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voreppe. Cinéma, Restos du cœur, tri : ce qu’il faut encore retenir du conseil</span>
-      <span class="actus-texte">Outre l’adoption du projet remanié du centre de loisirs (lire notre édition de samedi), d’autres sujets notables ont été abordés lors du conseil municipal de Voreppe, réuni ce jeudi.</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -363,7 +363,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/chamonix-l-alpe-d-huez-val-d-isere-ces-stations-classees-parmi-les-meilleures-destinations-sportives-de-france" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0661210D-6FAC-42D4-B727-F84770284BF6/NW_listB/chamonix-l-alpe-d-huez-val-d-isere-ces-stations-classees-parmi-les-meilleures-destinations-sportives-de-france-1797672342.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0661210D-6FAC-42D4-B727-F84770284BF6/NW_listB/chamonix-l-alpe-d-huez-val-d-isere-ces-stations-classees-parmi-les-meilleures-destinations-sportives-de-france-1797702555.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Chamonix, l'Alpe d'Huez, Val-d'Isère... Ces stations classées parmi les « meilleures destinations sportives de France »</span>
       <span class="actus-texte">Chamonix, l’Alpe d’Huez, Embrun, Val d’Isère… ces stations de montagne viennent d’être classées dans le top 10 des « meilleures destinations sportives en France ». Ce classement, présenté ce vendredi 18…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
