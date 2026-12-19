@@ -172,7 +172,9 @@
 
 .biblio-plus-select {
     height: 36px;
-    padding: 0 10px;
+    padding: 0 14px;
+    /* Même arrondi que le champ de recherche (pilule), demande CEO 19/12/2026. */
+    border-radius: 999px;
 }
 
 .biblio-plus-recherche {
@@ -286,6 +288,12 @@
     outline-offset: 2px;
 }
 
+/* Onglets Bibliothèque/Activité masqués pour le moment (demande CEO) :
+   le display: inline-flex ci-dessus écraserait l'attribut hidden. */
+.biblio-plus-onglets[hidden] {
+    display: none;
+}
+
 .md-typeset .biblio-plus-lien,
 .biblio-plus-lien {
     font-size: 0.82rem;
@@ -315,7 +323,7 @@
     padding: 12px;
     background: #fff;
     border: 1px solid var(--actus-bord);
-    border-radius: 10px;
+    border-radius: 5px;
     transition: width 0.16s ease, box-shadow 0.16s ease;
 }
 
@@ -391,7 +399,8 @@
 }
 
 .biblio-plus-collections li {
-    margin: 0 !important;
+    /* Léger retrait à gauche des lignes de l'arborescence (demande CEO 19/12/2026). */
+    margin: 0 0 0 4px !important;
     padding: 0;
 }
 
@@ -464,8 +473,19 @@
 
 .biblio-plus-arbre-nom.actif {
     color: var(--actus-bleu);
-    background: #eaf1fa;
     font-weight: 700;
+}
+
+/* La surbrillance bleu de la ligne active couvre toute la ligne, nombre
+   d'items compris (demande CEO 19/12/2026) : elle est portée par la ligne
+   entière et non plus par le seul bouton du nom. */
+.biblio-plus-arbre-ligne.actif {
+    background: #eaf1fa;
+    border-radius: 6px;
+}
+
+.biblio-plus-arbre-ligne.actif .biblio-plus-arbre-nb {
+    color: var(--actus-bleu);
 }
 
 .biblio-plus-arbre-nom:focus-visible {
@@ -477,6 +497,21 @@
     flex: none;
     font-size: 0.72rem;
     color: var(--actus-doux);
+}
+
+/* --- Filtre par tag, sous l'arborescence ------------------------ */
+.biblio-plus-filtre-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f6;
+}
+
+.biblio-plus-filtre-tags .biblio-plus-select {
+    width: 100%;
+    min-width: 0;
 }
 
 /* --- Barre de la liste d'items ---------------------------------- */
@@ -508,46 +543,50 @@
     white-space: nowrap;
 }
 
-/* Grille des items : cartes de 550 px AU MAXIMUM, jusqu'à 5 colonnes.
+/* Grille des items : cartes de 550 px AU MAXIMUM et de 400 px AU MINIMUM
+   (plancher demandé par le CEO le 19/12/2026 : jamais de carte plus étroite),
+   jusqu'à 5 colonnes.
    Règle produit : pour une grille de largeur W et N colonnes séparées de
-   20 px, la largeur de carte vaut (W - (N - 1) * 20) / N ; on retient le
-   plus petit N (1 à 5) tel qu'elle ne dépasse pas 550 px, soit
-   N = ceil((W + 20) / 570). Seuils : 1 colonne jusqu'à 570 px de grille,
-   2 jusqu'à 1120, 3 jusqu'à 1690, 4 jusqu'à 2260, 5 au-delà. Colonnes de
-   largeur égale (repeat(N, minmax(0, 1fr))).
-   Repli sans container query : auto-fill à 550 px minimum. Les règles
-   @container, qui mesurent la largeur réelle de .biblio-plus-principal,
-   prennent ensuite le relais. */
+   20 px, la largeur de carte vaut (W - (N - 1) * 20) / N. On ajoute une
+   colonne dès que la carte tiendrait sous 550 px, mais JAMAIS si les cartes
+   descendent sous 400 px : le plancher de 400 px prime sur le plafond de
+   550 px (entre 551 et 819 px de grille, une seule carte large reste plus
+   agréable que deux cartes écrasées à 265 px). Seuils obtenus
+   (N colonnes dès que (W + 20) / N <= 420, soit W >= 420 * N - 20) :
+   1 colonne jusqu'à 819 px de grille, 2 jusqu'à 1239, 3 jusqu'à 1659,
+   4 jusqu'à 2079, 5 au-delà. Colonnes de largeur égale
+   (repeat(N, minmax(0, 1fr))).
+   Repli sans container query : auto-fill à 400 px minimum, jamais en dessous. */
 .biblio-plus-items {
-    grid-template-columns: repeat(auto-fill, minmax(min(550px, 100%), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr));
     gap: 20px;
 }
 
-@container biblio-plus-principal (max-width: 550px) {
+@container biblio-plus-principal (max-width: 819px) {
     .biblio-plus-items {
         grid-template-columns: repeat(1, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 551px) and (max-width: 1120px) {
+@container biblio-plus-principal (min-width: 820px) and (max-width: 1239px) {
     .biblio-plus-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 1121px) and (max-width: 1690px) {
+@container biblio-plus-principal (min-width: 1240px) and (max-width: 1659px) {
     .biblio-plus-items {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 1691px) and (max-width: 2260px) {
+@container biblio-plus-principal (min-width: 1660px) and (max-width: 2079px) {
     .biblio-plus-items {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 2261px) {
+@container biblio-plus-principal (min-width: 2080px) {
     .biblio-plus-items {
         grid-template-columns: repeat(5, minmax(0, 1fr));
     }

@@ -151,6 +151,7 @@
     var collectionsEl = $("biblio-plus-collections");
     var compteurEl = $("biblio-plus-compteur");
     var rechercheEl = $("biblio-plus-recherche");
+    var tagSelect = $("biblio-plus-tag");
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
     var itemsEl = $("biblio-plus-items");
     var itemsVideEl = $("biblio-plus-items-vide");
@@ -183,6 +184,7 @@
         start: 0,
         hasMore: false,
         q: "",
+        tag: "",
         itemTypes: null,
         itemTypesParType: {},
         tagsParLib: {},
@@ -409,6 +411,7 @@
         etat.start = 0;
         etat.hasMore = false;
         etat.q = "";
+        etat.tag = "";
         etat.lib = null;
         etat.collectionActive = "all";
         etat.selectedCollectionObj = null;
@@ -425,6 +428,7 @@
         vider(collectionFormEl);
         if (utilisateurEl) { utilisateurEl.textContent = ""; }
         if (rechercheEl) { rechercheEl.value = ""; }
+        if (tagSelect) { vider(tagSelect); }
         if (compteurEl) { compteurEl.textContent = "0 items"; }
         montrer(collectionFormEl, false);
         messageCollections("");
@@ -668,6 +672,8 @@
         }).then(function () {
             return chargerCollections();
         }).then(function () {
+            return chargerTagsFiltre();
+        }).then(function () {
             return chargerItems();
         }).catch(function (err) {
             if (err.status === 401) { return; }
@@ -691,6 +697,40 @@
             majBoutonRenommer();
         }).catch(function (err) {
             gererErreur(err);
+        });
+    }
+
+    /* Filtre par tag, sous l'arborescence : liste des étiquettes de la
+       bibliothèque active (GET /tags, déjà triée côté serveur) avec leur
+       nombre d'items. La valeur retenue est le nom exact de l'étiquette,
+       transmis tel quel en paramètre `tag` de /items. Repli silencieux :
+       en cas d'erreur, seul « Tous les tags » reste proposé. */
+    function chargerTagsFiltre() {
+        if (!tagSelect || !etat.lib || !etat.session) { return Promise.resolve(); }
+        return requete("/api/v1/libraries/" + encoder(etat.lib) + "/tags").then(function (data) {
+            var brut = (data && data.tags) || [];
+            var tags = [];
+            brut.forEach(function (t) {
+                var nom = (typeof t === "string") ? t : ((t && t.tag) ? t.tag : "");
+                nom = String(nom).trim();
+                if (!nom) { return; }
+                var nb = (t && typeof t.count === "number") ? t.count : 0;
+                tags.push({ tag: nom, count: nb });
+            });
+            vider(tagSelect);
+            tagSelect.appendChild(el("option", { value: "", text: "Tous les tags" }));
+            tags.forEach(function (t) {
+                var libelle = t.count > 0 ? (t.tag + " (" + t.count + ")") : t.tag;
+                tagSelect.appendChild(el("option", { value: t.tag, text: libelle }));
+            });
+            var existe = tags.some(function (t) { return t.tag === etat.tag; });
+            if (!existe) { etat.tag = ""; }
+            tagSelect.value = etat.tag;
+        }).catch(function () {
+            vider(tagSelect);
+            tagSelect.appendChild(el("option", { value: "", text: "Tous les tags" }));
+            etat.tag = "";
+            tagSelect.value = "";
         });
     }
 
@@ -742,7 +782,9 @@
             nomBtn.addEventListener("click", function () { selectionnerCollection(cle); });
             var nbSpan = el("span", { className: "biblio-plus-arbre-nb", text: nb });
             nbSpan.setAttribute("data-nb-cle", cle);
-            var ligne = el("div", { className: "biblio-plus-arbre-ligne" }, [toggle, nomBtn, nbSpan]);
+            var ligne = el("div", {
+                className: "biblio-plus-arbre-ligne" + (actif ? " actif" : "")
+            }, [toggle, nomBtn, nbSpan]);
             var li = el("li", {}, [ligne]);
             if (aEnfants) {
                 var ulEnfants = el("ul", {}, noeudsEnfants.map(rendreNoeud));
@@ -886,7 +928,8 @@
         var chemin = "/api/v1/libraries/" + encoder(etat.lib)
             + "/collections/" + encoder(etat.collectionActive)
             + "/items?limit=" + PAR_PAGE + "&start=" + etat.start
-            + "&q=" + encoder(etat.q);
+            + "&q=" + encoder(etat.q)
+            + (etat.tag ? "&tag=" + encoder(etat.tag) : "");
         return requete(chemin).then(function (data) {
             etat.items = (data && data.items) || [];
             etat.total = data && typeof data.total === "number" ? data.total : etat.items.length;
@@ -2287,6 +2330,7 @@
             etat.selectedCollectionObj = null;
             etat.start = 0;
             etat.q = "";
+            etat.tag = "";
             if (rechercheEl) { rechercheEl.value = ""; }
             fermerPanneauDetail();
             etat.creation = null;
@@ -2294,7 +2338,7 @@
             montrer(collectionFormEl, false);
             erreurEffacer();
             messageCollections("");
-            chargerCollections().then(function () { return chargerItems(); });
+            chargerCollections().then(function () { return chargerTagsFiltre(); }).then(function () { return chargerItems(); });
         });
     }
 
@@ -2325,6 +2369,15 @@
                 etat.start = 0;
                 chargerItems();
             }, 350);
+        });
+    }
+    if (tagSelect) {
+        tagSelect.addEventListener("change", function () {
+            etat.tag = tagSelect.value;
+            etat.start = 0;
+            fermerPanneauDetail();
+            erreurEffacer();
+            chargerItems();
         });
     }
 

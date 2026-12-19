@@ -27,7 +27,8 @@ hide:
       <div class="biblio-plus-barre-gauche">
         <label class="biblio-plus-lib-label" for="biblio-plus-lib">Bibliothèque</label>
         <select id="biblio-plus-lib" class="biblio-plus-select" aria-label="Bibliothèque"></select>
-        <nav class="biblio-plus-onglets" aria-label="Onglets">
+        <!-- Onglets Bibliothèque/Activité masqués pour le moment (demande CEO, 19/12/2026) : le HTML reste en place, seul l'affichage est coupé. -->
+        <nav class="biblio-plus-onglets" aria-label="Onglets" hidden>
           <button type="button" id="biblio-plus-onglet-biblio" class="biblio-plus-onglet actif">Bibliothèque</button>
           <button type="button" id="biblio-plus-onglet-activite" class="biblio-plus-onglet">Activité</button>
         </nav>
@@ -48,15 +49,19 @@ hide:
         <div id="biblio-plus-collection-form" class="biblio-plus-collection-form" hidden></div>
         <p id="biblio-plus-collections-message" class="biblio-plus-message" hidden></p>
         <nav id="biblio-plus-collections" class="biblio-plus-collections" aria-label="Collections"></nav>
+        <div class="biblio-plus-filtre-tags">
+          <label class="biblio-plus-lib-label" for="biblio-plus-tag">Tag</label>
+          <select id="biblio-plus-tag" class="biblio-plus-select" aria-label="Filtrer par tag"></select>
+        </div>
       </aside>
 
       <main class="biblio-plus-principal">
         <div class="biblio-plus-barre-items">
-          <p id="biblio-plus-compteur" class="actus-compteur">0 items</p>
+          <button type="button" id="biblio-plus-ajouter-item" class="biblio-plus-btn biblio-plus-btn--principal">Ajouter un item</button>
           <div class="biblio-plus-champ">
             <input type="search" id="biblio-plus-recherche" class="biblio-plus-recherche" placeholder="Rechercher un titre, un auteur..." autocomplete="off" aria-label="Rechercher un item">
           </div>
-          <button type="button" id="biblio-plus-ajouter-item" class="biblio-plus-btn biblio-plus-btn--principal">Ajouter un item</button>
+          <p id="biblio-plus-compteur" class="actus-compteur">0 items</p>
         </div>
         <div id="biblio-plus-items" class="actus-grid biblio-plus-items" aria-live="polite"></div>
         <p id="biblio-plus-items-vide" class="actus-vide" hidden>Aucun item ne correspond à cette recherche.</p>
