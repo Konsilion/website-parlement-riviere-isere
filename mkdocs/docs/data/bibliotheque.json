@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-18T22:37:38+01:00",
+ "genere_le": "2026-12-19T01:07:38+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 108,
+ "count": 107,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 64
+   "items_total": 63
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -99,8 +99,8 @@
     "Etudes & Rapports",
     "MEPAG"
    ],
-   "items": 7,
-   "items_total": 7
+   "items": 6,
+   "items_total": 6
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -655,9 +655,7 @@
     "etudes-rapports",
     "travaux-academiques"
    ],
-   "tags": [
-    "google_drive"
-   ],
+   "tags": [],
    "date_ajout": "2026-10-08"
   },
   {
@@ -1752,36 +1750,6 @@
     "google_drive"
    ],
    "date_ajout": "2026-10-08"
-  },
-  {
-   "cle": "TMPVMT7N",
-   "titre": "(sans titre)",
-   "type": "note",
-   "type_label": "Autre",
-   "type_slug": "autre",
-   "auteurs": "",
-   "date": "",
-   "annee": null,
-   "resume": "",
-   "lien": "",
-   "editeur": "",
-   "revue": "",
-   "langue": "",
-   "dossier": "Etudes & Rapports › MEPAG",
-   "dossier_id": "etudes-rapports-mepag",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "MEPAG"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-mepag",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-mepag"
-   ],
-   "tags": [],
-   "date_ajout": "2026-12-14"
   },
   {
    "cle": "3SURTBU9",
