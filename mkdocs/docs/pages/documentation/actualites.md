@@ -266,6 +266,44 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/gf38-un-derby-pour-terminer-l-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EC50A44B-BF20-4CB7-A380-3173F7BA4F7B/NW_listB/gf38-un-derby-face-a-l-asse-pour-terminer-l-annee-1797635831.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Seconde Ligue. GF38 : un derby face à l'ASSE pour terminer l’année</span>
+      <span class="actus-texte">Ce samedi (15h), les joueuses du GF38 reçoivent leur voisin de l’AS Saint-Étienne, au stade Roger-Garcin, pour le compte de la dixième journée de Seconde Ligue. Un gros morceau face au leader pour les…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/isere-chasse-sur-rhone-le-voleur-de-vetements-retourne-derriere-les-barreaux" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5C09DBF4-CEAA-4A4C-B615-0D8FBFC8AE35/NW_listB/le-voleur-de-vetements-retourne-derriere-les-barreaux-1797625479.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Chasse-sur-Rhône. Le voleur de vêtements retourne derrière les barreaux</span>
+      <span class="actus-texte">Sorti de prison le 8 décembre, un Lyonnais de 43 ans a été interpellé le 17 décembre, alors qu’il venait de commettre des vols à l’étalage au préjudice de plusieurs magasins de prêt-à-porter de…</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-l-impregnation-du-loup-a-l-homme-est-anterieure-a-son-arrivee-polemique-autour-du-loup-de-dizimieu-le-directeur-du-centre-replique" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D0CEE758-3F0C-4E92-B7E4-9CFBB82A981E/NW_listB/polemique-autour-du-loup-de-dizimieu-le-directeur-du-centre-replique-l-impregnation-du-loup-a-l-homme-est-anterieure-a-son-arrivee-1797628733.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -304,11 +342,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/isere-grenoble-on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797633787.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « On n’a jamais eu un mois de décembre comme celui-ci » : les commerçants inquiets avant la manifestation ce samedi</span>
-      <span class="actus-texte">À la veille de la manifestation annoncée ce samedi 19 décembre à Grenoble, les commerçants du centre-ville redoutent une nouvelle journée de tensions. Deux mois après les pillages du 17 octobre, certains…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D1245056-60A6-4E91-BA6D-DE2AF2629F47/NW_listB/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court-1797621127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique - Championnats de France. « Dégoûté de ne pas avoir brisé la barre des 100 points » : Kevin Aymoz en tête après le programme court</span>
+      <span class="actus-texte">Kevin Aymoz a pris la tête du concours messieurs des championnats de France, après le programme court. Solide leader avec 99,40 points, le Grenoblois a réalisé une très belle performance à Vaujany (Isère)…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -323,11 +361,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/18/isere-apres-les-polemiques-du-canon-francais-le-maire-de-charvieu-chavagneux-imagine-un-banquet-gaulois-obelix" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/isere-grenoble-on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A43F49B-831A-4F2D-B6A5-E953BF73BFAE/NW_listB/apres-les-polemiques-du-canon-francais-le-maire-de-charvieu-chavagneux-imagine-un-banquet-gaulois-obelix-1797616643.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Après les polémiques du Canon français, le maire de Charvieu-Chavagneux imagine un « banquet gaulois Obélix »</span>
-      <span class="actus-texte">Alors que le Canon français tiendra ses premières agapes en Isère les 16 et 17 avril 2027 à Alpexpo à Grenoble, Gérard Dézempte, le maire de Charvieu-Chavagneux, réfléchit à organiser un banquet gaulois en…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797633787.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « On n’a jamais eu un mois de décembre comme celui-ci » : les commerçants inquiets avant la manifestation ce samedi</span>
+      <span class="actus-texte">À la veille de la manifestation annoncée ce samedi 19 décembre à Grenoble, les commerçants du centre-ville redoutent une nouvelle journée de tensions. Deux mois après les pillages du 17 octobre, certains…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -380,49 +418,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/18/un-homme-agresse-a-coups-de-barre-de-fer-pres-d-une-ecole" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E6BF42E2-502D-4526-A802-EAC75014982C/NW_listB/un-homme-agresse-a-coups-de-barre-de-fer-pres-d-une-ecole-1797613874.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Un homme agressé à coups de barre de fer près d’une école</span>
-      <span class="actus-texte">Les policiers ont été requis à proximité de l’école des Frênes, à La Villeneuve, ce vendredi 18 décembre vers 11h15 après qu’une rixe a éclaté.</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.ledauphine.com/insolite/2026/12/18/le-convoi-exceptionnel-bloque-un-mois-dans-cette-petite-commune-est-arrive-a-destination" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E8706CE0-601D-4D33-9159-DF65384B403E/NW_listB/bloque-depuis-un-mois-dans-cette-petite-commune-le-convoi-exceptionnel-est-enfin-arrive-a-destination-1797614655.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Bloqué depuis un mois dans cette petite commune, le convoi exceptionnel est enfin arrivé à destination</span>
       <span class="actus-texte">Mi-novembre, un camion transportant un imposant transformateur électrique s’arrêtait à Séchilienne après une panne. Un mois plus tard, il a quitté la commune pour rallier sa destination initiale, une…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/18/fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/99B30CE1-EF11-4600-BD9A-CCB0F821135D/NW_listB/c-est-une-reduction-des-services-publics-fermeture-de-bureaux-de-poste-le-combat-d-un-collectif-d-habitants-1797618222.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. « C’est une réduction des services publics » : fermeture de bureaux de Poste, le combat d’un collectif d’habitants</span>
-      <span class="actus-texte">Ils multiplient les actions depuis des semaines. Entre mobilisation, tractage et diffusion d’une pétition, le collectif d’habitants “J’aime ma Poste” se mobilise pour empêcher la fermeture de quatre…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
