@@ -16,8 +16,8 @@ hide:
 
   <section id="biblio-plus-connexion" class="biblio-plus-connexion">
     <h3 class="biblio-plus-connexion-titre">Connexion</h3>
-    <p>Connectez-vous avec votre compte Zotero. Aucun mot de passe n'est demandé ici. L'accès est réservé aux membres du groupe du Parlement.</p>
-    <button type="button" id="biblio-plus-login" class="biblio-plus-btn biblio-plus-btn--principal">Se connecter avec Zotero</button>
+    <p>Connectez-vous avec votre compte du Parlement pour consulter la bibliothèque. Pour modifier les fiches, une connexion Zotero est ensuite demandée.</p>
+    <button type="button" id="biblio-plus-login" class="biblio-plus-btn biblio-plus-btn--principal">Se connecter avec le compte du Parlement</button>
     <p id="biblio-plus-connexion-message" class="biblio-plus-message" hidden></p>
     <p id="biblio-plus-repli" class="biblio-plus-repli" hidden><a id="biblio-plus-repli-lien" target="_blank">Ouvrir la fenêtre de connexion</a></p>
   </section>
@@ -35,10 +35,12 @@ hide:
       </div>
       <div class="biblio-plus-barre-droite">
         <span id="biblio-plus-utilisateur" class="biblio-plus-utilisateur"></span>
+        <button type="button" id="biblio-plus-zotero" class="biblio-plus-btn biblio-plus-btn--principal" hidden>Se connecter avec Zotero pour modifier</button>
         <a class="biblio-plus-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
         <button type="button" id="biblio-plus-deconnexion" class="biblio-plus-btn">Se déconnecter</button>
       </div>
     </div>
+    <p id="biblio-plus-lecture" class="biblio-plus-message" hidden>Consultation seule : la bibliothèque est lisible, la modification demande une connexion Zotero.</p>
 
     <div id="biblio-plus-vue-biblio" class="biblio-plus-corps">
       <aside class="biblio-plus-cote">

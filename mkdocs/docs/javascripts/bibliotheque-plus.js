@@ -153,6 +153,8 @@
     var rechercheEl = $("biblio-plus-recherche");
     var tagSelect = $("biblio-plus-tag");
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
+    var boutonZotero = $("biblio-plus-zotero");
+    var lectureEl = $("biblio-plus-lecture");
     var itemsEl = $("biblio-plus-items");
     var itemsVideEl = $("biblio-plus-items-vide");
     var paginationEl = $("biblio-plus-pagination");
@@ -174,6 +176,7 @@
     var etat = {
         session: null,
         user: null,
+        mode: "lecture",
         libraries: [],
         lib: null,
         collections: [],
@@ -394,6 +397,7 @@
 
     function effacerSession() {
         etat.session = null;
+        etat.mode = "lecture";
         try {
             sessionStorage.removeItem(CLE_SESSION);
             sessionStorage.removeItem(CLE_STATE);
@@ -523,18 +527,33 @@
         return url;
     }
 
+    /* Connexion au compte du Parlement (SSO Authentik) : elle ouvre la consultation. */
+    function urlAuthentik(state) {
+        var url = API + "/auth/authentik/start?state=" + encoder(state);
+        if (/^http:\/\/127\.0\.0\.1/.test(API)) {
+            url += "&test_origin=" + encoder(window.location.origin);
+        }
+        return url;
+    }
+
+    function estLectureSeule() { return etat.mode !== "ecriture"; }
+
     function masquerRepli() {
         if (repliEl) { repliEl.hidden = true; }
         if (repliLienEl) { repliLienEl.removeAttribute("href"); }
     }
 
-    function demarrerConnexion() {
+    function demarrerConnexion() { demarrerPopup(urlAuthentik); }
+
+    function demarrerConnexionZotero() { demarrerPopup(urlOAuth); }
+
+    function demarrerPopup(construireUrl) {
         erreurEffacer();
         messageConnexion("");
         masquerRepli();
         var state = genererState();
         try { sessionStorage.setItem(CLE_STATE, state); } catch (e) { /* stockage bloqué */ }
-        var url = urlOAuth(state);
+        var url = construireUrl(state);
         var popup = null;
         try {
             popup = window.open(url, "biblio-plus-oauth", "width=520,height=720");
@@ -564,7 +583,7 @@
                     try { stateEncore = sessionStorage.getItem(CLE_STATE); } catch (e) { stateEncore = null; }
                     if (stateEncore) {
                         try { sessionStorage.removeItem(CLE_STATE); } catch (e) { /* rien */ }
-                        messageConnexion("La fenêtre Zotero s'est fermée sans terminer la connexion. Réessayez.");
+                        messageConnexion("La fenêtre de connexion s'est fermée sans terminer la connexion. Réessayez.");
                     }
                 }
             }
@@ -634,6 +653,20 @@
         });
     }
 
+    /* Consultation seule (compte du Parlement) : tout est lisible, rien ne se modifie.
+       La modification demande le bouton « Se connecter avec Zotero ». */
+    function appliquerMode() {
+        var lecture = estLectureSeule();
+        montrer(boutonZotero, lecture);
+        montrer(lectureEl, lecture);
+        if (ajouterItemBtn) { ajouterItemBtn.hidden = lecture; }
+        montrer(nouvelleCollectionBtn, !lecture);
+        if (lecture) {
+            montrer(renommerCollectionBtn, false);
+            montrer(collectionFormEl, false);
+        }
+    }
+
     function chargerTableauDeBord() {
         if (!etat.session) { afficherConnexion(); return; }
         erreurEffacer();
@@ -651,7 +684,9 @@
         ]).then(function (resultats) {
             etat.user = resultats[0].user;
             etat.libraries = resultats[1].libraries || [];
-            utilisateurEl.textContent = "Connecté : " + (etat.user && etat.user.username ? etat.user.username : "");
+            etat.mode = (etat.user && etat.user.mode) ? etat.user.mode : "ecriture";
+            appliquerMode();
+            utilisateurEl.textContent = "Connecté : " + (etat.user && etat.user.username ? etat.user.username : "") + (estLectureSeule() ? " (consultation)" : "");
             vider(libSelect);
             etat.libraries.forEach(function (lib) {
                 var suffixe = "";
@@ -810,7 +845,7 @@
 
     function majBoutonRenommer() {
         if (!renommerCollectionBtn) { return; }
-        var visible = !!etat.selectedCollectionObj;
+        var visible = !!etat.selectedCollectionObj && !estLectureSeule();
         renommerCollectionBtn.hidden = !visible;
         if (!visible && !collectionFormEl.hidden) {
             montrer(collectionFormEl, false);
@@ -1827,6 +1862,25 @@
             enregistrerBtn, corbeilleBtn, rechargerBtn
         ]));
         detailEl.appendChild(statut);
+        verrouillerDetail();
+    }
+
+    /* Consultation seule : la fiche s'ouvre en lecture, sans champs ni actions d'ecriture. */
+    function verrouillerDetail() {
+        if (!estLectureSeule() || !detailEl) { return; }
+        var champs = detailEl.querySelectorAll("input, select, textarea");
+        for (var i = 0; i < champs.length; i += 1) { champs[i].disabled = true; }
+        var boutons = detailEl.querySelectorAll("button");
+        for (var j = 0; j < boutons.length; j += 1) {
+            var bouton = boutons[j];
+            if (bouton.id === "biblio-plus-fermer-detail-haut"
+                || bouton.className.indexOf("biblio-plus-aide-btn") !== -1) { continue; }
+            if (bouton.id === "biblio-plus-enregistrer" || bouton.id === "biblio-plus-corbeille") {
+                bouton.hidden = true;
+                continue;
+            }
+            bouton.disabled = true;
+        }
     }
 
     function enregistrerDetail() {
@@ -2314,6 +2368,7 @@
 
     /* --- Branchements ---------------------------------------------- */
     if (loginBtn) { loginBtn.addEventListener("click", demarrerConnexion); }
+    if (boutonZotero) { boutonZotero.addEventListener("click", demarrerConnexionZotero); }
     window.addEventListener("message", surMessage);
     window.addEventListener("resize", function () {
         if (detailEl && !detailEl.hidden && document.body.classList.contains("ksln-embed")) {
