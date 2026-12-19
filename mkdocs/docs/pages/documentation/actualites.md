@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8B4ED8BA-CAE2-43B8-AA3A-A3555DBBAF10/NW_listB/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps-1797693090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La Tour-du-Pin. Les conscrits de la classe 73, une amitié à l’épreuve du temps</span>
+      <span class="actus-texte">Tradition populaire et festive, les conscrits font partie intégrante de la vie de notre territoire et traversent les générations. À l’approche des fêtes, la rédaction du Dauphiné libéré souhaite mettre à…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/jeux-olympiques/2026/12/19/un-choix-sage-pourquoi-le-short-track-reste-dans-le-giron-de-la-federation-francaise-des-sports-de-glace" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/847CD00A-898C-4F07-94D5-418226545C3C/NW_listB/un-choix-sage-pourquoi-le-short-track-reste-dans-le-giron-de-la-federation-francaise-des-sports-de-glace-1797693299.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -266,25 +285,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/19/isere-saint-etienne-de-saint-geoirs-sante-feu-vert-a-une-future-irm" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B5415274-9A75-43E0-A084-66800D78AFB5/NW_listB/sante-feu-vert-a-une-future-irm-1797688881.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Étienne-de-Saint-Geoirs. Santé : feu vert à une future IRM</span>
-      <span class="actus-texte">Réunis en conseil municipal, les élus ont approuvé un bail de vingt ans avec le Groupe du Mail pour accueillir une IRM. Après la radiologie, l’échographie, le scanner et la mammographie, l’IRM viendrait…</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/744A50FD-1833-4C73-8C79-417D44D852F8/NW_listB/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert-1797685939.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -325,8 +325,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/19/premier-week-end-des-vacances-de-noel-de-nombreux-bouchons-sur-l-a43-en-direction-des-stations-de-ski" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-pres-de-50-kilometres-de-bouchons-sur-l-a43-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : près de 50 kilomètres de bouchons sur l'A43</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-plusieurs-dizaine-de-kilometres-de-bouchons-sur-l-a40-un-vehicule-en-panne-sur-l-a43-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : plusieurs dizaine de kilomètres de bouchons sur l'A40, un véhicule en panne sur l'A43</span>
       <span class="actus-texte">Les grands départs pour les vacances de Noël, c'est parti ! Ce samedi 19 décembre, de nombreuses perturbations sont attendues sur nos routes. Suivez notre direct pour connaître l'évolution de la situation…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
