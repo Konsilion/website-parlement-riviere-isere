@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/19/isere-mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2DB84CEE-FA46-4C0B-81CC-F2CC86320E06/NW_listB/mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble-1796203230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Mobilisation du 19 décembre : trois personnes ont été interpellées ce matin à Grenoble</span>
+      <span class="actus-texte">En Isère, deux manifestations ont été déclarées en préfecture pour la journée de ce samedi 19 décembre : une à Grenoble, l'autre à Bourgoin-Jallieu. De nombreux appels à manifester ont circulé sur les…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/des-figures-impressionnantes-et-des-chutes-les-plus-belles-photos-des-championnats-de-france-de-patinage-artistique-a-vaujany" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CAF6189F-E691-4E27-8C42-8C2818ED86B0/NW_listB/des-figures-impressionnantes-et-des-chutes-les-plus-belles-photos-des-championnats-de-france-de-patinage-artistique-a-vaujany-1797636995.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -366,25 +385,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/69E65082-11EA-40F2-AA54-D0D24E1053D1/NW_listB/on-n-a-jamais-eu-un-mois-de-decembre-comme-celui-ci-les-commercants-inquiets-avant-la-manifestation-ce-samedi-1797633787.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « On n’a jamais eu un mois de décembre comme celui-ci » : les commerçants inquiets avant la manifestation ce samedi</span>
       <span class="actus-texte">À la veille de la manifestation annoncée ce samedi 19 décembre à Grenoble, les commerçants du centre-ville redoutent une nouvelle journée de tensions. Deux mois après les pillages du 17 octobre, certains…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/18/isere-bourgoin-jallieu-la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F35968FE-3F18-4E96-B4B8-E719D198CE48/NW_listB/la-cgt-locale-fait-le-bilan-et-se-prepare-pour-2027-1797620146.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. La CGT locale fait le bilan et se prépare pour 2027</span>
-      <span class="actus-texte">L’Union locale CGT de Bourgoin-Jallieu se réunissait pour son 18e congrès ces 17 et 18 décembre. L’occasion d’élire un nouveau bureau ainsi que de revenir sur les années écoulées et celles qui arrivent.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
