@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/le-pays-viennois-frappe-un-grand-coup" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/79F8F903-7C9F-41F8-9932-23C742BC6E67/NW_listB/on-avait-plus-envie-qu-elles-le-pays-viennois-s-offre-le-leader-orleans-et-frappe-un-grand-coup-1797719734.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Volley-ball - Élite féminine. « On avait plus envie qu’elles » : le Pays Viennois s'offre le leader Orléans et frappe un grand coup</span>
+      <span class="actus-texte">Le VB Pays Viennois a terminé l’année 2026 en s’offrant le leader Orléans (3-0) au terme d’un match d’une intensité folle et dont la grande protagoniste aura été Andréa Moussol, intenable ce samedi.</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/le-pvbc-chute-a-nice-mais-reste-leader" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A09BCAA-A601-4E43-A1AA-EAA55CB7C1CA/NW_listB/malgre-une-coupure-de-courant-salvatrice-le-pvbc-chute-a-nice-mais-reste-leader-1797719828.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Basket-ball - Ligue féminine 2. Malgré une coupure de courant salvatrice, le PVBC chute à Nice... mais reste leader</span>
+      <span class="actus-texte">Voiron n’a pas enchaîné une neuvième victoire ce samedi à Nice (71-70). Malgré ce revers, les Voironnaises passeront les fêtes en tête de Ligue féminine 2 après la défaite de Monaco sur le parquet de la CO…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/le-gf38-s-est-reveille-trop-tard-face-a-l-asse" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/816817AB-92E1-4883-919C-F3E576AC7FB4/NW_listB/un-peu-decevant-le-gf38-s-est-reveille-trop-tard-face-a-l-asse-1797716847.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -211,7 +249,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/il-se-bat-contre-le-portrait-d-un-vice-president-du-conseil-d-etat-compromis-sous-vichy" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/961B6310-16EF-4576-B44C-CD7E7749CD78/NW_listB/il-se-bat-contre-le-portrait-d-un-vice-president-du-conseil-d-etat-compromis-sous-vichy-1797710674.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/961B6310-16EF-4576-B44C-CD7E7749CD78/NW_listB/il-se-bat-contre-le-portrait-d-un-vice-president-du-conseil-d-etat-compromis-sous-vichy-1797719378.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Il se bat contre le portrait d’un vice-président du Conseil d’État compromis sous Vichy</span>
       <span class="actus-texte">Raymond Avrillier, ancien élu écologiste de Grenoble, a déposé une requête auprès du Conseil d’État pour évoquer le sort d’un tableau d’Alfred Porché, vice-président de l’institution entre 1938 et 1944…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -323,44 +361,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/05/31/christophe-willem-de-retour-sur-scene-en-2027-pour-ses-20-ans-de-carriere" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/le-dauphine-libere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Grenoble. Christophe Willem de retour sur scène en 2027</span>
-      <span class="actus-texte">Quatre ans après le succès de la chanson, PS : Je t’aime , Christophe Willem vient d’annoncer son grand retour avec un nouveau single Systaime.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/un-match-deja-capital-pour-le-maintien" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C77D58C9-EDE0-4F48-831B-AE959F4E87FD/NW_listB/un-match-capital-face-aux-avant-dernieres-de-toulouse-le-bctm-peut-faire-un-grand-pas-vers-le-maintien-1797704925.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Basket-ball - Wonderligue. Un match capital : face aux avant-dernières de Toulouse, le BCTM peut faire un grand pas vers le maintien</span>
-      <span class="actus-texte">Relancé par sa victoire contre l’ASVEL samedi dernier (65-54), le BCTM se déplace à Toulouse avec l’objectif d’abandonner sa position de lanterne rouge à son adversaire du jour (15h30).</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/744A50FD-1833-4C73-8C79-417D44D852F8/NW_listB/sacre-champion-de-france-pour-la-huitieme-fois-kevin-aymoz-egale-le-record-de-brian-joubert-1797685939.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -401,7 +401,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/isere-jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D8B3BD3-BFB1-4DFB-9719-00B92ED8E7D2/NW_listB/jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles-1797676140.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D8B3BD3-BFB1-4DFB-9719-00B92ED8E7D2/NW_listB/jusqu-a-sept-ans-de-prison-pour-une-double-jambisation-a-echirolles-1797719742.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Jusqu’à sept ans de prison pour une double « jambisation » à Échirolles</span>
       <span class="actus-texte">Un homme de 21 ans a été condamné à cinq ans de prison pour avoir, en décembre 2024, tiré dans les jambes de deux dealers du quartier de la Luire, à Échirolles. Une femme de 21 ans a quant à elle été…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -439,7 +439,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/19/isere-accompagner-les-detenus-sans-rien-l-appel-aux-benevoles-de-la-barque-38" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/682E0C45-E9F2-4CE0-ADFC-CD1AF2F6E469/NW_listB/accompagner-les-detenus-sans-rien-cette-association-recherche-des-benevoles-1797669695.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/682E0C45-E9F2-4CE0-ADFC-CD1AF2F6E469/NW_listB/accompagner-les-detenus-sans-rien-cette-association-recherche-des-benevoles-1797720025.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Accompagner les détenus “sans rien” : l’appel aux bénévoles de La Barque 38</span>
       <span class="actus-texte">Depuis neuf ans, les bénévoles de La Barque 38 épaulent les détenus les plus isolés lors de leurs sorties autorisées en Isère. Avec 130 accompagnements en 2026 contre 80 en 2025, l’association lance un…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
