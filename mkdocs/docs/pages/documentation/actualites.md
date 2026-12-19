@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/dubois-jaillet-le-jeune-qui-monte-au-csbj" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A17ADE5B-72C0-4D67-B54D-2D2C4F9140B9/NW_listB/il-possede-une-vraie-maturite-oscar-dubois-jaillet-le-jeune-qui-monte-au-csbj-1797631398.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Reichel Espoirs Accession. « Il possède une vraie maturité » : Oscar Dubois-Jaillet, le jeune qui monte au CSBJ</span>
+      <span class="actus-texte">Fer de lance d’une équipe espoirs en pleine bourre, le jeune centre du CSBJ Oscar Dubois-Jaillet est un de ces jeunes à haut potentiel qui frappent à la porte de l’équipe première. Avec ses coéquipiers…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/19/isere-mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2DB84CEE-FA46-4C0B-81CC-F2CC86320E06/NW_listB/mobilisation-du-19-decembre-trois-personnes-ont-ete-interpellees-ce-matin-a-grenoble-1796203230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -347,25 +366,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0163D911-1FFC-4590-9AFB-3D91A766826D/NW_listB/c-est-tellement-inattendu-et-original-un-concert-de-gospel-au-milieu-des-allees-d-une-grande-surface-1797629042.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « C’est tellement inattendu et original » : un concert de gospel au milieu des allées d’une grande surface</span>
       <span class="actus-texte">Moment insolite ce vendredi 18 décembre quand une soixantaine de chanteurs de gospel s’est mise à chanter au milieu des rayons de Carrefour Grand’Place à Échirolles. Une scène a été installée au coin des…</span>
-      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-18">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D1245056-60A6-4E91-BA6D-DE2AF2629F47/NW_listB/degoute-de-ne-pas-avoir-brise-la-barre-des-100-points-aymoz-en-tete-apres-le-programme-court-1797621127.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Patinage artistique - Championnats de France. « Dégoûté de ne pas avoir brisé la barre des 100 points » : Kevin Aymoz en tête après le programme court</span>
-      <span class="actus-texte">Kevin Aymoz a pris la tête du concours messieurs des championnats de France, après le programme court. Solide leader avec 99,40 points, le Grenoblois a réalisé une très belle performance à Vaujany (Isère)…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
