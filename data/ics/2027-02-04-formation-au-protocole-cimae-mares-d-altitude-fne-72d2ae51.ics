@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270204-formation-au-protocole-cimae-mares-d-5b746a9938@parlemen
+ t-isere.org@20270204T1830
+DTSTAMP:20270204T173000Z
+DTSTART:20270204T173000Z
+DTEND:20270204T200000Z
+SUMMARY:Formation au protocole CIMaE – mares d'altitude (FNE Isère)
+LOCATION:Maison de la nature\, Grenoble
+DESCRIPTION:Formation gratuite de FNE Isère au protocole CIMaE des mares d
+ 'altitude : amphibiens\, odonates et macrophytes. L'inscription engage à 
+ suivre la théorie et au moins une journée sur le terrain.\n\nInscription
+  : https://forms.gle/7bp56Jd3JW7q5cPD7
+URL:https://forms.gle/7bp56Jd3JW7q5cPD7
+END:VEVENT
+END:VCALENDAR

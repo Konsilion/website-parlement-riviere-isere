@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:veille-ofb-webinaire-mapdo-20270126@parlement-isere.org@20270126T1400
+DTSTAMP:20270126T130000Z
+DTSTART:20270126T130000Z
+DTEND:20270126T140000Z
+SUMMARY:Webinaire Mapd'O : cartographie des corridors fluviaux (OFB)
+LOCATION:En ligne
+DESCRIPTION:Webinaire de présentation de Mapd'O\, application cartographiq
+ ue en ligne pour connaître et caractériser les corridors fluviaux à par
+ tir de données topographiques et d'occupation du sol.\n\nAnnoncé par le 
+ Centre de ressources Cours d'eau de l'OFB (lettre d'informations du 15/12/
+ 2026)\, relayée par Civipole. Inscription en ligne\, lien dans la lettre.
+  Durée annoncée non précisée.\n\nLien : https://www.coursdeau.fr/
+URL:https://www.coursdeau.fr/
+END:VEVENT
+END:VCALENDAR

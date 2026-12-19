@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261027-sortie-nocturne-pollution-lumineuse-2d86789fe3@parlement
+ -isere.org@20261027T1800
+DTSTAMP:20261027T170000Z
+DTSTART:20261027T170000Z
+DTEND:20261027T180000Z
+SUMMARY:Sortie nocturne : pollution lumineuse et lac du Bourget (FNE Savoie
+ )
+LOCATION:Port de Charpignat\, Le Bourget-du-Lac
+DESCRIPTION:Sortie nocturne sur le port de Charpignat pour découvrir le co
+ mpromis trouvé entre éclairage et préservation de la faune du lac du Bo
+ urget. Gratuit\, inscription obligatoire.\n\nLien : https://www.fne-aura.o
+ rg/evenement/la-pollution-lumineuse-et-le-lac-du-bourget/
+URL:https://www.fne-aura.org/evenement/la-pollution-lumineuse-et-le-lac-du-
+ bourget/
+END:VEVENT
+END:VCALENDAR

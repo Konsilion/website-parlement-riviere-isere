@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20260921-apero-benevoles-de-fne-savoie-66d8e53c8d@parlement-isere
+ .org@20260921T1830
+DTSTAMP:20260921T163000Z
+DTSTART:20260921T163000Z
+DTEND:20260921T173000Z
+SUMMARY:Apéro bénévoles de FNE Savoie
+LOCATION:Local FNE Savoie\, Chambéry
+DESCRIPTION:Apéro de présentation des actions de FNE Savoie et des missio
+ ns bénévoles possibles (Sentinelles\, mares\, appui juridique\, éducati
+ on à l'environnement\, tenues de stand). Échanges autour d'un apéro con
+ vivial.\n\nLien : https://www.fne-aura.org/evenement/apero-benevoles-4-2-2
+ -2-2-2-2/
+URL:https://www.fne-aura.org/evenement/apero-benevoles-4-2-2-2-2-2-2/
+END:VEVENT
+END:VCALENDAR

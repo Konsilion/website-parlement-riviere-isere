@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20260926-saint-jean-de-maurienne-marche-du-26-4c5eab610c@parlemen
+ t-isere.org@20260926T1030
+DTSTAMP:20260926T083000Z
+DTSTART:20260926T083000Z
+DTEND:20260926T093000Z
+SUMMARY:Saint-Jean-de-Maurienne : marche du 26 septembre pour le climat\, l
+ e vivant et la justice sociale
+LOCATION:Champ de foire\, Saint-Jean-de-Maurienne
+DESCRIPTION:Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à
+  rejoindre la marche.\n\nLien : https://www.fne-aura.org/actualites/savoie
+ /fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-l
+ e-vivant-la-paix-et-la-justice-sociale/
+URL:https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoind
+ re-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justic
+ e-sociale/
+END:VEVENT
+END:VCALENDAR

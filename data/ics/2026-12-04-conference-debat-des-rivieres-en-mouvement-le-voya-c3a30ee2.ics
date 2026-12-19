@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261204-conference-debat-des-rivieres-en-mou-bf0f02ef08@parlemen
+ t-isere.org@20261204T1830
+DTSTAMP:20261204T173000Z
+DTSTART:20261204T173000Z
+DTEND:20261204T183000Z
+SUMMARY:Conférence-débat : des rivières en mouvement\, le voyage des sé
+ diments (SYMBHI)
+LOCATION:Cinéma Les Écrins\, Le Bourg-d'Oisans
+DESCRIPTION:Conférence-débat du SYMBHI sur le voyage des sédiments et le
+  fonctionnement des rivières. Au cinéma Les Écrins\, entrée libre et g
+ ratuite\, tout public à partir de 12 ans.\n\nLien : https://symbhi.fr/des
+ -rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/
+URL:https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-v
+ oyage-des-sediments/
+END:VEVENT
+END:VCALENDAR

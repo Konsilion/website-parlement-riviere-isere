@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261208-reunion-d-information-devenir-refere-8020476c04@parlemen
+ t-isere.org@20261208T1800
+DTSTAMP:20261208T170000Z
+DTSTART:20261208T170000Z
+DTEND:20261208T183000Z
+SUMMARY:Réunion d'information : devenir référent·e Sentinelles de la na
+ ture (FNE Isère)
+LOCATION:MNEI\, Grenoble
+DESCRIPTION:Réunion d'information pour rejoindre le groupe des référent
+ ·e·s Sentinelles de la nature de la métropole grenobloise : présentati
+ on du dispositif et de la plateforme\, échanges sur le rôle. Inscription
+  demandée via le formulaire \; visio possible sur demande.\n\nInscription
+  : https://framaforms.org/inscription-a-la-reunion-dinformation-pour-deven
+ ir-referente-metropolitaine-dispositif-sentinelles
+URL:https://framaforms.org/inscription-a-la-reunion-dinformation-pour-deven
+ ir-referente-metropolitaine-dispositif-sentinelles
+END:VEVENT
+END:VCALENDAR

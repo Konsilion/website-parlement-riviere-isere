@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261129-sur-les-traces-de-la-faune-des-alpes-bae190ad10@parlemen
+ t-isere.org@20261129T1000
+DTSTAMP:20261129T090000Z
+DTSTART:20261129T090000Z
+DTEND:20261129T140000Z
+SUMMARY:Sur les traces de la faune des Alpes (FNE Isère)
+LOCATION:Secteur de Chamrousse
+DESCRIPTION:Sortie nature du 40e Festival du Film Nature & Environnement\, 
+ encadrée par l'Observatoire des carnivores alpins\, sur les traces de la 
+ faune des Alpes (empreintes\, indices de présence). Inscription obligatoi
+ re.\n\nInscription : https://www.helloasso.com/associations/france-nature-
+ environnement-isere/evenements/randonnee-en-montagne-sur-les-traces-de-la-
+ faune-des-alpes
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/randonnee-en-montagne-sur-les-traces-de-la-faune-des-alpes
+END:VEVENT
+END:VCALENDAR

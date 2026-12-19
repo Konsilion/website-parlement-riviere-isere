@@ -1,0 +1,321 @@
+:root > * {
+    --md-primary-fg-color: #0b4387 !important;
+    --md-tabs-bg-color: rgba(245, 245, 245, 1) !important;
+    --md-tabs-fg-color: #000000 !important;
+    --md-typeset-color: #323232 !important;
+    /* Couleurs propres au site, déclinées en mode sombre plus bas. */
+    --ksln-titre: #0b4387;
+    --ksln-sourd: #808080;
+    --ksln-filets: #cccccc;
+    --ksln-secondaire-fond: #ffffff;
+}
+
+/* Mode sombre : le thème Material pose data-md-color-scheme="slate" sur
+   <body> quand le visiteur bascule le bouton de l'en-tête (ou selon la
+   préférence de son système). On retourne seulement les couleurs écrites
+   en dur ici : le bleu de marque de l'en-tête ne change pas. */
+body[data-md-color-scheme="slate"] {
+    --md-tabs-bg-color: #101720 !important;
+    --md-tabs-fg-color: #e7edf5 !important;
+    --md-typeset-color: #d8dfe8 !important;
+    --ksln-titre: #86b3ee;
+    --ksln-sourd: #a9b4c1;
+    --ksln-filets: #37424f;
+    --ksln-secondaire-fond: #182230;
+}
+
+.md-header__source, .md-nav__source {display: none}
+
+.md-content {margin-bottom: 75px !important;}
+
+.md-main__inner {margin-top: 0px !important;}
+
+.md-tabs {
+    background-color: var(--md-tabs-bg-color);
+    color: var(--md-tabs-fg-color);
+}
+
+.md-tabs__item--active .md-tabs__link {
+  font-weight: bold !important;
+  color: white !important;
+}
+
+.md-tabs__item--active {background-color: var(--md-primary-fg-color) !important;}
+
+.md-button {
+	font-size: 16px;
+	padding: 5px 2em !important;
+	border-radius: 25px !important;
+	margin-top: 5px !important;
+}
+
+/* Bouton secondaire : fond plein en clair, transparent cerclé en sombre
+   (Material pose alors un texte clair, le texte bleu foncé serait illisible). */
+.md-button--secondary {background-color: var(--ksln-secondaire-fond);}
+
+body[data-md-color-scheme="slate"] .md-button--secondary {
+    color: var(--ksln-titre) !important;
+    border-color: rgba(134, 179, 238, 0.45) !important;
+}
+
+h1 {
+    color: var(--ksln-titre) !important;
+    font-family: 'Roboto';
+    font-weight: 700 !important;
+    margin-bottom: 50px !important;
+    margin-top: 50px !important;
+    font-size: 2.4em !important;
+}
+
+
+h2 {
+    color: var(--ksln-titre) !important;
+    font-family: 'Roboto'; 
+    font-weight: 550 !important;
+    font-size: 1.9em !important;
+    /* margin: 25px 0 10px !important; */
+    /* border-bottom: 10px solid #EEE !important; */
+    /* padding-bottom: 10px; */
+}
+
+h3 {
+    color: var(--ksln-sourd) !important;
+    font-family: 'Roboto'; 
+    font-weight: 300 !important;
+    padding-bottom: 15px;
+    margin: 25px 0 10px !important;
+}
+
+article p, article li {
+    /* text-align: justify; */
+    font-family: 'Roboto'; 
+    font-size: 19px !important;
+    line-height: 35px !important;
+}
+
+@media screen and (max-width: 700px) {
+  .bouton-large-mobile {
+    float: none !important;
+    width: 75% !important;
+    margin: 20px auto 50px auto !important;
+    display: block;
+    text-align: center !important;
+  }
+}
+
+
+
+
+@media only screen and (min-width: 1220px) {
+	.md-sidebar.md-sidebar--primary > * {
+		border-right: 1px solid var(--ksln-filets);
+	}    
+}
+
+
+
+
+
+
+
+
+/*.md-sidebar.md-sidebar--secondary {
+    padding: 1.2rem 0 1.2rem 30px !important;
+    width: 14rem !important;
+} */   
+
+.md-sidebar--secondary .md-sidebar__inner{
+    padding: 0 !important;
+}
+
+.md-sidebar--secondary .md-nav__title {
+    font-size: 20px;
+    color: var(--ksln-titre);
+    padding: 0px !important;
+}
+
+.md-nav__item {
+    font-size: 17px;
+    font-weight: normal;	
+}
+
+.md-nav__link.md-nav__link--active {
+    font-size: 17px !important;
+    font-weight: bold !important;
+    color: #1d9bff !important;
+}
+
+
+.md-sidebar--secondary .md-nav__list {
+    border-left: 1px solid var(--ksln-filets);
+}
+
+
+
+
+
+/*.md-content p,
+.md-content li {
+     text-align: justify; 
+}*/
+
+
+
+
+
+
+/*============ KONSILION ELEMENTS ================*/
+
+.ksln-cards {
+    border: 0.05rem solid var(--md-default-fg-color--lightest);
+    border-radius: 0.1rem;
+    padding: 0.8rem;
+    width: 100%;
+    box-shadow: 0px 0px 3px rgb(0 0 0 / 15%);
+    font-weight: 300;
+    background-color: var(--md-default-bg-color);
+}
+
+.ksln-grid-4c .ksln-cards:hover {
+    box-shadow: 0px 0px 5px rgb(0 0 0 / 25%);
+}
+
+.ksln-grid-4c .ksln-cards {
+    border: 0.05rem solid var(--md-default-fg-color--lightest);
+    border-radius: 0.1rem;
+    padding: 0.8rem 0rem;
+    width: 100%;
+    box-shadow: 0px 0px 3px rgb(0 0 0 / 15%);
+    font-weight: 300;
+    background-color: var(--md-default-bg-color);
+}
+
+.ksln-grid {
+  justify-content: left;
+  display: grid;
+  margin: 50px 0px;	
+  gap: 25px;
+  grid-template-columns: 100%;
+  max-width: 98%;  
+}
+
+@media only screen and (min-width: 769px) and (max-width: 1399px) {
+	.ksln-grid {
+	  grid-template-columns: 50% 50%;
+	}
+}
+
+@media only screen and (min-width: 1400px) {
+	.ksln-grid {
+	  grid-template-columns: 33.33337% 33.33337% 33.33337%;
+	}
+}
+
+.ksln-grid-4c {
+  justify-content: left;
+  display: grid;
+  margin: 50px 0px;	
+  gap: 25px;
+  grid-template-columns: 100%;
+  max-width: 98%;  
+}
+
+
+@media only screen and (min-width: 769px) and (max-width: 1399px) {
+	.ksln-grid-4c {
+	  grid-template-columns: 33.33337% 33.33337% 33.33337%;
+	}
+}
+
+
+@media only screen and (min-width: 1400px) {
+	.ksln-grid-4c {
+		grid-template-columns: 24% 24% 24% 24%;
+	}
+}
+
+/* Cartes a boutons ancres en bas : titre / description / boutons.
+   Utilisation : ajouter la classe ksln-grid-collectifs au div.ksln-grid. */
+.ksln-grid-collectifs .ksln-cards {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    margin: 0px auto auto auto !important;
+}
+
+.ksln-grid-collectifs .ksln-cards > hr {
+    margin-top: auto !important;
+    margin-bottom: 8px;
+    border: none;
+    border-top: 0.05rem solid var(--md-default-fg-color--lightest);
+    width: 100%;
+}
+
+/* ============ MODE EMBARQUÉ (iframe du site WordPress) ============
+   L'URL porte ?embed=1 : javascripts/embed.js pose la classe
+   body.ksln-embed et l'on ne garde que le contenu de l'application
+   (ni barre du haut, ni onglets, ni colonne de gauche, ni pied de page).
+   Le site normal n'est pas touché. */
+body.ksln-embed .md-header,
+body.ksln-embed .md-tabs,
+body.ksln-embed .md-sidebar,
+body.ksln-embed .md-footer,
+body.ksln-embed .md-top,
+body.ksln-embed .md-skip,
+body.ksln-embed .md-content__button {
+    display: none !important;
+}
+
+body.ksln-embed .md-main__inner {
+    margin-top: 0 !important;
+}
+
+body.ksln-embed .md-container {
+    background: #ffffff !important;
+}
+
+body.ksln-embed .md-grid {
+    max-width: none !important;
+}
+
+/* La page WordPress donne la LARGEUR : en mode embarqué, l'application occupe
+   l'iframe de bord à bord (demande CEO 14/12/2026, « le titre, la description
+   et les cartes sur la même largeur d'écran »). Avant, le contenu était bridé
+   à 1250 px et rentré de 0,8 rem : 64 px de retrait de chaque côté en grand
+   écran, donc des cartes visiblement plus étroites que le titre au-dessus.
+   Ici on ne garde AUCUNE marge horizontale : les cartes commencent exactement
+   sous le premier mot du titre. La respiration latérale vient de la page hôte
+   (rembourrage du thème et du bloc rangé Kadence), jamais de l'iframe. */
+body.ksln-embed .md-content {
+    margin: 0 !important;
+    max-width: none !important;
+}
+
+body.ksln-embed .md-content__inner {
+    /* Le premier bloc démarrait à -12 px (coins arrondis des filtres coupés
+       par le bord de l'iframe) : deux marges négatives se cumulaient, celle
+       du conteneur mkdocs et celle de `.actus` (écrite pour la page
+       Actualités, qui tire son bloc sous son titre). En mode embarqué, le
+       titre n'est plus là : on remet la marge à zéro et on rend l'air
+       nécessaire au-dessus du premier bloc. La mesure de hauteur faite par
+       embed.js part des enfants, elle suit ce rembourrage. */
+    margin: 0 !important;
+    padding-top: 20px !important;
+}
+
+body.ksln-embed .actus {
+    margin-top: 0 !important;
+}
+
+body.ksln-embed .md-content__inner::before {
+    display: none !important;
+}
+
+/* Titre et descriptif de la page : ils sont portés par la page WORDPRESS qui
+   cadre l'application, jamais par l'iframe (demande CEO 13/12/2026). Le
+   bandeau de filtres commence donc la page embarquée. Le titre reste en
+   place hors mode embarqué, où le site ne se suffit pas à lui-même. */
+body.ksln-embed .md-content__inner > h1,
+body.ksln-embed .md-content__inner > .md-typeset > h1:first-child {
+    display: none !important;
+}

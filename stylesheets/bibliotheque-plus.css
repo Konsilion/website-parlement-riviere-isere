@@ -1,0 +1,1147 @@
+/* ------------------------------------------------------------------
+   Page « Bibliothèque Plus » — styles propres à l'application.
+
+   Le socle commun (stylesheets/grille.css et actualites.css, chargés
+   avant) porte les variables --actus-* et les blocs .actus-* (barre,
+   compteur, vide, cartes). Ce fichier ne redéfinit aucun sélecteur du
+   socle : il n'ajoute que les blocs .biblio-plus-*. Thème clair unique,
+   accent #0b4387 (variable --actus-bleu).
+   ------------------------------------------------------------------ */
+
+.biblio-plus {
+    margin-top: 0;
+}
+
+/* En mode embarqué (iframe WordPress), la marge basse de 40 px héritée de
+   .actus (actualites.css) dépasse du dernier enfant mesuré par embed.js :
+   la page annonçait 40 px de moins que sa hauteur réelle, d'où une barre
+   de défilement dans l'iframe. On l'annule dans le cadre seulement. */
+.ksln-embed .biblio-plus {
+    margin-bottom: 0;
+}
+
+/* --- Marque : logo Zotero en haut à gauche ---------------------- */
+/* Le titre h1 de la page mkdocs n'est pas affiché : l'application
+   commence la page (règle limitée à cette page par :has). */
+.md-content__inner:has(#biblio-plus-app) > h1 {
+    display: none;
+}
+
+.biblio-plus-marque {
+    margin: 0 0 14px;
+}
+
+.md-typeset .biblio-plus-logo,
+.biblio-plus-logo {
+    display: block;
+    height: 32px;
+    width: auto;
+    margin: 0;
+}
+
+/* --- Messages et chargement ------------------------------------- */
+.md-typeset .biblio-plus-erreur,
+.biblio-plus-erreur {
+    margin: 0 0 16px !important;
+    padding: 11px 16px;
+    font-size: 0.9rem !important;
+    line-height: 1.45 !important;
+    color: #8a1f1f !important;
+    background: #fdf0f0;
+    border: 1px solid #efc4c4;
+    border-radius: 8px;
+}
+
+.md-typeset .biblio-plus-chargement,
+.biblio-plus-chargement {
+    margin: 8px 0 14px !important;
+    font-size: 0.88rem !important;
+    color: var(--actus-doux) !important;
+}
+
+.md-typeset .biblio-plus-message,
+.biblio-plus-message {
+    margin: 10px 0 !important;
+    padding: 8px 12px;
+    font-size: 0.88rem !important;
+    line-height: 1.45 !important;
+    color: var(--actus-bleu) !important;
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 8px;
+}
+
+/* --- Écran de connexion ----------------------------------------- */
+.biblio-plus-connexion {
+    max-width: 640px;
+    padding: 24px 26px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+}
+
+.md-typeset .biblio-plus-connexion-titre,
+.biblio-plus-connexion-titre {
+    margin: 0 0 10px !important;
+    font-size: 1.1rem !important;
+    color: var(--actus-titre);
+}
+
+.md-typeset .biblio-plus-connexion p,
+.biblio-plus-connexion p {
+    font-size: 0.92rem !important;
+    line-height: 1.55 !important;
+    color: var(--actus-texte) !important;
+    margin: 0 0 14px !important;
+}
+
+.md-typeset .biblio-plus-repli a,
+.biblio-plus-repli a {
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+/* --- Boutons et contrôles --------------------------------------- */
+.biblio-plus-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.biblio-plus-btn:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    background: #f4f8fd;
+}
+
+.biblio-plus-btn:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-btn:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+.biblio-plus-btn--principal {
+    color: #fff;
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+}
+
+.biblio-plus-btn--principal:hover {
+    background: #09386f;
+    border-color: #09386f;
+}
+
+.biblio-plus-btn--danger {
+    color: #8a1f1f;
+    border-color: #e3b5b5;
+    background: #fff7f7;
+}
+
+.biblio-plus-btn--danger:hover {
+    background: #fbeaea;
+    border-color: #c98c8c;
+}
+
+.biblio-plus-select,
+.biblio-plus-recherche,
+.biblio-plus-champ-detail,
+.biblio-plus-champ-detail textarea {
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+}
+
+.biblio-plus-select {
+    height: 36px;
+    padding: 0 14px;
+    /* Même arrondi que le champ de recherche (pilule), demande CEO 19/12/2026. */
+    border-radius: 999px;
+}
+
+.biblio-plus-recherche {
+    width: 100%;
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 999px;
+}
+
+.biblio-plus-recherche:focus,
+.biblio-plus-select:focus,
+.biblio-plus-champ-detail:focus {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+/* --- Barre du tableau de bord ----------------------------------- */
+.biblio-plus-barre {
+    gap: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Gauche : filtre de bibliotheque + onglets Bibliotheque/Activite.
+   Droite : connecte : nom, gerer mes cles, se deconnecter, groupes.
+   Une seule ligne sur grand ecran : le select de bibliotheque est le
+   seul element qui cede de la place (flex-shrink), sinon le groupe de
+   droite passe a la ligne des que les noms de bibliotheque sont longs. */
+.biblio-plus-barre-gauche,
+.biblio-plus-barre-droite {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    min-width: 0;
+}
+
+.biblio-plus-barre-gauche {
+    flex: 1 1 0;
+    flex-wrap: nowrap;
+}
+
+.biblio-plus-barre-gauche .biblio-plus-select {
+    flex: 0 1 auto;
+    min-width: 200px;
+}
+
+.biblio-plus-barre-gauche .biblio-plus-lib-label,
+.biblio-plus-barre-gauche .biblio-plus-onglets {
+    flex: none;
+}
+
+.biblio-plus-barre-droite {
+    flex: none;
+    flex-wrap: nowrap;
+    gap: 8px;
+    margin-left: auto;
+    max-width: 100%;
+}
+
+.biblio-plus-barre-droite .biblio-plus-utilisateur,
+.biblio-plus-barre-droite .biblio-plus-lien,
+.biblio-plus-barre-droite .biblio-plus-btn {
+    flex: none;
+    white-space: nowrap;
+}
+
+.biblio-plus-lib-label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-utilisateur {
+    font-size: 0.82rem;
+    color: var(--actus-doux);
+}
+
+.biblio-plus-onglets {
+    display: inline-flex;
+    gap: 4px;
+    margin-left: 4px;
+    padding: 3px;
+    background: #f1f5fa;
+    border-radius: 999px;
+}
+
+.biblio-plus-onglet {
+    padding: 6px 14px;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.biblio-plus-onglet.actif {
+    color: #fff;
+    background: var(--actus-bleu-fond);
+}
+
+.biblio-plus-onglet:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+/* Onglets Bibliothèque/Activité masqués pour le moment (demande CEO) :
+   le display: inline-flex ci-dessus écraserait l'attribut hidden. */
+.biblio-plus-onglets[hidden] {
+    display: none;
+}
+
+.md-typeset .biblio-plus-lien,
+.biblio-plus-lien {
+    font-size: 0.82rem;
+    color: var(--actus-bleu);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+/* --- Corps : collections à gauche, items à droite --------------- */
+/* Arborescence à GAUCHE dès qu'il y a de la place ; sous 950 px de
+   largeur d'écran, elle passe EN HAUT de la grille (une seule colonne).
+   Elle tient au minimum 400 px sur grand écran (demande CEO). */
+.biblio-plus-corps {
+    display: grid;
+    grid-template-columns: minmax(400px, 400px) minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+    margin-top: 18px;
+}
+
+.biblio-plus-cote {
+    position: relative;
+    z-index: 3;
+    box-sizing: border-box;
+    min-width: 0;
+    width: 100%;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 5px;
+    transition: width 0.16s ease, box-shadow 0.16s ease;
+}
+
+/* Survol du cadre des collections : il s'élargit au-dessus du contenu
+   pour laisser les noms se déplier entièrement (dans la colonne de
+   400 px, un nom trop long est coupé par « … »), puis revient à sa taille
+   au départ de la souris. focus-within couvre la navigation clavier. */
+.biblio-plus-cote:hover,
+.biblio-plus-cote:focus-within {
+    width: 460px;
+    max-width: calc(100vw - 32px);
+    box-shadow: 0 10px 26px rgba(11, 67, 135, 0.16);
+}
+
+.biblio-plus-cote-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.biblio-plus-collection-form {
+    margin: 0 0 12px;
+    padding: 12px;
+    background: #f7fafd;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+}
+
+.biblio-plus-collection-form label {
+    display: block;
+    margin: 0 0 4px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-collection-form input,
+.biblio-plus-collection-form select {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 10px;
+    padding: 7px 10px;
+    font: inherit;
+    font-size: 0.84rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 7px;
+}
+
+.biblio-plus-collection-form-actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* --- Arbre des collections -------------------------------------- */
+/* !important obligatoire : le thème Material pose
+   `[dir="ltr"] .md-typeset ul li { margin-left: 1.25em }` et
+   `[dir="ltr"] .md-typeset ul { margin-left: 0.625em }`, spécificité
+   supérieure à nos sélecteurs — sans quoi chaque niveau part de
+   23,75 px à gauche et laisse 9,5 px sous chaque ligne (demande CEO). */
+.biblio-plus-collections ul,
+.biblio-plus-collections ul ul {
+    list-style: none;
+    margin: 0 !important;
+    padding: 0;
+}
+
+.biblio-plus-collections ul ul {
+    padding-left: 5px;
+    border-left: 1px solid #edf1f6;
+}
+
+.biblio-plus-collections li {
+    /* Léger retrait à gauche des lignes de l'arborescence (demande CEO 19/12/2026). */
+    margin: 0 0 0 4px !important;
+    padding: 0;
+}
+
+.biblio-plus-arbre-ligne {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin: 0;
+}
+
+.biblio-plus-arbre-toggle {
+    flex: none;
+    width: 16px;
+    height: 24px;
+    padding: 0;
+    font: inherit;
+    font-size: 0.7rem;
+    line-height: 1;
+    color: var(--actus-doux);
+    background: none;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.biblio-plus-arbre-toggle:hover {
+    background: #eef3fb;
+    color: var(--actus-bleu);
+}
+
+.biblio-plus-arbre-toggle--vide {
+    visibility: hidden;
+}
+
+.biblio-plus-arbre-nom {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 4px 6px;
+    font: inherit;
+    font-size: 0.84rem;
+    line-height: 1.3;
+    text-align: left;
+    color: var(--actus-titre);
+    background: none;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+    /* Titre trop long pour la colonne : une seule ligne, coupée par « … »
+       (demande CEO). Le nom entier reste dans l'attribut title (survol). */
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Colonne élargie au survol (grand écran seulement) : le nom se déplie
+   alors sur plusieurs lignes, plus aucune coupure. */
+@media screen and (min-width: 951px) {
+    .biblio-plus-cote:hover .biblio-plus-arbre-nom,
+    .biblio-plus-cote:focus-within .biblio-plus-arbre-nom {
+        white-space: normal;
+        overflow: visible;
+        overflow-wrap: anywhere;
+    }
+}
+
+.biblio-plus-arbre-nom:hover {
+    background: #eef3fb;
+}
+
+.biblio-plus-arbre-nom.actif {
+    color: var(--actus-bleu);
+    font-weight: 700;
+}
+
+/* La surbrillance bleu de la ligne active couvre toute la ligne, nombre
+   d'items compris (demande CEO 19/12/2026) : elle est portée par la ligne
+   entière et non plus par le seul bouton du nom. */
+.biblio-plus-arbre-ligne.actif {
+    background: #eaf1fa;
+    border-radius: 6px;
+}
+
+.biblio-plus-arbre-ligne.actif .biblio-plus-arbre-nb {
+    color: var(--actus-bleu);
+}
+
+.biblio-plus-arbre-nom:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+.biblio-plus-arbre-nb {
+    flex: none;
+    font-size: 0.72rem;
+    color: var(--actus-doux);
+}
+
+/* --- Filtre par tag, sous l'arborescence ------------------------ */
+.biblio-plus-filtre-tags {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f6;
+}
+
+.biblio-plus-filtre-tags .biblio-plus-select {
+    width: 100%;
+    min-width: 0;
+}
+
+/* --- Barre de la liste d'items ---------------------------------- */
+.biblio-plus-principal {
+    min-width: 0;
+    /* Conteneur de requête : la grille des items choisit son nombre de
+       colonnes sur la largeur RÉELLE de cette colonne (règles @container
+       plus bas). */
+    container-name: biblio-plus-principal;
+    container-type: inline-size;
+}
+
+.biblio-plus-barre-items {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.biblio-plus-champ {
+    display: flex;
+    flex: 1 1 220px;
+    min-width: 180px;
+}
+
+.biblio-plus-barre-items .actus-compteur {
+    margin: 0 !important;
+    white-space: nowrap;
+}
+
+/* Grille des items : cartes de 550 px AU MAXIMUM et de 400 px AU MINIMUM
+   (plancher demandé par le CEO le 19/12/2026 : jamais de carte plus étroite),
+   jusqu'à 5 colonnes.
+   Règle produit : pour une grille de largeur W et N colonnes séparées de
+   20 px, la largeur de carte vaut (W - (N - 1) * 20) / N. On ajoute une
+   colonne dès que la carte tiendrait sous 550 px, mais JAMAIS si les cartes
+   descendent sous 400 px : le plancher de 400 px prime sur le plafond de
+   550 px (entre 551 et 819 px de grille, une seule carte large reste plus
+   agréable que deux cartes écrasées à 265 px). Seuils obtenus
+   (N colonnes dès que (W + 20) / N <= 420, soit W >= 420 * N - 20) :
+   1 colonne jusqu'à 819 px de grille, 2 jusqu'à 1239, 3 jusqu'à 1659,
+   4 jusqu'à 2079, 5 au-delà. Colonnes de largeur égale
+   (repeat(N, minmax(0, 1fr))).
+   Repli sans container query : auto-fill à 400 px minimum, jamais en dessous. */
+.biblio-plus-items {
+    grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr));
+    gap: 20px;
+}
+
+@container biblio-plus-principal (max-width: 819px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 820px) and (max-width: 1239px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 1240px) and (max-width: 1659px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 1660px) and (max-width: 2079px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@container biblio-plus-principal (min-width: 2080px) {
+    .biblio-plus-items {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+
+/* --- Cartes d'items --------------------------------------------- */
+/* Même carte que l'application « Bibliothèque » (demande CEO) : le socle
+   .actus-card / .biblio-card de grille.css et bibliotheque.css porte tout
+   (bordure #CCC, coins, halo au survol, pavé de type, titre, résumé coupé
+   à 3 lignes, pied auteurs + année). Ici, seule l'invitation au clic :
+   la carte entière ouvre la fiche (pas de lien <a> dans la carte). */
+.biblio-plus-item {
+    cursor: pointer;
+}
+
+.biblio-plus-item:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-pastille {
+    display: inline-block;
+    padding: 1px 8px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #8a1f1f;
+    background: #fbeaea;
+    border: 1px solid #efc4c4;
+    border-radius: 999px;
+}
+
+/* --- Pagination ------------------------------------------------- */
+/* Le dessin et la mécanique viennent du socle (grille.css :
+   .actus-pagination, .actus-page-btn, .actus-page-num ; grille.js :
+   KslnGrille.pagination) — identique aux autres applications mkdocs.
+   Rien à redéfinir ici. */
+
+/* --- Fiche item : fenêtre au centre de l'écran ------------------- */
+/* La fiche de l'item s'ouvre dans une fenêtre (pop-up) AU CENTRE de
+   l'écran, bords arrondis à 3 px (demande CEO du 18/12/2026), PAR-DESSUS
+   la liste : la page ne bouge pas. Le voile posé par le script ferme la
+   fenêtre d'un clic à côté ; Échap aussi.
+   Mode embarqué (iframe WordPress à hauteur automatique) : le cadre a la
+   hauteur du contenu, donc position:fixed se rapporte à toute la page
+   et non à ce que voit le visiteur ; le script pose alors la classe
+   --embarque et cale la fenêtre sur la carte cliquée (top et max-height
+   en style en ligne), centrée horizontalement. */
+.biblio-plus-creation {
+    grid-column: 1 / -1;
+    padding: 20px 22px;
+    margin-top: 18px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 10px;
+}
+
+.biblio-plus-detail {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 60;
+    box-sizing: border-box;
+    width: min(720px, calc(100vw - 32px));
+    max-width: calc(100vw - 32px);
+    max-height: min(86vh, 900px);
+    margin: 0;
+    padding: 18px 20px 24px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    /* Fond, bordure #CCC, coins arrondis 5 px et ombre : classe .ksln-popup
+       du socle (grille.css), commune aux applications mkdocs. */
+    transform: translate(-50%, -46%);
+    opacity: 0;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.biblio-plus-detail--ouvert {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+}
+
+/* Mode embarqué : centrage horizontal seulement (top et hauteur posés
+   par le script sur la carte cliquée). */
+.biblio-plus-detail--embarque {
+    transform: translateX(-50%);
+}
+
+.biblio-plus-detail--embarque.biblio-plus-detail--ouvert {
+    transform: translateX(-50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .biblio-plus-detail {
+        transition: none;
+    }
+}
+
+.biblio-plus-voile {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 55;
+    background: rgba(11, 35, 60, 0.34);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.biblio-plus-voile--visible {
+    opacity: 1;
+}
+
+.biblio-plus-fermer-x {
+    flex: none;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    font: inherit;
+    font-size: 1.1rem;
+    line-height: 1;
+    color: var(--actus-texte);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.biblio-plus-fermer-x:hover {
+    background: #f4f8fd;
+    border-color: rgba(11, 67, 135, 0.45);
+}
+
+.biblio-plus-fermer-x:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-sous-titre {
+    margin: 0 0 14px !important;
+    font-size: 1.05rem !important;
+    color: var(--actus-titre);
+    overflow-wrap: anywhere;
+}
+
+/* --- En-tête de la fiche : titre + aide en pop-up --------------- */
+/* Collé en haut du panneau : le titre, le détail technique et la
+   fermeture restent visibles pendant le défilement des champs. */
+.biblio-plus-detail-entete {
+    position: sticky;
+    top: -18px;
+    z-index: 6;
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: -18px -20px 14px;
+    padding: 18px 20px 10px;
+    background: #fff;
+}
+
+.biblio-plus-detail-entete .biblio-plus-detail-titre {
+    flex: 1 1 200px;
+}
+
+/* Le titre du pop-up s'édite sur place : champ à la taille du titre
+   (remplace l'ancien doublon titre affiché + champ « Nom »). */
+.md-typeset .biblio-plus-detail-entete .biblio-plus-detail-titre-edition,
+.biblio-plus-detail-entete .biblio-plus-detail-titre-edition {
+    min-width: 0;
+    width: auto;
+    box-sizing: border-box;
+    padding: 4px 8px;
+    font-family: inherit;
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+}
+
+.biblio-plus-detail-titre-edition::placeholder {
+    color: var(--actus-doux);
+    opacity: 1;
+}
+
+.biblio-plus-detail-titre-edition:focus,
+.biblio-plus-detail-titre-edition:focus-visible {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+.biblio-plus-aide-btn {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    padding: 0;
+    font: inherit;
+    font-size: 0.8rem;
+    line-height: 1;
+    color: var(--actus-bleu);
+    background: #f1f6fc;
+    border: 1px solid var(--actus-bord);
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.biblio-plus-aide-btn:hover {
+    background: #e3edfa;
+}
+
+.biblio-plus-aide-btn:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-aide-bulle {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    z-index: 6;
+    padding: 8px 12px;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgba(11, 67, 135, 0.16);
+}
+
+.md-typeset .biblio-plus-aide,
+.biblio-plus-aide {
+    margin: 0 !important;
+    font-size: 0.78rem !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+    white-space: nowrap;
+}
+
+.biblio-plus-formulaire {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 12px 18px;
+    margin-bottom: 16px;
+}
+
+.biblio-plus-champ-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.biblio-plus-champ-detail label {
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-champ-detail input,
+.biblio-plus-champ-detail textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 7px;
+}
+
+.biblio-plus-champ-detail textarea {
+    min-height: 96px;
+    resize: vertical;
+    line-height: 1.45;
+}
+
+.biblio-plus-champ-detail--large {
+    grid-column: 1 / -1;
+}
+
+/* Champs essentiels de la fiche (pop-up) : pas de libellé, le placeholder
+   porte le nom du champ ; le dessin vient de .ksln-popup-champ (grille.css). */
+.biblio-plus-champ-popup {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.biblio-plus-champ-popup--large {
+    grid-column: 1 / -1;
+}
+
+/* Résumé : case plus haute par défaut (8 lignes, demande CEO). */
+.md-typeset textarea.ksln-popup-champ.biblio-plus-resume,
+textarea.ksln-popup-champ.biblio-plus-resume {
+    min-height: 190px;
+}
+
+/* Champ Tags en pastilles : le cadre imite .ksln-popup-champ (bordure
+   #CCC, coins 5 px, fond blanc), en flex-wrap ; les pastilles portent
+   le texte et une croix de retrait, l'input inline prend le reste de la
+   ligne. Le menu de suggestions (.ksln-popup-tags-menu) est dessiné
+   comme le dropdown du socle (grille.css). */
+.biblio-plus-tags-racine {
+    position: relative;
+}
+
+.md-typeset .ksln-popup-champ.biblio-plus-tags,
+.ksln-popup-champ.biblio-plus-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    min-height: 42px;
+    padding: 6px 9px;
+    cursor: text;
+}
+
+.biblio-plus-tags:focus-within {
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
+.biblio-plus-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    max-width: 100%;
+    padding: 2px 4px 2px 10px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--actus-titre);
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 999px;
+}
+
+.biblio-plus-tag-texte {
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-tag-suppr {
+    flex: none;
+    width: 20px;
+    height: 20px;
+    padding: 0;
+    font: inherit;
+    font-size: 15px;
+    line-height: 1;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.biblio-plus-tag-suppr:hover {
+    color: #8a1f1f;
+    background: #fbeaea;
+}
+
+.biblio-plus-tag-suppr:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 1px;
+}
+
+.md-typeset .biblio-plus-tags-input,
+.biblio-plus-tags-input {
+    flex: 1 1 90px;
+    min-width: 90px;
+    width: auto;
+    height: auto;
+    margin: 0;
+    padding: 3px 4px;
+    font: inherit;
+    font-size: 17px;
+    line-height: 1.4;
+    color: var(--actus-titre);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    outline: none;
+}
+
+.biblio-plus-detail > .biblio-plus-champ-popup {
+    margin: 0 0 12px;
+}
+
+.biblio-plus-detail .biblio-plus-bloc {
+    margin: 0 0 12px;
+}
+
+.biblio-plus-detail .biblio-plus-createur-ligne select,
+.biblio-plus-detail .biblio-plus-createur-ligne input {
+    padding: 8px 10px;
+    font-size: 17px;
+    border-color: #CCC;
+    border-radius: 5px;
+}
+
+.biblio-plus-createur-suppr {
+    flex: none;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    font: inherit;
+    font-size: 18px;
+    line-height: 1;
+    color: var(--actus-texte);
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.biblio-plus-createur-suppr:hover {
+    color: #8a1f1f;
+    background: #fbeaea;
+    border-color: #c98c8c;
+}
+
+.biblio-plus-createur-suppr:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.biblio-plus-bloc {
+    margin: 0 0 16px;
+}
+
+.biblio-plus-bloc-titre {
+    margin: 0 0 8px !important;
+    font-size: 0.78rem !important;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+}
+
+.biblio-plus-createur-ligne {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 8px;
+}
+
+.biblio-plus-createur-ligne select,
+.biblio-plus-createur-ligne input {
+    box-sizing: border-box;
+    flex: 1 1 130px;
+    min-width: 0;
+    padding: 7px 9px;
+    font: inherit;
+    font-size: 0.82rem;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 7px;
+}
+
+.biblio-plus-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 12px 0 0;
+}
+
+.biblio-plus-detail-statut {
+    margin: 10px 0 0 !important;
+    font-size: 0.86rem !important;
+    line-height: 1.45 !important;
+    color: var(--actus-bleu) !important;
+}
+
+/* --- Journal d'activité ----------------------------------------- */
+.biblio-plus-activite {
+    margin-top: 18px;
+}
+
+.biblio-plus-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+}
+
+.biblio-plus-table th,
+.biblio-plus-table td {
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 1px solid #edf1f6;
+    vertical-align: top;
+    overflow-wrap: anywhere;
+}
+
+.biblio-plus-table th {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-texte);
+    background: #f7fafd;
+}
+
+/* Sous 1150 px de largeur d'ecran, la barre passe sur DEUX lignes :
+   filtre + onglets au-dessus, compte + cles + deconnexion dessous. */
+@media screen and (max-width: 1149px) {
+    .biblio-plus-barre-gauche {
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+    }
+
+    .biblio-plus-barre-droite {
+        margin-left: 0;
+    }
+}
+
+/* --- Écran étroit : l'arborescence passe AU-DESSUS de la grille --- */
+/* Sous 950 px de largeur d'écran (demande CEO), une seule colonne :
+   l'arborescence en haut, les items dessous. Plus de grossissement au
+   survol : la colonne occupe déjà toute la largeur. */
+@media screen and (max-width: 950px) {
+    .biblio-plus-corps {
+        grid-template-columns: 1fr;
+    }
+
+    .biblio-plus-cote:hover,
+    .biblio-plus-cote:focus-within {
+        width: 100%;
+        max-width: none;
+        box-shadow: none;
+    }
+}
+
+/* --- Téléphone -------------------------------------------------- */
+@media screen and (max-width: 600px) {
+    .biblio-plus-barre-gauche,
+    .biblio-plus-barre-droite {
+        flex-wrap: wrap;
+    }
+
+    .biblio-plus-barre-droite {
+        margin-left: 0;
+    }
+
+    .biblio-plus-creation {
+        padding: 16px;
+    }
+
+    .biblio-plus-detail {
+        width: calc(100vw - 20px);
+        max-width: calc(100vw - 20px);
+        padding: 14px 16px 20px;
+    }
+
+    .biblio-plus-detail-entete {
+        top: -14px;
+        margin: -14px -16px 12px;
+        padding: 14px 16px 10px;
+    }
+}

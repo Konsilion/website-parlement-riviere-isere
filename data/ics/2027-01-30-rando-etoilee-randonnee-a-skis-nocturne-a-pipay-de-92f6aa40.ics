@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270130-rando-etoilee-randonnee-a-skis-noctu-a8df0ba805@parlemen
+ t-isere.org@20270130T1730
+DTSTAMP:20270130T163000Z
+DTSTART:20270130T163000Z
+DTEND:20270130T200000Z
+SUMMARY:Rando étoilée : randonnée à skis nocturne à Pipay (Départemen
+ t de l'Isère)
+LOCATION:Pipay\, Les Sept-Laux
+DESCRIPTION:Randonnée à skis nocturne sur deux parcours balisés et sécu
+ risés (3 km et 7 km)\, organisée par le Département\, le Grésivaudan e
+ t La Belle Étoile Ski. Dès 11 ans \; 7 € (réduit 5 €)\, matériel n
+ on fourni. Inscriptions en ligne.\n\nInscription : https://mb.mail-isere.f
+ r/form/47706/1519/form.aspx
+URL:https://mb.mail-isere.fr/form/47706/1519/form.aspx
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261017-les-forestivites-projection-du-film-1963b906a2@parlement
+ -isere.org@20261017T1430
+DTSTAMP:20261017T123000Z
+DTSTART:20261017T123000Z
+DTEND:20261017T133000Z
+SUMMARY:Les Forestivités : projection du film « Le Chêne » (Bièvre Est
+ )
+LOCATION:Médiathèque de la Fée Verte\, Le Grand-Lemps
+DESCRIPTION:Projection du film documentaire « Le Chêne » à la médiath
+ èque de la Fée Verte\, dans le cadre du festival Les Forestivités. Anim
+ ation proposée par Bièvre Est.\n\nLien : https://www.bievre-est.fr/blog/
+ bievre-est-et-le-festival-les-forestivites/
+URL:https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivit
+ es/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:agora-strasbourg-2027@parlement-isere.org@20270320T0000
+DTSTAMP:20270319T230000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Agora Strasbourg 2027 : Assemblée des rivières
+LOCATION:Strasbourg
+DESCRIPTION:Assemblée des rivières du festival du Rhin\, à Strasbourg\, 
+ du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Is
+ ère.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261128-40e-festival-du-film-nature-environn-51ebbeaf28@parlemen
+ t-isere.org@20261128T2030
+DTSTAMP:20261128T193000Z
+DTSTART:20261128T193000Z
+DTEND:20261128T221500Z
+SUMMARY:40e Festival du Film Nature & Environnement : soirée du 28 novembr
+ e
+LOCATION:Cinéma Le Club\, Grenoble
+DESCRIPTION:Sixième soirée du 40e Festival du Film Nature & Environnement
+ \, thème Fragilité : projections sur le Pic noir\, le Castor d'Europe et
+  les Libellules\, suivies d'échanges. Billet 7 €.\n\nLien : https://www
+ .festivalfilmfneisere.org/fragilit%C3%A9-28-nov-20h30
+URL:https://www.festivalfilmfneisere.org/fragilit%C3%A9-28-nov-20h30
+END:VEVENT
+END:VCALENDAR
