@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/19/les-grands-chiffres-de-nos-stations" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797699999.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Montagne. Les grands chiffres des hébergements disponibles dans nos stations</span>
+      <span class="actus-texte">D’après les données de Domaines skiables de France (DSF), les chiffres du ski dans notre pays sont les suivants : 250 stations de ski, 18 500 salariés, 56,1 millions de journées-skieurs, 2 milliards de…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/19/isere-ils-protegent-votre-cadre-de-vie-steve-chapelin-remporte-les-petites-victoires" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBF442DD-392A-4A4A-B6B7-6029F88D753C/NW_listB/ils-protegent-votre-cadre-de-vie-steve-chapelin-remporte-les-petites-victoires-1797679776.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -252,25 +271,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BFAD428D-3B9A-4F97-A97A-10E81A3BDDFA/NW_listB/cinema-restos-du-coeur-tri-ce-qu-il-faut-encore-retenir-du-conseil-1797691248.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voreppe. Cinéma, Restos du cœur, tri : ce qu’il faut encore retenir du conseil</span>
       <span class="actus-texte">Outre l’adoption du projet remanié du centre de loisirs (lire notre édition de samedi), d’autres sujets notables ont été abordés lors du conseil municipal de Voreppe, réuni ce jeudi.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/malgre-sa-folle-serie-le-csbj-veut-garder-la-tete-froide" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA65143-1D95-4DD9-AD13-2DD79BBD738B/NW_listB/les-autres-equipes-veulent-nous-battre-malgre-sa-folle-serie-le-csbj-veut-garder-la-tete-froide-1797690855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Handball - Nationale 2. « Les autres équipes veulent nous battre » : malgré sa folle série, le CSBJ veut garder la tête froide</span>
-      <span class="actus-texte">En déplacement à Dijon ce dimanche (16 heures), le CS Bourgoin-Jallieu va tenter d’exporter sa série de huit de victoires de rang en championnat. Avec l’opportunité de prendre la tête de sa poule, juste…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
