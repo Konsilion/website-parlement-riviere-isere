@@ -716,6 +716,32 @@
     flex: 1 1 200px;
 }
 
+/* Le titre du pop-up s'édite sur place : champ à la taille du titre
+   (remplace l'ancien doublon titre affiché + champ « Nom »). */
+.md-typeset .biblio-plus-detail-entete .biblio-plus-detail-titre-edition,
+.biblio-plus-detail-entete .biblio-plus-detail-titre-edition {
+    min-width: 0;
+    width: auto;
+    box-sizing: border-box;
+    padding: 4px 8px;
+    font-family: inherit;
+    background: #fff;
+    border: 1px solid #CCC;
+    border-radius: 5px;
+}
+
+.biblio-plus-detail-titre-edition::placeholder {
+    color: var(--actus-doux);
+    opacity: 1;
+}
+
+.biblio-plus-detail-titre-edition:focus,
+.biblio-plus-detail-titre-edition:focus-visible {
+    outline: none;
+    border-color: var(--actus-bleu);
+    box-shadow: 0 0 0 1px var(--actus-bleu);
+}
+
 .biblio-plus-aide-btn {
     flex: none;
     width: 22px;
@@ -810,6 +836,12 @@
 
 .biblio-plus-champ-popup--large {
     grid-column: 1 / -1;
+}
+
+/* Résumé : case plus haute par défaut (8 lignes, demande CEO). */
+.md-typeset textarea.ksln-popup-champ.biblio-plus-resume,
+textarea.ksln-popup-champ.biblio-plus-resume {
+    min-height: 190px;
 }
 
 /* Champ Tags en pastilles : le cadre imite .ksln-popup-champ (bordure

@@ -1563,10 +1563,17 @@
         d.typeActuel = itemType;
         d.typeChoisi = itemType;
 
-        var titre = el("h3", {
-            className: "ksln-popup-titre biblio-plus-detail-titre",
-            text: item.title || "(Sans titre)"
+        /* Le titre s'édite directement dans l'en-tête du pop-up : plus de
+           champ « Nom » qui répétait le titre affiché. */
+        var titre = el("input", {
+            type: "text",
+            className: "ksln-popup-titre biblio-plus-detail-titre biblio-plus-detail-titre-edition",
+            id: prefix + "-champ-title",
+            placeholder: "Titre",
+            "aria-label": "Titre",
+            autocomplete: "off"
         });
+        titre.value = item.title || "";
         d.titreEl = titre;
 
         var aide = el("p", {
@@ -1604,17 +1611,11 @@
         });
         fermerXBtn.addEventListener("click", fermerPanneauDetail);
 
-        /* --- Champs essentiels : nom, collections, type, année,
-               institution, url, résumé (pas de libellé visible). --- */
+        /* --- Champs essentiels : collections, type, année, url, résumé,
+               tags, auteurs, institution (pas de libellé visible). --- */
         var zone = el("div", { className: "biblio-plus-formulaire" });
         var valeurs = valeursEssentielles(item, meta);
-
-        var titreInput = el("input", {
-            type: "text", className: "ksln-popup-champ", id: prefix + "-champ-title",
-            placeholder: "Nom", "aria-label": "Nom", autocomplete: "off"
-        });
-        titreInput.value = valeurs.title;
-        var wrapNom = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [titreInput]);
+        var titreInput = titre;
 
         var collectionsUi = construireDropdownCollections(item.collections || [], prefix);
         d.collectionsUi = collectionsUi;
@@ -1640,45 +1641,67 @@
         var champs = [{ name: "title", input: titreInput }];
         var dynWraps = {};
 
+        /* L'institution se place sous la section des auteurs, juste
+           au-dessus des boutons : son emplacement est stable, seul son
+           champ est recréé quand le type d'item change. */
+        var wrapInstitution = el("div", {
+            className: "biblio-plus-champ-popup biblio-plus-champ-popup--large biblio-plus-institution"
+        });
+        wrapInstitution.hidden = true;
+        d.wrapInstitution = wrapInstitution;
+
         function majChampsDynamiques(vals) {
             Object.keys(dynWraps).forEach(function (cle) {
                 var w = dynWraps[cle];
                 if (w && w.parentNode) { w.parentNode.removeChild(w); }
             });
             dynWraps = {};
+            vider(wrapInstitution);
+            wrapInstitution.hidden = true;
             champs = [{ name: "title", input: titreInput }];
             var dispo = champsDisponibles(meta);
 
-            function ajouterChamp(slot, nom, placeholder) {
+            function ajouterChamp(slot, nom, placeholder, large) {
                 var input = el("input", {
                     type: "text", className: "ksln-popup-champ",
                     id: prefix + "-champ-" + nom, placeholder: placeholder,
                     "aria-label": placeholder, autocomplete: "off"
                 });
                 input.value = vals[slot] || "";
-                dynWraps[slot] = el("div", { className: "biblio-plus-champ-popup" }, [input]);
+                dynWraps[slot] = el("div", {
+                    className: "biblio-plus-champ-popup" + (large ? " biblio-plus-champ-popup--large" : "")
+                }, [input]);
                 champs.push({ name: nom, input: input });
             }
 
             if (dispo.indexOf("date") !== -1) { ajouterChamp("date", "date", "Année"); }
-            var cleInst = cleInstitution(meta);
-            if (cleInst) { ajouterChamp("institution", cleInst, "Institution"); }
-            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL"); }
+            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL", true); }
             if (dispo.indexOf("abstractNote") !== -1) {
                 var zoneTexte = el("textarea", {
-                    className: "ksln-popup-champ", id: prefix + "-champ-abstractNote",
-                    placeholder: "Résumé", "aria-label": "Résumé", rows: "4"
+                    className: "ksln-popup-champ biblio-plus-resume", id: prefix + "-champ-abstractNote",
+                    placeholder: "Résumé", "aria-label": "Résumé", rows: "8"
                 });
                 zoneTexte.value = vals.abstractNote || "";
                 dynWraps.abstractNote = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [zoneTexte]);
                 champs.push({ name: "abstractNote", input: zoneTexte });
             }
+            var cleInst = cleInstitution(meta);
+            if (cleInst) {
+                var instInput = el("input", {
+                    type: "text", className: "ksln-popup-champ",
+                    id: prefix + "-champ-" + cleInst, placeholder: "Institution",
+                    "aria-label": "Institution", autocomplete: "off"
+                });
+                instInput.value = vals.institution || "";
+                wrapInstitution.appendChild(instInput);
+                wrapInstitution.hidden = false;
+                champs.push({ name: cleInst, input: instInput });
+            }
 
             vider(zone);
-            zone.appendChild(wrapNom);
             zone.appendChild(wrapCollections);
             zone.appendChild(wrapType);
-            ["date", "institution", "url", "abstractNote"].forEach(function (slot) {
+            ["date", "url", "abstractNote"].forEach(function (slot) {
                 if (dynWraps[slot]) { zone.appendChild(dynWraps[slot]); }
             });
         }
@@ -1754,8 +1777,9 @@
             titre, aideBtn, fermerXBtn, aideBulle
         ]));
         detailEl.appendChild(zone);
-        detailEl.appendChild(createursUi.racine);
         detailEl.appendChild(tagsUi.racine);
+        detailEl.appendChild(createursUi.racine);
+        detailEl.appendChild(wrapInstitution);
         detailEl.appendChild(el("div", { className: "biblio-plus-actions" }, [
             enregistrerBtn, corbeilleBtn, rechargerBtn
         ]));
@@ -1795,7 +1819,7 @@
                 d.item = data.item;
                 etat.detail.item = data.item;
                 d.typeActuel = data.item.itemType || d.typeChoisi;
-                if (d.titreEl) { d.titreEl.textContent = data.item.title || "(Sans titre)"; }
+                if (d.titreEl) { d.titreEl.value = data.item.title || ""; }
                 statutDetail("Item enregistré.");
                 montrer(d.rechargerBtn, false);
                 if (d.aideEl) {
@@ -1923,47 +1947,69 @@
         };
         etat.creation = creation;
 
+        /* Même emplacement que dans la fiche : l'institution se place
+           sous la section des auteurs, juste au-dessus des boutons. */
+        var wrapInstitution = el("div", {
+            className: "biblio-plus-champ-popup biblio-plus-champ-popup--large biblio-plus-institution"
+        });
+        wrapInstitution.hidden = true;
+        creation.wrapInstitution = wrapInstitution;
+
         function majChampsDynamiques(vals) {
             Object.keys(creation.dynWraps).forEach(function (cle) {
                 var w = creation.dynWraps[cle];
                 if (w && w.parentNode) { w.parentNode.removeChild(w); }
             });
             creation.dynWraps = {};
+            vider(wrapInstitution);
+            wrapInstitution.hidden = true;
             creation.champs = [{ name: "title", input: titreInput }];
             var meta = creation.meta;
             if (!meta) { return; }
             var dispo = champsDisponibles(meta);
 
-            function ajouterChamp(slot, nom, placeholder) {
+            function ajouterChamp(slot, nom, placeholder, large) {
                 var input = el("input", {
                     type: "text", className: "ksln-popup-champ",
                     id: prefix + "-champ-" + nom, placeholder: placeholder,
                     "aria-label": placeholder, autocomplete: "off"
                 });
                 input.value = vals[slot] || "";
-                creation.dynWraps[slot] = el("div", { className: "biblio-plus-champ-popup" }, [input]);
+                creation.dynWraps[slot] = el("div", {
+                    className: "biblio-plus-champ-popup" + (large ? " biblio-plus-champ-popup--large" : "")
+                }, [input]);
                 creation.champs.push({ name: nom, input: input });
             }
 
             if (dispo.indexOf("date") !== -1) { ajouterChamp("date", "date", "Année"); }
-            var cleInst = cleInstitution(meta);
-            if (cleInst) { ajouterChamp("institution", cleInst, "Institution"); }
-            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL"); }
+            if (dispo.indexOf("url") !== -1) { ajouterChamp("url", "url", "URL", true); }
             if (dispo.indexOf("abstractNote") !== -1) {
                 var zoneTexte = el("textarea", {
-                    className: "ksln-popup-champ", id: prefix + "-champ-abstractNote",
-                    placeholder: "Résumé", "aria-label": "Résumé", rows: "4"
+                    className: "ksln-popup-champ biblio-plus-resume", id: prefix + "-champ-abstractNote",
+                    placeholder: "Résumé", "aria-label": "Résumé", rows: "8"
                 });
                 zoneTexte.value = vals.abstractNote || "";
                 creation.dynWraps.abstractNote = el("div", { className: "biblio-plus-champ-popup biblio-plus-champ-popup--large" }, [zoneTexte]);
                 creation.champs.push({ name: "abstractNote", input: zoneTexte });
+            }
+            var cleInst = cleInstitution(meta);
+            if (cleInst) {
+                var instInput = el("input", {
+                    type: "text", className: "ksln-popup-champ",
+                    id: prefix + "-champ-" + cleInst, placeholder: "Institution",
+                    "aria-label": "Institution", autocomplete: "off"
+                });
+                instInput.value = vals.institution || "";
+                wrapInstitution.appendChild(instInput);
+                wrapInstitution.hidden = false;
+                creation.champs.push({ name: cleInst, input: instInput });
             }
 
             vider(zone);
             zone.appendChild(wrapNom);
             zone.appendChild(wrapCollections);
             zone.appendChild(wrapType);
-            ["date", "institution", "url", "abstractNote"].forEach(function (slot) {
+            ["date", "url", "abstractNote"].forEach(function (slot) {
                 if (creation.dynWraps[slot]) { zone.appendChild(creation.dynWraps[slot]); }
             });
         }
@@ -2029,8 +2075,9 @@
 
         detailEl.appendChild(entete);
         detailEl.appendChild(zone);
-        detailEl.appendChild(createursUi.racine);
         detailEl.appendChild(tagsUi.racine);
+        detailEl.appendChild(createursUi.racine);
+        detailEl.appendChild(wrapInstitution);
         detailEl.appendChild(el("div", { className: "biblio-plus-actions" }, [
             creerBtn, annulerBtn
         ]));
