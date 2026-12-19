@@ -249,7 +249,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/19/les-grands-chiffres-de-nos-stations" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797699999.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797707719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Les grands chiffres des hébergements disponibles dans nos stations</span>
       <span class="actus-texte">D’après les données de Domaines skiables de France (DSF), les chiffres du ski dans notre pays sont les suivants : 250 stations de ski, 18 500 salariés, 56,1 millions de journées-skieurs, 2 milliards de…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -271,6 +271,25 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBF442DD-392A-4A4A-B6B7-6029F88D753C/NW_listB/ils-protegent-votre-cadre-de-vie-steve-chapelin-remporte-les-petites-victoires-1797679776.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ils protègent votre cadre de vie : Steve Chapelin remporte les Petites Victoires</span>
       <span class="actus-texte">Dans le cadre des Petites Victoires, la catégorie “Ils protègent votre cadre de vie” a désormais son lauréat isérois.</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8B4ED8BA-CAE2-43B8-AA3A-A3555DBBAF10/NW_listB/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps-1797701855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La Tour-du-Pin. Les conscrits de la classe 73, une amitié à l’épreuve du temps</span>
+      <span class="actus-texte">Tradition populaire et festive, les conscrits font partie intégrante de la vie de notre territoire et traversent les générations. À l’approche des fêtes, la rédaction du Dauphiné libéré souhaite mettre à…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -309,25 +328,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/BC5E8306-EE73-4F55-B968-BF28C5B3C66B/NW_listB/de-passage-a-grenoble-pour-se-rendre-au-ski-des-militantes-identitaires-de-nemesis-deploient-une-banderole-polemique-en-centre-ville-1797685722.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. De passage à Grenoble pour se rendre au ski, des militantes identitaires de Némésis déploient une banderole polémique en centre-ville</span>
       <span class="actus-texte">L’action a été relayée ce samedi 19 décembre sur les réseaux sociaux de Némésis et de la très médiatique présidente du collectif identitaire, Alice Cordier.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/19/premier-week-end-des-vacances-de-noel-de-nombreux-bouchons-sur-l-a43-en-direction-des-stations-de-ski" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5197181C-4EDB-48BF-BD40-CD8FECC11944/NW_listB/premier-week-end-des-vacances-de-noel-un-retour-a-la-normal-sur-la-route-des-stations-1709560300.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Circulation. Premier week-end des vacances de Noël : un retour à la normal sur la route des stations</span>
-      <span class="actus-texte">Les grands départs pour les vacances de Noël, c'est parti ! Ce samedi 19 décembre, de nombreuses perturbations sont attendues sur nos routes. Suivez notre direct pour connaître l'évolution de la situation…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
