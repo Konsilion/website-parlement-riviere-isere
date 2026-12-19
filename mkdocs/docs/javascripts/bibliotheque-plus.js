@@ -547,6 +547,21 @@
 
     function demarrerConnexionZotero() { demarrerPopup(urlOAuth); }
 
+    /* Signale au serveur que cette connexion Zotero vient d'un compte du Parlement :
+       la session Zotero sera ensuite reliee, et se connecter a Authentik suffira. */
+    function declarerLienZotero(state) {
+        try {
+            window.fetch(API + "/api/v1/zotero-link", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    "Authorization": "Bearer " + etat.session
+                },
+                body: JSON.stringify({ state: state })
+            }).catch(function () { /* sans lien : simple reconnexion Zotero */ });
+        } catch (e) { /* rien */ }
+    }
+
     function demarrerPopup(construireUrl) {
         erreurEffacer();
         messageConnexion("");
@@ -554,6 +569,9 @@
         var state = genererState();
         try { sessionStorage.setItem(CLE_STATE, state); } catch (e) { /* stockage bloqué */ }
         var url = construireUrl(state);
+        if (construireUrl === urlOAuth && estLectureSeule() && etat.user) {
+            declarerLienZotero(state);
+        }
         var popup = null;
         try {
             popup = window.open(url, "biblio-plus-oauth", "width=520,height=720");

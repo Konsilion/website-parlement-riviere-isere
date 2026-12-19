@@ -40,7 +40,7 @@ hide:
         <button type="button" id="biblio-plus-deconnexion" class="biblio-plus-btn">Se déconnecter</button>
       </div>
     </div>
-    <p id="biblio-plus-lecture" class="biblio-plus-message" hidden>Consultation seule : la bibliothèque est lisible, la modification demande une connexion Zotero.</p>
+    <p id="biblio-plus-lecture" class="biblio-plus-message" hidden>Consultation seule : connectez-vous une fois avec Zotero pour relier votre compte. Ensuite, votre connexion au Parlement ouvrira directement la modification.</p>
 
     <div id="biblio-plus-vue-biblio" class="biblio-plus-corps">
       <aside class="biblio-plus-cote">
