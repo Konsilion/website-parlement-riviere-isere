@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/le-gf38-s-est-reveille-trop-tard-face-a-l-asse" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/816817AB-92E1-4883-919C-F3E576AC7FB4/NW_listB/un-peu-decevant-le-gf38-s-est-reveille-trop-tard-face-a-l-asse-1797716847.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Seconde Ligue. « Un peu décevant » : le GF38 s’est réveillé trop tard face à l’ASSE</span>
+      <span class="actus-texte">Malgré une bonne seconde mi-temps, les Grenobloises se sont inclinées, ce samedi, face à l’AS Saint-Étienne (2-3).</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/19/mobilisation-sociale-recit-d-un-samedi-sous-tension-a-grenoble" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B830A485-2212-44A8-9A41-1E01F107E80B/NW_listB/mobilisation-sociale-recit-d-un-samedi-sous-tension-a-grenoble-1797711293.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -328,25 +347,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C77D58C9-EDE0-4F48-831B-AE959F4E87FD/NW_listB/un-match-capital-face-aux-avant-dernieres-de-toulouse-le-bctm-peut-faire-un-grand-pas-vers-le-maintien-1797704925.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Basket-ball - Wonderligue. Un match capital : face aux avant-dernières de Toulouse, le BCTM peut faire un grand pas vers le maintien</span>
       <span class="actus-texte">Relancé par sa victoire contre l’ASVEL samedi dernier (65-54), le BCTM se déplace à Toulouse avec l’objectif d’abandonner sa position de lanterne rouge à son adversaire du jour (15h30).</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/19/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5CA6750-5C97-49EE-A081-C1CB098C997C/NW_listB/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine-1797709540.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Cinéma. Billel Sakhri a tourné son autobiographie en Isère : « C’est ma dernière chance de percer dans le ciné »</span>
-      <span class="actus-texte">Le comédien et réalisateur heyriard Billel Sakhri vient de monter le long-métrage Une nouvelle chance tourné en grande partie en Nord-Isère et à Lyon. Le trentenaire vise une sortie en salle de son…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
