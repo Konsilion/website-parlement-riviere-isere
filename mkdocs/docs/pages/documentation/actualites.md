@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/karting-a-17-ans-alexandre-willmann-accelere-vers-le-niveau-national" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/689EB522-E1A3-4863-8D69-57865B4DD8A7/NW_listB/karting-a-17-ans-alexandre-willmann-accelere-vers-le-niveau-national-1797710244.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Crémieu. Karting : à 17 ans, Alexandre Willmann accélère vers le niveau national</span>
+      <span class="actus-texte">Originaire de Crémieu, le pilote de karting Alexandre Willmann, 17 ans, prépare un tournant majeur : disputer un programme national en catégorie IAME X30 dès février, tout en préparant son baccalauréat.</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-le-programme-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Le programme du week-end</span>
+      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
+      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/un-fort-risque-d-avalanche-dans-le-massif-de-l-oisans-ce-dimanche" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FEE4EE21-E30F-4C5B-8B01-EAC648252C47/NW_listB/un-fort-risque-d-avalanche-dans-le-massif-de-l-oisans-ce-dimanche-1797706194.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -173,7 +211,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/19/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5CA6750-5C97-49EE-A081-C1CB098C997C/NW_listB/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine-1797693830.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5CA6750-5C97-49EE-A081-C1CB098C997C/NW_listB/billel-sakhri-a-tourne-son-autobiographie-en-isere-c-est-ma-derniere-chance-de-percer-dans-le-cine-1797709540.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Cinéma. Billel Sakhri a tourné son autobiographie en Isère : « C’est ma dernière chance de percer dans le ciné »</span>
       <span class="actus-texte">Le comédien et réalisateur heyriard Billel Sakhri vient de monter le long-métrage Une nouvelle chance tourné en grande partie en Nord-Isère et à Lyon. Le trentenaire vise une sortie en salle de son…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -209,28 +247,9 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-le-programme-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Le programme du week-end</span>
-      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/une-lourde-chute-puis-un-abandon-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/930F8E91-A14B-4583-8F3F-7A406930F3A6/NW_listB/une-lourde-chute-puis-un-forfait-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany-1797699420.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/930F8E91-A14B-4583-8F3F-7A406930F3A6/NW_listB/une-lourde-chute-puis-un-forfait-la-mesaventure-du-haut-savoyard-corentin-spinar-a-vaujany-1797707976.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Patinage artistique - Championnats de France. Une lourde chute, puis un forfait : la mésaventure du Haut-Savoyard Corentin Spinar à Vaujany</span>
       <span class="actus-texte">Le Haut-Savoyard Corentin Spinar (23 ans), licencié au club d’Annecy patinage, nourrissait de réelles ambitions lors des championnats de France Élite. Blessé après le programme court vendredi, il s’est…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -249,7 +268,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
     <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/19/les-grands-chiffres-de-nos-stations" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797707719.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6D151E92-8E91-440C-9627-67536EEE2F4A/NW_listB/les-grands-chiffres-des-hebergements-disponibles-dans-nos-stations-1797707958.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Les grands chiffres des hébergements disponibles dans nos stations</span>
       <span class="actus-texte">D’après les données de Domaines skiables de France (DSF), les chiffres du ski dans notre pays sont les suivants : 250 stations de ski, 18 500 salariés, 56,1 millions de journées-skieurs, 2 milliards de…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
@@ -271,25 +290,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBF442DD-392A-4A4A-B6B7-6029F88D753C/NW_listB/ils-protegent-votre-cadre-de-vie-steve-chapelin-remporte-les-petites-victoires-1797679776.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Ils protègent votre cadre de vie : Steve Chapelin remporte les Petites Victoires</span>
       <span class="actus-texte">Dans le cadre des Petites Victoires, la catégorie “Ils protègent votre cadre de vie” a désormais son lauréat isérois.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/19/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8B4ED8BA-CAE2-43B8-AA3A-A3555DBBAF10/NW_listB/les-conscrits-de-la-classe-73-une-amitie-a-l-epreuve-du-temps-1797701855.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">La Tour-du-Pin. Les conscrits de la classe 73, une amitié à l’épreuve du temps</span>
-      <span class="actus-texte">Tradition populaire et festive, les conscrits font partie intégrante de la vie de notre territoire et traversent les générations. À l’approche des fêtes, la rédaction du Dauphiné libéré souhaite mettre à…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
