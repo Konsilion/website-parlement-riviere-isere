@@ -74,6 +74,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/gare-aux-avalanches" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/95956002-4C79-4084-BE1A-CA7E7A9C1970/NW_listB/gare-aux-avalanches-1797808979.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Gare aux avalanches !</span>
+      <span class="actus-texte">Pour ce lundi, le bulletin d’estimation du risque d’avalanche est marqué (3 sur 5) en Oisans.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-resident-de-l-immeuble-interpelle" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
@@ -118,25 +137,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7CA8F2DB-4161-4415-89DA-69BB1F9C25B2/NW_listB/un-trentenaire-brule-par-une-friteuse-1797805175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Un trentenaire brûlé par une friteuse</span>
       <span class="actus-texte">L’accident domestique est survenu sur le balcon d’une résidence, dimanche 20 décembre en soirée, aux Avenières-Veyrins-Thuellin.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/gare-aux-avalanches" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/95956002-4C79-4084-BE1A-CA7E7A9C1970/NW_listB/gare-aux-avalanches-1797804286.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Gare aux avalanches !</span>
-      <span class="actus-texte">Pour ce lundi, le bulletin d’estimation du risque d’avalanche est marqué (3 sur 5) en Oisans.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -286,7 +286,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/20/isere-grenoble-interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5A7F378-2D5D-403B-8A9C-89271AC5E9DE/NW_listB/interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi-1797789354.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5A7F378-2D5D-403B-8A9C-89271AC5E9DE/NW_listB/interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi-1797806766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Interpellations lors de la mobilisation du 19 décembre : deux personnes seront jugées en comparution immédiate ce lundi</span>
       <span class="actus-texte">Samedi 19 décembre, à la fin de la manifestation contre la vie chère, qui avait été émaillée de violences, la préfecture de l’Isère avait communiqué sur le nombre d’interpellations : 30 sur toute la…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
