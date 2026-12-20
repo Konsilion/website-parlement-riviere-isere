@@ -75,6 +75,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/isere-le-pont-de-claix-orientations-budgetaires-des-investissements-resserres-en-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15B68478-8F96-4A0D-975C-D84AC15F828A/NW_listB/orientations-budgetaires-des-investissements-resserres-en-2027-1797788474.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le Pont-de-Claix. Orientations budgétaires : des investissements resserrés en 2027</span>
+      <span class="actus-texte">Le débat d’orientations budgétaires (DOB) pour 2027 était à l’ordre du jour du conseil municipal du jeudi 17 décembre. Perspective annoncée : une année financière 2027 où la prudence sera de mise…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/20/isere-saint-martin-d-heres-a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A85739D2-4F90-4E91-A1DB-2A7FF75A6D7B/NW_listB/a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon-1797787465.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -115,7 +134,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/isere-lans-en-vercors-forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E26BB64D-CDE7-479C-8B03-049336AB6BB0/NW_listB/forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret-1797785789.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E26BB64D-CDE7-479C-8B03-049336AB6BB0/NW_listB/forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret-1797788002.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Lans-en-Vercors. Forestiers, chasseurs et agriculteurs s’unissent pour défendre la forêt</span>
       <span class="actus-texte">Un partenariat des acteurs de la forêt et de la ruralité a été signé par des forestiers, des chasseurs et des agriculteurs. L’objectif : faire cohabiter les acteurs et préserver les paysages.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -308,25 +327,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/16F28F13-FBAA-4984-BAA8-111293882537/NW_listB/cinema-activites-en-famille-que-faire-pendant-les-vacances-de-noel-1797774711.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vals du Dauphiné. Cinéma, activités en famille… Que faire pendant les vacances de Noël</span>
       <span class="actus-texte">Alors que l’année 2027 approche à grand pas, Le Dauphiné libéré vous propose une sélection de sortie sur le secteur des Vals du Dauphiné qui pourront, entre quelques repas copieux, occuper et égayer vos…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/un-club-de-madagascar-aux-couleurs-du-rcvt" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AF4BF1AB-9248-4CC8-9532-4051D610E029/NW_listB/un-club-de-madagascar-aux-couleurs-du-rcvt-1797775488.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">La Tour-du-Pin. Un club de Madagascar aux couleurs du RCVT</span>
-      <span class="actus-texte">À la mi-temps du match opposant le Rugby club des Vallons de la Tour (RCVT) au Puy-en-Velay, en octobre dernier, l’association “Côté cœur” avait reçu une dotation composée de maillots de rugby.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
