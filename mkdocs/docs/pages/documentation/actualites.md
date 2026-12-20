@@ -75,6 +75,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/20/isere-saint-martin-d-heres-a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A85739D2-4F90-4E91-A1DB-2A7FF75A6D7B/NW_listB/a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon-1797787465.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Martin-d’Hères. À Renaudie, un nouveau centre de santé associatif ouvre ce lundi : « Les problèmes du passé vont servir de leçon »</span>
+      <span class="actus-texte">Après plusieurs mois d’incertitude, un nouveau centre de santé associatif ouvre ses portes ce lundi dans le quartier Renaudie. Sa localisation ? Les anciens locaux du centre L’Étoile, placé en liquidation…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/485788DB-097A-48A5-9E43-B3823A6D9654/NW_listB/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027-1797787478.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Les vœux aux Échirollois auront lieu le dimanche 10 janvier 2027</span>
+      <span class="actus-texte">La traditionnelle cérémonie des vœux à la population pour 2027 se tiendra dimanche 10 janvier.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/isere-lans-en-vercors-forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E26BB64D-CDE7-479C-8B03-049336AB6BB0/NW_listB/forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret-1797785789.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -289,44 +327,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AF4BF1AB-9248-4CC8-9532-4051D610E029/NW_listB/un-club-de-madagascar-aux-couleurs-du-rcvt-1797775488.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La Tour-du-Pin. Un club de Madagascar aux couleurs du RCVT</span>
       <span class="actus-texte">À la mi-temps du match opposant le Rugby club des Vallons de la Tour (RCVT) au Puy-en-Velay, en octobre dernier, l’association “Côté cœur” avait reçu une dotation composée de maillots de rugby.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/on-ne-recoit-plus-un-euro-de-dgf-depuis-2015-le-maire-gilles-vial-remonte-contre-l-etat" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/03EA3720-B1BD-4826-BC77-C0874803BD7B/NW_listB/on-ne-recoit-plus-un-euro-de-dgf-depuis-2015-le-maire-gilles-vial-remonte-contre-l-etat-1797785202.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Salaise-sur-Sanne. « On ne reçoit plus un euro de DGF depuis 2015 » : le maire Gilles Vial remonté contre l’État</span>
-      <span class="actus-texte">Lors du débat d’orientations budgétaires, jeudi 17 décembre, le maire de Salaise-sur-Sanne, Gilles Vial, a déploré une nouvelle fois la solitude budgétaire des communes de moins en moins soutenues par…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/20/je-leur-dois-beaucoup-l-ecole-de-la-deuxieme-chance-un-nouveau-depart-pour-les-jeunes" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/692C451C-F027-4442-B156-DAD97D61CE1F/NW_listB/je-leur-dois-beaucoup-l-ecole-de-la-deuxieme-chance-un-nouveau-depart-pour-les-jeunes-1797772988.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne. « Je leur dois beaucoup » : l’École de la deuxième chance, un nouveau départ pour les jeunes</span>
-      <span class="actus-texte">Depuis 15 ans, l’antenne viennoise de l’École de la deuxième chance Isère accueille des jeunes en décrochage scolaire et les aide à se remettre sur les rails professionnels.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
