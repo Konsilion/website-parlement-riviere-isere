@@ -75,6 +75,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/gare-aux-avalanches" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/95956002-4C79-4084-BE1A-CA7E7A9C1970/NW_listB/gare-aux-avalanches-1797804286.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Gare aux avalanches !</span>
+      <span class="actus-texte">Pour ce lundi, le bulletin d’estimation du risque d’avalanche est marqué (3 sur 5) en Oisans.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/voiture-en-fuite-le-passager-interpelle" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4A32167-4969-449B-86D2-D6C23AF49B6E/NW_listB/voiture-en-fuite-le-passager-interpelle-1797804717.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiture en fuite, le passager interpellé</span>
+      <span class="actus-texte">Samedi 19 décembre, il est environ 2 heures du matin, quand les policiers du commissariat de Bourgoin-Jallieu sont appelés pour des individus suspects rue Saint-Honoré.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-s-offre-un-joli-cadeau" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B8705E3D-997D-446A-B8CA-EBDD69812520/NW_listB/dix-neuf-buts-en-deux-matches-grenoble-marche-sur-l-eau-et-pulverise-amiens-1797802582.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -265,44 +303,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/20/isere-bourgoin-jallieu-comment-le-label-h24-veut-rendre-les-villes-plus-handi-accueillantes" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A67EC29-058F-4F64-86EB-95C9C5FA2889/NW_listB/comment-le-label-h24-veut-rendre-les-villes-plus-handi-accueillantes-1797792858.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Comment le label h24 veut rendre les villes plus « handi-accueillantes »</span>
-      <span class="actus-texte">Avec la signature du label h24 ce vendredi 18 décembre, Bourgoin-Jallieu est devenue l’une des villes pilotes de ce programme. Son objectif est de guider les municipalités dans leurs actions pour rendre…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/isere-le-pont-de-claix-orientations-budgetaires-des-investissements-resserres-en-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15B68478-8F96-4A0D-975C-D84AC15F828A/NW_listB/orientations-budgetaires-des-investissements-resserres-en-2027-1797788474.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Le Pont-de-Claix. Orientations budgétaires : des investissements resserrés en 2027</span>
-      <span class="actus-texte">Le débat d’orientations budgétaires (DOB) pour 2027 était à l’ordre du jour du conseil municipal du jeudi 17 décembre. Perspective annoncée : une année financière 2027 où la prudence sera de mise…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-homme-blesse-a-la-jambe-en-ski-hors-piste" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/445ADECC-FB70-439F-91BD-CBB1C9A4B780/NW_listB/un-homme-blesse-a-la-jambe-en-ski-hors-piste-1797785530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -419,7 +419,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/la-zfe-existe-toujours-dans-la-metropole-de-grenoble-mais-est-ce-qu-elle-marche" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E298DBFF-A853-40E5-9A91-1907FFD6DFFB/NW_listB/la-zfe-existe-toujours-dans-la-metropole-de-grenoble-mais-est-ce-qu-elle-marche-1797764359.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E298DBFF-A853-40E5-9A91-1907FFD6DFFB/NW_listB/la-zfe-existe-toujours-dans-la-metropole-de-grenoble-mais-est-ce-qu-elle-marche-1797804343.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Décryptage. La ZFE existe toujours dans la Métropole de Grenoble, mais… est-ce qu’elle marche ?</span>
       <span class="actus-texte">Si le sujet est sorti des radars depuis des mois, les véhicules les plus polluants sont toujours interdits en semaine dans le cœur de la métropole grenobloise. Et sans doute pour un moment. Mais est-ce…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
