@@ -75,6 +75,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/yes-is-a-giroud-apres-avoir-fait-le-tour-des-reseaux-sociaux-un-supporter-de-valenciennes-a-rencontre-son-idole" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4456DD2A-2936-4413-AF6B-3D0C0D8BD493/NW_listB/yes-is-a-giroud-apres-avoir-fait-le-tour-des-reseaux-sociaux-un-supporter-de-valenciennes-a-rencontre-son-idole-1797789253.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football. « Yes, is a Giroud » : après avoir fait le tour des réseaux sociaux, un supporter de Valenciennes a rencontré son idole</span>
+      <span class="actus-texte">Protagoniste d'une vidéo devenue virale dans laquelle il balbutie quelques mots d'anglais avant d'évoquer Olivier Giroud, un supporter de Valenciennes a rencontré dimanche l'attaquant de Lille, après le…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/20/isere-bourgoin-jallieu-comment-le-label-h24-veut-rendre-les-villes-plus-handi-accueillantes" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A67EC29-058F-4F64-86EB-95C9C5FA2889/NW_listB/comment-le-label-h24-veut-rendre-les-villes-plus-handi-accueillantes-1797788588.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Comment le label h24 veut rendre les villes plus « handi-accueillantes »</span>
+      <span class="actus-texte">Avec la signature du label h24 ce vendredi 18 décembre, Bourgoin-Jallieu est devenue l’une des villes pilotes de ce programme. Son objectif est de guider les municipalités dans leurs actions pour rendre…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/isere-le-pont-de-claix-orientations-budgetaires-des-investissements-resserres-en-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15B68478-8F96-4A0D-975C-D84AC15F828A/NW_listB/orientations-budgetaires-des-investissements-resserres-en-2027-1797788474.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -305,28 +343,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/20/a-18-ans-il-filme-les-mobilisations-pour-raconter-l-autre-cote" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2B4F66FA-D59B-48D3-B001-D8ADA2767BE2/NW_listB/a-18-ans-il-filme-les-mobilisations-grenobloises-pour-raconter-l-autre-cote-des-manifestations-1797778090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2B4F66FA-D59B-48D3-B001-D8ADA2767BE2/NW_listB/a-18-ans-il-filme-les-mobilisations-grenobloises-pour-raconter-l-autre-cote-des-manifestations-1797789186.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. À 18 ans, il filme les mobilisations grenobloises pour raconter « l’autre côté » des manifestations</span>
       <span class="actus-texte">D’abord venu aux manifestations avec sa caméra pour s’exercer, Gabriel Choplin a décidé de faire un véritable projet documentaire. À travers les mobilisations sociales, ce jeune réalisateur en herbe veut…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/20/cinema-activites-en-famille-que-faire-pendant-les-vacances-de-noel" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/16F28F13-FBAA-4984-BAA8-111293882537/NW_listB/cinema-activites-en-famille-que-faire-pendant-les-vacances-de-noel-1797774711.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vals du Dauphiné. Cinéma, activités en famille… Que faire pendant les vacances de Noël</span>
-      <span class="actus-texte">Alors que l’année 2027 approche à grand pas, Le Dauphiné libéré vous propose une sélection de sortie sur le secteur des Vals du Dauphiné qui pourront, entre quelques repas copieux, occuper et égayer vos…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -403,25 +422,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/33D0DA8F-AEC7-44B3-B6CC-105864AA4673/NW_listB/la-neige-attendue-en-debut-de-semaine-meme-en-moyenne-montagne-1705679645.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. La neige attendue en début de semaine, même en moyenne montagne</span>
       <span class="actus-texte">Y aura-t-il de la neige à Noël ? C’est déjà un grand oui dans les plus hautes stations iséroises et il se pourrait bien que celles de moyennes montagne soient aussi servies cette année !</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/20/isere-chamrousse-cafe-a-1-pinte-a-5-cocktail-a-6-le-secret-de-l-etable-autoproclame-bar-le-moins-cher-de-france" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44BF797D-9CD2-4C2F-BA0E-2F1BB3F3D3BF/NW_listB/cafe-a-1-pinte-a-5-cocktail-a-6-le-secret-de-l-etable-autoproclame-bar-le-moins-cher-de-france-1797722526.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Café à 1 €, pinte à 5 €, cocktail à 6 € : le secret de l’Étable, autoproclamé « bar le moins cher de France »</span>
-      <span class="actus-texte">Le café et les sirops à 1 euro, la pinte à 5 euros, le verre de vin à 2,50 euros… Dans le quartier de Bachat Bouloud à Chamrousse, le pub l’Étable affiche des tarifs qui défient toute concurrence. Un vrai…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
