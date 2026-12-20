@@ -75,6 +75,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/circuit-elite-professionnalisation-partie-au-temps-ou-en-11-points-le-president-de-la-federation-fait-le-point" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89FECD48-FB4D-4233-810C-2B98C3346AFE/NW_listB/circuit-elite-professionnalisation-partie-au-temps-ou-en-11-points-le-president-de-la-federation-fait-le-point-1797763046.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Pétanque. Circuit élite, professionnalisation, partie au temps ou en 11 points... Le président de la Fédération fait le point</span>
+      <span class="actus-texte">Venu à Chomérac pour poser la première pierre du futur centre national de performance, puis à Valence pour présider le congrès national, Michel Le Bot a visité la région. Le président de la fédération…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/cervicales-touchees-l-ancien-de-lyon-et-de-grenoble-tanginoa-halaifonua-dans-un-etat-preoccupant-apres-un-choc" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/ACEE9AFE-959B-4BB6-A2AD-C524D75D925A/NW_listB/les-nouvelles-seraient-rassurantes-pour-tanginoa-halaifonua-sorti-sur-civiere-contre-toulouse-1797720834.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -384,25 +403,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C96AC055-2CFF-4B75-B835-3EDA3827248E/NW_listB/un-samedi-loin-de-l-agitation-de-noel-en-centre-ville-1797721815.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Un samedi loin de l’agitation de Noël en centre-ville</span>
       <span class="actus-texte">Dans l’hypercentre grenoblois, bien barricadé et quadrillé par les forces de l’ordre, les rues commerçantes sont restées plutôt calmes ce samedi après-midi.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/19/l-atelier-photo-cultive-passion-et-proximite-depuis-quinze-ans" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6352EDBC-0BC4-4F53-938B-1E9AA3B6710F/NW_listB/l-atelier-photo-cultive-passion-et-proximite-depuis-quinze-ans-1797705405.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Les commerces emblématiques de Grenoble. L’Atelier photo cultive passion et proximité depuis quinze ans</span>
-      <span class="actus-texte">Une fois par mois, Le Dauphiné libéré vous propose de retracer l’histoire de commerces emblématiques de Grenoble et de son agglomération. Aujourd’hui, rencontre avec l’équipe de l’Atelier photo, situé…</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
