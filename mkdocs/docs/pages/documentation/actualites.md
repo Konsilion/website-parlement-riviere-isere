@@ -96,7 +96,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/insolite/2026/12/20/isere-grenoble-winter-cup-le-tournoi-de-foot-a-reuni-quatorze-quartiers-autour-du-ballon" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/287D3EB4-ED69-4CF4-B2EC-5EE7E6CB59D4/NW_listB/winter-cup-le-tournoi-de-foot-a-reuni-quatorze-quartiers-autour-du-ballon-1797797574.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/287D3EB4-ED69-4CF4-B2EC-5EE7E6CB59D4/NW_listB/winter-cup-le-tournoi-de-foot-a-reuni-quatorze-quartiers-autour-du-ballon-1797799107.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Winter Cup : le tournoi de foot a réuni quatorze quartiers autour du ballon</span>
       <span class="actus-texte">Près de 600 supporters, des chants dans les tribunes et des joueurs qui n’ont pas le droit à l’erreur. Ces samedi 19 et dimanche 20 décembre, au gymnase Jean-Philippe-Motte, la Winter Cup a fait vibrer les…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -284,6 +284,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/485788DB-097A-48A5-9E43-B3823A6D9654/NW_listB/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027-1797787478.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Échirolles. Les vœux aux Échirollois auront lieu le dimanche 10 janvier 2027</span>
+      <span class="actus-texte">La traditionnelle cérémonie des vœux à la population pour 2027 se tiendra dimanche 10 janvier.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-homme-blesse-a-la-jambe-en-ski-hors-piste" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/445ADECC-FB70-439F-91BD-CBB1C9A4B780/NW_listB/un-homme-blesse-a-la-jambe-en-ski-hors-piste-1797785530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -422,25 +441,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/33D0DA8F-AEC7-44B3-B6CC-105864AA4673/NW_listB/la-neige-attendue-en-debut-de-semaine-meme-en-moyenne-montagne-1705679645.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. La neige attendue en début de semaine, même en moyenne montagne</span>
       <span class="actus-texte">Y aura-t-il de la neige à Noël ? C’est déjà un grand oui dans les plus hautes stations iséroises et il se pourrait bien que celles de moyennes montagne soient aussi servies cette année !</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/insolite/2026/12/20/isere-je-me-sentais-oppresse-avec-tout-ce-beton-il-quitte-son-appartement-pour-vivre-en-autonomie-sur-un-terrain-en-foret-a-bourgoin-jallieu" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A4E10326-7C96-4EC3-B4AF-9980A28151F1/NW_listB/je-me-sentais-oppresse-avec-tout-ce-beton-il-quitte-son-appartement-pour-vivre-en-autonomie-sur-un-terrain-en-foret-1797720705.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Je me sentais oppressé avec tout ce béton » : il quitte son appartement pour vivre en autonomie sur un terrain en forêt</span>
-      <span class="actus-texte">Nouvel habitant de Bourgoin-Jallieu depuis le début d’année 2026, Christopher Martin est passé de la vie en appartement à celle sur un terrain en toute autonomie depuis juillet. Un mode de vie particulier…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
