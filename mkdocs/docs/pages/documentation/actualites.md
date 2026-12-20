@@ -75,6 +75,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-s-offre-un-joli-cadeau" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B8705E3D-997D-446A-B8CA-EBDD69812520/NW_listB/dix-neuf-buts-en-deux-matches-grenoble-marche-sur-l-eau-et-pulverise-amiens-1797802582.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Dix-neuf buts en deux matches : Grenoble marche sur l'eau et pulvérise Amiens</span>
+      <span class="actus-texte">Intenables en attaque depuis deux matches, les Grenoblois n’ont fait qu’une bouchée d’Amiens dimanche soir dans une patinoire Polesud ravie (11-0). Ils viennent d’inscrire 19 buts en deux matches.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/briancon-craque-face-a-angers-les-resultats-de-ce-dimanche" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EA95AEA3-8F58-4B6A-BA8F-92D2EA9F6888/NW_listB/grenoble-cartonne-amiens-gap-et-briancon-coulent-chamonix-battu-par-bordeaux-les-resultats-de-ce-dimanche-1795557178.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -270,25 +289,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15B68478-8F96-4A0D-975C-D84AC15F828A/NW_listB/orientations-budgetaires-des-investissements-resserres-en-2027-1797788474.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le Pont-de-Claix. Orientations budgétaires : des investissements resserrés en 2027</span>
       <span class="actus-texte">Le débat d’orientations budgétaires (DOB) pour 2027 était à l’ordre du jour du conseil municipal du jeudi 17 décembre. Perspective annoncée : une année financière 2027 où la prudence sera de mise…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/20/isere-saint-martin-d-heres-a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A85739D2-4F90-4E91-A1DB-2A7FF75A6D7B/NW_listB/a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon-1797787465.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Martin-d’Hères. À Renaudie, un nouveau centre de santé associatif ouvre ce lundi : « Les problèmes du passé vont servir de leçon »</span>
-      <span class="actus-texte">Après plusieurs mois d’incertitude, un nouveau centre de santé associatif ouvre ses portes ce lundi dans le quartier Renaudie. Sa localisation ? Les anciens locaux du centre L’Étoile, placé en liquidation…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
