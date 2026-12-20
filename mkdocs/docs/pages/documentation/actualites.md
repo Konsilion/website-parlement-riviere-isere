@@ -75,6 +75,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-jeune-homme-atteint-d-une-balle-au-bras" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FD0C098D-A2A3-43CF-B202-97E7CE7AD2D9/NW_listB/un-jeune-homme-atteint-d-une-balle-au-bras-1797805404.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Villefontaine . Un jeune homme de 19 ans blessé par balle au bras</span>
+      <span class="actus-texte">Un jeune homme de 19 ans, blessé par balle, a été pris en charge par les secours, dimanche 20 décembre en début de soirée, à Villefontaine.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-trentenaire-brule-par-une-friteuse" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7CA8F2DB-4161-4415-89DA-69BB1F9C25B2/NW_listB/un-trentenaire-brule-par-une-friteuse-1797805175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un trentenaire brûlé par une friteuse</span>
+      <span class="actus-texte">L’accident domestique est survenu sur le balcon d’une résidence, dimanche 20 décembre en soirée, aux Avenières-Veyrins-Thuellin.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/gare-aux-avalanches" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/95956002-4C79-4084-BE1A-CA7E7A9C1970/NW_listB/gare-aux-avalanches-1797804286.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -96,8 +134,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/voiture-en-fuite-le-passager-interpelle" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4A32167-4969-449B-86D2-D6C23AF49B6E/NW_listB/voiture-en-fuite-le-passager-interpelle-1797804717.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiture en fuite, le passager interpellé</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4A32167-4969-449B-86D2-D6C23AF49B6E/NW_listB/un-plot-stoppe-net-la-course-poursuite-avec-la-police-le-passager-de-la-voiture-en-fuite-interpelle-1797804717.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Un plot stoppe net la course-poursuite avec la police : le passager de la voiture en fuite interpellé</span>
       <span class="actus-texte">Samedi 19 décembre, il est environ 2 heures du matin, quand les policiers du commissariat de Bourgoin-Jallieu sont appelés pour des individus suspects rue Saint-Honoré.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
@@ -246,25 +284,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/la-tres-mauvaise-operation-du-bctm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A527C24A-29AB-4272-B4C3-69062BD658A8/NW_listB/le-trio-arbitral-n-a-pas-ete-a-la-hauteur-frustre-le-bctm-s-incline-a-toulouse-et-tremble-pour-son-maintien-1797792246.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Basket-ball - Wonderligue. « Le trio arbitral n’a pas été à la hauteur » : frustré, le BCTM s'incline à Toulouse et tremble pour son maintien</span>
-      <span class="actus-texte">La Tronche/Meylan n’est pas parvenu à quitter la dernière place de Wonderligue en s’inclinant à Toulouse ce dimanche (70-60). Avec cette défaite de 10 points, les Iséroises perdent le point-avérage sur les…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/20/isere-grenoble-interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5A7F378-2D5D-403B-8A9C-89271AC5E9DE/NW_listB/interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi-1797789354.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -289,25 +308,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4456DD2A-2936-4413-AF6B-3D0C0D8BD493/NW_listB/yes-is-a-giroud-apres-avoir-fait-le-tour-des-reseaux-sociaux-un-supporter-de-valenciennes-a-rencontre-son-idole-1797789253.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Football. « Yes, is a Giroud » : après avoir fait le tour des réseaux sociaux, un supporter de Valenciennes a rencontré son idole</span>
       <span class="actus-texte">Protagoniste d'une vidéo devenue virale dans laquelle il balbutie quelques mots d'anglais avant d'évoquer Olivier Giroud, un supporter de Valenciennes a rencontré dimanche l'attaquant de Lille, après le…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-homme-blesse-a-la-jambe-en-ski-hors-piste" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/445ADECC-FB70-439F-91BD-CBB1C9A4B780/NW_listB/un-homme-blesse-a-la-jambe-en-ski-hors-piste-1797785530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Les 7 Laux. Un homme blessé à la jambe en ski hors piste</span>
-      <span class="actus-texte">Un homme âgé de 36 ans a été pris en charge par les secouristes de la CRS Alpes et leurs partenaires de la sécurité civile durant la matinée, ce dimanche 20 décembre, car il présentait une suspicion de…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
