@@ -75,6 +75,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/isere-lans-en-vercors-forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E26BB64D-CDE7-479C-8B03-049336AB6BB0/NW_listB/forestiers-chasseurs-et-agriculteurs-s-unissent-pour-defendre-la-foret-1797785789.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Lans-en-Vercors. Forestiers, chasseurs et agriculteurs s’unissent pour défendre la forêt</span>
+      <span class="actus-texte">Un partenariat des acteurs de la forêt et de la ruralité a été signé par des forestiers, des chasseurs et des agriculteurs. L’objectif : faire cohabiter les acteurs et préserver les paysages.</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-homme-blesse-a-la-jambe-en-ski-hors-piste" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/445ADECC-FB70-439F-91BD-CBB1C9A4B780/NW_listB/un-homme-blesse-a-la-jambe-en-ski-hors-piste-1797785530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les 7 Laux. Un homme blessé à la jambe en ski hors piste</span>
+      <span class="actus-texte">Un homme âgé de 36 ans a été pris en charge par les secouristes de la CRS Alpes et leurs partenaires de la sécurité civile durant la matinée, ce dimanche 20 décembre, car il présentait une suspicion de…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-largement-battues-bedarrides-declare-forfait-les-resultats-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -267,7 +305,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/on-ne-recoit-plus-un-euro-de-dgf-depuis-2015-le-maire-gilles-vial-remonte-contre-l-etat" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/03EA3720-B1BD-4826-BC77-C0874803BD7B/NW_listB/on-ne-recoit-plus-un-euro-de-dgf-depuis-2015-le-maire-gilles-vial-remonte-contre-l-etat-1797774073.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/03EA3720-B1BD-4826-BC77-C0874803BD7B/NW_listB/on-ne-recoit-plus-un-euro-de-dgf-depuis-2015-le-maire-gilles-vial-remonte-contre-l-etat-1797785202.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Salaise-sur-Sanne. « On ne reçoit plus un euro de DGF depuis 2015 » : le maire Gilles Vial remonté contre l’État</span>
       <span class="actus-texte">Lors du débat d’orientations budgétaires, jeudi 17 décembre, le maire de Salaise-sur-Sanne, Gilles Vial, a déploré une nouvelle fois la solitude budgétaire des communes de moins en moins soutenues par…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -308,44 +346,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/40549CE1-E140-4F0A-A36E-2FC09CF724F7/NW_listB/comment-et-pourquoi-voiron-va-perdre-73-places-de-stationnement-1797772452.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Comment, et pourquoi, Voiron va perdre 73 places de stationnement</span>
       <span class="actus-texte">Afin de se mettre en conformité avec la Loi d’orientation des mobilités (LOM), la Ville de Voiron vient de lancer la neutralisation de 73 places de stationnement sur voirie. Au 1er janvier, celles-ci…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/on-n-a-pas-fait-le-match-qu-on-voulait-pas-du-tout-le-fcg-a-rate-son-rendez-vous-decisif-a-oyonnax" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9A3703F8-8286-4751-BFD0-D8D0886C739B/NW_listB/on-n-a-pas-fait-le-match-qu-on-voulait-pas-du-tout-le-fcg-a-rate-son-rendez-vous-decisif-1797766937.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Reichel Espoirs Élite. « On n’a pas fait le match qu’on voulait… pas du tout » : le FCG a raté son rendez-vous décisif à Oyonnax</span>
-      <span class="actus-texte">Battue sans contestation samedi à Oyonnax (38-21), l’équipe Reichel Espoirs du FC Grenoble a raté sa finale d’accession en phase haute du championnat de France Élite. Une déception amère.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/circuit-elite-professionnalisation-partie-au-temps-ou-en-11-points-le-president-de-la-federation-fait-le-point" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89FECD48-FB4D-4233-810C-2B98C3346AFE/NW_listB/circuit-elite-professionnalisation-partie-au-temps-ou-en-11-points-le-president-de-la-federation-fait-le-point-1797763046.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pétanque. Circuit élite, professionnalisation, partie au temps ou en 11 points... Le président de la Fédération fait le point</span>
-      <span class="actus-texte">Venu à Chomérac pour poser la première pierre du futur centre national de performance, puis à Valence pour présider le congrès national, Michel Le Bot a visité la région. Le président de la fédération…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
