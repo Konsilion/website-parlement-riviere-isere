@@ -75,6 +75,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-a-rivalise-une-periode" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5AD83B8B-F159-4E87-8112-A45CE479D689/NW_listB/c-est-dommage-car-on-arrive-a-faire-une-bonne-entame-le-fcg-a-rivalise-une-periode-face-a-toulouse-1797800474.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Élite 1 féminine. « C’est dommage car on arrive à faire une bonne entame » : le FCG a rivalisé une période face à Toulouse</span>
+      <span class="actus-texte">Face au leader, le Stade Toulousain, les Amazones du FCG ont effectué une entame tonitruante et ont rivalisé en première période. Mais elles ont fini par s’incliner sur un score lourd et sévère (7-38).</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/20/isere-vallee-du-rhone-zone-industrialo-portuaire-inspira-de-nouvelles-implantations-annoncees" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C2C66C8C-334E-4BB7-9C4C-8316B67C1983/NW_listB/zone-industrialo-portuaire-inspira-de-nouvelles-implantations-annoncees-1797797932.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -270,25 +289,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A85739D2-4F90-4E91-A1DB-2A7FF75A6D7B/NW_listB/a-renaudie-un-nouveau-centre-de-sante-associatif-ouvre-ce-lundi-les-problemes-du-passe-vont-servir-de-lecon-1797787465.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Saint-Martin-d’Hères. À Renaudie, un nouveau centre de santé associatif ouvre ce lundi : « Les problèmes du passé vont servir de leçon »</span>
       <span class="actus-texte">Après plusieurs mois d’incertitude, un nouveau centre de santé associatif ouvre ses portes ce lundi dans le quartier Renaudie. Sa localisation ? Les anciens locaux du centre L’Étoile, placé en liquidation…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/20/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/485788DB-097A-48A5-9E43-B3823A6D9654/NW_listB/les-voeux-aux-echirollois-auront-lieu-le-dimanche-10-janvier-2027-1797787478.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Échirolles. Les vœux aux Échirollois auront lieu le dimanche 10 janvier 2027</span>
-      <span class="actus-texte">La traditionnelle cérémonie des vœux à la population pour 2027 se tiendra dimanche 10 janvier.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
