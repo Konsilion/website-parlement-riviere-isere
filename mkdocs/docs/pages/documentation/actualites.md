@@ -75,6 +75,63 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/20/cours-de-francais-et-tremplin-vers-le-travail-avec-l-adate-un-souffle-d-autonomie-pour-les-femmes-etrangeres" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D5F8E16-7680-47D3-A6B6-1B6DB9D391BF/NW_listB/cours-de-francais-et-tremplin-vers-le-travail-avec-l-adate-un-souffle-d-autonomie-pour-les-femmes-etrangeres-1797778722.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Cours de français et tremplin vers le travail : avec l’Adate, un souffle d’autonomie pour les femmes étrangères</span>
+      <span class="actus-texte">Trois fois par semaine, une dizaine de femmes étrangères participent à un atelier sociolinguistique à visée professionnelle, dispensé par l’Adate. Un tremplin linguistique mais pas seulement, de plus de…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/20/societe-les-nuisances-les-gens-bourres-ca-peut-etre-un-peu-chiant-boire-moins-et-faire-la-fete-autrement-le-sans-alcool-gagne-du-terrain" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15947229-CC46-40AC-A164-1653EC4623AC/NW_listB/les-nuisances-les-gens-bourres-ca-peut-etre-un-peu-chiant-boire-moins-et-faire-la-fete-autrement-le-sans-alcool-gagne-du-terrain-1797777989.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Société. « Les nuisances, les gens bourrés, ça peut être un peu chiant » : boire moins et faire la fête autrement, le sans alcool gagne du terrain</span>
+      <span class="actus-texte">À Grenoble, L’Ampérage accueillait jeudi soir une nouvelle édition de « Zéro Degré », une soirée festive entièrement sans alcool organisée avec le Comptoir des Arts et le collectif The DARE Night. Face à…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/20/a-18-ans-il-filme-les-mobilisations-pour-raconter-l-autre-cote" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2B4F66FA-D59B-48D3-B001-D8ADA2767BE2/NW_listB/a-18-ans-il-filme-les-mobilisations-grenobloises-pour-raconter-l-autre-cote-des-manifestations-1797778090.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. À 18 ans, il filme les mobilisations grenobloises pour raconter « l’autre côté » des manifestations</span>
+      <span class="actus-texte">D’abord venu aux manifestations avec sa caméra pour s’exercer, Gabriel Choplin a décidé de faire un véritable projet documentaire. À travers les mobilisations sociales, ce jeune réalisateur en herbe veut…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/20/cinema-activites-en-famille-que-faire-pendant-les-vacances-de-noel" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/16F28F13-FBAA-4984-BAA8-111293882537/NW_listB/cinema-activites-en-famille-que-faire-pendant-les-vacances-de-noel-1797774711.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -379,69 +436,12 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/star-de-l-equipe-de-france-passe-par-la-nhl-et-la-khl-yohann-auvitu-s-epanouit-a-grenoble-c-est-bon-d-etre-de-retour-a-la-maison" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2CAECD03-DF41-445A-A246-8CE76A3F4362/NW_listB/star-de-l-equipe-de-france-et-passe-par-la-nhl-auvitu-s-epanouit-a-grenoble-c-est-bon-d-etre-de-retour-a-la-maison-1797722062.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Star de l'équipe de France et passé par la NHL, Auvitu s'épanouit à Grenoble : « C’est bon d’être de retour à la maison »</span>
-      <span class="actus-texte">Son arrivée avait fait grand bruit dans le monde du hockey sur glace. Yohann Auvitu, 37 ans, a signé cet été aux Brûleurs de loups et a effectué son retour en France. Le défenseur a joué dans toutes les…</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/des-dates-a-cocher-pour-le-fcg-et-le-vrdr-le-programme-des-phases-finales-de-pro-d2-devoile" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5F8B3610-A3BE-43B0-B215-6846C9E83057/NW_listB/des-dates-a-cocher-pour-le-fcg-et-le-vrdr-le-programme-des-phases-finales-de-pro-d2-devoile-1797239713.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby. Des dates à cocher pour le FCG et le VRDR... Le programme des phases finales de Pro D2 dévoilé</span>
-      <span class="actus-texte">Voilà des dates que les supporters du FC Grenoble et de Valence Romans pourraient bien cocher dans leur agenda.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/insolite/2026/12/20/isere-je-me-sentais-oppresse-avec-tout-ce-beton-il-quitte-son-appartement-pour-vivre-en-autonomie-sur-un-terrain-en-foret-a-bourgoin-jallieu" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A4E10326-7C96-4EC3-B4AF-9980A28151F1/NW_listB/je-me-sentais-oppresse-avec-tout-ce-beton-il-quitte-son-appartement-pour-vivre-en-autonomie-sur-un-terrain-en-foret-1797720705.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Je me sentais oppressé avec tout ce béton » : il quitte son appartement pour vivre en autonomie sur un terrain en forêt</span>
       <span class="actus-texte">Nouvel habitant de Bourgoin-Jallieu depuis le début d’année 2026, Christopher Martin est passé de la vie en appartement à celle sur un terrain en toute autonomie depuis juillet. Un mode de vie particulier…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/le-pays-viennois-frappe-un-grand-coup" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/79F8F903-7C9F-41F8-9932-23C742BC6E67/NW_listB/on-avait-plus-envie-qu-elles-le-pays-viennois-s-offre-le-leader-orleans-et-frappe-un-grand-coup-1797720344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Volley-ball - Élite féminine. « On avait plus envie qu’elles » : le Pays Viennois s'offre le leader Orléans et frappe un grand coup</span>
-      <span class="actus-texte">Le VB Pays Viennois a terminé l’année 2026 en s’offrant le leader Orléans (3-0) au terme d’un match d’une intensité folle et dont la grande protagoniste aura été Andréa Moussol, intenable ce samedi.</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
