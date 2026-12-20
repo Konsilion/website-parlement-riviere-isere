@@ -75,6 +75,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/18/les-amazones-du-fcg-accueillent-toulouse-une-derniere-sortie-pour-l-asbc-le-programme-du-week-end" target="_blank" rel="noopener">
+      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/EDC086EE-D0B4-4056-9A0A-0DFB06F77887/NW_listB/les-amazones-du-fcg-accueillent-toulouse-bedarrides-declare-forfait-les-resultats-du-week-end-1793560549.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby. Les Amazones du FCG accueillent Toulouse, Bédarrides déclare forfait... Les résultats du week-end</span>
+      <span class="actus-texte">Alors que la plupart des divisions sont en trêve hivernale, quelques matches en retard sont programmées ce week-end notamment en Nationale, en Fédérale 1 et Fédérale 2, ainsi qu'une journée complète en…</span>
+      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/20/isere-chamrousse-cafe-a-1-pinte-a-5-cocktail-a-6-le-secret-de-l-etable-autoproclame-bar-le-moins-cher-de-france" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/44BF797D-9CD2-4C2F-BA0E-2F1BB3F3D3BF/NW_listB/cafe-a-1-pinte-a-5-cocktail-a-6-le-secret-de-l-etable-autoproclame-bar-le-moins-cher-de-france-1797722526.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -365,25 +384,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/961B6310-16EF-4576-B44C-CD7E7749CD78/NW_listB/il-se-bat-contre-le-portrait-d-un-vice-president-du-conseil-d-etat-compromis-sous-vichy-1797719378.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Il se bat contre le portrait d’un vice-président du Conseil d’État compromis sous Vichy</span>
       <span class="actus-texte">Raymond Avrillier, ancien élu écologiste de Grenoble, a déposé une requête auprès du Conseil d’État pour évoquer le sort d’un tableau d’Alfred Porché, vice-président de l’institution entre 1938 et 1944…</span>
-      <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-19">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/19/karting-a-17-ans-alexandre-willmann-accelere-vers-le-niveau-national" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/689EB522-E1A3-4863-8D69-57865B4DD8A7/NW_listB/karting-a-17-ans-alexandre-willmann-accelere-vers-le-niveau-national-1797710244.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Crémieu. Karting : à 17 ans, Alexandre Willmann accélère vers le niveau national</span>
-      <span class="actus-texte">Originaire de Crémieu, le pilote de karting Alexandre Willmann, 17 ans, prépare un tournant majeur : disputer un programme national en catégorie IAME X30 dès février, tout en préparant son baccalauréat.</span>
       <span class="actus-pied"><span class="actus-date">19 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
