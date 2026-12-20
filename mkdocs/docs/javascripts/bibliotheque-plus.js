@@ -386,19 +386,33 @@
     }
 
     /* --- Session --------------------------------------------------- */
+    /* Le jeton vit dans localStorage : il survit a la fermeture du navigateur
+       et a l'extinction de l'ordinateur. Duree serveur : 30 jours glissants. */
     function lireSession() {
-        try { return sessionStorage.getItem(CLE_SESSION) || ""; } catch (e) { return ""; }
+        try {
+            var jeton = localStorage.getItem(CLE_SESSION);
+            if (jeton) { return jeton; }
+            /* Migration douce : un jeton pose avant le 20/12/2026 vivait en sessionStorage. */
+            var ancien = sessionStorage.getItem(CLE_SESSION);
+            if (ancien) {
+                try { localStorage.setItem(CLE_SESSION, ancien); sessionStorage.removeItem(CLE_SESSION); } catch (e) { /* rien */ }
+                return ancien;
+            }
+            return "";
+        } catch (e) { return ""; }
     }
 
     function ecrireSession(jeton) {
         etat.session = jeton;
-        try { sessionStorage.setItem(CLE_SESSION, jeton); } catch (e) { /* stockage bloqué */ }
+        try { localStorage.setItem(CLE_SESSION, jeton); } catch (e) { /* stockage bloqué */ }
+        try { sessionStorage.removeItem(CLE_SESSION); } catch (e) { /* rien */ }
     }
 
     function effacerSession() {
         etat.session = null;
         etat.mode = "lecture";
         try {
+            localStorage.removeItem(CLE_SESSION);
             sessionStorage.removeItem(CLE_SESSION);
             sessionStorage.removeItem(CLE_STATE);
         } catch (e) { /* stockage bloqué */ }
