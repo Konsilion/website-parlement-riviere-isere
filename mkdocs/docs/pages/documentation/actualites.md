@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Arlysère" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2026/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">Arlysère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Animations Seniors | Janv. – Fév. 2027</span>
+      <span class="actus-texte">Découvrez le programme de Janvier et Février 2027 ! Le CIAS d’Arlysère dévoile son nouveau programme d’animations destiné aux personnes de 60 ans et plus, pour les mois de Janvier et Février 2027. Au…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/apres-une-chute-de-six-metres-un-adolescent-de-12-ans-en-urgence-absolue" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -1279,25 +1298,6 @@ hide:
       <span class="actus-titre">Nouveauté : la Boutique du Parc arrive chez vous !</span>
       <span class="actus-texte">Nouveauté : la Boutique du Parc arrive chez vous ! s_collavet ven, 11/12/2026 - 11:34 Texte Bonne nouvelle pour les amoureux du massif : plus besoin d'attendre votre prochaine escapade dans le Vercors pour…</span>
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Arlysère" data-jour="2026-12-10">
-    <a class="actus-card-lien" href="https://www.arlysere.fr/conseil-communautaire/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">Arlysère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Conseil communautaire | Jeudi 17 décembre 2026, 18h</span>
-      <span class="actus-texte">Prenez connaissance de l'ordre du jour de ce Conseil Communautaire</span>
-      <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
@@ -3438,25 +3438,6 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Arlysère" data-jour="2026-10-27">
-    <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2026/" target="_blank" rel="noopener">
-      <span class="actus-tag src-2">Arlysère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Animations Seniors | Nov. – Déc. 2026</span>
-      <span class="actus-texte">Découvrez le programme de novembre et décembre 2026 ! Le CIAS d’Arlysère dévoile son nouveau programme d’animations destiné aux personnes de 60 ans et plus, pour les mois de novembre et décembre 2026. Au…</span>
-      <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -4337,6 +4318,25 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/cc-de-l-oisans.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Conférence logement à Livet-et-Gavet</span>
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
+      <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Arlysère" data-jour="2026-08-26">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/employeur-financement-velo/" target="_blank" rel="noopener">
+      <span class="actus-tag src-2">Arlysère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Votre employeur peut financer votre vélo !</span>
+      <span class="actus-texte">Vous souhaitez utiliser le vélo pour vos trajets domicile-travail ? Que vous soyez salarié du secteur privé ou agent du service public, une partie de vos frais de transport peut être prise en charge par…</span>
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
     </a>
     <div class="actus-etats">
