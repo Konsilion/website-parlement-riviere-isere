@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/21/isere-saint-quentin-fallavier-six-moutons-de-soay-accueillis-en-ecopaturage-au-parc-d-activites" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FDBB30FB-9874-40E5-B547-26F59091966B/NW_listB/six-moutons-de-soay-accueillis-en-ecopaturage-au-parc-d-activites-1797879310.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Saint-Quentin-Fallavier. Six moutons de Soay accueillis en écopâturage au parc d’activités</span>
+      <span class="actus-texte">Nés de brebis récupérées par la SPA, six jeunes moutons de Soay, de l’association Naturama, ont été installés dans un espace de verdure au sein du parc d’activités de Chesnes, à hauteur des sites de Weg et…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/isere-vienne-le-duo-viennois-the-togs-prepare-un-nouvel-album-pour-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8AE1AB94-6FD5-44C3-97AB-85C8ACB051ED/NW_listB/on-ne-peut-pas-enfermer-the-togs-dans-une-categorie-le-duo-prepare-un-nouvel-album-pour-2027-1797878746.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -328,25 +347,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4BBA0086-2407-48C7-8047-B64999BAC291/NW_listB/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers-1797870186.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Des colis et des cadeaux par milliers au centre de tri : le marathon de Noël des postiers</span>
       <span class="actus-texte">À la plateforme de préparation et de distribution du courrier de Bourgoin-Jallieu, la cadence s’accélère fortement à l’approche des fêtes. Plus d’un tiers des colis distribués en Isère y transitent entre…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/21/isere-seyssins-une-responsabilite-importante-ils-vont-gerer-seyssins-jusqu-aux-nouvelles-elections" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3C30186A-A29B-4DA5-813E-9E091FC7D63F/NW_listB/une-responsabilite-importante-ils-vont-gerer-seyssins-jusqu-aux-nouvelles-elections-1797865845.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Métropole de Grenoble. « Une responsabilité importante » : ils vont gérer Seyssins jusqu’aux nouvelles élections</span>
-      <span class="actus-texte">Maire de Saint-Nizier-du-Moucherotte pendant vingt-cinq ans, Franck Girard-Carrabin a été nommé, ce lundi, président de la délégation spéciale chargée des affaires courantes de la commune, en attendant que…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
