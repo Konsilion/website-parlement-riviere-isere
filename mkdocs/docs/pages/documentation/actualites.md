@@ -3285,13 +3285,13 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-29">
-    <a class="actus-card-lien" href="https://symbhi.fr/isere-amont-curage-de-la-plage-de-depots-n-2/" target="_blank" rel="noopener">
+  <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-10-28">
+    <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-des-travaux-de-curage-pour-preserver-lalimentation-en-eau-de-la-fure/" target="_blank" rel="noopener">
       <span class="actus-tag src-7">SYMBHI (Isère et Drac)</span>
-      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/20241017_110824-Banc-2-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère Amont : curage de la plage de dépôts n° 2</span>
-      <span class="actus-texte">En novembre et décembre 2026, l’entreprise NGE interviendra sur la plage de dépôts n° 2, située sur la rive droite de l’Isère, côté Crolles</span>
-      <span class="actus-pied"><span class="actus-date">29 octobre 2026</span></span>
+      <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/10/dji_fly_20260930_115400_186_1790762070399_photo_optimized-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Lac de Paladru : des travaux de curage pour préserver l’alimentation en eau de la Fure</span>
+      <span class="actus-texte">À Charavines, le SYMBHI engage, à compter du 26 octobre 2026, des travaux de curage à l’exutoire du lac de Paladru afin de maintenir l’écoulement des eaux vers la Fure. Cette intervention, rendue…</span>
+      <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
