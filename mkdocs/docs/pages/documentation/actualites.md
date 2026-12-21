@@ -625,6 +625,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-18">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/735/45-destinations-neige-des-bus-pour-monter-en-station.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
+      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/de/735_501_056105Chamechaude-LaraBalaisGrenobleAlpesMetropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">"Destinations neige" : des bus pour monter en station</span>
+      <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
+      <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/course-la-resistance-2027-les-inscriptions-sont-ouvertes" target="_blank" rel="noopener">
       <span class="actus-tag src-7">Département de l'Isère</span>
@@ -777,6 +796,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-17">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/740/45-la-nouvelle-decheterie-de-fontaine-a-ouvert-ses-portes.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
+      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/1b/740_936_Ouverture-Decheterie-Fontaine-Neo-BZEZNIK-Grenoble-Alpes-Metropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">La nouvelle déchèterie de Fontaine a ouvert ses portes</span>
+      <span class="actus-texte">Plus spacieuse, plus pratique et plus sûre, la nouvelle déchèterie métropolitaine de Fontaine a accueilli ses premiers usagers.</span>
+      <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
@@ -916,25 +954,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Et si vous achetiez local pour les fêtes ?</span>
       <span class="actus-texte">Et si vous alliez plaisir et soutien au commerce local pour les fêtes de fin d’année ? Rien de plus simple avec la carte Voiron Commerces mise en place par l’Union Commerciale Voiron Commerces en…</span>
-      <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-15">
-    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/740/45-la-nouvelle-decheterie-de-fontaine-a-ouvert-ses-portes.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
-      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/1b/740_936_Ouverture-Decheterie-Fontaine-Neo-BZEZNIK-Grenoble-Alpes-Metropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">La nouvelle déchèterie de Fontaine a ouvert ses portes</span>
-      <span class="actus-texte">Plus spacieuse, plus pratique et plus sûre, la nouvelle déchèterie métropolitaine de Fontaine a accueilli ses premiers usagers.</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1429,25 +1448,6 @@ hide:
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Nouveau pont de Brignoud : ouverture en janvier</span>
       <span class="actus-texte">En raison des mauvaises conditions climatiques, le nouveau pont ouvrira en janvier 2027, sauf aléa majeur.</span>
-      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
-    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/735/45-destinations-neige-des-bus-pour-monter-en-station.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
-      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/de/735_501_056105Chamechaude-LaraBalaisGrenobleAlpesMetropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">"Destinations neige" : des bus pour monter en station</span>
-      <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
