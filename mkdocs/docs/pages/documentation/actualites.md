@@ -251,7 +251,7 @@ hide:
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E43307B0-BEE1-41AD-8161-2CE16B1F5C3D/NW_listB/l-ancienne-friche-industrielle-de-tignieu-jameyzieu-va-laisser-place-a-161-logements-1797874217.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. L’ancienne friche industrielle de Tignieu-Jameyzieu va laisser place à 161 logements</span>
-      <span class="actus-texte">Un projet immobilier va rythmer les trois prochaines années à Tignieu-Jameyzieu. Appartements et maisons doivent sortir de terre en lieu et place de l’ancienne manufacture de tissage dont les bâtiments…</span>
+      <span class="actus-texte">Un projet immobilier va rythmer les trois prochaines années à Tignieu-Jameyzieu. Appartements et maisons doivent sortir de terre en lieu et place de l’ancienne manufacture de tissage, dont les bâtiments…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
