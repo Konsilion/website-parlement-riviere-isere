@@ -13,12 +13,7 @@ nav:
         - Scientifique : pages/commissions/scientifique/index.md
 
     - Bibliothèque : pages/documentation/bibliotheque.md
-
-    - Documentation :
-        - Actualités : pages/documentation/actualites.md
-        - Agendas : pages/documentation/agendas.md
-        - Annuaire : pages/documentation/collectifs.md
-        - Bibliothèque Plus : pages/documentation/bibliotheque-plus.md
+    - Actualités : pages/documentation/actualites.md
     - Contact : pages/contact.md
 
 site_name: Parlement de la rivière Isère
