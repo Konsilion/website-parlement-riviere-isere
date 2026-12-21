@@ -75,11 +75,30 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.paysvoironnais.com/identification-bacs-les-communes-en-cours/" target="_blank" rel="noopener">
+      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Identification des bacs : les communes en cours</span>
+      <span class="actus-texte">De novembre 2026 à février 2028, les bacs de collecte à roulettes vont être équipés d’un identifiant électronique. A terme, les camions de collecte seront également dotés d’un système permettant de…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/on-devient-presque-une-grosse-station-le-domaine-de-saint-hilaire-revit-grace-au-benevolat" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0382CC49-19DE-47D5-997F-079A3880807F/NW_listB/on-devient-presque-une-grosse-station-le-domaine-de-saint-hilaire-revit-grace-au-benevolat-1797846567.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Le Plateau-des-Petites-Roches. « On devient presque une grosse station » : le domaine de Saint-Hilaire revit grâce au bénévolat</span>
+      <span class="actus-titre">Isère. « On devient presque une grosse station » : le domaine de Saint-Hilaire revit grâce au bénévolat</span>
       <span class="actus-texte">Contraint de fermer il y a 5 ans après la grande crue torrentielle de décembre 2021, le domaine de Saint-Hilaire est de retour depuis trois hivers grâce à l’association AG’HIL. Cette saison encore, les…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
@@ -116,7 +135,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-olympiades-qu-on-ne-rapporte-qu-une-medaille" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/723C232B-F709-42F4-8B8C-A6300C034E64/NW_listB/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-jo-qu-on-ne-rapporte-qu-une-medaille-1797793586.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/723C232B-F709-42F4-8B8C-A6300C034E64/NW_listB/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-jo-qu-on-ne-rapporte-qu-une-medaille-1797847555.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Entretien. Philippe Candeloro, président de la Fédération des sports de glace : « Ça fait trois JO qu’on ne rapporte qu’une médaille »</span>
       <span class="actus-texte">Le président de la Fédération française des sports de glace est sur tous les fronts. Philippe Candeloro (54 ans), à la tête de la FFSG depuis le 27 juin dernier, était à Vaujany (Isère) lors des…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -325,7 +344,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-s-offre-un-joli-cadeau" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B8705E3D-997D-446A-B8CA-EBDD69812520/NW_listB/dix-neuf-buts-en-deux-matches-grenoble-marche-sur-l-eau-et-pulverise-amiens-1797806704.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B8705E3D-997D-446A-B8CA-EBDD69812520/NW_listB/dix-neuf-buts-en-deux-matches-grenoble-marche-sur-l-eau-et-pulverise-amiens-1797847279.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Hockey sur glace - Ligue Magnus. Dix-neuf buts en deux matches : Grenoble marche sur l'eau et pulvérise Amiens</span>
       <span class="actus-texte">Intenables en attaque depuis deux matches, les Grenoblois n’ont fait qu’une bouchée d’Amiens dimanche soir dans une patinoire Polesud ravie (11-0). Ils viennent d’inscrire 19 buts en deux matches.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -363,7 +382,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-a-rivalise-une-periode" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5AD83B8B-F159-4E87-8112-A45CE479D689/NW_listB/c-est-dommage-car-on-arrive-a-faire-une-bonne-entame-le-fcg-a-rivalise-une-periode-face-a-toulouse-1797806715.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5AD83B8B-F159-4E87-8112-A45CE479D689/NW_listB/c-est-dommage-car-on-arrive-a-faire-une-bonne-entame-le-fcg-a-rivalise-une-periode-face-a-toulouse-1797847336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Élite 1 féminine. « C’est dommage car on arrive à faire une bonne entame » : le FCG a rivalisé une période face à Toulouse</span>
       <span class="actus-texte">Face au leader, le Stade Toulousain, les Amazones du FCG ont effectué une entame tonitruante et ont rivalisé en première période. Mais elles ont fini par s’incliner sur un score lourd et sévère (7-38).</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -420,7 +439,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/20/isere-grenoble-interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5A7F378-2D5D-403B-8A9C-89271AC5E9DE/NW_listB/interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi-1797806766.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5A7F378-2D5D-403B-8A9C-89271AC5E9DE/NW_listB/interpellations-lors-de-la-mobilisation-du-19-decembre-deux-personnes-seront-jugees-en-comparution-immediate-ce-lundi-1797847467.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Interpellations lors de la mobilisation du 19 décembre : deux personnes seront jugées en comparution immédiate ce lundi</span>
       <span class="actus-texte">Samedi 19 décembre, à la fin de la manifestation contre la vie chère, qui avait été émaillée de violences, la préfecture de l’Isère avait communiqué sur le nombre d’interpellations : 30 sur toute la…</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
@@ -1178,11 +1197,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -1197,11 +1216,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -2343,25 +2362,6 @@ hide:
       <span class="actus-titre">Combattre le masculinisme pour faire reculer les violences faites aux femmes</span>
       <span class="actus-texte">La lutte contre le masculinisme est mise en lumière à l'occasion de la journée internationale de lutte contre les violences faites aux femmes.</span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-24">
-    <a class="actus-card-lien" href="https://www.paysvoironnais.com/le-12-decembre-decouvrez-les-metiers-du-sport/" target="_blank" rel="noopener">
-      <span class="actus-tag src-7">Communauté du Pays Voironnais</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/sources/communaute-du-pays-voironnais.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">le 12 décembre, découvrez les métiers du sport !</span>
-      <span class="actus-texte">Que vous soyez un actif, un jeune en réflexion sur votre orientation ou tout simplement curieux d’en savoir plus sur les métiers du sport, c’est la date à ne pas manquer ! Avec le soutien du Pays…</span>
-      <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
       <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
