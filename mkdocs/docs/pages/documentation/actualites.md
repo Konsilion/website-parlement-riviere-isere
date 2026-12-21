@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A6538CA6-6690-4060-9F86-BCE7BB0C76F6/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1797864504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Bientôt un QR code pour ouvrir les petites églises désertées et isolées</span>
+      <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8164 recensées en Auvergne-Rhône-Alpes, restent tout le temps fermées, par peur du…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-mais-la-tete-toujours-froide" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86ADDBD6-56F7-4EB6-AAF9-052E6B9F76C0/NW_listB/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-1797847336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7CA8F2DB-4161-4415-89DA-69BB1F9C25B2/NW_listB/un-trentenaire-brule-par-une-friteuse-1797805175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Un trentenaire brûlé par une friteuse</span>
       <span class="actus-texte">L’accident domestique est survenu sur le balcon d’une résidence, dimanche 20 décembre en soirée, aux Avenières-Veyrins-Thuellin.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/voiture-en-fuite-le-passager-interpelle" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4A32167-4969-449B-86D2-D6C23AF49B6E/NW_listB/un-plot-stoppe-net-la-course-poursuite-avec-la-police-le-passager-de-la-voiture-en-fuite-interpelle-1797804717.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Un plot stoppe net la course-poursuite avec la police : le passager de la voiture en fuite interpellé</span>
-      <span class="actus-texte">Samedi 19 décembre, il est environ 2 heures du matin, quand les policiers du commissariat de Bourgoin-Jallieu sont appelés pour des individus suspects rue Saint-Honoré.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
