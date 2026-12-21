@@ -211,8 +211,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/21/isere-les-2-alpes-ont-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A709776-CD3A-4ACC-9757-550E3458B5E5/NW_listB/les-2-alpes-ont-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion-1797865695.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Les 2-Alpes ont 80 ans : « Le tout premier téléski fonctionnait avec un moteur de camion »</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A709776-CD3A-4ACC-9757-550E3458B5E5/NW_listB/la-station-des-2-alpes-fete-ses-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion-1797865695.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. La station des 2-Alpes fête ses 80 ans : « Le tout premier téléski fonctionnait avec un moteur de camion »</span>
       <span class="actus-texte">À Noël 1946, un premier téléski était mis en service dans un domaine qui ne s’appelait pas encore les 2-Alpes. Le point de départ d’une aventure qui allait faire de la station l’une des plus prisées des…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
