@@ -1,7 +1,13 @@
 /* Mode embarqué : l'URL porte ?embed=1 (iframe du site WordPress).
-   On pose la classe sur <body> ; personnel.css masque alors l'en-tête,
-   les onglets, la colonne de gauche et le pied de page pour ne laisser
-   que le contenu de l'application. Sans le paramètre, rien ne change.
+   On pose la classe sur <html> ET sur <body> ; personnel.css masque alors
+   l'en-tête, les onglets, la colonne de gauche et le pied de page pour ne
+   laisser que le contenu de l'application. Sans le paramètre, rien ne change.
+
+   ATTENTION : ce fichier est chargé en fin de <body>, donc APRÈS le premier
+   affichage. La classe qui supprime l'en-tête doit être posée plus tôt, par
+   le script en ligne du <head> (overrides/main.html) : sinon le visiteur voit
+   les bandeaux du site apparaître puis disparaître au chargement du cadre.
+   La pose ici n'est qu'un filet (page dont le <head> aurait été personnalisé).
 
    Le bouton « Flux RSS » vit sur la ligne du titre (h1) sur le site : dans
    l'iframe le titre est masqué, et le bouton tombait hors du cadre (mesuré à
@@ -17,7 +23,10 @@
     try {
         embarque = new URLSearchParams(window.location.search).has("embed");
         if (embarque) {
-            document.body.classList.add("ksln-embed");
+            document.documentElement.classList.add("ksln-embed");
+            if (document.body) {
+                document.body.classList.add("ksln-embed");
+            }
         }
     } catch (e) {
         /* navigateur sans URLSearchParams : on ne fait rien */

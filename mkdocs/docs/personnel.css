@@ -253,28 +253,28 @@ article p, article li {
 
 /* ============ MODE EMBARQUÉ (iframe du site WordPress) ============
    L'URL porte ?embed=1 : javascripts/embed.js pose la classe
-   body.ksln-embed et l'on ne garde que le contenu de l'application
+   .ksln-embed et l'on ne garde que le contenu de l'application
    (ni barre du haut, ni onglets, ni colonne de gauche, ni pied de page).
    Le site normal n'est pas touché. */
-body.ksln-embed .md-header,
-body.ksln-embed .md-tabs,
-body.ksln-embed .md-sidebar,
-body.ksln-embed .md-footer,
-body.ksln-embed .md-top,
-body.ksln-embed .md-skip,
-body.ksln-embed .md-content__button {
+.ksln-embed .md-header,
+.ksln-embed .md-tabs,
+.ksln-embed .md-sidebar,
+.ksln-embed .md-footer,
+.ksln-embed .md-top,
+.ksln-embed .md-skip,
+.ksln-embed .md-content__button {
     display: none !important;
 }
 
-body.ksln-embed .md-main__inner {
+.ksln-embed .md-main__inner {
     margin-top: 0 !important;
 }
 
-body.ksln-embed .md-container {
+.ksln-embed .md-container {
     background: #ffffff !important;
 }
 
-body.ksln-embed .md-grid {
+.ksln-embed .md-grid {
     max-width: none !important;
 }
 
@@ -286,12 +286,12 @@ body.ksln-embed .md-grid {
    Ici on ne garde AUCUNE marge horizontale : les cartes commencent exactement
    sous le premier mot du titre. La respiration latérale vient de la page hôte
    (rembourrage du thème et du bloc rangé Kadence), jamais de l'iframe. */
-body.ksln-embed .md-content {
+.ksln-embed .md-content {
     margin: 0 !important;
     max-width: none !important;
 }
 
-body.ksln-embed .md-content__inner {
+.ksln-embed .md-content__inner {
     /* Le premier bloc démarrait à -12 px (coins arrondis des filtres coupés
        par le bord de l'iframe) : deux marges négatives se cumulaient, celle
        du conteneur mkdocs et celle de `.actus` (écrite pour la page
@@ -303,11 +303,11 @@ body.ksln-embed .md-content__inner {
     padding-top: 20px !important;
 }
 
-body.ksln-embed .actus {
+.ksln-embed .actus {
     margin-top: 0 !important;
 }
 
-body.ksln-embed .md-content__inner::before {
+.ksln-embed .md-content__inner::before {
     display: none !important;
 }
 
@@ -315,7 +315,7 @@ body.ksln-embed .md-content__inner::before {
    cadre l'application, jamais par l'iframe (demande CEO 13/12/2026). Le
    bandeau de filtres commence donc la page embarquée. Le titre reste en
    place hors mode embarqué, où le site ne se suffit pas à lui-même. */
-body.ksln-embed .md-content__inner > h1,
-body.ksln-embed .md-content__inner > .md-typeset > h1:first-child {
+.ksln-embed .md-content__inner > h1,
+.ksln-embed .md-content__inner > .md-typeset > h1:first-child {
     display: none !important;
 }

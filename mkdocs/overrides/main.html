@@ -28,4 +28,21 @@
   <link rel="alternate" type="application/rss+xml"
         title="Les événements du Parlement de la rivière Isère"
         href="{{ 'flux/evenements.xml' | url }}">
+  {#
+    Mode embarqué (?embed=1, iframe du site WordPress) : la classe est posée
+    ICI, dans le <head>, donc AVANT le premier affichage. Posée seulement par
+    javascripts/embed.js (fin de <body>), elle arrivait trop tard : le
+    navigateur peignait l'en-tête, les onglets et la colonne de gauche avant
+    de les masquer, et le visiteur voyait les bandeaux du site apparaître
+    puis disparaître à chaque chargement du cadre.
+  #}
+  <script>
+    (function () {
+      try {
+        if (new URLSearchParams(window.location.search).has("embed")) {
+          document.documentElement.classList.add("ksln-embed");
+        }
+      } catch (e) { /* navigateur sans URLSearchParams : rien à faire */ }
+    })();
+  </script>
 {% endblock %}
