@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/isere-voiron-les-dernieres-idees-cadeaux-des-libraires" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/622812C7-2D76-4E88-B2CB-DD604DF21E2D/NW_listB/les-dernieres-idees-cadeaux-des-libraires-1797876835.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Les dernières idées cadeaux des libraires</span>
+      <span class="actus-texte">Pour les retardataires ou pour pallier un imprévu dans la préparation des cadeaux, voici la sélection des quatre librairies voironnaises d’ouvrages, livres, bande dessinée, manga ou guide à glisser sous le…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/le-magasin-retrouve-de-l-influence-en-multipliant-les-projets" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15E7B9E4-3E76-4716-AB1E-EEBCC2FA3EA7/NW_listB/le-magasin-retrouve-de-l-influence-en-multipliant-les-projets-1797880180.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -404,25 +423,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F647F876-309E-48EA-A436-77A76546073C/NW_listB/on-est-paye-6-82-euros-brut-de-l-heure-ce-n-est-pas-normal-des-travailleurs-handicapes-en-greve-dans-trois-esat-de-la-vallee-du-rhone-1797858912.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « On est payé 6,82 euros brut de l’heure, ce n’est pas normal » : des travailleurs handicapés en grève dans trois Esat de la vallée du Rhône</span>
       <span class="actus-texte">Une majorité des travailleurs handicapés est en grève ce lundi 21 décembre sur les sites de Vienne, Pont-Évêque et Saint-Maurice-l’Exil. Directement impactés par les difficultés que connaît l’Afiph, ils…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/21/a-quoi-servent-les-conseils-des-sages" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A7B5C3AE-A302-4325-BB1C-1E0B08137AB9/NW_listB/ils-incarnent-le-lien-entre-la-municipalite-et-la-population-a-quoi-servent-les-conseils-des-sages-1797847662.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Ils incarnent le lien entre la municipalité et la population » : à quoi servent les Conseils des sages ?</span>
-      <span class="actus-texte">Réunir des retraités pour éclairer l’action publique : à Maubec, Tignieu-Jameyzieu et Les Avenières-Veyrins-Thuellin, les Conseils des sages font remonter les besoins du terrain et nourrissent les projets…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
