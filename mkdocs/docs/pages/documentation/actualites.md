@@ -76,11 +76,30 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/21/isere-les-2-alpes-ont-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A709776-CD3A-4ACC-9757-550E3458B5E5/NW_listB/les-2-alpes-ont-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion-1797865695.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Les 2-Alpes ont 80 ans : « Le tout premier téléski fonctionnait avec un moteur de camion »</span>
+      <span class="actus-texte">À Noël 1946, un premier téléski était mis en service sur un domaine qui ne s’appelait pas encore les 2-Alpes. Le point de départ d’une aventure qui allait faire de la station l’une des plus prisées des…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A6538CA6-6690-4060-9F86-BCE7BB0C76F6/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1797864504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. Bientôt un QR code pour ouvrir les petites églises désertées et isolées</span>
-      <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8164 recensées en Auvergne-Rhône-Alpes, restent tout le temps fermées, par peur du…</span>
+      <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8164 recensées en Auvergne-Rhône-Alpes restent tout le temps fermées, par peur du…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FD0C098D-A2A3-43CF-B202-97E7CE7AD2D9/NW_listB/un-jeune-homme-atteint-d-une-balle-au-bras-1797805404.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Villefontaine . Un jeune homme de 19 ans blessé par balle au bras</span>
       <span class="actus-texte">Un jeune homme de 19 ans, blessé par balle, a été pris en charge par les secours, dimanche 20 décembre en début de soirée, à Villefontaine.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-trentenaire-brule-par-une-friteuse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7CA8F2DB-4161-4415-89DA-69BB1F9C25B2/NW_listB/un-trentenaire-brule-par-une-friteuse-1797805175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Un trentenaire brûlé par une friteuse</span>
-      <span class="actus-texte">L’accident domestique est survenu sur le balcon d’une résidence, dimanche 20 décembre en soirée, aux Avenières-Veyrins-Thuellin.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
