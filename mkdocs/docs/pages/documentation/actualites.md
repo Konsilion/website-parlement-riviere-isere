@@ -207,6 +207,25 @@ hide:
       </button>
     </div>
   </div>
+  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/725/45-marches-de-noel-des-communes-de-la-metropole-quand-et-ou.htm" target="_blank" rel="noopener">
+      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
+      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/bf/725_932_056019MarchedenoelClaix-LaraBalaisGrenobleAlpesMetropole-11.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Marchés de Noël des communes de la métropole : quand et où ?</span>
+      <span class="actus-texte">Ho Ho Ho ! Retrouvez ici tous les jours et horaires des marchés de Noël des communes de Grenoble Alpes Métropole.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/20/un-resident-de-l-immeuble-interpelle" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
@@ -1429,25 +1448,6 @@ hide:
       <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/de/735_501_056105Chamechaude-LaraBalaisGrenobleAlpesMetropole-21.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">"Destinations neige" : des bus pour monter en station</span>
       <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
-      <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-08">
-    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/725/45-marches-de-noel-des-communes-de-la-metropole-quand-et-ou.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-3">Grenoble-Alpes Métropole</span>
-      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/bf/725_932_056019MarchedenoelClaix-LaraBalaisGrenobleAlpesMetropole-11.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Marchés de Noël des communes de la métropole : quand et où ?</span>
-      <span class="actus-texte">Ho Ho Ho ! Retrouvez ici tous les jours et horaires des marchés de Noël des communes de Grenoble Alpes Métropole.</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
