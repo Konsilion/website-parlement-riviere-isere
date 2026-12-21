@@ -76,9 +76,28 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266A365A-DEF5-4A9F-AE59-F0F821A61C76/NW_listB/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee-1797870086.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le Péage-de-Roussillon. Une fréquentation record au Grand Rex : « C’est notre plus grosse année »</span>
+      <span class="actus-texte">Ouvert en décembre 2023 rue du Port-Vieux au Péage-de-Roussillon, le cinéma Le Grand Rex est désormais bien implanté sur le territoire. Afin d’en dresser le bilan, nous avons rencontré Aurélien Debayle…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/21/lacroix-sports-a-une-marge-de-progression-gigantesque" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3E4C6061-AD57-4728-9B69-34B469F9897E/NW_listB/lacroix-sports-a-une-marge-de-progression-gigantesque-1797870449.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/AB55E9E4-C029-4457-94D8-C5174D59D5A0/NW_listB/lacroix-sports-a-une-marge-de-progression-gigantesque-1797870736.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. « Lacroix Sports a une marge de progression gigantesque… »</span>
       <span class="actus-texte">Relancée il y a quelques années, Lacroix Sports compte poursuivre son ascension avec le soutien de Bruno Cercley. L’ancien patron de Rossignol vient de racheter la société iséroise. Il détaille sa…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -116,9 +135,9 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/21/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8B05D68-9007-44C5-815A-153F7B8482BB/NW_listB/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez-1797869739.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Politique. Dîners, frais de sondages... La justice ordonne la communication des dépenses de la région Aura sous Laurent Wauquiez</span>
-      <span class="actus-texte">La région devra fournir à l'opposition des documents qui concernent l'organisation d'un dîner prestigieux organisé en juin 2022 dans un château du Beaujolais, avec une centaine d'invités et une facture de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8B05D68-9007-44C5-815A-153F7B8482BB/NW_listB/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-sous-laurent-wauquiez-1797870840.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Dîners, frais de sondages... la justice ordonne la communication des dépenses de la Région sous Laurent Wauquiez</span>
+      <span class="actus-texte">La Région Auvergne-Rhône-Alpes devra notamment fournir à l'opposition des documents qui concernent l'organisation d'un dîner prestigieux organisé en juin 2022 dans un château du Beaujolais, avec une…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/981A2024-FA2D-4148-8AFB-6492462803DE/NW_listB/lille-apres-une-mise-au-point-avec-son-entraineur-olivier-giroud-a-sorti-le-grand-jeu-1791824160.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Coupe de France de football. Lille : après une « mise au point » avec son entraîneur, Olivier Giroud a sorti le grand jeu</span>
       <span class="actus-texte">Depuis plusieurs mois Olivier Giroud avait vu son temps de jeu drastiquement diminué à Lille.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/societe-l-alcool-est-moins-a-la-mode-et-il-est-remplace-par-d-autres-substances-des-consommations-qui-changent-des-risques-qui-persistent" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0FFF9586-DE09-4115-AD09-AE2B0638551A/NW_listB/l-alcool-est-moins-a-la-mode-et-il-est-remplace-par-d-autres-substances-des-consommations-qui-changent-des-risques-qui-persistent-1797792721.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Société. « L’alcool est moins à la mode et il est remplacé par d’autres substances » : des consommations qui changent, des risques qui persistent</span>
-      <span class="actus-texte">Les habitudes festives évoluent, mais les professionnels de l’addictologie restent vigilants.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
