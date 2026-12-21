@@ -2,29 +2,34 @@
 
 {#
   Découverte automatique des flux RSS du Parlement : un lecteur de flux
-  (ou un partenaire qui colle l'adresse du site) trouve les trois flux sans
+  (ou un partenaire qui colle l'adresse du site) trouve les flux sans
   connaître leur chemin.
 
   1. « /flux/parlement.xml » est le flux des PUBLICATIONS du Parlement,
      généré par scripts/actualites_rss.py. Il réunit les deux natures de
      publication, chacune portant sa balise <category> : les communiqués
      (onglet « Parlement » du classeur du nuage) et les billets du blog.
-  2. Le blog est un site WordPress : WordPress produit lui-même le flux de sa
-     catégorie « Billets », que l'on suit ici tel quel. Rien à générer, rien
-     à maintenir : un billet publié y entre à la seconde.
-  3. « /flux/evenements.xml » est le flux des ÉVÉNEMENTS de l'agenda, généré
+  2. « /flux/evenements.xml » est le flux des ÉVÉNEMENTS de l'agenda, généré
      par scripts/agendas_caldav.py en même temps que la page « Agendas » : un
      item par événement des agendas publiés sur le nuage, qui disparaît quand
      l'événement est retiré de l'agenda (aucune trace de suppression).
+
+  Le flux du blog (WordPress, catégorie « Billets ») n'est PAS déclaré ici :
+  ses billets sont déjà dans parlement.xml, et le thème (Material for MkDocs)
+  traite chaque <link rel="alternate"> comme une version alternative du site
+  en appelant « sitemap.xml » dans son dossier, ce qui produisait des erreurs
+  de console (CORS vers le domaine du blog). Le flux du blog reste lisible
+  sur le blog lui-même.
+
+  Pour la même raison, « docs/flux/sitemap.xml » existe : il répond 200 à la
+  sonde du thème, sinon la page appelait /flux/sitemap.xml et le navigateur
+  enregistrait un 404.
 #}
 {% block extrahead %}
   {{ super() }}
   <link rel="alternate" type="application/rss+xml"
         title="Toutes les publications du Parlement de la rivière Isère"
         href="{{ 'flux/parlement.xml' | url }}">
-  <link rel="alternate" type="application/rss+xml"
-        title="Le blog du Parlement de la rivière Isère"
-        href="https://vitrine.parlement-isere.org/category/billets/feed/">
   <link rel="alternate" type="application/rss+xml"
         title="Les événements du Parlement de la rivière Isère"
         href="{{ 'flux/evenements.xml' | url }}">

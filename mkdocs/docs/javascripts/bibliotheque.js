@@ -340,9 +340,20 @@
 
     /* 401 en cours de route (jeton expiré ou refusé) : jeton effacé, retour
        silencieux à la vue publique, aucune tentative silencieuse (le drapeau
-       est posé), aucun écran de connexion, aucun message. */
-    function sessionExpiree() {
+       est posé), aucun écran de connexion, aucun message.
+
+       Exception : clé Zotero refusée (code zotero_key_refused). Le serveur a
+       alors fermé la session d'écriture et retiré le lien Zotero du compte.
+       On relance la bascule silencieuse : le compte du Parlement rouvre une
+       session de consultation, la bibliothèque s'affiche avec la clé de
+       lecture du serveur. */
+    function sessionExpiree(relancerSSO) {
         effacerSession();
+        if (relancerSSO) {
+            retirerSS(CLE_TENTE);
+            tenterSSOSilencieux();
+            return;
+        }
         ecrireSS(CLE_TENTE, "1");
         afficherVuePublique();
     }
@@ -360,17 +371,19 @@
         }
         chargementDebut();
         return window.fetch(API + chemin, init).then(function (reponse) {
-            if (reponse.status === 401) {
-                sessionExpiree();
-                var e401 = new Error("Session expirée.");
-                e401.status = 401;
-                throw e401;
-            }
             if (reponse.status === 204) { return null; }
             return reponse.text().then(function (texte) {
                 var donnees = null;
                 if (texte) {
                     try { donnees = JSON.parse(texte); } catch (e) { donnees = null; }
+                }
+                if (reponse.status === 401) {
+                    var code401 = (donnees && donnees.error && donnees.error.code) || "";
+                    sessionExpiree(code401 === "zotero_key_refused");
+                    var e401 = new Error("Session expirée.");
+                    e401.status = 401;
+                    e401.code = code401;
+                    throw e401;
                 }
                 if (!reponse.ok) {
                     var message = (donnees && donnees.error && donnees.error.message)
