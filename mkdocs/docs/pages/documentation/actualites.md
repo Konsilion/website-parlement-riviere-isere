@@ -97,7 +97,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-olympiades-qu-on-ne-rapporte-qu-une-medaille" target="_blank" rel="noopener">
       <span class="actus-tag src-4">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/723C232B-F709-42F4-8B8C-A6300C034E64/NW_listB/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-jo-qu-on-ne-rapporte-qu-une-medaille-1797793586.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">L’entretien. Philippe Candeloro, président de la Fédération des sports de glace : « Ça fait trois JO qu’on ne rapporte qu’une médaille »</span>
+      <span class="actus-titre">Entretien. Philippe Candeloro, président de la Fédération des sports de glace : « Ça fait trois JO qu’on ne rapporte qu’une médaille »</span>
       <span class="actus-texte">Le président de la Fédération française des sports de glace est sur tous les fronts. Philippe Candeloro (54 ans), à la tête de la FFSG depuis le 27 juin dernier, était à Vaujany (Isère) lors des…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
