@@ -76,9 +76,66 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/21/lacroix-sports-a-une-marge-de-progression-gigantesque" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3E4C6061-AD57-4728-9B69-34B469F9897E/NW_listB/lacroix-sports-a-une-marge-de-progression-gigantesque-1797870449.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Lacroix Sports a une marge de progression gigantesque… »</span>
+      <span class="actus-texte">Relancée il y a quelques années, Lacroix Sports compte poursuivre son ascension avec le soutien de Bruno Cercley. L’ancien patron de Rossignol vient de racheter la société iséroise. Il détaille sa…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/21/isere-quelles-stations-de-ski-sont-ouvertes-lesquelles-restent-fermees" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3C88CA9B-6DB7-4746-B08D-B27E6065BA2B/NW_listB/quelles-stations-de-ski-sont-ouvertes-lesquelles-restent-fermees-1797869833.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Quelles stations de ski sont ouvertes, lesquelles restent fermées ?</span>
+      <span class="actus-texte">Après les premières chutes de neige observées ce dimanche, les massifs isérois s’apprêtent à connaître un nouvel épisode neigeux plus conséquent.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/21/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8B05D68-9007-44C5-815A-153F7B8482BB/NW_listB/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez-1797869739.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Politique. Dîners, frais de sondages... La justice ordonne la communication des dépenses de la région Aura sous Laurent Wauquiez</span>
+      <span class="actus-texte">La région devra fournir à l'opposition des documents qui concernent l'organisation d'un dîner prestigieux organisé en juin 2022 dans un château du Beaujolais, avec une centaine d'invités et une facture de…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4BBA0086-2407-48C7-8047-B64999BAC291/NW_listB/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers-1797868817.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4BBA0086-2407-48C7-8047-B64999BAC291/NW_listB/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers-1797870186.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Des colis et des cadeaux par milliers au centre de tri : le marathon de Noël des postiers</span>
       <span class="actus-texte">Ce n’est pas un euphémisme. La cadence est intense à la plateforme de préparation et de distribution du courrier de La Poste de Bourgoin-Jallieu. Plus d’un tiers des colis, en Isère, passent sur ce site…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -173,8 +230,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/accident-d-ascenseur-dans-la-rue-jacquard-on-avait-peur-qu-il-lache-et-aille-ecraser-l-enfant-en-bas" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F15ECFDB-B14A-4A5C-A039-26EF45792CBE/NW_listB/accident-d-ascenseur-dans-la-rue-jacquard-on-avait-peur-qu-il-lache-et-aille-ecraser-l-enfant-en-bas-1797864411.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne. Accident d’ascenseur dans la rue Jacquard : « On avait peur qu’il lâche et aille écraser l’enfant en bas »</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F15ECFDB-B14A-4A5C-A039-26EF45792CBE/NW_listB/accident-d-ascenseur-dans-un-immeuble-a-vienne-on-avait-peur-qu-il-lache-et-aille-ecraser-l-enfant-en-bas-1797864411.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Accident d’ascenseur dans un immeuble à Vienne : « On avait peur qu’il lâche et aille écraser l’enfant en bas »</span>
       <span class="actus-texte">Dimanche en fin d’après-midi, trois garçons de 9, 11 et 12 ans, sont restés coincés dans l’ascenseur du 20, rue Jacquard. Le plus âgé a fait une chute en tentant de rejoindre un palier. Grièvement blessé…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
@@ -382,7 +439,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797861796.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797869834.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Région. « Sans maths, il ne reste rien » : la baisse des résultats scolaires inquiète l’industrie</span>
       <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -442,63 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0FFF9586-DE09-4115-AD09-AE2B0638551A/NW_listB/l-alcool-est-moins-a-la-mode-et-il-est-remplace-par-d-autres-substances-des-consommations-qui-changent-des-risques-qui-persistent-1797792721.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Société. « L’alcool est moins à la mode et il est remplacé par d’autres substances » : des consommations qui changent, des risques qui persistent</span>
       <span class="actus-texte">Les habitudes festives évoluent, mais les professionnels de l’addictologie restent vigilants.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/logistique-dans-cette-entreprise-les-robots-accelerent-la-production-lors-des-pics-de-commandes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/385F07DC-74EB-41C4-8549-F894582AF852/NW_listB/logistique-dans-cette-entreprise-les-robots-accelerent-la-production-lors-des-pics-de-commandes-1797798607.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Logistique : dans cette entreprise, les robots accélèrent la production lors des pics de commandes</span>
-      <span class="actus-texte">Depuis mi-octobre, l’entrepôt BMV de Saint-Quentin-Fallavier teste des robots de la société Scallog. Le groupe lyonnais de transport et de logistique, employant près de 1 800 collaborateurs, a investi près…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/elections/2026/12/21/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0045E1A-2739-4D62-B30E-E631824744A3/NW_listB/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes-1797793822.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes</span>
-      <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, nous faisons étape en Isère. À Saint-Just-Chaleyssin, Marie-Claude Crozier est bénévole à la paroisse. Cette secrétaire retraitée, qui n’a pas…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/20/gare-aux-avalanches" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/95956002-4C79-4084-BE1A-CA7E7A9C1970/NW_listB/gare-aux-avalanches-1797808979.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Gare aux avalanches !</span>
-      <span class="actus-texte">Pour ce lundi, le bulletin d’estimation du risque d’avalanche est marqué (3 sur 5) en Oisans.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
