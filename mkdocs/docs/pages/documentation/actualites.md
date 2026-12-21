@@ -70,7 +70,7 @@ hide:
         <label class="actus-dd-opt actus-filtre--ecartees"><input type="checkbox" class="actus-filtre-ecartees"><span>Écartées</span></label>
       </div>
     </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">248</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">247</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
@@ -156,7 +156,7 @@ hide:
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7E9DBD20-396E-4C52-8018-CA90DFC169E6/NW_listB/stephane-brunoni-devient-le-nouveau-patron-des-policiers-iserois-1797852432.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Stéphane Brunoni devient le nouveau patron des policiers isérois</span>
-      <span class="actus-texte">L’actuel numéro 2 de la direction interdépartementale de la police national (DIPN) du Pas-de-Calais vient d’être nommé contrôleur général des services actifs de la police nationale et succédera à Jérôme…</span>
+      <span class="actus-texte">L’actuel numéro 2 de la direction interdépartementale de la police nationale (DIPN) du Pas-de-Calais vient d’être nommé contrôleur général des services actifs de la police nationale et succédera à Jérôme…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -2893,25 +2893,6 @@ hide:
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/11/DJI_0692-1024x576.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le SYMBHI inaugure son nouveau siège : un lieu pour travailler ensemble et préparer l’avenir</span>
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement…</span>
-      <span class="actus-pied"><span class="actus-date">16 novembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-16">
-    <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/715/45-ici-le-parking-est-presque-gratuit.htm" target="_blank" rel="noopener">
-      <span class="actus-tag src-4">Grenoble-Alpes Métropole</span>
-      <img class="actus-vignette" src="https://www.grenoblealpesmetropole.fr/uploads/Actualite/act_visuel/69/715_764_12P-R-Seyssins-Neo-BZEZNIK-Grenoble-Alpes-Metropole.jpg" alt="" data-defaut="/media/sources/grenoble-alpes-metropole.svg" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Ici, le parking est (presque) gratuit !</span>
-      <span class="actus-texte">Garer sa voiture en ville sans se ruiner, ça existe... à condition de finir le trajet en tram ou en bus. L'option la plus économique, c'est de stationner dans les P+R. Mode d’emploi.</span>
       <span class="actus-pied"><span class="actus-date">16 novembre 2026</span></span>
     </a>
     <div class="actus-etats">
