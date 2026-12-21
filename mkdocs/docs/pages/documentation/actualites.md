@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-mais-la-tete-toujours-froide" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86ADDBD6-56F7-4EB6-AAF9-052E6B9F76C0/NW_listB/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-1797847336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Élite 1 féminine. « On ne crie pas à la victoire trop vite » : pour l’Iséroise Maëlle Filopon, un début de saison canon avec Toulouse</span>
+      <span class="actus-texte">Iséroise d’origine et désormais cadre au Stade Toulousain, Maëlle Filopon est venue s’imposer dimanche au stade Lesdiguières face aux Amazones du FCG (7-38). La centre de 29 ans accompagne la montée en…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9497C10E-0B6B-4973-B3A8-AB0E80416675/NW_listB/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse-1797852584.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -266,6 +285,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797861796.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Région. « Sans maths, il ne reste rien » : la baisse des résultats scolaires inquiète l’industrie</span>
+      <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-olympiades-qu-on-ne-rapporte-qu-une-medaille" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/723C232B-F709-42F4-8B8C-A6300C034E64/NW_listB/philippe-candeloro-president-de-la-federation-des-sports-de-glace-ca-fait-trois-jo-qu-on-ne-rapporte-qu-une-medaille-1797847555.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -347,25 +385,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E0045E1A-2739-4D62-B30E-E631824744A3/NW_listB/aujourd-hui-je-suis-plutot-a-droite-secretaire-retraitee-elle-sera-attentive-a-la-question-de-la-sante-dans-les-programmes-1797793822.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Marie-Claude, 77 ans. « Aujourd’hui, je suis plutôt à droite » : secrétaire retraitée, elle sera attentive à la question de la santé dans les programmes</span>
       <span class="actus-texte">Dans le cadre de nos 500 portraits pour la présidentielle, nous faisons étape en Isère. À Saint-Just-Chaleyssin, Marie-Claude Crozier est bénévole à la paroisse. Cette secrétaire retraitée, qui n’a pas…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-pas-de-r-amp-d-sans-r-amp-d-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797861796.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Région. « Sans maths, pas de R&amp;D. Sans R&amp;D, il ne reste rien » : la baisse des résultats scolaires inquiète l’industrie</span>
-      <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F4A32167-4969-449B-86D2-D6C23AF49B6E/NW_listB/un-plot-stoppe-net-la-course-poursuite-avec-la-police-le-passager-de-la-voiture-en-fuite-interpelle-1797804717.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Un plot stoppe net la course-poursuite avec la police : le passager de la voiture en fuite interpellé</span>
       <span class="actus-texte">Samedi 19 décembre, il est environ 2 heures du matin, quand les policiers du commissariat de Bourgoin-Jallieu sont appelés pour des individus suspects rue Saint-Honoré.</span>
-      <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-20">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/20/grenoble-s-offre-un-joli-cadeau" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B8705E3D-997D-446A-B8CA-EBDD69812520/NW_listB/dix-neuf-buts-en-deux-matches-grenoble-marche-sur-l-eau-et-pulverise-amiens-1797847279.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Dix-neuf buts en deux matches : Grenoble marche sur l'eau et pulvérise Amiens</span>
-      <span class="actus-texte">Intenables en attaque depuis deux matches, les Grenoblois n’ont fait qu’une bouchée d’Amiens dimanche soir dans une patinoire Polesud ravie (11-0). Ils viennent d’inscrire 19 buts en deux matches.</span>
       <span class="actus-pied"><span class="actus-date">20 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
