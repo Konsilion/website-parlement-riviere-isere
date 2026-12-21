@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/isere-vienne-le-duo-viennois-the-togs-prepare-un-nouvel-album-pour-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8AE1AB94-6FD5-44C3-97AB-85C8ACB051ED/NW_listB/on-ne-peut-pas-enfermer-the-togs-dans-une-categorie-le-duo-prepare-un-nouvel-album-pour-2027-1797878746.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne. « On ne peut pas enfermer The Togs dans une catégorie » : le duo prépare un nouvel album pour 2027</span>
+      <span class="actus-texte">Le duo viennois The Togs a publié fin novembre le titre I feel alive, premier extrait de son nouvel album. Ce quatrième opus devrait sortir en 2027.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/isere-fontaine-le-garage-les-soupapes-porte-par-des-mecaniciennes-benevoles-ferme-apres-huit-ans-d-activite" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B9173FD5-8226-4780-B1D9-6ED5386EA56C/NW_listB/le-garage-les-soupapes-porte-par-des-mecaniciennes-benevoles-ferme-apres-huit-ans-d-activite-1797878602.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Fontaine. Le garage Les Soupapes, porté par des mécaniciennes bénévoles, ferme après huit ans d’activité</span>
+      <span class="actus-texte">C’est une expérience originale qui s’achève à Fontaine.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/isere-voiron-les-dernieres-idees-cadeaux-des-libraires" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/622812C7-2D76-4E88-B2CB-DD604DF21E2D/NW_listB/les-dernieres-idees-cadeaux-des-libraires-1797876835.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -361,49 +399,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-mais-la-tete-toujours-froide" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/86ADDBD6-56F7-4EB6-AAF9-052E6B9F76C0/NW_listB/on-ne-crie-pas-a-la-victoire-trop-vite-pour-l-iseroise-maelle-filopon-un-debut-de-saison-canon-avec-toulouse-1797847336.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Élite 1 féminine. « On ne crie pas à la victoire trop vite » : pour l’Iséroise Maëlle Filopon, un début de saison canon avec Toulouse</span>
-      <span class="actus-texte">Iséroise d’origine et désormais cadre au Stade Toulousain, Maëlle Filopon est venue s’imposer dimanche au stade Lesdiguières face aux Amazones du FCG (7-38). La centre de 29 ans accompagne la montée en…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/accident-d-ascenseur-dans-la-rue-jacquard-on-avait-peur-qu-il-lache-et-aille-ecraser-l-enfant-en-bas" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F15ECFDB-B14A-4A5C-A039-26EF45792CBE/NW_listB/accident-d-ascenseur-dans-un-immeuble-a-vienne-on-avait-peur-qu-il-lache-et-aille-ecraser-l-enfant-en-bas-1797864411.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Accident d’ascenseur dans un immeuble à Vienne : « On avait peur qu’il lâche et aille écraser l’enfant en bas »</span>
       <span class="actus-texte">Dimanche en fin d’après-midi, trois garçons de 9, 11 et 12 ans, sont restés coincés dans l’ascenseur du 20, rue Jacquard. Le plus âgé a fait une chute en tentant de rejoindre un palier. Grièvement blessé…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9497C10E-0B6B-4973-B3A8-AB0E80416675/NW_listB/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse-1797875384.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">La Tour-du-Pin. À La Case créole de Florent et Huguette Bouchard, travailler en famille est « une richesse »</span>
-      <span class="actus-texte">À La Tour-du-Pin, nombreux sont les commerces tenus en famille, de pères en fils, entre fratries, en couple… Une aventure entrepreneuriale et intime où vie professionnelle et sphère privée s’entremêlent…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -760,7 +760,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le vote unanime en faveur du projet de Sdage clôt le mandat 2021-2026 du comité de bassin Rhône-Méditerranée</span>
@@ -1368,7 +1368,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Parution de la plaquette "Mon mandat pour l’eau - Faire de l’eau un atout pour l’avenir de ma commune"</span>
@@ -3040,7 +3040,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
@@ -3819,7 +3819,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Réunion du comité de bassin Rhône-Méditerranée dans un contexte hydrologique dégradé</span>
@@ -4446,7 +4446,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour la préservation des ressources en eau face au changement climatique</span>
@@ -4503,7 +4503,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau et l'habitabilité des territoires</span>
@@ -4560,7 +4560,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L’agence de l’eau Rhône Méditerranée Corse dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
@@ -4598,7 +4598,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Bilan à 2 ans du plan de bassin d’adaptation au changement climatique en Rhône-Méditerranée : changer de braquet et amplifier massivement l'action</span>
