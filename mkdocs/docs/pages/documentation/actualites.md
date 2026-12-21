@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/isere-grenoble-un-manifestant-condamne-a-huit-mois-de-prison-ferme-pour-des-violences-sur-les-policiers" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39D99074-FE77-4A64-8E0E-C5788EC38316/NW_listB/un-manifestant-condamne-a-huit-mois-de-prison-ferme-pour-des-violences-sur-les-policiers-1797877449.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Un manifestant condamné à huit mois de prison ferme pour des violences sur les policiers</span>
+      <span class="actus-texte">Interpellé en fin de journée le 19 décembre après le rassemblement dans le parc Paul-Mistral, cet Isérois de 27 ans au casier judiciaire chargé a contesté les faits devant le tribunal.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/21/une-appli-pour-se-poser-les-bonnes-questions-pour-adopter-un-chien-l-idee-c-est-d-etre-sure-que-ca-matche" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/505DC5B4-8F44-43C3-802D-E9E84E78AA2C/NW_listB/une-appli-pour-se-poser-les-bonnes-questions-pour-adopter-un-chien-l-idee-c-est-d-etre-sure-que-ca-matche-1797875824.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. Une appli pour se poser les bonnes questions pour adopter un chien : « L’idée, c’est d’être sûre que ça matche »</span>
+      <span class="actus-texte">Fondée par deux amies quadragénaires, l’application Be my toutou devrait sortir au plus tard fin janvier. Elle accompagnera les futurs maîtres, de la recherche du bon compagnon jusqu‘à son suivi au…</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/son-sac-dans-emily-in-paris-un-an-apres-un-engouement-surrealiste-et-dingue" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A57E009-F9C0-40D7-84E3-0A98BE330229/NW_listB/son-sac-dans-emily-in-paris-un-an-apres-un-engouement-surrealiste-et-dingue-1797876028.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -154,7 +192,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266A365A-DEF5-4A9F-AE59-F0F821A61C76/NW_listB/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee-1797870086.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266A365A-DEF5-4A9F-AE59-F0F821A61C76/NW_listB/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee-1797877926.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le Péage-de-Roussillon. Une fréquentation record au Grand Rex : « C’est notre plus grosse année »</span>
       <span class="actus-texte">Ouvert en décembre 2023 rue du Port-Vieux au Péage-de-Roussillon, le cinéma Le Grand Rex est désormais bien implanté sur le territoire. Afin d’en dresser le bilan, nous avons rencontré Aurélien Debayle…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -287,7 +325,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/montagne/2026/12/21/isere-les-2-alpes-ont-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A709776-CD3A-4ACC-9757-550E3458B5E5/NW_listB/la-station-des-2-alpes-fete-ses-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion-1797865695.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5A709776-CD3A-4ACC-9757-550E3458B5E5/NW_listB/la-station-des-2-alpes-fete-ses-80-ans-le-tout-premier-teleski-fonctionnait-avec-un-moteur-de-camion-1797878488.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. La station des 2-Alpes fête ses 80 ans : « Le tout premier téléski fonctionnait avec un moteur de camion »</span>
       <span class="actus-texte">À Noël 1946, un premier téléski était mis en service dans un domaine qui ne s’appelait pas encore les 2-Alpes. Le point de départ d’une aventure qui allait faire de la station l’une des plus prisées des…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -418,49 +456,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/apres-une-chute-de-six-metres-un-adolescent-de-12-ans-en-urgence-absolue" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4C587B9C-9EF8-4C2E-91C4-CA3493311E96/NW_listB/apres-une-chute-de-six-metres-un-adolescent-de-12-ans-gravement-blesse-1797848339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Après une chute de six mètres, un adolescent de 12 ans gravement blessé</span>
-      <span class="actus-texte">Ce dimanche 20 décembre, vers 17 heures, les pompiers sont intervenus au 20 rue Jacquard dans la Vallée de la Gère à Vienne pour secourir un enfant grièvement blessé après une chute d’environ six mètres…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/la-mercedes-du-pere-noel-interceptee-en-grand-exces-de-vitesse" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4E18C580-2EC7-46C7-8D91-DFB02E16921E/NW_listB/la-mercedes-du-pere-noel-interceptee-en-grand-exces-de-vitesse-1797854132.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. La “Mercedes du père Noël” interceptée en grand excès de vitesse</span>
       <span class="actus-texte">Transformée en véritable sapin de Noël roulant, cette Mercedes ne pouvait échapper au contrôle.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/stephane-brunoni-devient-le-nouveau-patron-des-policiers-iserois" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7E9DBD20-396E-4C52-8018-CA90DFC169E6/NW_listB/stephane-brunoni-devient-le-nouveau-patron-des-policiers-iserois-1797852432.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Stéphane Brunoni devient le nouveau patron des policiers isérois</span>
-      <span class="actus-texte">L’actuel numéro 2 de la direction interdépartementale de la police nationale (DIPN) du Pas-de-Calais vient d’être nommé contrôleur général des services actifs de la police nationale et succédera à Jérôme…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
