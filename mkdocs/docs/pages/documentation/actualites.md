@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/21/isere-grenoble-l-universite-grenoble-alpes-aura-bien-un-budget-pour-l-annee-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89EF6903-CAF0-4465-B2F1-AD4B1248A7AD/NW_listB/l-universite-grenoble-alpes-aura-bien-un-budget-pour-l-annee-2027-1797874898.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. L’Université Grenoble Alpes aura bien un budget pour l’année 2027</span>
+      <span class="actus-texte">L’Université Grenoble Alpes (UGA) sera bien dotée d’un budget pour l’année 2027.</span>
+      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/transport/2026/12/21/sncf-le-trafic-de-la-ligne-ter-lyon-grenoble-perturbe-dans-les-deux-sens" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B0AF8960-97BC-4810-9E10-E5A05A616218/NW_listB/le-trafic-des-lignes-ter-lyon-grenoble-et-lyon-chambery-perturbe-dans-les-deux-sens-1797873856.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,7 +249,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A6538CA6-6690-4060-9F86-BCE7BB0C76F6/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1797864504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A6538CA6-6690-4060-9F86-BCE7BB0C76F6/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1797874507.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. Bientôt un QR code pour ouvrir les petites églises désertées et isolées</span>
       <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8164 recensées en Auvergne-Rhône-Alpes restent tout le temps fermées, par peur du…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -306,7 +325,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9497C10E-0B6B-4973-B3A8-AB0E80416675/NW_listB/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse-1797852584.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9497C10E-0B6B-4973-B3A8-AB0E80416675/NW_listB/a-la-case-creole-de-florent-et-huguette-bouchard-travailler-en-famille-est-une-richesse-1797875384.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">La Tour-du-Pin. À La Case créole de Florent et Huguette Bouchard, travailler en famille est « une richesse »</span>
       <span class="actus-texte">À La Tour-du-Pin, nombreux sont les commerces tenus en famille, de pères en fils, entre fratries, en couple… Une aventure entrepreneuriale et intime où vie professionnelle et sphère privée s’entremêlent…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
@@ -480,25 +499,6 @@ hide:
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/20261130_IsereRD_La-Buissiere_Eco-paturage-2-1024x768.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bêêêlle initiative : le SYMBHI teste l’écopâturage sur ses digues</span>
       <span class="actus-texte">Et si les moutons devenaient de précieux alliés pour entretenir les digues de l’Isère ? Le SYMBHI lance une expérimentation de pâturage ovin sur certains secteurs de son territoire. Déjà en cours sur le…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797869834.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Région. « Sans maths, il ne reste rien » : la baisse des résultats scolaires inquiète l’industrie</span>
-      <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -760,7 +760,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le vote unanime en faveur du projet de Sdage clôt le mandat 2021-2026 du comité de bassin Rhône-Méditerranée</span>
@@ -1368,7 +1368,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Parution de la plaquette "Mon mandat pour l’eau - Faire de l’eau un atout pour l’avenir de ma commune"</span>
@@ -3040,7 +3040,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Documentation technique sur l'eau : votre avis compte !</span>
@@ -3819,7 +3819,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Réunion du comité de bassin Rhône-Méditerranée dans un contexte hydrologique dégradé</span>
@@ -4446,7 +4446,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le BRGM et l’agence de l’eau Rhône Méditerranée Corse renforcent leur partenariat pour la préservation des ressources en eau face au changement climatique</span>
@@ -4503,7 +4503,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Le comité de bassin Rhône-Méditerranée s’engage pour l’avenir de l’eau et l'habitabilité des territoires</span>
@@ -4560,7 +4560,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">L’agence de l’eau Rhône Méditerranée Corse dévoile le palmarès 2026 de la distinction écologique "Rivière en bon état"</span>
@@ -4598,7 +4598,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
-    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action?xtor=RSS-1" target="_blank" rel="noopener">
       <span class="actus-tag src-1">Agence de l'eau Rhône Méditerranée Corse</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/agence-de-l-eau-rhone-mediterranee-corse.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Bilan à 2 ans du plan de bassin d’adaptation au changement climatique en Rhône-Méditerranée : changer de braquet et amplifier massivement l'action</span>
