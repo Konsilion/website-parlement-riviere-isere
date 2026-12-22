@@ -75,6 +75,120 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/isere-on-cherche-des-endroits-ou-on-peut-se-faire-plaisir-sans-exploser-le-budget-les-buffets-a-volonte-la-formule-qui-seduit" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/543D326B-5AA9-4A51-B7AE-B8739F83AA23/NW_listB/on-cherche-des-endroits-ou-on-peut-se-faire-plaisir-sans-exploser-le-budget-les-buffets-a-volonte-la-formule-qui-seduit-1797869673.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « On cherche des endroits où on peut se faire plaisir sans exploser le budget » : les buffets à volonté, la formule qui séduit</span>
+      <span class="actus-texte">En cette période de fin d’année, la formule des restaurants à volonté attire de plus en plus de clients. Entre hausse du coût de la vie, nourriture illimitée ou simplement envie de partager un moment en…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/adresse-illisible-ou-erronee-emballage-deteriore-que-deviennent-vos-paquets-a-la-poste" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4AC0F551-AFEF-4D46-825E-B42D4E743DC6/NW_listB/adresse-illisible-ou-erronee-emballage-deteriore-que-deviennent-vos-paquets-a-la-poste-1797891495.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Adresse illisible ou erronée, emballage détérioré : que deviennent vos paquets à La Poste ?</span>
+      <span class="actus-texte">En pleine période de rush pour les colis, que se passe-t-il lorsque La Poste n’arrive à pas à déchiffrer une adresse ou qu’il est dégradé ? Exemple sur la plateforme de préparation et de distribution du…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/les-bdl-patrons-loin-de-polesud" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3BE0A4FB-0443-4F44-8978-F29478D0F878/NW_listB/plus-de-2-5-points-par-match-cette-saison-pourquoi-grenoble-brille-a-l-exterieur-avant-d-aller-a-marseille-1797887774.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Plus de 2,5 points par match cette saison : pourquoi Grenoble brille à l'extérieur avant d'aller à Marseille</span>
+      <span class="actus-texte">Après leur récital face à Amiens (11-0), les Brûleurs de loups se déplacent sur la glace des Spartiates de Marseille, ce mardi (20h15). L’occasion de poursuivre leur belle série loin de leurs bases et de…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/monterrubio-on-doit-realiser-un-mercato-d-hiver-parfait" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7430AB30-F4AB-4B54-91FD-7301C78FF415/NW_listB/resultats-en-berne-recrutement-rate-mercato-d-hiver-le-coordinateur-sportif-du-gf38-olivier-monterrubio-se-confie-1797887773.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Football - Ligue 2. Résultats en berne, recrutement raté, mercato d'hiver... le coordinateur sportif du GF38 Olivier Monterrubio se confie</span>
+      <span class="actus-texte">Le coordinateur sportif du GF38 dresse un bilan « non positif » de la première partie de saison, évoque un mercato d’été « qui n’a pas répondu aux attentes » et se projette sur un marché d’hiver sur lequel…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/le-barometre-du-xv-de-france" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A45208B-9597-41C9-9899-A899A78A7DE9/NW_listB/retour-perdant-pour-gazzotti-avec-l-ubb-montagne-se-montre-le-barometre-du-xv-de-france-apres-la-12e-journee-de-top-14-1797874917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Top 14. Retour perdant pour Gazzotti avec l'UBB, Montagne se montre... le baromètre du XV de France après la 12e journée de Top 14</span>
+      <span class="actus-texte">À l’occasion de la 12e journée, le sélectionneur du XV de France Fabien Galthié a pu vérifier le principe des vases communicants, avec des retours de blessures pour Julien Marchand ou le Savoyard Marko…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/son-sac-dans-emily-in-paris-un-an-apres-un-engouement-surrealiste-et-dingue" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A57E009-F9C0-40D7-84E3-0A98BE330229/NW_listB/son-sac-etait-passe-dans-emily-in-paris-un-an-apres-elle-se-souvient-d-un-engouement-surrealiste-et-dingue-1797916287.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Son sac était passé dans Emily in Paris : un an après, elle se souvient d'un « engouement surréaliste et dingue »</span>
+      <span class="actus-texte">Alors que la dernière saison de Emily in Paris sort sur Netflix le 24 décembre, nous sommes retournés voir Bérangère, créatrice de sacs à main dans le Trièves. L’un de ses modèles était apparu dans la…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/saint-marcellin-sept-blesses-legers-apres-une-collision-frontale-entre-deux-voitures" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
@@ -285,87 +399,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/266A365A-DEF5-4A9F-AE59-F0F821A61C76/NW_listB/une-frequentation-record-au-grand-rex-c-est-notre-plus-grosse-annee-1797877926.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Le Péage-de-Roussillon. Une fréquentation record au Grand Rex : « C’est notre plus grosse année »</span>
-      <span class="actus-texte">Ouvert en décembre 2023 rue du Port-Vieux au Péage-de-Roussillon, le cinéma Le Grand Rex est désormais bien implanté sur le territoire. Afin d’en dresser le bilan, nous avons rencontré Aurélien Debayle…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/environnement/2026/12/21/isere-quelles-stations-de-ski-sont-ouvertes-lesquelles-restent-fermees" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3C88CA9B-6DB7-4746-B08D-B27E6065BA2B/NW_listB/quelles-stations-de-ski-sont-ouvertes-lesquelles-restent-fermees-1797893614.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Quelles stations de ski sont ouvertes, lesquelles restent fermées ?</span>
-      <span class="actus-texte">Après les premières chutes de neige observées ce dimanche, les massifs isérois s’apprêtent à connaître un nouvel épisode neigeux plus conséquent.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/21/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-aura-sous-laurent-wauquiez" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A8B05D68-9007-44C5-815A-153F7B8482BB/NW_listB/diners-frais-de-sondages-la-justice-ordonne-la-communication-des-depenses-de-la-region-sous-laurent-wauquiez-1797870840.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Auvergne-Rhône-Alpes. Dîners, frais de sondages... la justice ordonne la communication des dépenses de la Région sous Laurent Wauquiez</span>
       <span class="actus-texte">La Région Auvergne-Rhône-Alpes devra notamment fournir à l'opposition des documents qui concernent l'organisation d'un dîner prestigieux organisé en juin 2022 dans un château du Beaujolais, avec une…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4BBA0086-2407-48C7-8047-B64999BAC291/NW_listB/des-colis-et-des-cadeaux-par-milliers-au-centre-de-tri-le-marathon-de-noel-des-postiers-1797891472.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Des colis et des cadeaux par milliers au centre de tri : le marathon de Noël des postiers</span>
-      <span class="actus-texte">À la plateforme de préparation et de distribution du courrier de Bourgoin-Jallieu, la cadence s’accélère fortement à l’approche des fêtes. Plus d’un tiers des colis distribués en Isère y transitent entre…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A6538CA6-6690-4060-9F86-BCE7BB0C76F6/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1797874507.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Auvergne-Rhône-Alpes. Bientôt un QR code pour ouvrir les petites églises désertées et isolées</span>
-      <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8164 recensées en Auvergne-Rhône-Alpes restent tout le temps fermées, par peur du…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -417,50 +455,12 @@ hide:
       </button>
     </div>
   </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/21/on-est-paye-6-82-euros-brut-de-l-heure-ce-n-est-pas-normal-des-travailleurs-handicapes-en-greve-dans-trois-esat-de-la-vallee-du-rhone" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F647F876-309E-48EA-A436-77A76546073C/NW_listB/on-est-paye-6-82-euros-brut-de-l-heure-ce-n-est-pas-normal-des-travailleurs-handicapes-en-greve-dans-trois-esat-de-la-vallee-du-rhone-1797891557.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On est payé 6,82 euros brut de l’heure, ce n’est pas normal » : des travailleurs handicapés en grève dans trois Esat de la vallée du Rhône</span>
-      <span class="actus-texte">Une majorité des travailleurs handicapés est en grève ce lundi 21 décembre sur les sites de Vienne, Pont-Évêque et Saint-Maurice-l’Exil. Directement impactés par les difficultés que connaît l’Afiph, ils…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2026/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Animations Seniors | Janv. – Fév. 2027</span>
       <span class="actus-texte">Découvrez le programme de Janvier et Février 2027 ! Le CIAS d’Arlysère dévoile son nouveau programme d’animations destiné aux personnes de 60 ans et plus, pour les mois de Janvier et Février 2027. Au…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/21/la-mercedes-du-pere-noel-interceptee-en-grand-exces-de-vitesse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/4E18C580-2EC7-46C7-8D91-DFB02E16921E/NW_listB/la-mercedes-du-pere-noel-interceptee-en-grand-exces-de-vitesse-1797854132.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. La “Mercedes du père Noël” interceptée en grand excès de vitesse</span>
-      <span class="actus-texte">Transformée en véritable sapin de Noël roulant, cette Mercedes ne pouvait échapper au contrôle.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
