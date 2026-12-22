@@ -35,6 +35,9 @@
     var grille = app.querySelector("#collectifs-grille");
     var vide = app.querySelector(".collectifs-vide");
     var pagination = app.querySelector("#collectifs-pagination");
+    /* La pagination du haut : la page peut ne pas la déclarer, la variable
+       vaut alors null et le socle l'ignore simplement. */
+    var paginationHaut = app.querySelector("#collectifs-pagination-haut");
     var recherche = app.querySelector("#collectifs-recherche");
     var compteurNb = app.querySelector(".collectifs-compteur-nb");
     var compteurMot = app.querySelector(".collectifs-compteur-mot");
@@ -52,6 +55,12 @@
         return;
     }
 
+    /* La pagination du haut se range dans la barre de filtres, juste avant le
+       compteur. Le socle déplace le nœud lui-même, jamais une copie, et ne
+       fait rien si la nav ou la barre manque dans la page. */
+    G.pagination.ranger(paginationHaut, app.querySelector(".actus-bar"),
+        app.querySelector(".actus-bar .actus-compteur"));
+
     /* Douze cartes par page, comme la bibliothèque : une seule constante à
        changer, elle n'est recopiée nulle part. */
     var PAR_PAGE = 12;
@@ -63,6 +72,10 @@
     var carnets = [];
     var carnetsParCle = {};
     var minuteur = null;
+    /* Fonction de rendu des deux barres, remplie par le socle plus bas. Elle
+       est déclarée ici pour que rendre() puisse l'appeler sans se demander
+       dans quel ordre le fichier s'exécute. */
+    var rendreBarres = null;
 
     /* --- Outils --------------------------------------------------- */
 
@@ -287,8 +300,10 @@
                 ? (liste.length > 1 ? carnet.mot_pluriel : carnet.mot)
                 : (liste.length > 1 ? "fiches" : "fiche");
         }
-        if (pagination) {
-            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
+        /* Le socle écrit le même HTML dans les deux barres, ou rien si la
+           page n'en déclare aucune. */
+        if (rendreBarres) {
+            rendreBarres(pageCourante, totalPages);
         }
     }
 
@@ -297,15 +312,17 @@
         rendre();
     }
 
-    if (pagination) {
-        G.pagination.brancher(pagination, {
-            page: function () { return pageCourante; },
-            aller: function (n) { pageCourante = n; rendre(); },
-            remonter: function () {
-                G.remonter(app.querySelector(".actus-bar") || app);
-            }
-        });
-    }
+    /* La paire de barres est créée une seule fois ici, avant tout rendu : le
+       socle branche le clic sur chaque nav et renvoie la fonction qui écrit le
+       HTML dans les deux. Les navs absentes sont ignorées, donc une page qui
+       n'a qu'une barre continue de marcher. */
+    rendreBarres = G.pagination.barres([paginationHaut, pagination], {
+        page: function () { return pageCourante; },
+        aller: function (n) { pageCourante = n; rendre(); },
+        remonter: function () {
+            G.remonter(app.querySelector(".actus-bar") || app);
+        }
+    });
 
     /* --- Menu des carnets ------------------------------------------ */
     /* Le socle ouvre et ferme le menu ; ici on ne fait que le remplir. */

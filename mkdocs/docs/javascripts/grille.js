@@ -522,7 +522,10 @@
        qu'une barre continue de marcher. Renvoie la fonction de rendu
        rendre(page, totalPages). */
     function barresPagination(navs, options) {
-        var liste = (navs || []).filter(function (nav) { return !!nav; });
+        var liste = [];
+        (navs || []).forEach(function (nav) {
+            if (nav && liste.indexOf(nav) === -1) { liste.push(nav); }
+        });
         liste.forEach(function (nav) { brancherPagination(nav, options); });
         return function rendre(page, totalPages) {
             var html = htmlPagination(page, totalPages);
@@ -540,7 +543,7 @@
     function rangerPaginationHaut(nav, barre, ancrage) {
         if (!nav || !barre) { return false; }
         if (barre.contains(nav)) { return false; }
-        if (ancrage && ancrage.parentNode) {
+        if (ancrage && barre.contains(ancrage)) {
             ancrage.parentNode.insertBefore(nav, ancrage);
         } else {
             barre.appendChild(nav);
@@ -548,10 +551,16 @@
         return true;
     }
 
-    /* options : { page: fn -> n, aller: fn(n), remonter: fn() } */
+    /* options : { page: fn -> n, aller: fn(n), remonter: fn() }.
+       Un seul écouteur par nav : un second appel remplace les options sans
+       empiler un deuxième écouteur, donc un clic avance toujours d'une page. */
     function brancherPagination(nav, options) {
         if (!nav) { return; }
+        nav.kslnPaginationOptions = options;
+        if (nav.kslnPaginationBranche) { return; }
+        nav.kslnPaginationBranche = true;
         nav.addEventListener("click", function (e) {
+            var options = nav.kslnPaginationOptions;
             var bouton = e.target.closest ? e.target.closest("button[data-page]") : null;
             if (!bouton) { return; }
             var cible = bouton.getAttribute("data-page");

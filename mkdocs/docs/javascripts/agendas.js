@@ -37,6 +37,11 @@
     var detail = app.querySelector("#agendas-detail");
     var vide = app.querySelector(".agendas-vide");
     var pagination = app.querySelector("#agendas-pagination");
+    /* La pagination du haut vit dans la barre de filtres. On la cherche par
+       son identifiant puis par sa classe, pour que la page continue de
+       marcher si le balisage perd son identifiant. */
+    var navHaut = app.querySelector("#agendas-pagination-haut")
+        || app.querySelector(".ksln-pagination--haut");
     var compteurNb = app.querySelector(".agendas-compteur-nb");
     var compteurMot = app.querySelector(".agendas-compteur-mot");
 
@@ -1031,9 +1036,7 @@
         });
         calendrier.appendChild(bloc);
 
-        if (pagination) {
-            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
-        }
+        rendrePages(pageCourante, totalPages);
     }
 
     /* --- Vue « Agenda grille » (cartes) ----------------------------- */
@@ -1051,9 +1054,7 @@
         });
         grille.appendChild(fragment);
 
-        if (pagination) {
-            pagination.innerHTML = G.pagination.html(pageCourante, totalPages);
-        }
+        rendrePages(pageCourante, totalPages);
     }
 
     /* --- Rendu ----------------------------------------------------- */
@@ -1090,10 +1091,12 @@
         else { calendrier.textContent = ""; }
 
         /* La pagination du socle ne sert qu'aux vues qui découpent une liste
-           en pages (liste et grille) : elle est vidée partout ailleurs, sinon
-           elle resterait affichée sous un calendrier. */
-        if (pagination && (vue === "mois" || vue === "semaine")) {
-            pagination.textContent = "";
+           en pages (liste et grille) : les deux barres sont vidées ailleurs,
+           sinon elles resteraient affichées au-dessus et au-dessous du
+           calendrier. On passe par la fonction de rendu pour que le haut et
+           le bas restent toujours d'accord, même sans nav du bas. */
+        if (vue === "mois" || vue === "semaine") {
+            rendrePages(0, 1);
         }
 
         if (vue === "mois") { afficherMois(liste); }
@@ -1120,13 +1123,21 @@
 
     /* --- Branchements ---------------------------------------------- */
 
-    if (pagination) {
-        G.pagination.brancher(pagination, {
-            page: function () { return pageCourante; },
-            aller: function (n) { pageCourante = n; rendre(); },
-            remonter: function () { G.remonter(app.querySelector(".actus-bar") || app); }
-        });
-    }
+    /* La nav du haut est rangée dans la barre de filtres juste avant le
+       compteur. Le socle déplace le nœud, sans copie, et ne fait rien s'il
+       est déjà dans la barre ou si la nav manque. On le rappelle ici pour
+       que l'ordre ne dépende pas du seul balisage markdown. */
+    G.pagination.ranger(navHaut, app.querySelector(".actus-bar"),
+        app.querySelector(".actus-bar .actus-compteur"));
+
+    /* Une seule paire pour les deux barres : le clic est branché une fois par
+       nav, les deux reçoivent le même HTML, et une nav absente est ignorée.
+       La variable rendrePages est appelée par les vues et par le clic. */
+    var rendrePages = G.pagination.barres([navHaut, pagination], {
+        page: function () { return pageCourante; },
+        aller: function (n) { pageCourante = n; rendre(); },
+        remonter: function () { G.remonter(app.querySelector(".actus-bar") || app); }
+    });
 
     var menus = G.menus([ddAgendas, ddPeriode, ddAffichage]);
 
