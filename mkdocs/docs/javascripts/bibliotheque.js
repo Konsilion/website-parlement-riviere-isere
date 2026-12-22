@@ -251,6 +251,7 @@
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
     var boutonZotero = $("biblio-plus-zotero");
     var lectureEl = $("biblio-plus-lecture");
+    var aideZoteroEl = $("biblio-plus-zotero-aide");
     var itemsEl = $("biblio-plus-items");
     var itemsVideEl = $("biblio-plus-items-vide");
     var paginationEl = $("biblio-plus-pagination");
@@ -1279,6 +1280,7 @@
         var lecture = estLectureSeule();
         montrer(boutonZotero, lecture);
         montrer(lectureEl, lecture);
+        montrer(aideZoteroEl, lecture);
         if (ajouterItemBtn) { ajouterItemBtn.hidden = lecture; }
         montrer(nouvelleCollectionBtn, !lecture);
         if (lecture) {

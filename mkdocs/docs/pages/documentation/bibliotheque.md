@@ -90,6 +90,7 @@ hide:
     <p id="biblio-plus-message-connexion" class="biblio-plus-message" role="status" hidden></p>
     <p id="biblio-plus-repli" class="biblio-plus-repli" hidden><a id="biblio-plus-repli-lien" target="_blank">Ouvrir la fenêtre de connexion</a></p>
     <p id="biblio-plus-lecture" class="biblio-plus-message" hidden>Consultation seule : connectez-vous une fois avec Zotero pour relier votre compte. Ensuite, votre connexion au Parlement ouvrira directement la modification.</p>
+    <p id="biblio-plus-zotero-aide" class="biblio-plus-message" hidden>Sur la page Zotero, cochez uniquement le groupe Parlement de la rivière Isère en lecture et écriture, puis acceptez. Votre bibliothèque personnelle n'est pas demandée.</p>
 
     <div id="biblio-plus-vue-biblio" class="biblio-plus-corps">
       <aside class="biblio-plus-cote">
