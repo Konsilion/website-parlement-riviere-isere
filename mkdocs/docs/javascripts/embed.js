@@ -61,30 +61,26 @@
        .scrollHeight renvoie la hauteur de l'iframe elle-même : la valeur ne
        peut plus diminuer, et le cadre garde un grand blanc après le dernier
        élément (le visiteur défile dans du vide avant le pied de page).
-       On mesure donc le bas du dernier élément affiché, plus les marges
-       basses du conteneur. */
+
+       On mesure le bas du bloc .md-content, qui PORTE l'article, et non plus
+       celui de ses enfants. Une marge basse d'application (`.actus`,
+       margin-bottom 40px) sort souvent de l'article par fusion des marges :
+       elle n'apparaît plus sur lui mais sur ce bloc-là. Défaut mesuré le
+       22/12/2026 : l'iframe de la Bibliothèque recevait 2 383 px pour un
+       contenu de 2 423 px, soit une barre de défilement interne de 32 px.
+       .md-content ne s'étire pas quand le cadre est plus grand que le contenu
+       (mesuré dans un cadre forcé à 4 000 px : il reste à 2 423 px), ce qui
+       n'est pas le cas de .md-main ni de body. */
     function hauteur() {
         var zone = document.querySelector(".md-content__inner");
         if (!zone) {
             return 0;
         }
-        var bas = 0;
-        var enfants = zone.children;
-        for (var i = 0; i < enfants.length; i++) {
-            var enfant = enfants[i];
-            if (!enfant.getClientRects().length) {
-                continue;
-            }
-            var rect = enfant.getBoundingClientRect();
-            if (rect.height > 0 && rect.bottom > bas) {
-                bas = rect.bottom;
-            }
-        }
-        if (!bas) {
+        var bloc = zone.closest(".md-content") || zone;
+        var bas = bloc.getBoundingClientRect().bottom;
+        if (bas <= 0) {
             return 0;
         }
-        var style = window.getComputedStyle(zone);
-        bas += (parseFloat(style.paddingBottom) || 0) + (parseFloat(style.marginBottom) || 0);
         return Math.ceil(bas + window.pageYOffset);
     }
 
