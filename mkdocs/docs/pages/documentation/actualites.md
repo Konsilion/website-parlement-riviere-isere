@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/kevin-aymoz-selectionne-pour-les-championnats-d-europe-en-suisse" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39DCD551-D5C3-4CFD-BBEB-85F0942CAC5F/NW_listB/kevin-aymoz-selectionne-pour-les-championnats-d-europe-en-suisse-1797938114.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Patinage artistique. Kevin Aymoz sélectionné pour les championnats d’Europe en Suisse</span>
+      <span class="actus-texte">La Fédération française des sports de glace a dévoilé sa liste pour les prochains championnats d’Europe, du 27 au 31 janvier prochains. La compétition se déroulera à Lausanne, en Suisse. Après son titre de…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/la-folie-paul-seixas-l-alpe-d-huez-en-majeste-la-reine-celia-gery-revivez-l-annee-du-cyclisme" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9B4C217A-B10C-4C97-BAB1-88B2D8F147C6/NW_listB/la-folie-paul-seixas-l-alpe-d-huez-en-majeste-la-reine-celia-gery-revivez-l-annee-du-cyclisme-1797860735.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/39D99074-FE77-4A64-8E0E-C5788EC38316/NW_listB/un-manifestant-condamne-a-huit-mois-de-prison-ferme-pour-des-violences-sur-les-policiers-1797896530.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Un manifestant condamné à huit mois de prison ferme pour des violences sur les policiers</span>
       <span class="actus-texte">Interpellé en fin de journée le 19 décembre après le rassemblement dans le parc Paul-Mistral, cet Isérois de 27 ans au casier judiciaire chargé a contesté les faits devant le tribunal.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/social/2026/12/21/une-appli-pour-se-poser-les-bonnes-questions-pour-adopter-un-chien-l-idee-c-est-d-etre-sure-que-ca-matche" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/505DC5B4-8F44-43C3-802D-E9E84E78AA2C/NW_listB/une-appli-pour-se-poser-les-bonnes-questions-pour-adopter-un-chien-l-idee-c-est-d-etre-sure-que-ca-matche-1797875824.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. Une appli pour se poser les bonnes questions pour adopter un chien : « L’idée, c’est d’être sûre que ça matche »</span>
-      <span class="actus-texte">Fondée par deux amies quadragénaires, l’application Be my toutou devrait sortir au plus tard fin janvier. Elle accompagnera les futurs maîtres, de la recherche du bon compagnon jusqu‘à son suivi au…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
