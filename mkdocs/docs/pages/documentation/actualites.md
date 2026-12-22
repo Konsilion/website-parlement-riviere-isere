@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5C0BF27-B48B-4BEE-BEC8-8510DFD7439D/NW_listB/la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes-1797959735.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. La place de choix des objets de seconde main pendant les fêtes</span>
+      <span class="actus-texte">Cette année plus que les autres, les fêtes de fin d’année reflètent une envie de faire du neuf avec du vieux. Selon une enquête Ipsos de 2026, 61 % des Français qui fêtent Noël sont favorables à l’idée de…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/22/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F88B848E-F640-4C58-9416-E34E5D42A081/NW_listB/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois-1797957027.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -116,7 +135,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797956327.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797960032.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Les Abrets-en-Dauphiné. Une crèche de Noël à découvrir exceptionnellement à la ferme aux Mille Lumières</span>
       <span class="actus-texte">Certes, Jean-Claude Guerguy a mis fin, cette année, à l’accueil du public durant la période hivernale dans sa ferme aux Mille Lumières, située aux Abrets-en-Dauphiné.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -154,7 +173,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-vizille-bois-de-cornage-un-projet-ideal-mais-des-inquietudes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/194DEA3F-67D7-4DB4-AFA4-B6E8600EEA04/NW_listB/bois-de-cornage-un-projet-ideal-mais-des-inquietudes-1797955892.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/194DEA3F-67D7-4DB4-AFA4-B6E8600EEA04/NW_listB/bois-de-cornage-un-projet-ideal-mais-des-inquietudes-1797958416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vizille. Bois de Cornage : un projet “idéal”… mais des inquiétudes</span>
       <span class="actus-texte">Le 5 novembre dernier, le conseil municipal approuvait le principe de la vente de trois parcelles boisées (4,2 hectares) à proximité de la zone de Cornage. Mais l’acquéreur potentiel - une entreprise de…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -249,7 +268,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/festival-d-humour-le-programme-de-cette-45e-edition-prevue-du-6-au-27-mars-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/34B395FE-FB44-4573-9091-F6D209A60460/NW_listB/festival-d-humour-le-programme-de-cette-45e-edition-prevue-du-6-au-27-mars-2027-1797949457.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/34B395FE-FB44-4573-9091-F6D209A60460/NW_listB/festival-d-humour-le-programme-de-cette-45e-edition-prevue-du-6-au-27-mars-2027-1797960077.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Vienne Condrieu Agglomération. Festival d’humour : le programme de cette 45e édition prévue du 6 au 27 mars 2027</span>
       <span class="actus-texte">Entre têtes d’affiche et artistes à découvrir, le Festival d’humour de Vienne et alentours a trouvé la formule gagnante depuis 1982. Du 6 au 27 mars prochain, le public aura ainsi 17 occasions de rire.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -268,7 +287,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-le-bourg-d-oisans-benjamin-barbier-a-repris-la-quincaillerie-du-bourg" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE99336A-8203-46E0-9238-FFA060D61C08/NW_listB/benjamin-barbier-a-repris-la-quincaillerie-du-bourg-1797951951.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE99336A-8203-46E0-9238-FFA060D61C08/NW_listB/benjamin-barbier-a-repris-la-quincaillerie-du-bourg-1797958446.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Le Bourg-d’Oisans. Benjamin Barbier a repris la Quincaillerie du Bourg</span>
       <span class="actus-texte">Depuis début décembre, Benjamin Barbier officie à la tête de la quincaillerie de la rue Aristide-Briand.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -418,28 +437,9 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/isere-saint-marcellin-un-premier-cyclo-cross-dans-la-commune-en-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D3A3218-B4DC-47AE-B677-5F5B887A6946/NW_listB/un-premier-cyclo-cross-dans-la-commune-en-2027-1797947128.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Marcellin. Un premier cyclo-cross dans la commune en 2027</span>
-      <span class="actus-texte">Samedi 9 janvier aura lieu le premier cyclo-cross de Saint-Marcellin, une première dans la ville. Organisée par la nouvelle association saint-marcellinoise la SMCC (Saint-Marcellin cyclisme compétition)…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20F2B51A-0E05-4C23-8328-1185BC2C67B5/NW_listB/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes-1797944204.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20F2B51A-0E05-4C23-8328-1185BC2C67B5/NW_listB/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes-1797959195.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Avalanches : avec le changement climatique, « on a de moins en moins de certitudes »</span>
       <span class="actus-texte">Loin d’être des souvenirs du passé, les dangers de coulées se transforment. Vent, fluctuations de la limite pluie-neige et redoux modifient l’ampleur, la nature et la temporalité des avalanches.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
