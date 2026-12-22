@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22T20:37:39+01:00",
+ "genere_le": "2026-12-22T20:52:38+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 110,
+ "count": 112,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 66
+   "items_total": 68
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -112,7 +112,7 @@
     "PTGE"
    ],
    "items": 0,
-   "items_total": 3
+   "items_total": 5
   },
   {
    "id": "etudes-rapports-ptge-dce-etude-quantitative",
@@ -125,7 +125,21 @@
     "DCE Etude quantitative"
    ],
    "items": 3,
-   "items_total": 3
+   "items_total": 5
+  },
+  {
+   "id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "nom": "Annexes",
+   "parent": "etudes-rapports-ptge-dce-etude-quantitative",
+   "profondeur": 3,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "items": 2,
+   "items_total": 2
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1958,7 +1972,7 @@
   },
   {
    "cle": "3I3QBGR2",
-   "titre": "(sans titre)",
+   "titre": "CCAP - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
    "type": "report",
    "type_label": "Rapport",
    "type_slug": "rapport",
@@ -1990,39 +2004,7 @@
   },
   {
    "cle": "F9EZNJDS",
-   "titre": "03_CCTP_gq_gam_gresivaudan_vf",
-   "type": "report",
-   "type_label": "Rapport",
-   "type_slug": "rapport",
-   "auteurs": "",
-   "date": "12 décembre 2026",
-   "annee": 2026,
-   "resume": "ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA\nRESSOURCE EN EAU ET DE SES USAGES –\nTERRITOIRES DE GRENOBLE ALPES METROPOLE ET\nDE LA COMMUNAUTE DE COMMUNES LE\nGRESIVAUDAN",
-   "lien": "",
-   "editeur": "",
-   "revue": "",
-   "langue": "",
-   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
-   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
-   "dossier_chemin": [
-    "Etudes & Rapports",
-    "PTGE",
-    "DCE Etude quantitative"
-   ],
-   "dossiers_ids": [
-    "etudes-rapports-ptge-dce-etude-quantitative",
-    "etudes-rapports-ptge",
-    "etudes-rapports"
-   ],
-   "dossiers_membres": [
-    "etudes-rapports-ptge-dce-etude-quantitative"
-   ],
-   "tags": [],
-   "date_ajout": "2026-12-22"
-  },
-  {
-   "cle": "Q4SPHICF",
-   "titre": "04_DPGF_BPU_DQE_demarche_gq_gam_gresi",
+   "titre": "CCTP - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
    "type": "report",
    "type_label": "Rapport",
    "type_slug": "rapport",
@@ -2048,6 +2030,106 @@
    ],
    "dossiers_membres": [
     "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "Q4SPHICF",
+   "titre": "DPGF - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "WHWB7VXC",
+   "titre": "(sans titre)",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "ND84A59H",
+   "titre": "Annexe_1 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
    ],
    "tags": [],
    "date_ajout": "2026-12-22"
