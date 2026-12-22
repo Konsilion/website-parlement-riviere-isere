@@ -152,6 +152,23 @@
     var pageCourante = 0;
     var PAR_PAGE = 6;
 
+    /* Pagination du haut rangée dans la barre de filtres, entre le menu
+       « Affichage » et le compteur des résultats (demande CEO 22/12/2026).
+       On déplace le NŒUD, jamais de copie (même principe que le bouton RSS
+       rangé par embed.js) : le gabarit du générateur reste intact, donc aucun
+       verrou de cron à prendre. Le compteur porte margin-left: auto, la
+       pagination se cale donc juste après « Affichage » et le compteur
+       reste à droite, suivi du bouton RSS. */
+    var barreFiltres = app.querySelector(".actus-bar");
+    if (navHaut && barreFiltres && !barreFiltres.contains(navHaut)) {
+        var compteurBarre = barreFiltres.querySelector(".actus-compteur");
+        if (compteurBarre) {
+            compteurBarre.parentNode.insertBefore(navHaut, compteurBarre);
+        } else {
+            barreFiltres.appendChild(navHaut);
+        }
+    }
+
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
     /* --- Familles et compteurs des menus (13/12/2026) ---
