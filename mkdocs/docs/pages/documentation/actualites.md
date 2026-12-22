@@ -73,7 +73,7 @@ hide:
     <p class="actus-compteur"><span class="actus-compteur-nb">247</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
   </div>
 
-  <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
+  <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/fin-de-cavale-a-voiron-pour-un-evade-d-un-centre-de-semi-liberte-d-alsace" target="_blank" rel="noopener">
