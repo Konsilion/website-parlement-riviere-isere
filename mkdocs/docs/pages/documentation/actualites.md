@@ -76,9 +76,28 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-le-bourg-d-oisans-benjamin-barbier-a-repris-la-quincaillerie-du-bourg" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DE99336A-8203-46E0-9238-FFA060D61C08/NW_listB/benjamin-barbier-a-repris-la-quincaillerie-du-bourg-1797951951.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le Bourg-d’Oisans. Benjamin Barbier a repris la Quincaillerie du Bourg</span>
+      <span class="actus-texte">Depuis début décembre, Benjamin Barbier officie à la tête de la quincaillerie de la rue Aristide-Briand.</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/isere-un-restaurant-routier-devaste-par-le-feu-a-saint-simeon-de-bressieux-les-origines-du-sinistre-inconnues-pour-l-heure" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8C14C7B0-5635-4B2A-9C89-45F98284F05D/NW_listB/restaurant-routier-devaste-par-le-feu-a-saint-simeon-de-bressieux-les-origines-du-sinistre-inconnues-pour-l-heure-1797951277.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9AE1992F-C7C6-4122-8F45-25DDC3854931/NW_listB/restaurant-routier-devaste-par-le-feu-a-saint-simeon-de-bressieux-les-origines-du-sinistre-inconnues-pour-l-heure-1797952372.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Restaurant routier dévasté par le feu à Saint-Siméon-de-Bressieux : les origines du sinistre inconnues pour l’heure</span>
       <span class="actus-texte">Le restaurant routier Le Rival, situé chemin du même nom à Saint-Siméon-de-Bressieux, a été en partie détruit par un violent incendie ce mardi en fin de matinée.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -98,7 +117,7 @@ hide:
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-dans-le-trafic-pour-echapper-aux-gendarmes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FA2FFE62-C5E7-4B77-B570-1CFCB2DA7C59/NW_listB/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-pour-echapper-aux-gendarmes-1797950529.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Quentin-Fallavier. Cortège de mariage sur l’A43 : un participant condamné pour avoir slalomé en Audi RS4 pour échapper aux gendarmes</span>
+      <span class="actus-titre">Isère. Cortège de mariage sur l’A43 : un participant condamné pour avoir slalomé en Audi RS4 pour échapper aux gendarmes</span>
       <span class="actus-texte">Samedi 19 décembre, les gendarmes de la brigade motorisée des Abrets-en-Dauphiné se sont réunis en nombre au péage de Saint-Quentin-Fallavier, sur l’A43. C’est là qu’ils constatent constaté la présence…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
@@ -399,6 +418,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/la-folie-paul-seixas-l-alpe-d-huez-en-majeste-la-reine-celia-gery-revivez-l-annee-du-cyclisme" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9B4C217A-B10C-4C97-BAB1-88B2D8F147C6/NW_listB/la-folie-paul-seixas-l-alpe-d-huez-en-majeste-la-reine-celia-gery-revivez-l-annee-du-cyclisme-1797860735.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">En images. La folie Paul Seixas, l'Alpe d'Huez en majesté, la reine Célia Géry... Revivez l'année du cyclisme</span>
+      <span class="actus-texte">Qui oserait dire que les Alpes et ses environs ne sont pas une terre de vélo ? En 2026 encore, quelques-uns des moments les plus forts de la saison se sont joués sur nos routes, dans nos montagnes. L'Alpe…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/trois-blesses-dans-un-accident-de-la-route" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E759F1B3-57B5-46B2-9151-95EF86ED3CC0/NW_listB/trois-blesses-dans-un-accident-de-la-route-1797937309.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -423,44 +461,6 @@ hide:
       <img class="actus-vignette" src="https://symbhi.fr/wp-content/uploads/2026/12/Archives-romanche-RTM-1912.jpg" alt="" data-defaut="/media/sources/symbhi-isere-et-drac.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourg-d’Oisans : un mur ancien conforté pour préserver la digue de la Romanche</span>
       <span class="actus-texte">À Bourg-d’Oisans, sur la rive gauche de la Romanche, un ouvrage discret vient de bénéficier d’une importante opération de confortement. Situé à environ 250 mètres en aval du pont de la RD1091B, cet ancien…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/d-alpages-a-station-pionniere-la-grande-histoire-des-2-alpes-qui-fete-ses-80-ans" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B6466C00-5CD9-4460-97C6-28C5BF449B37/NW_listB/d-alpages-a-station-pionniere-la-grande-histoire-des-2-alpes-qui-fetent-leurs-80-ans-1797780587.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">En images. D'alpages à station pionnière : la grande histoire des 2-Alpes, qui fêtent leurs 80 ans</span>
-      <span class="actus-texte">À Noël 1946, le premier téléski d'un domaine qui ne s'appelle pas encore les 2-Alpes est mis en service. Il acte la naissance d'une station qui ne cessera de s'étendre et d'innover, jusqu'à devenir, 80 ans…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/les-resultats-2022-etaient-inquietants-ceux-de-2026-font-carrement-mal-au-coeur-la-baisse-du-niveau-scolaire-affole-l-industrie-1797869834.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Économie. « Les résultats 2022 étaient inquiétants, ceux de 2026 font carrément mal au cœur » : la baisse du niveau scolaire affole l’industrie</span>
-      <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
