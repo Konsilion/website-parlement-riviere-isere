@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/un-restaurant-partiellement-detruit-par-un-incendie" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/396F56F6-53D3-4B2B-9134-673954D9D80C/NW_listB/un-restaurant-partiellement-detruit-par-un-incendie-1797942441.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un restaurant partiellement détruit par un incendie</span>
+      <span class="actus-texte">Un incendie s'est déclaré peu avant 11 h 30 ce mardi dans le restaurant Le Rival, situé chemin du même nom à Saint-Siméon-de-Bressieux.</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/22/des-beignets-au-sommet" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/909120C5-EA1F-428C-BAA3-0641BE51BBA8/NW_listB/des-beignets-alpins-au-sommet-connaissez-vous-leur-histoire-1797939907.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -304,11 +323,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/les-bdl-patrons-loin-de-polesud" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/le-barometre-du-xv-de-france" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3BE0A4FB-0443-4F44-8978-F29478D0F878/NW_listB/plus-de-2-5-points-par-match-cette-saison-pourquoi-grenoble-brille-a-l-exterieur-avant-d-aller-a-marseille-1797887774.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Plus de 2,5 points par match cette saison : pourquoi Grenoble brille à l'extérieur avant d'aller à Marseille</span>
-      <span class="actus-texte">Après leur récital face à Amiens (11-0), les Brûleurs de loups se déplacent sur la glace des Spartiates de Marseille, ce mardi (20h15). L’occasion de poursuivre leur belle série loin de leurs bases et de…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A45208B-9597-41C9-9899-A899A78A7DE9/NW_listB/retour-perdant-pour-gazzotti-avec-l-ubb-montagne-se-montre-le-barometre-du-xv-de-france-apres-la-12e-journee-de-top-14-1797874917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Top 14. Retour perdant pour Gazzotti avec l'UBB, Montagne se montre... le baromètre du XV de France après la 12e journée de Top 14</span>
+      <span class="actus-texte">À l’occasion de la 12e journée, le sélectionneur du XV de France Fabien Galthié a pu vérifier le principe des vases communicants, avec des retours de blessures pour Julien Marchand ou le Savoyard Marko…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -323,11 +342,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/le-barometre-du-xv-de-france" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/21/les-bdl-patrons-loin-de-polesud" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/1A45208B-9597-41C9-9899-A899A78A7DE9/NW_listB/retour-perdant-pour-gazzotti-avec-l-ubb-montagne-se-montre-le-barometre-du-xv-de-france-apres-la-12e-journee-de-top-14-1797874917.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Top 14. Retour perdant pour Gazzotti avec l'UBB, Montagne se montre... le baromètre du XV de France après la 12e journée de Top 14</span>
-      <span class="actus-texte">À l’occasion de la 12e journée, le sélectionneur du XV de France Fabien Galthié a pu vérifier le principe des vases communicants, avec des retours de blessures pour Julien Marchand ou le Savoyard Marko…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/3BE0A4FB-0443-4F44-8978-F29478D0F878/NW_listB/plus-de-2-5-points-par-match-cette-saison-pourquoi-grenoble-brille-a-l-exterieur-avant-d-aller-a-marseille-1797887774.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Plus de 2,5 points par match cette saison : pourquoi Grenoble brille à l'extérieur avant d'aller à Marseille</span>
+      <span class="actus-texte">Après leur récital face à Amiens (11-0), les Brûleurs de loups se déplacent sur la glace des Spartiates de Marseille, ce mardi (20h15). L’occasion de poursuivre leur belle série loin de leurs bases et de…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B9173FD5-8226-4780-B1D9-6ED5386EA56C/NW_listB/le-garage-les-soupapes-porte-par-des-mecaniciennes-benevoles-ferme-apres-huit-ans-d-activite-1797878602.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Fontaine. Le garage Les Soupapes, porté par des mécaniciennes bénévoles, ferme après huit ans d’activité</span>
       <span class="actus-texte">C’est une expérience originale qui s’achève à Fontaine.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/isere-voiron-les-dernieres-idees-cadeaux-des-libraires" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/622812C7-2D76-4E88-B2CB-DD604DF21E2D/NW_listB/les-dernieres-idees-cadeaux-des-libraires-1797876835.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Les dernières idées cadeaux des libraires</span>
-      <span class="actus-texte">Pour les retardataires ou pour pallier un imprévu dans la préparation des cadeaux, voici la sélection des quatre librairies voironnaises d’ouvrages, livres, bande dessinée, manga ou guide à glisser sous le…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
