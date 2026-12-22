@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22T20:52:38+01:00",
+ "genere_le": "2026-12-22T21:07:39+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 112,
+ "count": 116,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 68
+   "items_total": 72
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -112,7 +112,7 @@
     "PTGE"
    ],
    "items": 0,
-   "items_total": 5
+   "items_total": 9
   },
   {
    "id": "etudes-rapports-ptge-dce-etude-quantitative",
@@ -124,8 +124,8 @@
     "PTGE",
     "DCE Etude quantitative"
    ],
-   "items": 3,
-   "items_total": 5
+   "items": 4,
+   "items_total": 9
   },
   {
    "id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
@@ -138,8 +138,8 @@
     "DCE Etude quantitative",
     "Annexes"
    ],
-   "items": 2,
-   "items_total": 2
+   "items": 6,
+   "items_total": 6
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -2067,8 +2067,8 @@
    "date_ajout": "2026-12-22"
   },
   {
-   "cle": "WHWB7VXC",
-   "titre": "(sans titre)",
+   "cle": "ND84A59H",
+   "titre": "Annexe 1 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
    "type": "report",
    "type_label": "Rapport",
    "type_slug": "rapport",
@@ -2101,8 +2101,110 @@
    "date_ajout": "2026-12-22"
   },
   {
-   "cle": "ND84A59H",
-   "titre": "Annexe_1 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "cle": "WHWB7VXC",
+   "titre": "Annexe 2 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Documents et études fournies au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "TRNSJZS4",
+   "titre": "Annexe 3 Données brutes.pdf",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "Annexe 3 - Données brutes fournies au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "2QIMNCZS",
+   "titre": "Annexe 4 Compte-rendus.pdf",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "Compte rendu des acteurs rencontrés fournis au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "DRHCYYRM",
+   "titre": "Annexe 5 Dispositions particulières",
    "type": "report",
    "type_label": "Rapport",
    "type_slug": "rapport",
@@ -2129,6 +2231,41 @@
     "etudes-rapports"
    ],
    "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "IEQQU4FS",
+   "titre": "Annexes",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
     "etudes-rapports-ptge-dce-etude-quantitative-annexes"
    ],
    "tags": [],
