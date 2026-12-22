@@ -87,7 +87,20 @@
     var derniere = 0;
     function annoncer() {
         var h = hauteur();
-        if (h >= 300 && Math.abs(h - derniere) >= 4) {
+        if (h < 300) {
+            return;
+        }
+        /* Deux raisons d'annoncer :
+           - la hauteur du contenu a change ;
+           - le cadre est plus COURT que son contenu (h > innerHeight), meme a
+             contenu inchange. Ce cas arrive quand un tiers impose une hauteur
+             trop petite a l'iframe : deux onglets qui se renvoient leurs
+             messages (page Actualites, 22/12/2026) ou une page hote qui garde
+             une ancienne valeur. Sans ce rattrapage, l'iframe restait bloque
+             sur la mauvaise hauteur et affichait une barre de defilement
+             interne. La page hote pose hauteur + 8 px, donc innerHeight vaut
+             au moins h : pas de renvoi inutile quand tout est juste. */
+        if (Math.abs(h - derniere) >= 4 || h > window.innerHeight + 1) {
             derniere = h;
             window.parent.postMessage({ type: "ksln-embed-height", height: h }, "*");
         }
