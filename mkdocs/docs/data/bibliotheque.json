@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T17:52:39+01:00",
+ "genere_le": "2026-12-22T18:07:39+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
  "count": 107,
@@ -110,6 +110,19 @@
    "chemin": [
     "Etudes & Rapports",
     "PTGE"
+   ],
+   "items": 0,
+   "items_total": 0
+  },
+  {
+   "id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "nom": "DCE Etude quantitative",
+   "parent": "etudes-rapports-ptge",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
    ],
    "items": 0,
    "items_total": 0
