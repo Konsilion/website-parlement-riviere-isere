@@ -141,33 +141,28 @@
     }
 
     /* Pagination des cartes : même mécanique que les grilles Konnect
-       (médiathèque), 12 cartes par page pour tous les visiteurs. Depuis le
-       13/12/2026 (demande CEO) DEUX barres, une au-dessus de la grille
-       (#actus-pagination-top) et une en dessous (#actus-pagination) : le JS
-       rend les deux avec le même contenu. Une page sans barre du haut reste
-       valide (le tableau `navs` filtre les absentes). */
-    var navHaut = app.querySelector("#actus-pagination-top");
+       (médiathèque), 6 cartes par page pour tous les visiteurs. DEUX barres,
+       une dans la barre de filtres (#actus-pagination-top) et une sous la
+       grille (#actus-pagination) : le socle (KslnGrille.pagination.barres)
+       rend le même HTML dans les deux avec un seul code. Une page sans barre
+       du haut reste valide. */
+    var G = window.KslnGrille;
+    var navHaut = app.querySelector(".ksln-pagination--haut")
+        || app.querySelector("#actus-pagination-top");
     var navBas = app.querySelector("#actus-pagination");
-    var paginationActive = !!navBas;
+    var paginationActive = !!(navBas || navHaut);
     var pageCourante = 0;
     var PAR_PAGE = 6;
 
-    /* Pagination du haut rangée dans la barre de filtres, entre le menu
-       « Affichage » et le compteur des résultats (demande CEO 22/12/2026).
-       On déplace le NŒUD, jamais de copie (même principe que le bouton RSS
-       rangé par embed.js) : le gabarit du générateur reste intact, donc aucun
-       verrou de cron à prendre. Le compteur porte margin-left: auto, la
-       pagination se cale donc juste après « Affichage » et le compteur
-       reste à droite, suivi du bouton RSS. */
+    /* Pagination du haut rangée dans la barre de filtres, juste avant le
+       compteur des résultats (demande CEO 22/12/2026). Le socle déplace le
+       NŒUD, jamais de copie : le gabarit du générateur reste intact, donc
+       aucun verrou de cron à prendre. Le compteur porte margin-left: auto, la
+       pagination se cale donc juste après « Affichage » et le compteur reste
+       à droite, suivi du bouton RSS. */
     var barreFiltres = app.querySelector(".actus-bar");
-    if (navHaut && barreFiltres && !barreFiltres.contains(navHaut)) {
-        var compteurBarre = barreFiltres.querySelector(".actus-compteur");
-        if (compteurBarre) {
-            compteurBarre.parentNode.insertBefore(navHaut, compteurBarre);
-        } else {
-            barreFiltres.appendChild(navHaut);
-        }
-    }
+    G.pagination.ranger(navHaut, barreFiltres,
+        barreFiltres ? barreFiltres.querySelector(".actus-compteur") : null);
 
     var cases = Array.prototype.slice.call(menu.querySelectorAll('input[type="checkbox"]'));
 
@@ -697,73 +692,19 @@
         window.KslnGrille.remonter(ancre);
     }
 
-    /* --- Pagination (calque de la mécanique des grilles Konnect) --- */
+    /* --- Pagination (socle mutualisé : KslnGrille.pagination) ---
+       Le HTML, le branchement du clic et le rendu des deux barres vivent
+       dans grille.js. Cette page ne garde que ce qui lui est propre : la
+       page courante et le retour dans la barre de filtres. */
+    var rendreBarres = G.pagination.barres([navHaut, navBas], {
+        page: function () { return pageCourante; },
+        aller: function (n) { pageCourante = n; filtre(); },
+        remonter: remonterEnHaut
+    });
+
     function rendrePagination(totalPages) {
         if (!paginationActive) { return; }
-        var navs = [navHaut, navBas].filter(function (nav) { return !!nav; });
-        if (totalPages <= 1) {
-            navs.forEach(function (nav) { nav.innerHTML = ""; });
-            return;
-        }
-
-        var html = '<button type="button" class="actus-page-btn" data-page="prev"'
-            + (pageCourante === 0 ? " disabled" : "")
-            + ' aria-label="Page précédente">‹</button>';
-
-        /* Tous les numéros jusqu'à 6 pages, sinon une fenêtre
-           [première, dernière, courante ± 1] avec des « … ». */
-        if (totalPages <= 6) {
-            for (var i = 0; i < totalPages; i += 1) {
-                html += '<button type="button" class="actus-page-num'
-                    + (i === pageCourante ? " active" : "") + '" data-page="'
-                    + i + '">' + (i + 1) + "</button>";
-            }
-        } else {
-            var gardees = {};
-            [0, totalPages - 1, pageCourante, pageCourante - 1, pageCourante + 1]
-                .forEach(function (p) {
-                    if (p >= 0 && p < totalPages) { gardees[p] = true; }
-                });
-            var dernier = -1;
-            for (var j = 0; j < totalPages; j += 1) {
-                if (gardees[j]) {
-                    html += '<button type="button" class="actus-page-num'
-                        + (j === pageCourante ? " active" : "") + '" data-page="'
-                        + j + '">' + (j + 1) + "</button>";
-                    dernier = j;
-                } else if (dernier !== -2) {
-                    html += '<span class="actus-page-ellipse">…</span>';
-                    dernier = -2;
-                }
-            }
-        }
-
-        html += '<button type="button" class="actus-page-btn" data-page="next"'
-            + (pageCourante >= totalPages - 1 ? " disabled" : "")
-            + ' aria-label="Page suivante">›</button>';
-
-        navs.forEach(function (nav) {
-            nav.innerHTML = html;
-            Array.prototype.forEach.call(
-                nav.querySelectorAll("button[data-page]"),
-                function (boutonPage) {
-                    boutonPage.addEventListener("click", function () {
-                        var cible = boutonPage.getAttribute("data-page");
-                        var avant = pageCourante;
-                        if (cible === "prev") {
-                            pageCourante = Math.max(0, pageCourante - 1);
-                        } else if (cible === "next") {
-                            pageCourante = pageCourante + 1;
-                        } else {
-                            pageCourante = parseInt(cible, 10) || 0;
-                        }
-                        if (pageCourante !== avant) {
-                            filtre();
-                            remonterEnHaut();
-                        }
-                    });
-                });
-        });
+        rendreBarres(pageCourante, totalPages);
     }
 
     /* Tout changement de filtre ramène à la première page (comme dans les

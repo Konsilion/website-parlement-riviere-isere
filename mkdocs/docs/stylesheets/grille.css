@@ -646,14 +646,24 @@
 
 /* --- Pagination des cartes (calque des grilles Konnect) ----------
    Même mécanique et même dessin que la médiathèque : barre ‹ numéros ›
-   sous la grille, 6 cartes par page. */
+   sous la grille, 6 cartes par page. Le bloc est INSÉCABLE (demande CEO
+   22/12/2026) : tous ses boutons restent sur une seule ligne et aucun
+   bouton ne se coupe à l'intérieur. Quand la barre de filtres manque de
+   place, le bloc entier passe à la ligne (il est un seul élément flex). */
 .actus-pagination {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
     gap: 0.35rem;
     margin-top: 1.5rem;
+}
+
+
+/* Un bloc de pagination ne rétrécit ni ne grossit : c'est lui qui passe à
+   la ligne dans la barre, pas ses boutons qui s'écrasent. */
+.actus-pagination > * {
+    flex: 0 0 auto;
 }
 
 
@@ -662,13 +672,14 @@
 }
 
 
-/* Pagination du haut : elle vit DANS la barre de filtres, entre le menu
-   « Affichage » et le compteur des résultats (demande CEO 22/12/2026,
-   déplacement fait par actualites.js). Ce n'est plus une barre à elle seule :
+/* Pagination du haut : elle vit DANS la barre de filtres, juste avant le
+   compteur des résultats (déplacement du NŒUD fait par
+   KslnGrille.pagination.ranger). Ce n'est plus une barre à elle seule :
    marges nulles, et la hauteur des pilules est prise (align-self: stretch de
    la barre jusqu'aux boutons) pour que les bords haut et bas tombent sur
-   ceux de « Sources », « Date », « Affichage » et du rond RSS. */
-.actus-pagination#actus-pagination-top {
+   ceux de « Sources », « Date », « Affichage » et du rond RSS. UNE classe
+   unique, jamais un identifiant : les cinq applications la portent. */
+.ksln-pagination--haut {
     margin: 0;
     justify-content: flex-start;
     gap: 0.3rem;
@@ -677,7 +688,7 @@
 }
 
 
-.actus-pagination#actus-pagination-top .actus-page-ellipse {
+.ksln-pagination--haut .actus-page-ellipse {
     align-self: center;
 }
 
@@ -690,6 +701,7 @@
     font-family: inherit;
     font-size: 0.85rem;
     line-height: 1.2;
+    white-space: nowrap;
     color: var(--actus-titre);
     background: transparent;
     border: 1px solid var(--actus-bord);
@@ -743,6 +755,49 @@
 
     .actus-compteur {
         margin-left: 0 !important;
+    }
+
+    /* Écran étroit : la rangée entière doit tenir dans la largeur, même
+       dans sa forme longue (‹ 1 … 5 6 7 … 12 ›). On réduit la hauteur et la
+       largeur des boutons, jamais le nombre de boutons : rien n'est caché
+       et rien n'est demandé au visiteur. */
+    .actus-pagination {
+        gap: 0.2rem;
+    }
+
+    .actus-page-btn,
+    .actus-page-num {
+        min-width: 1.55rem;
+        padding: 0.15rem 0.32rem;
+        font-size: 0.75rem;
+    }
+
+    .actus-page-ellipse {
+        padding: 0 0.05rem;
+        font-size: 0.75rem;
+    }
+}
+
+
+/* Très petits écrans (320 px) : second cran de réduction pour que les neuf
+   éléments d'une pagination longue tiennent sur une seule ligne. */
+@media screen and (max-width: 380px) {
+
+    .actus-pagination {
+        gap: 0.14rem;
+    }
+
+    .actus-page-btn,
+    .actus-page-num {
+        min-width: 1.6rem;
+        padding: 0.1rem 0.28rem;
+        font-size: 0.7rem;
+        border-radius: 3px;
+    }
+
+    .actus-page-ellipse {
+        padding: 0;
+        font-size: 0.7rem;
     }
 }
 

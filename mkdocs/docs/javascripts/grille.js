@@ -516,6 +516,38 @@
         return html;
     }
 
+    /* Paire de barres : le même HTML dans N navs (celle du haut dans la
+       barre de filtres, celle du bas sous la grille). Le clic n'est branché
+       qu'UNE fois par nav. Une nav absente est ignorée : une page qui n'a
+       qu'une barre continue de marcher. Renvoie la fonction de rendu
+       rendre(page, totalPages). */
+    function barresPagination(navs, options) {
+        var liste = (navs || []).filter(function (nav) { return !!nav; });
+        liste.forEach(function (nav) { brancherPagination(nav, options); });
+        return function rendre(page, totalPages) {
+            var html = htmlPagination(page, totalPages);
+            liste.forEach(function (nav) { nav.innerHTML = html; });
+        };
+    }
+
+    /* Range la pagination du haut DANS la barre de filtres, juste avant
+       l'ancrage (le compteur). On déplace le NŒUD, jamais de copie : même
+       principe que le bouton RSS rangé par embed.js. Ne fait rien si la nav
+       ou la barre manque, ou si la nav est déjà dans la barre (un second
+       appel est donc sans effet). L'ancrage est passé en paramètre parce que
+       Bibliothèque Plus nomme son compteur #biblio-plus-compteur. Sans
+       ancrage, la nav se pose en fin de barre. */
+    function rangerPaginationHaut(nav, barre, ancrage) {
+        if (!nav || !barre) { return false; }
+        if (barre.contains(nav)) { return false; }
+        if (ancrage && ancrage.parentNode) {
+            ancrage.parentNode.insertBefore(nav, ancrage);
+        } else {
+            barre.appendChild(nav);
+        }
+        return true;
+    }
+
     /* options : { page: fn -> n, aller: fn(n), remonter: fn() } */
     function brancherPagination(nav, options) {
         if (!nav) { return; }
@@ -569,7 +601,12 @@
         menus: menus, decrire: decrire,
         boutonsEtat: boutonsEtat, etats: etats,
         profil: profil,
-        pagination: { html: htmlPagination, brancher: brancherPagination },
+        pagination: {
+            html: htmlPagination,
+            brancher: brancherPagination,
+            barres: barresPagination,
+            ranger: rangerPaginationHaut
+        },
         remonter: remonter
     };
 })();
