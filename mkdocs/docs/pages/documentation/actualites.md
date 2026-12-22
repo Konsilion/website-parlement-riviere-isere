@@ -76,6 +76,44 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797956327.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les Abrets-en-Dauphiné. Une crèche de Noël à découvrir exceptionnellement à la ferme aux Mille Lumières</span>
+      <span class="actus-texte">Certes, Jean-Claude Guerguy a mis fin, cette année, à l’accueil du public durant la période hivernale dans sa ferme aux Mille Lumières, située aux Abrets-en-Dauphiné.</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBEA9C79-FB89-431E-AC93-B00879121F9E/NW_listB/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante-qui-regrouperait-une-cinquantaine-de-praticiens-1797956344.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Le siège social de King Jouet bientôt transformé en pôle santé qui regrouperait une cinquantaine de praticiens</span>
+      <span class="actus-texte">Installé depuis 1981 sur la zone des Blanchisseries, le siège social de King Jouet va déménager d’ici quelques mois en centre-ville, à proximité de la gare de Voiron. Le bâtiment, devenu trop exigu pour…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-vizille-bois-de-cornage-un-projet-ideal-mais-des-inquietudes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/194DEA3F-67D7-4DB4-AFA4-B6E8600EEA04/NW_listB/bois-de-cornage-un-projet-ideal-mais-des-inquietudes-1797955892.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -361,6 +399,25 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/isere-le-gresivaudan-quand-les-stations-de-belledonne-retiennent-la-nuit" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/8D7015CB-9610-4681-8822-370C11D49E72/NW_listB/quand-les-stations-de-belledonne-retiennent-la-nuit-1797946495.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Le Grésivaudan. Quand les stations de Belledonne retiennent la nuit</span>
+      <span class="actus-texte">Skier la nuit, ce n’est pas une nouveauté. Mais les stations de Belledonne surfent cet hiver encore sur cette tendance qui a ses adeptes. À la faveur de projecteurs ou d’un ciel étoilé, le ski, la…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20F2B51A-0E05-4C23-8328-1185BC2C67B5/NW_listB/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes-1797944204.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -380,68 +437,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/21/son-sac-dans-emily-in-paris-un-an-apres-un-engouement-surrealiste-et-dingue" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/22/avalanches-sur-les-domaines-skiables-toujours-autant-de-risques-voire-plus" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/2A57E009-F9C0-40D7-84E3-0A98BE330229/NW_listB/son-sac-etait-passe-dans-emily-in-paris-la-serie-a-donne-un-nouvel-elan-a-ma-marque-1797916287.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Son sac était passé dans Emily in Paris : « La série a donné un nouvel élan à ma marque »</span>
-      <span class="actus-texte">Alors que la dernière saison de Emily in Paris sort sur Netflix le 24 décembre, nous sommes retournés voir Bérangère, créatrice de sacs à main dans le Trièves. L’un de ses modèles était apparu dans la…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/un-restaurant-partiellement-detruit-par-un-incendie" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5111CBC6-2B52-40F4-9939-20FEEFD15382/NW_listB/un-restaurant-partiellement-detruit-par-un-incendie-1797943160.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Un restaurant partiellement détruit par un incendie</span>
-      <span class="actus-texte">Un incendie s'est déclaré peu avant 11 h 30 ce mardi dans le restaurant Le Rival, situé chemin du même nom à Saint-Siméon-de-Bressieux.</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/22/des-beignets-au-sommet" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/909120C5-EA1F-428C-BAA3-0641BE51BBA8/NW_listB/des-beignets-alpins-au-sommet-connaissez-vous-leur-histoire-1797939907.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">On en fait tout un plat. Des beignets alpins au sommet : connaissez-vous leur histoire ?</span>
-      <span class="actus-texte">Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez leurs secrets avec, aujourd’hui, les beignets alpins racontés par l’historien Loïc Bienassis et illustrés par la…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/trois-blesses-dans-un-accident-de-la-route" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E759F1B3-57B5-46B2-9151-95EF86ED3CC0/NW_listB/trois-blesses-dans-un-accident-de-la-route-1797937309.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Trois blessés dans un accident de la route</span>
-      <span class="actus-texte">Un accident impliquant deux véhicules légers s’est produit, mardi 22 décembre vers 10 heures, à Primarette sur la D 538 au niveau du croisement avec la D85 qui mène au centre-ville.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6218EF5-B573-4D56-9721-F3249194E22C/NW_listB/avalanches-sur-les-domaines-skiables-toujours-autant-de-risques-voire-plus-1797943282.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Montagne. Avalanches sur les domaines skiables : « Toujours autant de risques voire plus »</span>
+      <span class="actus-texte">On appelle cela un phénomène de reptation.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
