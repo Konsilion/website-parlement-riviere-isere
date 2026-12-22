@@ -19,6 +19,7 @@ hide:
       </button>
       <div class="actus-dd-menu" id="collectifs-dd-carnets-menu" hidden></div>
     </div>
+    <nav id="collectifs-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination de l'annuaire, haut de page"></nav>
     <p class="actus-compteur"><span class="collectifs-compteur-nb">—</span> <span class="collectifs-compteur-mot">fiches</span></p>
   </div>
 

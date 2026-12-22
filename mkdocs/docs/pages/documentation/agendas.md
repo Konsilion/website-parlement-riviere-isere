@@ -41,6 +41,7 @@ hide:
         <label class="actus-dd-opt"><input type="radio" name="agendas-vue" value="grille"><span>Agenda grille</span></label>
       </div>
     </div>
+    <nav id="agendas-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des agendas, haut de page"></nav>
     <p class="actus-compteur"><span class="agendas-compteur-nb">—</span> <span class="agendas-compteur-mot">événements à venir</span></p>
   </div>
 

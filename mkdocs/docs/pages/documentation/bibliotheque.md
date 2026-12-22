@@ -46,6 +46,7 @@ hide:
         <label class="actus-dd-opt actus-masque--afficher" hidden><input type="checkbox" class="actus-afficher-masquees"><span>Afficher les masquées</span></label>
       </div>
     </div>
+    <nav id="biblio-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des documents, haut de page"></nav>
     <p class="actus-compteur"><span class="biblio-compteur-nb">—</span> <span class="biblio-compteur-mot">documents</span><span class="actus-compteur-non-lus" hidden> · <span class="biblio-non-lus-nb">0</span> <span class="biblio-non-lus-mot">non lus</span></span></p>
   </div>
 
@@ -111,6 +112,7 @@ hide:
           <div class="biblio-plus-champ">
             <input type="search" id="biblio-plus-recherche" class="biblio-plus-recherche" placeholder="Rechercher un titre, un auteur..." autocomplete="off" aria-label="Rechercher un item">
           </div>
+          <nav id="biblio-plus-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des items, haut de page"></nav>
           <p id="biblio-plus-compteur" class="actus-compteur">0 items</p>
         </div>
         <div id="biblio-plus-items" class="actus-grid biblio-plus-items" aria-live="polite"></div>

@@ -208,6 +208,9 @@
     var grille = app ? app.querySelector("#biblio-grille") : null;
     var videEl = app ? app.querySelector(".biblio-vide") : null;
     var pagination = app ? app.querySelector("#biblio-pagination") : null;
+    /* Rendu des deux barres de pagination publiques, construit une seule fois
+       au démarrage par le socle KslnGrille.pagination.barres. */
+    var rendreBarresPubliques = null;
     var recherchePublique = app ? app.querySelector("#biblio-recherche") : null;
     var compteurNb = app ? app.querySelector(".biblio-compteur-nb") : null;
     var compteurMot = app ? app.querySelector(".biblio-compteur-mot") : null;
@@ -251,6 +254,13 @@
     var itemsEl = $("biblio-plus-items");
     var itemsVideEl = $("biblio-plus-items-vide");
     var paginationEl = $("biblio-plus-pagination");
+    /* Rendu des deux barres de pagination de la Bibliothèque Plus, construit
+       une seule fois au démarrage par le socle KslnGrille.pagination.barres. */
+    var rendreBarresPlus = null;
+    /* Dernier chargement lancé par un clic de pagination : on remonte quand il
+       est fini, sinon la ligne « Chargement... » décale la barre des items et
+       la cible de défilement est mesurée trop bas. */
+    var dernierChargementPlus = null;
     var detailEl = $("biblio-plus-detail");
     var creationEl = $("biblio-plus-creation");
     var activiteEl = $("biblio-plus-activite");
@@ -825,10 +835,11 @@
         }
     }
 
+    /* Le socle écrit le même HTML dans la barre du haut et dans celle du bas.
+       Si les deux navs manquent, la fonction de rendu reste sans effet. */
     function rendrePaginationPublique(totalPages) {
-        if (!pagination) { return; }
-        vider(pagination);
-        pagination.appendChild(fragment(G.pagination.html(etat.pageCourante, totalPages)));
+        if (!rendreBarresPubliques) { return; }
+        rendreBarresPubliques(etat.pageCourante, totalPages);
     }
 
     function changerFiltre() {
@@ -1105,11 +1116,23 @@
                 changerFiltre(); }, 150); });
         }
 
-        if (pagination) {
-            G.pagination.brancher(pagination, { page: function () { return etat.pageCourante; },
-                aller: function (n) { etat.pageCourante = n; rendre(); }, remonter: function () {
-                G.remonter(app.querySelector(".actus-bar") || app); } });
-        }
+        /* Pagination du haut rangée dans la barre de filtres, juste avant le
+           compteur. Le socle déplace le NŒUD, jamais de copie. */
+        var navHaut = app.querySelector("#biblio-pagination-haut");
+        var barrePublique = app.querySelector(".actus-bar");
+        var compteur = app.querySelector(".actus-compteur");
+        G.pagination.ranger(navHaut, barrePublique, compteur);
+
+        /* La paire est créée une seule fois : le clic est branché une fois par
+           nav et le même HTML est écrit dans les deux barres. Le changement de
+           page reste ici, dans la vue publique. */
+        rendreBarresPubliques = G.pagination.barres([navHaut, pagination], {
+            page: function () { return etat.pageCourante; },
+            aller: function (n) { etat.pageCourante = n; rendre(); },
+            remonter: function () {
+                G.remonter(app.querySelector(".actus-bar") || app);
+            }
+        });
 
         if (!urlDonnees) { echecPublique(); return; }
         window.fetch(urlDonnees.href).then(function (reponse) { if (!reponse.ok) { throw new
@@ -1534,13 +1557,14 @@
     }
 
     /* Pagination : même barre numérotée que les autres applications
-       mkdocs (grille.css + KslnGrille.pagination dans grille.js). */
+       mkdocs (grille.css + KslnGrille.pagination dans grille.js). La
+       pagination reste côté serveur : etat.start et PAR_PAGE commandent
+       l'appel chargerItems. */
     function majPagination() {
-        if (!paginationEl || !G) { return; }
+        if (!rendreBarresPlus) { return; }
         var totalPages = Math.max(1, Math.ceil(etat.total / PAR_PAGE));
         var page = Math.min(totalPages - 1, Math.floor(etat.start / PAR_PAGE));
-        vider(paginationEl);
-        paginationEl.appendChild(fragment(G.pagination.html(page, totalPages)));
+        rendreBarresPlus(page, totalPages);
     }
 
     /* --- Éditeur de créateurs -------------------------------------- */
@@ -2583,10 +2607,34 @@
         if (ongletBiblio) { ongletBiblio.addEventListener("click", afficherVueBiblio); }
         if (ongletActivite) { ongletActivite.addEventListener("click", afficherActivite); }
 
-        if (paginationEl && G) {
-            G.pagination.brancher(paginationEl, { page: function () { return Math.floor(etat.start /
-                PAR_PAGE); }, aller: function (numero) { etat.start = Math.max(0, numero *
-                PAR_PAGE); chargerItems(); } });
+        if (G) {
+            /* Le socle range la nav du haut dans la barre des items, entre le
+               champ de recherche et le compteur, sans jamais la copier. */
+            var paginationElHaut = $("biblio-plus-pagination-haut");
+            var barreItems = appPlus.querySelector(".biblio-plus-barre-items");
+            var compteurPlus = document.getElementById("biblio-plus-compteur");
+            G.pagination.ranger(paginationElHaut, barreItems, compteurPlus);
+
+            /* Même paire de barres que la vue publique. La pagination reste
+               serveur : chaque clic déplace etat.start puis recharge les items. */
+            rendreBarresPlus = G.pagination.barres([paginationElHaut, paginationEl], {
+                page: function () { return Math.floor(etat.start / PAR_PAGE); },
+                aller: function (numero) {
+                    etat.start = Math.max(0, numero * PAR_PAGE);
+                    dernierChargementPlus = chargerItems();
+                },
+                remonter: function () {
+                    /* Après le chargement, pas pendant : voir
+                       dernierChargementPlus. Sans promesse, on remonte tout
+                       de suite comme les autres applications. */
+                    var barre = appPlus.querySelector(".biblio-plus-barre-items") || appPlus;
+                    if (dernierChargementPlus && dernierChargementPlus.then) {
+                        dernierChargementPlus.then(function () { G.remonter(barre); });
+                    } else {
+                        G.remonter(barre);
+                    }
+                }
+            });
         }
         if (rechercheEl) {
             rechercheEl.addEventListener("input", function () {
