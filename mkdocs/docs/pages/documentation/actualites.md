@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20F2B51A-0E05-4C23-8328-1185BC2C67B5/NW_listB/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes-1797944204.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Montagne . Avalanches : avec le changement climatique, « on a de moins en moins de certitudes »</span>
+      <span class="actus-texte">Loin d’être des souvenirs du passé, les dangers de coulées se transforment. Vent, fluctuations de la limite pluie-neige et redoux modifient l’ampleur, la nature et la temporalité des avalanches.</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/22/avalanches-sur-les-domaines-skiables-toujours-autant-de-risques-voire-plus" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D6218EF5-B573-4D56-9721-F3249194E22C/NW_listB/avalanches-sur-les-domaines-skiables-toujours-autant-de-risques-voire-plus-1797943282.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -442,25 +461,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/646EA649-B11B-4A22-A2C1-78BF3187BF66/NW_listB/saint-marcellin-sept-blesses-legers-apres-une-collision-frontale-entre-deux-voitures-1797890325.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Saint-Marcellin : sept blessés légers après une collision frontale entre deux voitures</span>
       <span class="actus-texte">Les sapeurs-pompiers sont intervenus ce lundi 21 décembre, peu après 21 heures, avenue de Romans (RD 1092) sur la commune de Saint-Marcellin où deux voitures venaient de se percuter à la hauteur du numéro…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/21/isere-saint-quentin-fallavier-six-moutons-de-soay-accueillis-en-ecopaturage-au-parc-d-activites" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FDBB30FB-9874-40E5-B547-26F59091966B/NW_listB/six-moutons-de-soay-accueillis-en-ecopaturage-au-parc-d-activites-1797879310.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Saint-Quentin-Fallavier. Six moutons de Soay accueillis en écopâturage au parc d’activités</span>
-      <span class="actus-texte">Nés de brebis récupérées par la SPA, six jeunes moutons de Soay, de l’association Naturama, ont été installés dans un espace de verdure au sein du parc d’activités de Chesnes, à hauteur des sites de Weg et…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
@@ -1235,11 +1235,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
@@ -1254,11 +1254,11 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
     <div class="actus-etats">
