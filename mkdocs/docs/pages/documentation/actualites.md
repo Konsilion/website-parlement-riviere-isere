@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/convoque-devant-le-gendarme-financier-le-fcg-se-defend" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0C33FC7-F967-4DF2-8189-F9270CF900F1/NW_listB/convoque-devant-le-gendarme-financier-le-fcg-se-defend-1797949175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Convoqué devant le gendarme financier, le FCG se défend</span>
+      <span class="actus-texte">Pendant la pause hivernale, les choses s’animent encore dans les coulisses du FCG. Le club de rugby grenoblois a été entendu par l’Agence de régulation du rugby (A2R) en ce qui concerne la sincérité du…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sante/2026/12/22/les-urgences-de-pont-de-beauvoisin-fermees-vendredi-et-samedi-en-journee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/15A72BA1-8A6E-4768-82CF-6B4B87ED4822/NW_listB/les-urgences-de-pont-de-beauvoisin-fermees-vendredi-et-samedi-en-journee-1797948486.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -249,7 +268,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/actualite/2026/12/22/kit-de-survie-obligatoire-en-hors-pistes-secours-payant-ce-rapport-sur-le-risque-avalanche-qui-interpelle" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D625581-F83A-44B6-A231-1EC3019B2920/NW_listB/kit-de-survie-obligatoire-en-hors-pistes-secours-payant-ce-rapport-sur-le-risque-avalanche-qui-interpelle-1797942504.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/0D625581-F83A-44B6-A231-1EC3019B2920/NW_listB/kit-de-survie-obligatoire-en-hors-pistes-secours-payant-ce-rapport-sur-le-risque-avalanche-qui-interpelle-1797942505.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Montagne. Kit de survie obligatoire en hors-pistes, secours payant... : ce rapport sur le risque avalanche qui interpelle</span>
       <span class="actus-texte">Le document s’intitule “Mission d’expertise conjointe sur le risque d’avalanche pour améliorer la prévention et renforcer la sécurité des personnes”.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
@@ -385,25 +404,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D27600CD-A81F-433A-ABCC-E7ECCD6D99EF/NW_listB/fin-de-cavale-a-voiron-pour-un-evade-d-un-centre-de-semi-liberte-d-alsace-1797935025.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Fin de cavale à Voiron pour un évadé d’un centre de semi-liberté d’Alsace</span>
       <span class="actus-texte">L’homme, en fuite depuis janvier 2026, avait été condamné pour des violences commises sur sa compagne. C’est elle qui a donné l’alerte après avoir reçu des messages de sa part. Il a été interpellé lundi…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/un-petit-ralentissement-des-standards-maintenus-et-un-devoir-d-exigence-le-fcg-s-en-est-quand-meme-bien-sorti-au-3e-bloc" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C33ECE3A-21B4-4196-BDF2-126B59DEB772/NW_listB/un-petit-ralentissement-des-standards-maintenus-et-un-devoir-d-exigence-le-fcg-s-en-est-quand-meme-bien-sorti-au-3e-bloc-1797804402.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Un petit ralentissement, des standards maintenus et un devoir d’exigence : le FCG s’en est quand même bien sorti au 3e bloc</span>
-      <span class="actus-texte">En difficulté au mois de décembre, mais toujours sur un bon rythme, le FC Grenoble a préservé lors du 3e bloc sa 3e place. Avec des fondamentaux plutôt solides et des axes de progression identifiés, le XV…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
