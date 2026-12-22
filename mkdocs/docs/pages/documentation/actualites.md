@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/la-baisse-des-resultats-scolaires-inquiete-l-industrie" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/5EB1F01A-59F1-4D3F-91B0-27642F0261D9/NW_listB/sans-maths-il-ne-reste-rien-la-baisse-des-resultats-scolaires-inquiete-l-industrie-1797869834.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Économie. « Sans maths, il ne reste rien » : la baisse des résultats scolaires inquiète l’industrie</span>
+      <span class="actus-texte">La réindustrialisation ou le maintien de l’existant demande des compétences. Or, les résultats des élèves français révélés tous les six ans par le Pisa inquiètent l’enseignement supérieur et l’industrie en…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/isere-on-cherche-des-endroits-ou-on-peut-se-faire-plaisir-sans-exploser-le-budget-les-buffets-a-volonte-la-formule-qui-seduit" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/543D326B-5AA9-4A51-B7AE-B8739F83AA23/NW_listB/on-cherche-des-endroits-ou-on-peut-se-faire-plaisir-sans-exploser-le-budget-les-buffets-a-volonte-la-formule-qui-seduit-1797869673.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -366,25 +385,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B0AF8960-97BC-4810-9E10-E5A05A616218/NW_listB/le-trafic-des-lignes-ter-lyon-grenoble-et-lyon-chambery-perturbe-dans-les-deux-sens-1797873856.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">SNCF. Le trafic des lignes TER Lyon-Grenoble et Lyon-Chambéry perturbé dans les deux sens</span>
       <span class="actus-texte">Les voyageurs des lignes TER Lyon-Grenoble et Lyon-Chambéry doivent prendre leur mal en patience.</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/21/l-ancienne-friche-industrielle-va-laisser-place-a-161-logements" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E43307B0-BEE1-41AD-8161-2CE16B1F5C3D/NW_listB/l-ancienne-friche-industrielle-de-tignieu-jameyzieu-va-laisser-place-a-161-logements-1797874217.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. L’ancienne friche industrielle de Tignieu-Jameyzieu va laisser place à 161 logements</span>
-      <span class="actus-texte">Un projet immobilier va rythmer les trois prochaines années à Tignieu-Jameyzieu. Appartements et maisons doivent sortir de terre en lieu et place de l’ancienne manufacture de tissage, dont les bâtiments…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
