@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-19T01:22:38+01:00",
+ "genere_le": "2026-12-22T17:52:39+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
  "count": 107,
@@ -101,6 +101,18 @@
    ],
    "items": 6,
    "items_total": 6
+  },
+  {
+   "id": "etudes-rapports-ptge",
+   "nom": "PTGE",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE"
+   ],
+   "items": 0,
+   "items_total": 0
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
