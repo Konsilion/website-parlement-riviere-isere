@@ -79,7 +79,7 @@ extra_css:
   - personnel.css?v=20261221a
   - stylesheets/grille.css?v=20261222c
   - stylesheets/actualites.css?v=20261216g
-  - stylesheets/bibliotheque.css?v=20261221b
+  - stylesheets/bibliotheque.css?v=20261222d
   - stylesheets/collectifs.css?v=20261216e
   - stylesheets/agendas.css?v=20261216i
 
@@ -87,7 +87,7 @@ extra_javascript:
   - javascripts/grille.js?v=20261222c
   - javascripts/actualites.js?v=20261222c
   - javascripts/actus-accueil.js?v=20261216e
-  - javascripts/bibliotheque.js?v=20261222d
+  - javascripts/bibliotheque.js?v=20261222e
   - javascripts/collectifs.js?v=20261222c
   - javascripts/agendas.js?v=20261222c
   - javascripts/embed.js?v=20261222a

@@ -67,7 +67,12 @@ hide:
 
 <div id="biblio-plus-app" class="actus biblio-plus" hidden>
   <div id="biblio-plus-erreur" class="biblio-plus-erreur" role="alert" hidden></div>
-  <div id="biblio-plus-chargement" class="biblio-plus-chargement" role="status" aria-live="polite" hidden>Chargement...</div>
+  <div id="biblio-plus-chargement" class="biblio-plus-chargement" role="status" aria-live="polite" hidden>
+    <div class="biblio-plus-chargement-boite ksln-popup">
+      <span class="biblio-plus-rond" aria-hidden="true"></span>
+      <span>Chargement...</span>
+    </div>
+  </div>
 
   <section id="biblio-plus-tableau-de-bord" hidden>
     <div class="actus-bar biblio-plus-barre">

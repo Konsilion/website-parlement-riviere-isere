@@ -1224,14 +1224,68 @@
         erreurEl.hidden = true;
     }
 
+    /* Le pop-up n'apparaît qu'au-delà d'un court délai et s'efface avec une
+       petite grâce : les appels qui s'enchaînent au démarrage donnent un
+       seul voile au lieu d'un clignotement à chaque requête. */
+    var DELAI_CHARGEMENT = 150;
+    var GRACE_CHARGEMENT = 240;
+    var minuteurChargement = null;
+    var masquageChargement = null;
+
+    /* Mode embarqué (iframe WordPress à hauteur automatique) : position:fixed
+       se rapporte à l'iframe entière, qui a la hauteur du contenu. Le pop-up
+       est donc calé dans la partie visible : sur la fiche ouverte s'il y en a
+       une, sinon sous la barre de l'application (remonter y place le visiteur
+       au changement de page). */
+    function positionnerChargement() {
+        if (!chargementEl) { return; }
+        if (!document.body.classList.contains("ksln-embed")) {
+            chargementEl.style.alignItems = "";
+            chargementEl.style.paddingTop = "";
+            return;
+        }
+        var haut = 0;
+        if (detailEl && !detailEl.hidden) {
+            haut = (parseFloat(detailEl.style.top) || 0) + 90;
+        } else {
+            var ancre = appPlus ? appPlus.querySelector(".biblio-plus-barre") : null;
+            var noeud = ancre || appPlus;
+            if (noeud) { haut = noeud.getBoundingClientRect().top + window.pageYOffset; }
+            haut += 150;
+        }
+        chargementEl.style.alignItems = "flex-start";
+        chargementEl.style.paddingTop = Math.max(0, Math.round(haut)) + "px";
+    }
+
     function chargementDebut() {
         etat.chargements += 1;
-        montrer(chargementEl, true);
+        if (masquageChargement) {
+            window.clearTimeout(masquageChargement);
+            masquageChargement = null;
+        }
+        if (minuteurChargement) { return; }
+        if (chargementEl && !chargementEl.hidden) { return; }
+        minuteurChargement = window.setTimeout(function () {
+            minuteurChargement = null;
+            if (etat.chargements === 0) { return; }
+            positionnerChargement();
+            montrer(chargementEl, true);
+        }, DELAI_CHARGEMENT);
     }
 
     function chargementFin() {
         etat.chargements = Math.max(0, etat.chargements - 1);
-        if (etat.chargements === 0) { montrer(chargementEl, false); }
+        if (etat.chargements > 0) { return; }
+        if (minuteurChargement) {
+            window.clearTimeout(minuteurChargement);
+            minuteurChargement = null;
+        }
+        if (!chargementEl || chargementEl.hidden) { return; }
+        if (masquageChargement) { return; }
+        masquageChargement = window.setTimeout(function () {
+            masquageChargement = null;
+            if (etat.chargements === 0) { montrer(chargementEl, false); }
+        }, GRACE_CHARGEMENT);
     }
 
     function messageConnexion(texte) {
@@ -2572,7 +2626,8 @@
         window.addEventListener("message", surMessage);
         window.addEventListener("resize", function () { if (detailEl && !detailEl.hidden &&
             document.body.classList.contains("ksln-embed")) {
-            positionnerFenetreEmbarquee(etat.ancreDetail); } });
+            positionnerFenetreEmbarquee(etat.ancreDetail); }
+            if (chargementEl && !chargementEl.hidden) { positionnerChargement(); } });
 
         if (deconnexionBtn) { deconnexionBtn.addEventListener("click", deconnexion); }
 
