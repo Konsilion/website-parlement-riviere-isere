@@ -75,6 +75,25 @@ hide:
 
   <nav id="actus-pagination-top" class="actus-pagination" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/un-petit-ralentissement-des-standards-maintenus-et-un-devoir-d-exigence-le-fcg-s-en-est-quand-meme-bien-sorti-au-3e-bloc" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C33ECE3A-21B4-4196-BDF2-126B59DEB772/NW_listB/un-petit-ralentissement-des-standards-maintenus-et-un-devoir-d-exigence-le-fcg-s-en-est-quand-meme-bien-sorti-au-3e-bloc-1797804402.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Un petit ralentissement, des standards maintenus et un devoir d’exigence : le FCG s’en est quand même bien sorti au 3e bloc</span>
+      <span class="actus-texte">En difficulté au mois de décembre, mais toujours sur un bon rythme, le FC Grenoble a préservé lors du 3e bloc sa 3e place. Avec des fondamentaux plutôt solides et des axes de progression identifiés, le XV…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://symbhi.fr/bourg-doisans-un-mur-ancien-conforte-pour-preserver-la-digue-de-la-romanche/" target="_blank" rel="noopener">
       <span class="actus-tag src-0">SYMBHI (Isère et Drac)</span>
@@ -385,25 +404,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/505DC5B4-8F44-43C3-802D-E9E84E78AA2C/NW_listB/une-appli-pour-se-poser-les-bonnes-questions-pour-adopter-un-chien-l-idee-c-est-d-etre-sure-que-ca-matche-1797875824.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. Une appli pour se poser les bonnes questions pour adopter un chien : « L’idée, c’est d’être sûre que ça matche »</span>
       <span class="actus-texte">Fondée par deux amies quadragénaires, l’application Be my toutou devrait sortir au plus tard fin janvier. Elle accompagnera les futurs maîtres, de la recherche du bon compagnon jusqu‘à son suivi au…</span>
-      <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/21/isere-grenoble-l-universite-grenoble-alpes-aura-bien-un-budget-pour-l-annee-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89EF6903-CAF0-4465-B2F1-AD4B1248A7AD/NW_listB/l-universite-grenoble-alpes-aura-bien-un-budget-pour-l-annee-2027-1797891556.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. L’Université Grenoble Alpes aura bien un budget pour l’année 2027</span>
-      <span class="actus-texte">L’Université Grenoble Alpes (UGA) sera bien dotée d’un budget pour l’année 2027.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
