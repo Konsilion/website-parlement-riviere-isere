@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22T18:07:39+01:00",
+ "genere_le": "2026-12-22T20:37:39+01:00",
  "racine": "Documentation partagée",
  "racine_id": "HBHK4NL2",
- "count": 107,
+ "count": 110,
  "dossiers": [
   {
    "id": "etudes-rapports",
@@ -13,7 +13,7 @@
     "Etudes & Rapports"
    ],
    "items": 16,
-   "items_total": 63
+   "items_total": 66
   },
   {
    "id": "etudes-rapports-departement-de-l-isere",
@@ -112,7 +112,7 @@
     "PTGE"
    ],
    "items": 0,
-   "items_total": 0
+   "items_total": 3
   },
   {
    "id": "etudes-rapports-ptge-dce-etude-quantitative",
@@ -124,8 +124,8 @@
     "PTGE",
     "DCE Etude quantitative"
    ],
-   "items": 0,
-   "items_total": 0
+   "items": 3,
+   "items_total": 3
   },
   {
    "id": "etudes-rapports-un-parlement-pour-l-isere",
@@ -1955,6 +1955,102 @@
    ],
    "tags": [],
    "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "3I3QBGR2",
+   "titre": "(sans titre)",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "F9EZNJDS",
+   "titre": "03_CCTP_gq_gam_gresivaudan_vf",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA\nRESSOURCE EN EAU ET DE SES USAGES –\nTERRITOIRES DE GRENOBLE ALPES METROPOLE ET\nDE LA COMMUNAUTE DE COMMUNES LE\nGRESIVAUDAN",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "Q4SPHICF",
+   "titre": "04_DPGF_BPU_DQE_demarche_gq_gam_gresi",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
   },
   {
    "cle": "58W2QA45",
