@@ -63,6 +63,24 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/23/isere-dix-nouveaux-policiers-adjoints-prendront-bientot-leur-fonction-dans-le-departement" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E68E85E4-0522-4BCB-B8D3-488264B0A4A5/NW_listB/dix-nouveaux-policiers-adjoints-prendront-bientot-leur-fonction-dans-le-departement-1798043955.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Dix nouveaux policiers adjoints prendront bientôt leur fonction dans le département</span>
+      <span class="actus-texte">Pour la première fois, une formation de policiers adjoints a pu être mise en place à Grenoble par la Direction zonale au recrutement et à la formation de la police nationale - Sud-est.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/isere-on-voit-des-parents-avec-leurs-enfants-et-chacun-repart-avec-un-jeu-chez-king-jouet-a-voiron-les-adultes-representent-une-vente-sur-trois" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C1CB3DE5-9142-4217-ACC4-6D657B4809A4/NW_listB/on-voit-des-parents-avec-leurs-enfants-et-chacun-repart-avec-un-jeu-chez-king-jouet-a-voiron-les-adultes-representent-une-vente-sur-trois-1798042838.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « On voit des parents avec leurs enfants et chacun repart avec un jeu » : chez King Jouet à Voiron, les adultes représentent une vente sur trois</span>
+      <span class="actus-texte">À deux jours de Noël, c’est sans surprise le grand rush dans les allées du magasin King Jouet de Voiron-Les Blanchisseries.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/convoque-devant-le-gendarme-financier-le-fcg-se-defend" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0C33FC7-F967-4DF2-8189-F9270CF900F1/NW_listB/imbroglio-avec-un-sponsor-licenciement-de-nadau-convoque-devant-le-gendarme-financier-le-fcg-se-defend-1797949175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -83,8 +101,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : 28 logements d'un immeuble privé d’eau pour au moins deux semaines</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prives-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : 28 logements d'un immeuble privés d’eau pour au moins deux semaines</span>
       <span class="actus-texte">Depuis dimanche, 28 logements d’un immeuble sont privés d’eau à la suite d’un incendie en sous-sol. Une situation compliquée pour tous les habitants qui doivent s’organiser en conséquence.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
@@ -146,7 +164,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D3266E2-830E-47B1-A55B-3D017CCA8CCC/NW_listB/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027-1798017931.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D3266E2-830E-47B1-A55B-3D017CCA8CCC/NW_listB/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027-1798042091.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Lynda Lemay sera en concert à Grenoble en septembre 2027</span>
       <span class="actus-texte">Qui dit nouvel album dit nouvelle tournée également, pour la bête de scène qu’est l’autrice-compositrice aguerrie Lynda Lemay.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
@@ -221,24 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/76942B67-690E-4641-88AC-CDE89749B781/NW_listB/grenoble-enchaine-briancon-et-chamonix-se-relancent-gap-encore-battu-les-resultats-de-la-24e-journee-1797977078.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenoble enchaîne, Briançon et Chamonix se relancent, Gap encore battu... les résultats de la 24e journée</span>
       <span class="actus-texte">Retrouvez tous les résultats de la 24e journée de la Ligue Magnus jouée ce mardi.</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/isere-500-000-euros-remportes-dans-un-tabac-presse-a-voiron-un-gain-record-a-quelque-jour-de-la-cession-du-commerce" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DA64CB03-D9C1-4390-8243-1C88034379A3/NW_listB/500-000-euros-remportes-dans-un-tabac-presse-a-voiron-un-gain-record-a-quelques-jours-de-la-cession-du-commerce-1797963377.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. 500 000 euros remportés dans un tabac-presse à Voiron : un gain record à quelques jours de la cession du commerce</span>
-      <span class="actus-texte">Le client d’un tabac-presse voironnais, souhaitant préserver son identité, a vu sa vie changer après l’achat d’un célèbre jeu à gratter. Le chanceux a remporté 500 000 euros, fin novembre, de quoi rendre…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/isere-bourgoin-jallieu-je-n-aime-pas-vivre-dans-la-merde-a-bientot-80-ans-il-dort-dans-la-rue" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7A924CDA-2684-452B-9443-D4C7D22DFBE2/NW_listB/je-n-aime-pas-vivre-dans-la-merde-a-bientot-80-ans-il-dort-dans-la-rue-1797963229.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. « Je n’aime pas vivre dans la merde » : à bientôt 80 ans, il dort dans la rue</span>
-      <span class="actus-texte">Ils partent à trois ou à quatre bénévoles. Chaque lundi et jeudi soir, jusqu’au 29 mars, les maraudeurs de la Croix-Rouge arpentent les rues de Bourgoin-Jallieu. Ils apportent des boissons chaudes, des…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
