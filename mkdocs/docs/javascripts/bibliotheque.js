@@ -8,9 +8,13 @@
      https://biblio.parlement-isere.org (arbre des collections, tag,
      recherche, fiche, création, corbeille, activité).
 
-   La bascule est AUTOMATIQUE et silencieuse : jeton local, sinon tentative
-   silencieuse Authentik (une fois par session de navigation), sinon vue
-   publique. Aucun écran de connexion, aucun bouton d'entrée.
+   La bascule est AUTOMATIQUE et silencieuse pour DÉTECTER le compte :
+   jeton local, sinon tentative silencieuse Authentik (une fois par session
+   de navigation). Aucun écran de connexion, aucun bouton d'entrée.
+   Quand un compte est reconnu, un toggle « Public / Privée » en haut à
+   droite permet de passer d'un affichage à l'autre (choix gardé dans
+   localStorage, « public » par défaut), et une ligne « Connecté : … /
+   Gérer mes clés Zotero » se pose tout en bas de la page.
    IIFE, zéro dépendance externe, fetch natif. Tout contenu Zotero est écrit
    avec textContent, jamais par du HTML injecté. Sans #biblio-app ni
    #biblio-plus-app, ce script ne fait rien. */
@@ -135,6 +139,8 @@
     var CLE_STATE = "biblio-plus:state";
     var CLE_TENTE = "biblio-plus:sso-tente";
     var CLE_DECONNEXION = "biblio-plus:deconnexion";
+    /* Vue affichée quand un compte est reconnu : « public » ou « privee ». */
+    var CLE_VUE = "biblio-vue.v1";
     var CLE_LUS = "biblio-lus.v1";
     var CLE_MASQUEES = "biblio-masquees.v1";
     var CLE_SEULS_LUS = "biblio-lus-seuls.v1";
@@ -195,7 +201,9 @@
         itemTypes: null, itemTypesParType: {}, tagsParLib: {},
         detail: null, creation: null, onglet: "biblio", expanded: {},
         popup: null, popupTimer: null, rechercheTimer: null,
-        minuteurPanneau: null, ancreDetail: null, chargements: 0
+        minuteurPanneau: null, ancreDetail: null, chargements: 0,
+        /* vue affichée en ce moment : "public" ou "privee" */
+        vue: "public"
     };
 
     /* --- Références DOM : affichage public ------------------------- */
@@ -228,6 +236,10 @@
 
     /* --- Références DOM : affichage connecté ----------------------- */
     var marqueEl = document.querySelector(".biblio-plus-marque");
+    var basculeEl = $("biblio-bascule");
+    var basculeBtns = basculeEl ? basculeEl.querySelectorAll(".biblio-bascule-btn") : [];
+    var piedEl = $("biblio-pied");
+    var piedNomEl = $("biblio-pied-nom");
     var erreurEl = $("biblio-plus-erreur");
     var chargementEl = $("biblio-plus-chargement");
     var messageConnexionEl = $("biblio-plus-message-connexion");
@@ -235,10 +247,8 @@
     var repliLienEl = $("biblio-plus-repli-lien");
     var dashboardEl = $("biblio-plus-tableau-de-bord");
     var libSelect = $("biblio-plus-lib");
-    var utilisateurEl = $("biblio-plus-utilisateur");
     var ongletBiblio = $("biblio-plus-onglet-biblio");
     var ongletActivite = $("biblio-plus-onglet-activite");
-    var deconnexionBtn = $("biblio-plus-deconnexion");
     var vueBiblioEl = $("biblio-plus-vue-biblio");
     var nouvelleCollectionBtn = $("biblio-plus-nouvelle-collection");
     var renommerCollectionBtn = $("biblio-plus-renommer-collection");
@@ -340,13 +350,14 @@
         vider(creationEl);
         vider(activiteEl);
         vider(collectionFormEl);
-        if (utilisateurEl) { utilisateurEl.textContent = ""; }
+        if (piedNomEl) { piedNomEl.textContent = ""; }
         if (rechercheEl) { rechercheEl.value = ""; }
         if (tagSelect) { vider(tagSelect); }
         if (compteurEl) { compteurEl.textContent = "0 items"; }
         montrer(collectionFormEl, false);
         messageCollections("");
         if (repliEl) { repliEl.hidden = true; }
+        montrerCompte(false);
     }
 
     /* 401 en cours de route (jeton expiré ou refusé) : jeton effacé, retour
@@ -1356,9 +1367,9 @@
         Promise.all([ requete("/api/v1/me"), requete("/api/v1/libraries") ]).then(function
             (resultats) { etat.user = resultats[0].user; etat.libraries = resultats[1].libraries ||
             []; etat.mode = (etat.user && etat.user.mode) ? etat.user.mode : "ecriture";
-            appliquerMode(); utilisateurEl.textContent = "Connecté : " + (etat.user &&
-            etat.user.username ? etat.user.username : "") + (estLectureSeule() ? " (consultation)" :
-            ""); vider(libSelect); etat.libraries.forEach(function (lib) { var suffixe = ""; if
+            appliquerMode(); if (piedNomEl) { piedNomEl.textContent = (etat.user &&
+            etat.user.username ? etat.user.username : "") + (estLectureSeule() ?
+            " (consultation)" : ""); } vider(libSelect); etat.libraries.forEach(function (lib) { var suffixe = ""; if
             (lib.type === "group") { suffixe = " (groupe)"; } else if (lib.type === "user") {
             suffixe = " (personnelle)"; } libSelect.appendChild(el("option", { value: lib.id, text:
             lib.name + suffixe })); }); var defaut = null; etat.libraries.forEach(function (lib) {
@@ -2484,25 +2495,11 @@
     }
 
     /* --- Déconnexion ----------------------------------------------- */
-    /* Déconnexion : POST /api/v1/logout (au mieux, l'échec réseau n'empêche
-       rien), jeton effacé, drapeau de déconnexion posé, retour à la vue
-       publique. Tant que le drapeau vit, aucune tentative silencieuse. */
-    function deconnexion() {
-        var jeton = etat.session;
-        var apres = function () {
-            effacerSession();
-            ecrireSS(CLE_DECONNEXION, "1");
-            messageConnexion("");
-            afficherVuePublique();
-        };
-        if (!jeton) { apres(); return; }
-        try {
-            window.fetch(API + "/api/v1/logout", {
-                method: "POST",
-                headers: { "Authorization": "Bearer " + jeton }
-            }).catch(function () { /* rien */ }).then(apres, apres);
-        } catch (e) { apres(); }
-    }
+    /* Le bouton « Se déconnecter » a été retiré (demande CEO 23/12/2026) :
+       les clés se gèrent depuis Zotero (« Gérer mes clés Zotero » en bas de
+       page), et la bascule Public/Privée masque la vue privée sans fermer la
+       session. La sortie de session reste gérée par sessionExpiree() quand
+       le serveur refuse le jeton. */
 
     /* --- Fermeture de la pop-up d'aide de la fiche ------------------ */
     function fermerBullesAide() {
@@ -2548,25 +2545,81 @@
     /* ==================================================================
        8. AIGUILLAGE ENTRE LES DEUX VUES
        ================================================================== */
-    /* Vue publique : #biblio-app visible, bloc connecté masqué (marque,
-       application, tableau de bord, fiche, activité). */
+    /* --- Toggle Public / Privée (compte connecté seulement) -------- */
+    /* Choix gardé par navigateur : « public » par défaut, comme la page
+       qui s'ouvre sur la grille publique. */
+    function lireVueChoisie() {
+        try {
+            return localStorage.getItem(CLE_VUE) === "privee" ? "privee" : "public";
+        } catch (e) { return "public"; }
+    }
+
+    function ecrireVueChoisie(vue) {
+        try {
+            localStorage.setItem(CLE_VUE, vue === "privee" ? "privee" : "public");
+        } catch (e) { /* stockage bloqué */ }
+    }
+
+    /* Le toggle et la ligne « Connecté : … » en bas de page n'existent que
+       si un compte est reconnu (session valide). */
+    function montrerCompte(visible) {
+        montrer(basculeEl, visible);
+        montrer(piedEl, visible);
+    }
+
+    function majBascule() {
+        Array.prototype.forEach.call(basculeBtns, function (bouton) {
+            var actif = bouton.getAttribute("data-vue") === etat.vue;
+            bouton.classList.toggle("actif", actif);
+            bouton.setAttribute("aria-pressed", actif ? "true" : "false");
+        });
+    }
+
+    /* Affiche l'une des deux vues, sans toucher au choix mémorisé. */
+    function afficherVue(vue) {
+        if (vue === "privee") {
+            montrer(app, false);
+            montrer(marqueEl, true);
+            montrer(appPlus, true);
+            montrer(dashboardEl, true);
+        } else {
+            panneauDetail(false);
+            montrer(appPlus, false);
+            montrer(marqueEl, false);
+            montrer(app, true);
+        }
+        etat.vue = (vue === "privee") ? "privee" : "public";
+        majBascule();
+    }
+
+    function choisirVue(vue) {
+        ecrireVueChoisie(vue);
+        afficherVue(vue);
+    }
+
+    /* Vue publique seule : compte absent ou perdu. Le toggle et le pied
+       disparaissent avec lui. */
     function afficherVuePublique() {
-        montrer(marqueEl, false);
-        montrer(appPlus, false);
+        montrerCompte(false);
         montrer(dashboardEl, false);
         montrer(creationEl, false);
         montrer(activiteEl, false);
+        montrer(appPlus, false);
+        montrer(marqueEl, false);
         panneauDetail(false);
         montrer(app, true);
         etat.onglet = "biblio";
+        etat.vue = "public";
+        majBascule();
     }
 
-    /* Vue connectée : grille publique masquée, marque Zotero et application
-       connectée visibles. */
-    function afficherVueConnectee() {
-        montrer(app, false);
-        montrer(marqueEl, true);
-        montrer(appPlus, true);
+    /* Compte reconnu : toggle et pied visibles, la vue mémorisée s'affiche,
+       puis le tableau de bord se charge (même masqué, pour que le passage à
+       « Privée » soit immédiat). */
+    function connexionDetectee() {
+        montrerCompte(true);
+        afficherVue(lireVueChoisie());
+        chargerTableauDeBord();
     }
 
     /* Décision au chargement, dans l'ordre du contrat :
@@ -2578,6 +2631,9 @@
         if (app) { montrer(app, true); }
         montrer(marqueEl, false);
         montrer(appPlus, false);
+        montrerCompte(false);
+        etat.vue = "public";
+        majBascule();
 
         var params = lireFragment();
         var jetonFragment = params ? (params["biblio-plus-session"] || "") : "";
@@ -2588,8 +2644,7 @@
             retirerSS(CLE_STATE);
             if (jetonFragment && attendu && params.state === attendu) {
                 ecrireSession(jetonFragment);
-                afficherVueConnectee();
-                chargerTableauDeBord();
+                connexionDetectee();
                 return;
             }
             /* state qui ne correspond pas, ou retour silencieux négatif :
@@ -2607,8 +2662,7 @@
         etat.session = local;
         sonderSession(local).then(function (resultat) {
             if (resultat === "ok") {
-                afficherVueConnectee();
-                chargerTableauDeBord();
+                connexionDetectee();
                 return;
             }
             if (resultat === "refus") {
@@ -2629,7 +2683,13 @@
             positionnerFenetreEmbarquee(etat.ancreDetail); }
             if (chargementEl && !chargementEl.hidden) { positionnerChargement(); } });
 
-        if (deconnexionBtn) { deconnexionBtn.addEventListener("click", deconnexion); }
+        Array.prototype.forEach.call(basculeBtns, function (bouton) {
+            bouton.addEventListener("click", function () {
+                if (!etat.session) { return; }
+                var vue = bouton.getAttribute("data-vue");
+                if (vue === "privee" || vue === "public") { choisirVue(vue); }
+            });
+        });
 
         if (libSelect) {
             libSelect.addEventListener("change", function () {

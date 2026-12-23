@@ -6,6 +6,13 @@ hide:
     - toc
 ---
 
+<div id="biblio-bascule" class="biblio-bascule" hidden>
+  <div class="biblio-bascule-groupe" role="group" aria-label="Affichage de la bibliothèque">
+    <button type="button" class="biblio-bascule-btn actif" data-vue="public" aria-pressed="true">Public</button>
+    <button type="button" class="biblio-bascule-btn" data-vue="privee" aria-pressed="false">Privée</button>
+  </div>
+</div>
+
 <div id="biblio-app" class="actus biblio">
   <div class="actus-bar">
     <div class="biblio-champ">
@@ -86,10 +93,7 @@ hide:
         </nav>
       </div>
       <div class="biblio-plus-barre-droite">
-        <span id="biblio-plus-utilisateur" class="biblio-plus-utilisateur"></span>
         <button type="button" id="biblio-plus-zotero" class="biblio-plus-btn biblio-plus-btn--principal" hidden>Se connecter avec Zotero pour modifier</button>
-        <a class="biblio-plus-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
-        <button type="button" id="biblio-plus-deconnexion" class="biblio-plus-btn">Se déconnecter</button>
       </div>
     </div>
     <p id="biblio-plus-message-connexion" class="biblio-plus-message" role="status" hidden></p>
@@ -131,4 +135,10 @@ hide:
     <section id="biblio-plus-creation" class="biblio-plus-creation" aria-live="polite" hidden></section>
     <section id="biblio-plus-activite" class="biblio-plus-activite" aria-live="polite" hidden></section>
   </section>
+</div>
+
+<div id="biblio-pied" class="biblio-pied" hidden>
+  <span class="biblio-pied-ident">Connecté : <span id="biblio-pied-nom" class="biblio-pied-nom"></span></span>
+  <a class="biblio-pied-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
+  <img class="biblio-pied-logo" src="/media/zotero-logo.svg" alt="Zotero" width="54" height="16">
 </div>
