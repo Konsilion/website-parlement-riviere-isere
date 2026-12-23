@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/23/isere-grenoble-ici-c-est-comme-ma-maison-de-campagne-un-centre-rompt-l-isolement-des-malades-d-alzheimer-et-des-aidants" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/216FAE92-264E-4912-8681-1DB73612E1B2/NW_listB/ici-c-est-comme-ma-maison-de-campagne-un-centre-rompt-l-isolement-des-malades-d-alzheimer-et-des-aidants-1798047939.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. « Ici, c’est comme ma maison de campagne » : Un centre rompt l’isolement des malades d’Alzheimer et des aidants</span>
+      <span class="actus-texte">À Grenoble, un centre accueille en journée des personnes souffrant de la maladie d’Alzheimer ou de troubles apparentés, permettant un temps de répit à leurs aidants. C’est là que s’est rendue, ce mercredi…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/96E5EBA4-6754-4562-BFF1-4793282DB652/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1798047813.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -164,7 +173,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prives-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prives-d-eau-pour-au-moins-deux-semaines-1798048576.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : 28 logements d'un immeuble privés d’eau pour au moins deux semaines</span>
       <span class="actus-texte">Depuis dimanche, 28 logements d’un immeuble sont privés d’eau à la suite d’un incendie en sous-sol. Une situation compliquée pour tous les habitants qui doivent s’organiser en conséquence.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
@@ -180,6 +189,33 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F536F975-911A-4CF0-854D-6464DA1D093B/NW_listB/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee-1798035049.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Le FCG et le VRDR en prime time : la programmation de la 18e journée</span>
+      <span class="actus-texte">La Ligue nationale de rugby (LNR) a décidé de mettre nos deux clubs régionaux en prime time pour la 18e journée de Pro D2. Grenoble se déplacera à Aix-en-Provence le jeudi 21 janvier (21h), tandis que…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/23/a-noel-les-cardons-ont-la-cote" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F914E9C-9215-42AF-B91B-3A09B6358906/NW_listB/a-noel-les-cardons-ont-la-cote-mais-d-ou-viennent-ils-1798028578.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">On en fait tout un plat. À Noël, les cardons ont la cote... Mais d'où viennent-ils ?</span>
+      <span class="actus-texte">Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez leurs secrets avec l’historien Loïc Bienassis. Aujourd’hui le cardon, avec la recette de Nicolas Guignard, chef de…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/le-vienne-photo-festival-des-deux-rives-se-prepare" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64D84D7C-3659-4FBD-9F4C-7BFA45FA13C1/NW_listB/le-vienne-photo-festival-des-deux-rives-se-prepare-1798024283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne - Sainte-Colombe. Le Vienne photo festival des deux rives se prépare</span>
+      <span class="actus-texte">Un nouveau festival de photographie va voir le jour en juin prochain à Vienne et Sainte-Colombe. En plus des expositions, il y aura également des conférences et des concours.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -189,56 +225,20 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/09/01/les-stats-du-fcg-pour-la-saison-2026-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D3266E2-830E-47B1-A55B-3D017CCA8CCC/NW_listB/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027-1798042091.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Lynda Lemay sera en concert à Grenoble en septembre 2027</span>
-      <span class="actus-texte">Qui dit nouvel album dit nouvelle tournée également, pour la bête de scène qu’est l’autrice-compositrice aguerrie Lynda Lemay.</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-lee-warner-davies-et-abescat-leroy-sur-les-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Les stats du FCG pour la saison 2026-2027 : Lee-Warner, Davies et Abescat Leroy sur les sommets</span>
+      <span class="actus-texte">Le FC Grenoble dispute sa huitième saison consécutive en Pro D2. Après chacune des trente journées de championnat, nous vous proposons un focus sur les marqueurs, l'indiscipline et les temps de jeu des…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/resultats-objectifs-structures-reforme-les-confidences-du-president-de-cs-vienne-yan-arnaud-apres-la-premiere-partie-de-saison" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/17168CE8-83E6-4FD4-897A-620063DDD0F4/NW_listB/resultats-objectifs-structures-reforme-les-confidences-du-president-de-cs-vienne-yan-arnaud-apres-la-premiere-partie-de-saison-1797977907.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Nationale. Résultats, objectifs, structures, réforme... les confidences du président de CS Vienne Yan Arnaud après la première partie de saison</span>
-      <span class="actus-texte">Après une année 2026 riche en événements, dont une deuxième finale de N2 en trois ans, le co-président du CS Vienne Yan Arnaud dresse un premier bilan et se projette sur la suite des ambitions sportives et…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/videos/risques-d-avalanche-comment-bien-comprendre-le-bera-et-les-pictogrammes-3f8x88u" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F0E60973-DC16-408D-8FFD-38DB3CF257BD/NW_listB/risques-d-avalanche-comment-bien-comprendre-le-bera-et-les-pictogrammes-1798005832.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Montagne. $content.TitleNoTags</span>
-      <span class="actus-texte">Dangereux ou pas dangereux ? Quand on va skier, on ne prend pas toujours le temps de lire les informations sur les risques d’avalanches. Pourtant, bien déchiffrées, elles pourraient vous sauver la vie. En…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/23/isere-derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D243F43C-D2AA-431C-886A-C86269A8A74D/NW_listB/derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure-1797978275.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Dérive fasciste » ou « leçon de morale politique » ? Un spectacle sème la discorde à La Mure</span>
-      <span class="actus-texte">« La dérive fasciste » menace-t-elle les institutions culturelles ? C’est en tout cas ce que dénonce une compagnie de théâtre, après avoir reçu un courrier du ciné-théâtre de La Mure où elle s’était…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7679AD3C-0B63-4A0B-A2BA-55B606D8DF06/NW_listB/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse-1797962341.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On se répète depuis des années » : un an après les manifestations, les agriculteurs crient toujours leur détresse</span>
-      <span class="actus-texte">Un an après les importantes mobilisations des agriculteurs en France et dans le Nord-Isère, les agriculteurs regrettent l’absence de changement et dressent un portrait toujours plus critique de leur…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57F56DF8-509D-45D0-93E7-F94D5A20F2CE/NW_listB/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton-1797961233.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Le FCG sanctionné quatre fois par le gendarme financier depuis 2022 : récit d'un interminable feuilleton</span>
-      <span class="actus-texte">Depuis plusieurs saisons, l’actualité du FCG se joue aussi en coulisses. En raison de problèmes financiers, le club est passé proche d’une relégation en Nationale à l’issue de la saison 2022-2023. Depuis…</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1D4FE97-F893-46C3-B397-081078BA4FD8/NW_listB/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne-1798045198.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Pontcharra. On ne s’ennuie pas avec Les Contes des deux sœurs de Nathalie Jeanne</span>
+      <span class="actus-texte">Dans Les Contes des deux sœurs , l’ancienne professeure des écoles, Nathalie Jeanne se replonge dans son enfance normande des années 1970. Au fil de quatre récits teintés d’humour, elle redonne voix à la…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
   </div>
