@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F536F975-911A-4CF0-854D-6464DA1D093B/NW_listB/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee-1798035049.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Le FCG et le VRDR en prime time : la programmation de la 18e journée</span>
+      <span class="actus-texte">La Ligue nationale de rugby (LNR) a décidé de mettre nos deux clubs régionaux en prime time pour la 18e journée de Pro D2. Grenoble se déplacera à Aix-en-Provence le jeudi 21 janvier (21h), tandis que…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/23/a-noel-les-cardons-ont-la-cote" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F914E9C-9215-42AF-B91B-3A09B6358906/NW_listB/a-noel-les-cardons-ont-la-cote-mais-d-ou-viennent-ils-1798028578.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,15 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797960032.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Les Abrets-en-Dauphiné. Une crèche de Noël à découvrir exceptionnellement à la ferme aux Mille Lumières</span>
       <span class="actus-texte">Certes, Jean-Claude Guerguy a mis fin, cette année, à l’accueil du public durant la période hivernale dans sa ferme aux Mille Lumières, située aux Abrets-en-Dauphiné.</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBEA9C79-FB89-431E-AC93-B00879121F9E/NW_listB/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante-qui-regrouperait-une-cinquantaine-de-praticiens-1797961230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Voiron. Le siège social de King Jouet bientôt transformé en pôle santé qui regrouperait une cinquantaine de praticiens</span>
-      <span class="actus-texte">Installé depuis 1981 sur la zone des Blanchisseries, le siège social de King Jouet va déménager d’ici quelques mois en centre-ville, à proximité de la gare de Voiron. Le bâtiment, devenu trop exigu pour…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
