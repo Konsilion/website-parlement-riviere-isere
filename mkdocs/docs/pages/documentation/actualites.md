@@ -126,20 +126,20 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7679AD3C-0B63-4A0B-A2BA-55B606D8DF06/NW_listB/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse-1797962341.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On se répète depuis des années » : un an après les manifestations, les agriculteurs crient toujours leur détresse</span>
-      <span class="actus-texte">Un an après les importantes mobilisations des agriculteurs en France et dans le Nord-Isère, les agriculteurs regrettent l’absence de changement et dressent un portrait toujours plus critique de leur…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/23/isere-derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D243F43C-D2AA-431C-886A-C86269A8A74D/NW_listB/derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure-1797978275.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « Dérive fasciste » ou « leçon de morale politique » ? Un spectacle sème la discorde à La Mure</span>
       <span class="actus-texte">« La dérive fasciste » menace-t-elle les institutions culturelles ? C’est en tout cas ce que dénonce une compagnie de théâtre, après avoir reçu un courrier du ciné-théâtre de La Mure où elle s’était…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7679AD3C-0B63-4A0B-A2BA-55B606D8DF06/NW_listB/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse-1797962341.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « On se répète depuis des années » : un an après les manifestations, les agriculteurs crient toujours leur détresse</span>
+      <span class="actus-texte">Un an après les importantes mobilisations des agriculteurs en France et dans le Nord-Isère, les agriculteurs regrettent l’absence de changement et dressent un portrait toujours plus critique de leur…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
   </div>
@@ -198,6 +198,24 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5C0BF27-B48B-4BEE-BEC8-8510DFD7439D/NW_listB/la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes-1797967302.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. La place de choix des objets de seconde main pendant les fêtes</span>
+      <span class="actus-texte">Cette année plus que les autres, les fêtes de fin d’année reflètent une envie de faire du neuf avec du vieux. Selon une enquête Ipsos de 2026, 61 % des Français qui fêtent Noël sont favorables à l’idée de…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/22/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F88B848E-F640-4C58-9416-E34E5D42A081/NW_listB/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois-1797957027.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « On se demande si la Capi se préoccupe de la situation » : les parents inquiets après la fermeture d’une garderie pour six mois</span>
+      <span class="actus-texte">Une halte-garderie gérée par la Capi ne rouvrira pas ses portes entre janvier et juin. L’intercommunalité assure ne pas avoir trouvé une remplaçante à sa directrice, en arrêt maladie. Les parents demandent…</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B95007DC-C309-4893-81B2-BB43565262E6/NW_listB/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere-1797960809.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -207,38 +225,20 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797960032.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Les Abrets-en-Dauphiné. Une crèche de Noël à découvrir exceptionnellement à la ferme aux Mille Lumières</span>
+      <span class="actus-texte">Certes, Jean-Claude Guerguy a mis fin, cette année, à l’accueil du public durant la période hivernale dans sa ferme aux Mille Lumières, située aux Abrets-en-Dauphiné.</span>
+      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CBEA9C79-FB89-431E-AC93-B00879121F9E/NW_listB/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante-qui-regrouperait-une-cinquantaine-de-praticiens-1797961230.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Le siège social de King Jouet bientôt transformé en pôle santé qui regrouperait une cinquantaine de praticiens</span>
       <span class="actus-texte">Installé depuis 1981 sur la zone des Blanchisseries, le siège social de King Jouet va déménager d’ici quelques mois en centre-ville, à proximité de la gare de Voiron. Le bâtiment, devenu trop exigu pour…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/six-points-retires-et-une-amende-de-20-000-euros-le-fcg-lourdement-sanctionne-par-l-a2r" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B6A6CCB5-52B3-4FF6-92AE-FD58F784A71D/NW_listB/six-points-retires-et-une-amende-de-20-000-euros-le-fcg-lourdement-sanctionne-par-l-a2r-1797980339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Six points retirés et une amende de 20 000 euros : le FCG lourdement sanctionné par l'A2R</span>
-      <span class="actus-texte">Le FCG connaît sa sanction. Le club grenoblois, convoqué par le conseil de discipline du rugby français formation “Régulation” a écopé de six points au classement, avec une amende de 20 000 euros, dont 10…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-dans-le-trafic-pour-echapper-aux-gendarmes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FA2FFE62-C5E7-4B77-B570-1CFCB2DA7C59/NW_listB/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-pour-echapper-aux-gendarmes-1797978309.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. Cortège de mariage sur l’A43 : un participant condamné pour avoir slalomé en Audi RS4 pour échapper aux gendarmes</span>
-      <span class="actus-texte">Samedi 19 décembre, les gendarmes de la brigade motorisée des Abrets-en-Dauphiné se sont réunis en nombre au péage de Saint-Quentin-Fallavier, sur l’A43. C’est là qu’ils constatent la présence d’un cortège…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/isere-grenoble-date-d-ouverture-financement-ce-que-l-on-sait-du-projet-de-future-grande-bibliotheque-en-centre-ville" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB240C78-8E78-4AFD-8C07-26B0A36314A0/NW_listB/date-d-ouverture-financement-ce-que-l-on-sait-du-projet-de-future-grande-bibliotheque-en-centre-ville-1797972620.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Grenoble. Date d’ouverture, financement… ce que l’on sait du projet de future “Grande bibliothèque” en centre-ville</span>
-      <span class="actus-texte">La Ville a désormais acté que la future “Grande bibliothèque” doit s’installer dans l’îlot République et non plus à Chavant. Avant la présentation du projet par la municipalité en janvier, on fait le point…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
