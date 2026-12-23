@@ -1441,13 +1441,13 @@
 
     /* --- Collections ----------------------------------------------- */
     /* Les comptes demandés au serveur sont ceux du SOUS-ARBRE
-       (counts=subtree=1) : l'arbre affiche subtree_num_items quand il est
+       (counts=subtree) : l'arbre affiche subtree_num_items quand il est
        présent, sinon num_items. Un backend plus ancien ignore le paramètre
        et ne renvoie pas subtree_num_items : aucun message, comptes directs. */
     function chargerCollections() {
         if (!etat.lib || !etat.session) { return Promise.resolve(); }
         return requete("/api/v1/libraries/" + encoder(etat.lib)
-            + "/collections?counts=subtree=1").then(function
+            + "/collections?counts=subtree").then(function
             (data) { etat.collections = (data && data.collections) || []; etat.selectedCollectionObj
             = null; if (etat.collectionActive !== "all") { etat.collections.forEach(function (col) {
             if (col.key === etat.collectionActive) { etat.selectedCollectionObj = col; } }); if
@@ -1686,7 +1686,7 @@
         }
 
         /* Compte affiché : celui du sous-arbre quand le serveur le donne
-           (counts=subtree=1), sinon le compte direct. Aucun message. */
+           (counts=subtree), sinon le compte direct. Aucun message. */
         function nbDe(col) {
             if (col.subtree_num_items !== undefined && col.subtree_num_items !== null) {
                 return col.subtree_num_items;
