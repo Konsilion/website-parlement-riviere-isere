@@ -63,6 +63,24 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/convoque-devant-le-gendarme-financier-le-fcg-se-defend" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/A0C33FC7-F967-4DF2-8189-F9270CF900F1/NW_listB/imbroglio-avec-un-sponsor-licenciement-de-nadau-convoque-devant-le-gendarme-financier-le-fcg-se-defend-1797949175.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Imbroglio avec un sponsor, licenciement de Nadau... Convoqué devant le gendarme financier, le FCG se défend</span>
+      <span class="actus-texte">Pendant la pause hivernale, les choses s’animent encore dans les coulisses du FCG. Le club de rugby grenoblois a été entendu par l’Agence de régulation du rugby (A2R) en ce qui concerne la sincérité du…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/skichrono/2026/12/23/la-station-des-2-alpes-fete-ses-80-ans-avec-lea-casta-les-freres-chollet-et-ses-champions" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F60A4D04-2964-4AE3-9366-824F383746AC/NW_listB/la-station-des-2-alpes-fete-ses-80-ans-avec-lea-casta-les-freres-chollet-et-ses-champions-1798039548.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Montagne. La station des 2 Alpes fête ses 80 ans avec Léa Casta, les frères Chollet et ses champions</span>
+      <span class="actus-texte">Mardi soir, c’était la fête aux 2 Alpes pour les 80 ans de la station. Les champions locaux, ambassadeurs à travers le monde, ont été mis à l’honneur.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -221,24 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7A924CDA-2684-452B-9443-D4C7D22DFBE2/NW_listB/je-n-aime-pas-vivre-dans-la-merde-a-bientot-80-ans-il-dort-dans-la-rue-1797963229.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Bourgoin-Jallieu. « Je n’aime pas vivre dans la merde » : à bientôt 80 ans, il dort dans la rue</span>
       <span class="actus-texte">Ils partent à trois ou à quatre bénévoles. Chaque lundi et jeudi soir, jusqu’au 29 mars, les maraudeurs de la Croix-Rouge arpentent les rues de Bourgoin-Jallieu. Ils apportent des boissons chaudes, des…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5C0BF27-B48B-4BEE-BEC8-8510DFD7439D/NW_listB/la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes-1797967302.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. La place de choix des objets de seconde main pendant les fêtes</span>
-      <span class="actus-texte">Cette année plus que les autres, les fêtes de fin d’année reflètent une envie de faire du neuf avec du vieux. Selon une enquête Ipsos de 2026, 61 % des Français qui fêtent Noël sont favorables à l’idée de…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/22/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F88B848E-F640-4C58-9416-E34E5D42A081/NW_listB/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois-1797957027.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On se demande si la Capi se préoccupe de la situation » : les parents inquiets après la fermeture d’une garderie pour six mois</span>
-      <span class="actus-texte">Une halte-garderie gérée par la Capi ne rouvrira pas ses portes entre janvier et juin. L’intercommunalité assure ne pas avoir trouvé une remplaçante à sa directrice, en arrêt maladie. Les parents demandent…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
