@@ -127,6 +127,13 @@
     var CLE_DECONNEXION = "biblio-plus:deconnexion";
     /* Vue affichée quand un compte est reconnu : « public » ou « privee ». */
     var CLE_VUE = "biblio-vue.v1";
+    /* Dernière vue du visiteur en consultation publique (dossiers cochés,
+       années, types, recherche), gardée dans SON navigateur (demande CEO du
+       23/12/2026, comme pour la page Actualités). Une seule clé, un objet
+       { dossiers: [], annees: [], types: [], texte: "" }. Clef absente =
+       première visite, tout est affiché. Ne rien y mettre d'autre : aucune
+       carte lue ni masquée, le marquage n'existe plus. */
+    var CLE_FILTRES = "biblio-filtres.v1";
 
     var PAR_PAGE_PUBLIC = 12;
     var PAR_PAGE = 25;
@@ -768,7 +775,72 @@
 
     function changerFiltre() {
         etat.pageCourante = 0;
+        ecrireFiltres();
         rendre();
+    }
+
+    /* --- Mémoire de la vue du visiteur ----------------------------- */
+    function lireFiltres() {
+        try {
+            var brut = window.localStorage.getItem(CLE_FILTRES);
+            if (!brut) { return null; }
+            var objet = JSON.parse(brut);
+            return (objet && typeof objet === "object") ? objet : null;
+        } catch (e) { return null; }
+    }
+
+    function ecrireFiltres() {
+        var vue = {
+            dossiers: listeCoches(etat.choisisDossiers),
+            annees: listeCoches(etat.choisisAnnees),
+            types: listeCoches(etat.choisisTypes),
+            texte: etat.filtreTexte || ""
+        };
+        try { window.localStorage.setItem(CLE_FILTRES, JSON.stringify(vue)); } catch (e) {}
+    }
+
+    /* Appliquée une fois, après la construction des menus et avant le premier
+       rendu. Les valeurs qui ne correspondent plus à rien (dossier supprimé
+       de Zotero, nouvelle année) sont ignorées sans bruit. */
+    function restaurerFiltres() {
+        var vue = lireFiltres();
+        if (!vue) { return; }
+        var i;
+        var dossiers = (vue.dossiers && vue.dossiers.join) ? vue.dossiers : [];
+        for (i = 0; i < dossiers.length; i += 1) {
+            var d = etat.parId[dossiers[i]];
+            if (d && d.champ) { d.champ.checked = true; }
+        }
+        majChoisisDossiers();
+        etat.dossiers.forEach(function (d) {
+            if (d.champ && d.champ.checked) { majAncetres(d.id); }
+        });
+        var annees = (vue.annees && vue.annees.join) ? vue.annees : [];
+        if (ddAnnees) {
+            annees.forEach(function (an) {
+                var bouton = ddAnnees.menu.querySelector('button[data-annee="' + an + '"]');
+                if (!bouton) { return; }
+                etat.choisisAnnees[String(an)] = true;
+                bouton.classList.add("actif");
+                bouton.setAttribute("aria-pressed", "true");
+            });
+        }
+        var types = (vue.types && vue.types.join) ? vue.types : [];
+        if (ddTypes) {
+            types.forEach(function (slug) {
+                Array.prototype.forEach.call(
+                    ddTypes.menu.querySelectorAll('input[type="checkbox"]'),
+                    function (champ) {
+                        if (champ.value !== slug) { return; }
+                        champ.checked = true;
+                        etat.choisisTypes[slug] = true;
+                    });
+            });
+        }
+        if (vue.texte && recherchePublique) {
+            recherchePublique.value = vue.texte;
+            etat.filtreTexte = normaliser(vue.texte).trim().replace(/\s+/g, " ");
+        }
     }
 
     /* --- Résumés de la barre et comptes des années ------------------ */
@@ -973,6 +1045,7 @@
         construireMenuDossiers();
         construireMenuAnnees();
         construireMenuTypes();
+        restaurerFiltres();
         rendre();
     }
 
