@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/resultats-objectifs-structures-reforme-les-confidences-du-president-de-cs-vienne-yan-arnaud-apres-la-premiere-partie-de-saison" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/17168CE8-83E6-4FD4-897A-620063DDD0F4/NW_listB/resultats-objectifs-structures-reforme-les-confidences-du-president-de-cs-vienne-yan-arnaud-apres-la-premiere-partie-de-saison-1797977907.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Nationale. Résultats, objectifs, structures, réforme... les confidences du président de CS Vienne Yan Arnaud après la première partie de saison</span>
+      <span class="actus-texte">Après une année 2026 riche en événements, dont une deuxième finale de N2 en trois ans, le co-président du CS Vienne Yan Arnaud dresse un premier bilan et se projette sur la suite des ambitions sportives et…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/videos/risques-d-avalanche-comment-bien-comprendre-le-bera-et-les-pictogrammes-3f8x88u" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F0E60973-DC16-408D-8FFD-38DB3CF257BD/NW_listB/risques-d-avalanche-comment-bien-comprendre-le-bera-et-les-pictogrammes-1798005832.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -342,25 +361,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-vizille-bois-de-cornage-un-projet-ideal-mais-des-inquietudes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/194DEA3F-67D7-4DB4-AFA4-B6E8600EEA04/NW_listB/bois-de-cornage-un-projet-ideal-mais-des-inquietudes-1797958416.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vizille. Bois de Cornage : un projet “idéal”… mais des inquiétudes</span>
-      <span class="actus-texte">Le 5 novembre dernier, le conseil municipal approuvait le principe de la vente de trois parcelles boisées (4,2 hectares) à proximité de la zone de Cornage. Mais l’acquéreur potentiel - une entreprise de…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/six-points-retires-et-une-amende-de-20-000-euros-le-fcg-lourdement-sanctionne-par-l-a2r" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B6A6CCB5-52B3-4FF6-92AE-FD58F784A71D/NW_listB/six-points-retires-et-une-amende-de-20-000-euros-le-fcg-lourdement-sanctionne-par-l-a2r-1797980339.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -403,7 +403,7 @@ hide:
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/FA2FFE62-C5E7-4B77-B570-1CFCB2DA7C59/NW_listB/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-pour-echapper-aux-gendarmes-1797978309.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. Cortège de mariage sur l’A43 : un participant condamné pour avoir slalomé en Audi RS4 pour échapper aux gendarmes</span>
-      <span class="actus-texte">Samedi 19 décembre, les gendarmes de la brigade motorisée des Abrets-en-Dauphiné se sont réunis en nombre au péage de Saint-Quentin-Fallavier, sur l’A43. C’est là qu’ils constatent constaté la présence…</span>
+      <span class="actus-texte">Samedi 19 décembre, les gendarmes de la brigade motorisée des Abrets-en-Dauphiné se sont réunis en nombre au péage de Saint-Quentin-Fallavier, sur l’A43. C’est là qu’ils constatent la présence d’un cortège…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
