@@ -13,6 +13,9 @@ hide:
     <button type="button" class="biblio-bascule-btn actif" data-vue="public" aria-pressed="true">Public</button>
     <button type="button" class="biblio-bascule-btn" data-vue="privee" aria-pressed="false">Privée</button>
   </div>
+  <!-- Menu des collections de niveau 1 : vue privée seule, masqué ici et
+       piloté par afficherVue() / afficherVuePublique(). -->
+  <select id="biblio-plus-niveau1" class="biblio-select biblio-plus-bascule-select" aria-label="Collection" hidden></select>
 </div>
 
 <div id="biblio-app" class="actus biblio-app">

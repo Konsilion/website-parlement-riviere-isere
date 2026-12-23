@@ -566,6 +566,16 @@
     .biblio-bascule-curseur { transition: none; }
 }
 
+/* Menu des collections de niveau 1 (vue privée seule), posé dans la bascule
+   après le groupe Public / Privée. Même pilule que les autres menus ; sa
+   largeur reste bornée pour ne jamais pousser la bascule hors de l'écran. */
+.biblio-plus-bascule-select {
+    max-width: min(100%, 320px);
+    text-overflow: ellipsis;
+}
+
+.biblio-plus-bascule-select[hidden] { display: none; }
+
 .biblio-pied {
     display: flex;
     flex-wrap: wrap;

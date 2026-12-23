@@ -186,7 +186,11 @@
         /* affichage connecté */
         session: null, user: null, mode: "lecture", libraries: [], lib: null,
         collections: [], collectionActive: "all", selectedCollectionObj: null,
+        /* collection de niveau 1 choisie dans le menu de la bascule : "all"
+           (toute la bibliothèque) ou la clé d'une collection racine */
+        niveau1: "all",
         items: [], total: 0, start: 0, q: "", tag: "",
+        minuteurSurvolPrive: null,
         itemTypes: null, itemTypesParType: {}, tagsParLib: {},
         detail: null, creation: null, onglet: "biblio", expanded: {},
         popup: null, popupTimer: null, rechercheTimer: null,
@@ -223,6 +227,8 @@
     var basculeEl = $("biblio-bascule");
     var basculeGroupe = basculeEl ? basculeEl.querySelector(".biblio-bascule-groupe") : null;
     var basculeBtns = basculeEl ? basculeEl.querySelectorAll(".biblio-bascule-btn") : [];
+    /* Menu des collections de niveau 1 : vue privée seule, dans la bascule. */
+    var niveau1Select = $("biblio-plus-niveau1");
     var piedEl = $("biblio-pied");
     var piedNomEl = $("biblio-pied-nom");
     var erreurEl = $("biblio-plus-erreur");
@@ -235,6 +241,8 @@
     var ongletBiblio = $("biblio-plus-onglet-biblio");
     var ongletActivite = $("biblio-plus-onglet-activite");
     var vueBiblioEl = $("biblio-plus-vue-biblio");
+    /* Encadré de gauche de la vue privée (largeur au survol). */
+    var cotePriveeEl = vueBiblioEl ? vueBiblioEl.querySelector(".biblio-cote") : null;
     var nouvelleCollectionBtn = $("biblio-plus-nouvelle-collection");
     var renommerCollectionBtn = $("biblio-plus-renommer-collection");
     var collectionFormEl = $("biblio-plus-collection-form");
@@ -1422,14 +1430,50 @@
     }
 
     /* --- Collections ----------------------------------------------- */
+    /* Les comptes demandés au serveur sont ceux du SOUS-ARBRE
+       (counts=subtree=1) : l'arbre affiche subtree_num_items quand il est
+       présent, sinon num_items. Un backend plus ancien ignore le paramètre
+       et ne renvoie pas subtree_num_items : aucun message, comptes directs. */
     function chargerCollections() {
         if (!etat.lib || !etat.session) { return Promise.resolve(); }
-        return requete("/api/v1/libraries/" + encoder(etat.lib) + "/collections").then(function
+        return requete("/api/v1/libraries/" + encoder(etat.lib)
+            + "/collections?counts=subtree=1").then(function
             (data) { etat.collections = (data && data.collections) || []; etat.selectedCollectionObj
             = null; if (etat.collectionActive !== "all") { etat.collections.forEach(function (col) {
             if (col.key === etat.collectionActive) { etat.selectedCollectionObj = col; } }); if
-            (!etat.selectedCollectionObj) { etat.collectionActive = "all"; } } construireArbre();
+            (!etat.selectedCollectionObj) { etat.collectionActive = "all"; } }
+            construireMenuNiveau1(); construireArbre();
             majBoutonRenommer(); }).catch(function (err) { gererErreur(err); });
+    }
+
+    /* Collections racines de la bibliothèque active : parent nul, ou parent
+       qui n'est pas dans la liste (donnée orpheline), triées par nom. */
+    function racinesCollections() {
+        var parCle = {};
+        etat.collections.forEach(function (col) { parCle[col.key] = col; });
+        return etat.collections.filter(function (col) {
+            return !col.parent || !parCle[col.parent];
+        }).slice().sort(function (a, b) {
+            return String(a.name || "").localeCompare(String(b.name || ""), "fr");
+        });
+    }
+
+    /* Menu des collections de niveau 1 : « Toute la bibliothèque » d'abord,
+       puis les racines. La valeur retenue est etat.niveau1 ; une clé qui
+       n'existe plus (changement de bibliothèque, collection supprimée)
+       retombe sur « all ». */
+    function construireMenuNiveau1() {
+        if (!niveau1Select) { return; }
+        vider(niveau1Select);
+        niveau1Select.appendChild(el("option", { value: "all", text: "Toute la bibliothèque" }));
+        racinesCollections().forEach(function (col) {
+            niveau1Select.appendChild(el("option", { value: col.key, text: col.name }));
+        });
+        var existe = etat.niveau1 === "all" || etat.collections.some(function (col) {
+            return col.key === etat.niveau1;
+        });
+        if (!existe) { etat.niveau1 = "all"; }
+        niveau1Select.value = etat.niveau1;
     }
 
     /* Filtre par tag, sous l'arborescence : liste des étiquettes de la
@@ -1452,9 +1496,10 @@
             etat.tag = ""; tagSelect.value = ""; });
     }
 
-    function construireArbre() {
-        if (!collectionsEl) { return; }
-        vider(collectionsEl);
+    /* Branche affichée dans l'arbre privé : « all » garde toutes les racines,
+       une clé ne montre que SA branche, la racine choisie comprise. Une clé
+       qui n'existe plus retombe sur « all ». */
+    function preparerBranchePrivee() {
         var parCle = {};
         etat.collections.forEach(function (col) { parCle[col.key] = { col: col, enfants: [] }; });
         var racines = [];
@@ -1466,6 +1511,22 @@
         }
         racines.sort(trier);
         Object.keys(parCle).forEach(function (cle) { parCle[cle].enfants.sort(trier); });
+        if (etat.niveau1 === "all") { return racines; }
+        var choisie = parCle[etat.niveau1] || null;
+        if (!choisie) { etat.niveau1 = "all"; return racines; }
+        var racine = choisie;
+        var garde = 0;
+        while (racine.col.parent && parCle[racine.col.parent] && garde < 50) {
+            racine = parCle[racine.col.parent];
+            garde += 1;
+        }
+        return [racine];
+    }
+
+    function construireArbre() {
+        if (!collectionsEl) { return; }
+        vider(collectionsEl);
+        var affichees = preparerBranchePrivee();
 
         function liPour(cle, nom, nb, noeudsEnfants, aEnfants, ouvert) {
             var actif = etat.collectionActive === cle;
@@ -1494,18 +1555,64 @@
             return li;
         }
 
+        /* Compte affiché : celui du sous-arbre quand le serveur le donne
+           (counts=subtree=1), sinon le compte direct. Aucun message. */
+        function nbDe(col) {
+            if (col.subtree_num_items !== undefined && col.subtree_num_items !== null) {
+                return col.subtree_num_items;
+            }
+            return (col.num_items === undefined || col.num_items === null) ? 0 : col.num_items;
+        }
+
         function rendreNoeud(noeud) {
             var col = noeud.col;
-            var nb = String(col.num_items === undefined || col.num_items === null ? 0 : col.num_items);
+            var nb = String(nbDe(col));
             var aEnfants = noeud.enfants.length > 0;
             var ouvert = !!etat.expanded[col.key];
             return liPour(col.key, col.name, nb, noeud.enfants, aEnfants, ouvert);
         }
 
-        var nbAll = etat.total ? String(etat.total) : "";
-        var liTout = liPour("all", "Toute la bibliothèque", nbAll, [], false, false);
-        var tous = [liTout].concat(racines.map(rendreNoeud));
-        collectionsEl.appendChild(el("ul", { className: "biblio-arbre" }, tous));
+        /* La ligne « Toute la bibliothèque » a quitté l'arbre : elle est
+           portée par le menu de niveau 1 de la bascule. */
+        collectionsEl.appendChild(el("ul", { className: "biblio-arbre" },
+            affichees.map(rendreNoeud)));
+        majLargeurSurvol(cotePriveeEl, entreesSurvol(affichees));
+    }
+
+    /* Entrées de la mesure du survol : les collections affichées dans
+       l'arbre privé, avec leur profondeur (0 pour la racine affichée). */
+    function entreesSurvol(noeuds) {
+        var entrees = [];
+        function descendre(liste, profondeur) {
+            (liste || []).forEach(function (noeud) {
+                entrees.push({ nom: noeud.col.name, profondeur: profondeur });
+                descendre(noeud.enfants, profondeur + 1);
+            });
+        }
+        descendre(noeuds, 0);
+        return entrees;
+    }
+
+    /* Choix dans le menu de niveau 1 : la collection active devient la
+       racine choisie (« all » = toute la bibliothèque), l'arbre est
+       reconstruit, la fiche fermée, l'erreur effacée, les items rechargés. */
+    function choisirNiveau1(cle) {
+        var valeur = cle || "all";
+        etat.niveau1 = valeur;
+        etat.collectionActive = valeur;
+        etat.start = 0;
+        etat.selectedCollectionObj = null;
+        etat.collections.forEach(function (col) { if (col.key === valeur) {
+            etat.selectedCollectionObj = col; } });
+        if (valeur !== "all") {
+            var aEnfants = etat.collections.some(function (col) { return col.parent === valeur; });
+            if (aEnfants) { etat.expanded[valeur] = true; }
+        }
+        construireArbre();
+        majBoutonRenommer();
+        fermerPanneauDetail();
+        erreurEffacer();
+        chargerItems();
     }
 
     function majBoutonRenommer() {
@@ -1588,18 +1695,30 @@
     }
 
     /* --- Liste des items ------------------------------------------- */
+    /* Agrégation du sous-arbre : la requête porte subtree=1 et le mode
+       n'est retenu que si la réponse porte subtree === true. Un backend
+       plus ancien ignore le paramètre et ne renvoie pas le drapeau : la
+       requête est rejouée SANS subtree=1, sans message d'erreur. */
     function chargerItems() {
         if (!etat.lib || !etat.session) { return Promise.resolve(); }
-        var chemin = "/api/v1/libraries/" + encoder(etat.lib)
+        var base = "/api/v1/libraries/" + encoder(etat.lib)
             + "/collections/" + encoder(etat.collectionActive)
             + "/items?limit=" + PAR_PAGE + "&start=" + etat.start
             + "&q=" + encoder(etat.q)
             + (etat.tag ? "&tag=" + encoder(etat.tag) : "");
-        return requete(chemin).then(function (data) { etat.items = (data && data.items) || [];
+        function demander(sousArbre) {
+            return requete(base + (sousArbre ? "&subtree=1" : ""));
+        }
+        function appliquer(data) {
+            etat.items = (data && data.items) || [];
             etat.total = data && typeof data.total === "number" ? data.total : etat.items.length;
-            rendreItems(); majPagination(); var nbAll = collectionsEl ?
-            collectionsEl.querySelector('[data-nb-cle="all"]') : null; if (nbAll) { nbAll.textContent =
-            String(etat.total); } }).catch(function (err) { gererErreur(err); });
+            rendreItems();
+            majPagination();
+        }
+        return demander(true).then(function (data) {
+            if (data && data.subtree === true) { return data; }
+            return demander(false);
+        }).then(appliquer).catch(function (err) { gererErreur(err); });
     }
 
     /* Chemin de l'item dans l'arbre des collections : le bandeau de tête
@@ -2627,12 +2746,17 @@
             montrer(appPlus, false);
             montrer(app, true);
         }
-        /* Le choix de la bibliothèque (pied de page) n'a de sens que dans la
-           vue Privée : la vue publique ne montre que la « Documentation
+        /* Le choix de la bibliothèque (pied de page) et le menu des
+           collections de niveau 1 (bascule) n'ont de sens que dans la vue
+           Privée : la vue publique ne montre que la « Documentation
            partagée » statique. */
         montrer(libSelect, vue === "privee");
+        montrer(niveau1Select, vue === "privee");
         etat.vue = (vue === "privee") ? "privee" : "public";
         majBascule();
+        if (etat.vue === "privee") {
+            majLargeurSurvol(cotePriveeEl, entreesSurvol(preparerBranchePrivee()));
+        }
     }
 
     function choisirVue(vue) {
@@ -2645,6 +2769,7 @@
     function afficherVuePublique() {
         montrerCompte(false);
         montrer(libSelect, false);
+        montrer(niveau1Select, false);
         montrer(dashboardEl, false);
         montrer(creationEl, false);
         montrer(activiteEl, false);
@@ -2737,11 +2862,13 @@
             libSelect.addEventListener("change", function () {
                 etat.lib = libSelect.value;
                 etat.collectionActive = "all";
+                etat.niveau1 = "all";
                 etat.selectedCollectionObj = null;
                 etat.start = 0;
                 etat.q = "";
                 etat.tag = "";
                 if (rechercheEl) { rechercheEl.value = ""; }
+                if (niveau1Select) { niveau1Select.value = "all"; }
                 fermerPanneauDetail();
                 etat.creation = null;
                 montrer(creationEl, false);
@@ -2753,6 +2880,27 @@
                 }).then(function () {
                     return chargerItems();
                 });
+            });
+        }
+
+        /* Menu des collections de niveau 1 (vue privée). */
+        if (niveau1Select) {
+            niveau1Select.addEventListener("change", function () {
+                choisirNiveau1(niveau1Select.value);
+            });
+        }
+
+        /* Largeur de l'encadré privé au survol : recalcul sur resize et une
+           fois les polices chargées, comme la vue publique. */
+        window.addEventListener("resize", function () {
+            window.clearTimeout(etat.minuteurSurvolPrive);
+            etat.minuteurSurvolPrive = window.setTimeout(function () {
+                majLargeurSurvol(cotePriveeEl, entreesSurvol(preparerBranchePrivee()));
+            }, 150);
+        });
+        if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+            document.fonts.ready.then(function () {
+                majLargeurSurvol(cotePriveeEl, entreesSurvol(preparerBranchePrivee()));
             });
         }
 
