@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/le-vienne-photo-festival-des-deux-rives-se-prepare" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64D84D7C-3659-4FBD-9F4C-7BFA45FA13C1/NW_listB/le-vienne-photo-festival-des-deux-rives-se-prepare-1798024283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Vienne - Sainte-Colombe. Le Vienne photo festival des deux rives se prépare</span>
+      <span class="actus-texte">Un nouveau festival de photographie va voir le jour en juin prochain à Vienne et Sainte-Colombe. En plus des expositions, il y aura également des conférences et des concours.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -323,25 +342,6 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/isere-la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5C0BF27-B48B-4BEE-BEC8-8510DFD7439D/NW_listB/la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes-1797967302.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. La place de choix des objets de seconde main pendant les fêtes</span>
-      <span class="actus-texte">Cette année plus que les autres, les fêtes de fin d’année reflètent une envie de faire du neuf avec du vieux. Selon une enquête Ipsos de 2026, 61 % des Français qui fêtent Noël sont favorables à l’idée de…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B95007DC-C309-4893-81B2-BB43565262E6/NW_listB/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere-1797960809.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -494,7 +494,7 @@ hide:
     </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-21">
-    <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2026/" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2027/" target="_blank" rel="noopener">
       <span class="actus-tag src-2">Arlysère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/arlysere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Animations Seniors | Janv. – Fév. 2027</span>
