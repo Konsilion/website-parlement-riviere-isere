@@ -1,6 +1,8 @@
 /* Page « Actualités » : menus « Sources » et « Date », pagination.
-   Le site est statique : la page ne garde aucune mémoire dans le navigateur.
-   Chaque visite repart sur les sources par défaut et toutes les dates.
+   Le site est statique : la seule mémoire du navigateur est la vue du
+   visiteur (sources cochées et période), gardée pour la prochaine visite
+   sous les clés actus-sources.v1 et actus-date.v1. Aucun marquage de
+   carte n'existe plus (ni lu, ni écartée, ni profil).
    Sans #actus-app dans la page, ce script ne fait rien. */
 (function () {
     "use strict";
@@ -17,6 +19,19 @@
     ];
 
     window.KSLN_ACTUS = { sourcesDefaut: SOURCES_DEFAUT };
+
+    /* Mémoire du navigateur (décision CEO 23/12/2026 : la dernière vue de
+       l'utilisateur est conservée, rien de plus). Deux clés seulement :
+       - actus-sources.v1 : les sources DÉCOCHÉES, en objet { "nom": true }.
+         Clé ABSENTE = première visite, on applique SOURCES_DEFAUT. Objet
+         VIDE = « Tout afficher » : sans cette distinction, effacer la clé
+         annulerait le choix du visiteur au rechargement suivant.
+       - actus-date.v1 : la période choisie ("2026", "2026-11"), retirée
+         quand vaut "toutes les dates".
+       Ces clés existaient déjà chez les visiteurs avant le retrait du
+       marquage : ce code relit les mêmes noms et le même format. */
+    var CLE_SOURCES = "actus-sources.v1";
+    var CLE_DATE = "actus-date.v1";
 
     var app = document.getElementById("actus-app");
     if (!app) { return; }
@@ -280,7 +295,36 @@
     var MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin",
         "juil.", "août", "sept.", "oct.", "nov.", "déc."];
 
-    var dateFiltre = "";
+    function lireDate() {
+        try { return window.localStorage.getItem(CLE_DATE) || ""; } catch (e) { return ""; }
+    }
+
+    function ecrireDate(valeur) {
+        try {
+            if (valeur) { window.localStorage.setItem(CLE_DATE, valeur); }
+            else { window.localStorage.removeItem(CLE_DATE); }
+        } catch (e) {}
+    }
+
+    /* Sources décochées : relues au chargement, réécrites à chaque geste. */
+    function lireSourcesEcartees() {
+        try {
+            var brut = window.localStorage.getItem(CLE_SOURCES);
+            if (!brut) { return null; }
+            var objet = JSON.parse(brut);
+            return (objet && typeof objet === "object") ? objet : null;
+        } catch (e) { return null; }
+    }
+
+    function ecrireSourcesEcartees() {
+        var ecartees = {};
+        cases.forEach(function (c) {
+            if (!c.checked) { ecartees[c.value] = true; }
+        });
+        try { window.localStorage.setItem(CLE_SOURCES, JSON.stringify(ecartees)); } catch (e) {}
+    }
+
+    var dateFiltre = lireDate();
     var libellesDate = { "": "Toutes" };
     var comptesDate = {};
 
@@ -391,6 +435,8 @@
        grilles). */
     function changerFiltre() {
         pageCourante = 0;
+        ecrireSourcesEcartees();
+        ecrireDate(dateFiltre);
         filtre();
     }
 
@@ -493,12 +539,20 @@
     }
 
     /* --- Interactions -------------------------------------------- */
-    /* Sources cochées au chargement : le défaut de la page, sans relecture
-       d'aucune clé du navigateur. Le visiteur reste libre de changer sa
-       sélection, pour la durée de sa visite. */
-    cases.forEach(function (c) {
-        c.checked = SOURCES_DEFAUT.indexOf(c.value) !== -1;
-    });
+    /* Sources cochées au chargement : celles du visiteur si son navigateur
+       garde une vue (actus-sources.v1), sinon SOURCES_DEFAUT. Le défaut
+       n'est JAMAIS écrit au chargement : il suit ainsi le classeur, et ne
+       se fige qu'au premier geste du visiteur. */
+    var sourcesEcartees = lireSourcesEcartees();
+    if (sourcesEcartees) {
+        cases.forEach(function (c) {
+            if (sourcesEcartees[c.value] === true) { c.checked = false; }
+        });
+    } else {
+        cases.forEach(function (c) {
+            c.checked = SOURCES_DEFAUT.indexOf(c.value) !== -1;
+        });
+    }
 
     cases.forEach(function (c) {
         c.addEventListener("change", function () { changerFiltre(); });

@@ -85,7 +85,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/grille.js?v=20261223d
-  - javascripts/actualites.js?v=20261223d
+  - javascripts/actualites.js?v=20261223e
   - javascripts/actus-accueil.js?v=20261223d
   - javascripts/bibliotheque.js?v=20261223d
   - javascripts/collectifs.js?v=20261222c
