@@ -76,6 +76,25 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme</span>
+      <span class="actus-texte">Des performances, encore et encore, toute l'année, sur toutes les pistes et tous les sentiers. Le record du GR20, battu par François D'Haene avant d'être explosé par Aurélien Dunand-Pallaz. La…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+    <div class="actus-etats">
+      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
+        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
+        <span class="actus-switch-mot">non enregistrée</span>
+      </button>
+      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
+        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <span class="actus-masquer-mot">écarter</span>
+      </button>
+    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1D4FE97-F893-46C3-B397-081078BA4FD8/NW_listB/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne-1798022614.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -309,25 +328,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E5C0BF27-B48B-4BEE-BEC8-8510DFD7439D/NW_listB/la-place-de-choix-des-objets-de-seconde-main-pendant-les-fetes-1797967302.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. La place de choix des objets de seconde main pendant les fêtes</span>
       <span class="actus-texte">Cette année plus que les autres, les fêtes de fin d’année reflètent une envie de faire du neuf avec du vieux. Selon une enquête Ipsos de 2026, 61 % des Français qui fêtent Noël sont favorables à l’idée de…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/education/2026/12/22/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F88B848E-F640-4C58-9416-E34E5D42A081/NW_listB/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois-1797957027.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « On se demande si la Capi se préoccupe de la situation » : les parents inquiets après la fermeture d’une garderie pour six mois</span>
-      <span class="actus-texte">Une halte-garderie gérée par la Capi ne rouvrira pas ses portes entre janvier et juin. L’intercommunalité assure ne pas avoir trouvé une remplaçante à sa directrice, en arrêt maladie. Les parents demandent…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
     <div class="actus-etats">
