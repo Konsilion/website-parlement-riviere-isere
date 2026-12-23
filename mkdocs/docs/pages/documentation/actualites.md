@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/magazine-cuisine-et-vins/2026/12/23/a-noel-les-cardons-ont-la-cote" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/7F914E9C-9215-42AF-B91B-3A09B6358906/NW_listB/a-noel-les-cardons-ont-la-cote-mais-d-ou-viennent-ils-1798028578.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">On en fait tout un plat. À Noël, les cardons ont la cote... Mais d'où viennent-ils ?</span>
+      <span class="actus-texte">Nos régions ont toutes une spécialité culinaire liée aux fêtes de fin d’année. Découvrez leurs secrets avec l’historien Loïc Bienassis. Aujourd’hui le cardon, avec la recette de Nicolas Guignard, chef de…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/le-vienne-photo-festival-des-deux-rives-se-prepare" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64D84D7C-3659-4FBD-9F4C-7BFA45FA13C1/NW_listB/le-vienne-photo-festival-des-deux-rives-se-prepare-1798024283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,15 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/CB240C78-8E78-4AFD-8C07-26B0A36314A0/NW_listB/date-d-ouverture-financement-ce-que-l-on-sait-du-projet-de-future-grande-bibliotheque-en-centre-ville-1797972620.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Grenoble. Date d’ouverture, financement… ce que l’on sait du projet de future “Grande bibliothèque” en centre-ville</span>
       <span class="actus-texte">La Ville a désormais acté que la future “Grande bibliothèque” doit s’installer dans l’îlot République et non plus à Chavant. Avant la présentation du projet par la municipalité en janvier, on fait le point…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/20F2B51A-0E05-4C23-8328-1185BC2C67B5/NW_listB/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes-1797959195.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Montagne. Avalanches : avec le changement climatique, « on a de moins en moins de certitudes »</span>
-      <span class="actus-texte">Loin d’être des souvenirs du passé, les dangers de coulées se transforment. Vent, fluctuations de la limite pluie-neige et redoux modifient l’ampleur, la nature et la temporalité des avalanches.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
