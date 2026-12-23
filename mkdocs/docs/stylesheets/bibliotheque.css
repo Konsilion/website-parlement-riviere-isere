@@ -5,7 +5,8 @@
    avant) porte les variables --actus-* et les blocs .actus-* (barre,
    menus, grille, cartes, pagination, accordéon). Ce fichier ne redéfinit
    aucun sélecteur du socle : il n'ajoute que le préfixe .biblio-
-   (affichage public) et .biblio-plus- (affichage connecté).
+   (classes communes ou publiques) et .biblio-plus- (classes propres
+   à l'affichage connecté).
    Thème clair unique, accent #0b4387 (variable --actus-bleu).
    ------------------------------------------------------------------ */
 
@@ -24,10 +25,10 @@
     min-width: 220px;
 }
 
-/* Base commune du champ de recherche des deux affichages (pilule). */
-.md-typeset .biblio-recherche,
-.biblio-recherche,
-.biblio-plus-recherche {
+/* Base commune du champ de recherche des deux affichages (pilule). Le
+   contexte #biblio-app garde la spécificité d'origine de la vue publique. */
+.md-typeset #biblio-app .biblio-recherche,
+.biblio-recherche {
     box-sizing: border-box;
     width: 100%;
     min-width: 0;
@@ -41,29 +42,30 @@
 }
 
 /* Même boîte que .actus-dd-toggle : les contrôles de la barre publique
-   ont exactement la même hauteur, sans valeur figée sur le thème. */
-.md-typeset .biblio-recherche,
-.biblio-recherche {
+   ont exactement la même hauteur, sans valeur figée sur le thème. Le
+   contexte #biblio-app garde ces valeurs à la vue publique : la vue
+   privée garde sa boîte plus compacte, réglée plus bas. */
+.md-typeset #biblio-app .biblio-recherche,
+#biblio-app .biblio-recherche {
     height: calc(0.95rem + 22px);
     padding: 0 16px;
     font-size: 0.95rem !important;
     line-height: 1 !important;
 }
 
-.md-typeset .biblio-recherche::placeholder,
-.biblio-recherche::placeholder,
+.md-typeset #biblio-app .biblio-recherche::placeholder,
+#biblio-app .biblio-recherche::placeholder,
 .biblio-plus-detail-titre-edition::placeholder {
     color: var(--actus-doux);
     opacity: 1;
 }
 
-.md-typeset .biblio-recherche:hover,
-.biblio-recherche:hover { border-color: rgba(11, 67, 135, 0.45); }
+.md-typeset #biblio-app .biblio-recherche:hover,
+#biblio-app .biblio-recherche:hover { border-color: rgba(11, 67, 135, 0.45); }
 
 .md-typeset .biblio-recherche:focus,
 .biblio-recherche:focus,
-.biblio-plus-recherche:focus,
-.biblio-plus-select:focus,
+.biblio-select:focus,
 .biblio-plus-detail-titre-edition:focus,
 .biblio-plus-detail-titre-edition:focus-visible {
     outline: none;
@@ -204,13 +206,13 @@
    AFFICHAGE CONNECTÉ (#biblio-plus-app)
    ================================================================== */
 
-.biblio-plus { margin-top: 0; }
+.biblio-app { margin-top: 0; }
 
 /* En mode embarqué (iframe WordPress), la marge basse de 40 px héritée de
    .actus (actualites.css) dépasse du dernier enfant mesuré par embed.js :
    la page annonçait 40 px de moins que sa hauteur réelle, d'où une barre
    de défilement dans l'iframe. On l'annule dans le cadre seulement. */
-.ksln-embed .biblio-plus { margin-bottom: 0; }
+.ksln-embed .biblio-app { margin-bottom: 0; }
 
 /* --- Titre de page masqué -------------------------------------- */
 /* Le h1 de mkdocs est masqué dès qu'un des deux conteneurs est présent,
@@ -369,7 +371,7 @@
 
 /* Champs de saisie de la vue connectée (sélecteurs et champs de
    formulaire). Le champ de recherche, pilule commune, est réglé plus haut. */
-.biblio-plus-select {
+.biblio-select {
     box-sizing: border-box;
     font: inherit;
     font-size: 0.85rem;
@@ -382,7 +384,9 @@
     border-radius: 999px;
 }
 
-.biblio-plus-recherche {
+/* Vue connectée : même pilule commune, boîte plus compacte dans la
+   barre des items. Le contexte #biblio-app ci-dessus ne la touche pas. */
+.biblio-recherche {
     height: 36px;
     padding: 0 14px;
     font-size: 0.85rem;
@@ -431,7 +435,7 @@
     white-space: nowrap;
 }
 
-.biblio-plus-lib-label {
+.biblio-lib-label {
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
@@ -634,7 +638,7 @@
 /* --- Corps : collections à gauche, items à droite --------------- */
 /* Arborescence à GAUCHE dès qu'il y a de la place ; sous 950 px de largeur
    d'écran, elle passe EN HAUT de la grille. Minimum 400 px sur grand écran. */
-.biblio-plus-corps {
+.biblio-corps {
     display: grid;
     grid-template-columns: minmax(400px, 400px) minmax(0, 1fr);
     gap: 22px;
@@ -642,7 +646,7 @@
     margin-top: 18px;
 }
 
-.biblio-plus-cote {
+.biblio-cote {
     position: relative;
     z-index: 3;
     box-sizing: border-box;
@@ -657,14 +661,14 @@
 
 /* Survol du cadre des collections : il s'élargit à 460 px au-dessus du
    contenu pour laisser les noms se déplier. focus-within couvre le clavier. */
-.biblio-plus-cote:hover,
-.biblio-plus-cote:focus-within {
+.biblio-cote:hover,
+.biblio-cote:focus-within {
     width: 460px;
     max-width: calc(100vw - 32px);
     box-shadow: 0 10px 26px rgba(11, 67, 135, 0.16);
 }
 
-.biblio-plus-cote-actions {
+.biblio-cote-actions {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
@@ -710,31 +714,31 @@
 /* !important obligatoire : le thème Material pose
    `[dir="ltr"] .md-typeset ul li { margin-left: 1.25em }` et un
    margin-bottom de 9,5 px, spécificité supérieure à nos sélecteurs. */
-.biblio-plus-collections ul,
-.biblio-plus-collections ul ul {
+.biblio-collections ul,
+.biblio-collections ul ul {
     list-style: none;
     margin: 0 !important;
     padding: 0;
 }
 
-.biblio-plus-collections ul ul {
+.biblio-collections ul ul {
     padding-left: 5px;
     border-left: 1px solid #edf1f6;
 }
 
-.biblio-plus-collections li {
+.biblio-collections li {
     margin: 0 0 0 4px !important;
     padding: 0;
 }
 
-.biblio-plus-arbre-ligne {
+.biblio-arbre-ligne {
     display: flex;
     align-items: center;
     gap: 2px;
     margin: 0;
 }
 
-.biblio-plus-arbre-toggle {
+.biblio-arbre-toggle {
     flex: none;
     width: 16px;
     height: 24px;
@@ -749,14 +753,14 @@
     cursor: pointer;
 }
 
-.biblio-plus-arbre-toggle:hover {
+.biblio-arbre-toggle:hover {
     background: #eef3fb;
     color: var(--actus-bleu);
 }
 
-.biblio-plus-arbre-toggle--vide { visibility: hidden; }
+.biblio-arbre-toggle--vide { visibility: hidden; }
 
-.biblio-plus-arbre-nom {
+.biblio-arbre-nom {
     flex: 1 1 auto;
     min-width: 0;
     padding: 4px 6px;
@@ -780,43 +784,43 @@
 /* Colonne élargie au survol (grand écran seulement) : le nom se déplie
    alors sur plusieurs lignes, plus aucune coupure. */
 @media screen and (min-width: 951px) {
-    .biblio-plus-cote:hover .biblio-plus-arbre-nom,
-    .biblio-plus-cote:focus-within .biblio-plus-arbre-nom {
+    .biblio-cote:hover .biblio-arbre-nom,
+    .biblio-cote:focus-within .biblio-arbre-nom {
         white-space: normal;
         overflow: visible;
         overflow-wrap: anywhere;
     }
 }
 
-.biblio-plus-arbre-nom:hover { background: #eef3fb; }
+.biblio-arbre-nom:hover { background: #eef3fb; }
 
-.biblio-plus-arbre-nom.actif {
+.biblio-arbre-nom.actif {
     color: var(--actus-bleu);
     font-weight: 700;
 }
 
 /* La surbrillance bleue de la ligne active couvre TOUTE la ligne, nombre
    d'items compris (demande CEO 19/12/2026). */
-.biblio-plus-arbre-ligne.actif {
+.biblio-arbre-ligne.actif {
     background: #eaf1fa;
     border-radius: 6px;
 }
 
-.biblio-plus-arbre-ligne.actif .biblio-plus-arbre-nb { color: var(--actus-bleu); }
+.biblio-arbre-ligne.actif .biblio-arbre-nb { color: var(--actus-bleu); }
 
-.biblio-plus-arbre-nom:focus-visible {
+.biblio-arbre-nom:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: -2px;
 }
 
-.biblio-plus-arbre-nb {
+.biblio-arbre-nb {
     flex: none;
     font-size: 0.72rem;
     color: var(--actus-doux);
 }
 
 /* --- Filtre par tag, sous l'arborescence ------------------------ */
-.biblio-plus-filtre-tags {
+.biblio-filtre-tags {
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -825,21 +829,21 @@
     border-top: 1px solid #edf1f6;
 }
 
-.biblio-plus-filtre-tags .biblio-plus-select {
+.biblio-filtre-tags .biblio-select {
     width: 100%;
     min-width: 0;
 }
 
 /* --- Barre de la liste d'items ---------------------------------- */
-.biblio-plus-principal {
+.biblio-principal {
     min-width: 0;
     /* Conteneur de requête : la grille des items choisit son nombre de
        colonnes sur la largeur RÉELLE de cette colonne. */
-    container-name: biblio-plus-principal;
+    container-name: biblio-principal;
     container-type: inline-size;
 }
 
-.biblio-plus-barre-items {
+.biblio-barre-items {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
@@ -847,14 +851,15 @@
     margin-bottom: 14px;
 }
 
-/* Même rôle que .biblio-champ côté public : souple, jamais sous 180 px. */
-.biblio-plus-champ {
-    display: flex;
+/* Même rôle que .biblio-champ côté public, en plus resserré : souple,
+   jamais sous 180 px. Le contexte privé garde ces valeurs sous 600 px,
+   où la règle mobile de .biblio-champ ne doit pas réordonner la barre. */
+#biblio-plus-app .biblio-champ {
     flex: 1 1 220px;
     min-width: 180px;
 }
 
-.biblio-plus-barre-items .actus-compteur {
+.biblio-barre-items .actus-compteur {
     margin: 0 !important;
     white-space: nowrap;
 }
@@ -864,37 +869,37 @@
    1 colonne jusqu'à 819 px de grille, 2 jusqu'à 1239, 3 jusqu'à 1659,
    4 jusqu'à 2079, 5 au-delà (seuils W >= 420 * N - 20, gap 20 px).
    Repli sans container query : auto-fill à 400 px minimum. */
-.biblio-plus-items {
+.biblio-items {
     grid-template-columns: repeat(auto-fill, minmax(min(400px, 100%), 1fr));
     gap: 20px;
 }
 
-@container biblio-plus-principal (max-width: 819px) {
-    .biblio-plus-items {
+@container biblio-principal (max-width: 819px) {
+    .biblio-items {
         grid-template-columns: repeat(1, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 820px) and (max-width: 1239px) {
-    .biblio-plus-items {
+@container biblio-principal (min-width: 820px) and (max-width: 1239px) {
+    .biblio-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 1240px) and (max-width: 1659px) {
-    .biblio-plus-items {
+@container biblio-principal (min-width: 1240px) and (max-width: 1659px) {
+    .biblio-items {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 1660px) and (max-width: 2079px) {
-    .biblio-plus-items {
+@container biblio-principal (min-width: 1660px) and (max-width: 2079px) {
+    .biblio-items {
         grid-template-columns: repeat(4, minmax(0, 1fr));
     }
 }
 
-@container biblio-plus-principal (min-width: 2080px) {
-    .biblio-plus-items {
+@container biblio-principal (min-width: 2080px) {
+    .biblio-items {
         grid-template-columns: repeat(5, minmax(0, 1fr));
     }
 }
@@ -1286,7 +1291,7 @@ textarea.ksln-popup-champ.biblio-plus-resume { min-height: 190px; }
 
 /* --- Téléphone : champ de recherche public au-dessus des menus - */
 @media screen and (max-width: 600px) {
-    .biblio-champ {
+    #biblio-app .biblio-champ {
         flex: 1 1 100%;
         min-width: 0;
         order: -1;
@@ -1327,12 +1332,12 @@ textarea.ksln-popup-champ.biblio-plus-resume { min-height: 190px; }
 /* Sous 950 px de largeur d'écran, une seule colonne : l'arborescence en
    haut, les items dessous. Plus de grossissement au survol. */
 @media screen and (max-width: 950px) {
-    .biblio-plus-corps {
+    .biblio-corps {
         grid-template-columns: 1fr;
     }
 
-    .biblio-plus-cote:hover,
-    .biblio-plus-cote:focus-within {
+    .biblio-cote:hover,
+    .biblio-cote:focus-within {
         width: 100%;
         max-width: none;
         box-shadow: none;

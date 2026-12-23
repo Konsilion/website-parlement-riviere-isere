@@ -15,7 +15,7 @@ hide:
   </div>
 </div>
 
-<div id="biblio-app" class="actus biblio">
+<div id="biblio-app" class="actus biblio-app">
   <div class="actus-bar">
     <div class="biblio-champ">
       <input type="search" id="biblio-recherche" class="biblio-recherche" placeholder="Titre, auteur, mot-clé…" autocomplete="off" aria-label="Rechercher un document">
@@ -53,7 +53,7 @@ hide:
   <nav id="biblio-pagination" class="actus-pagination" aria-label="Pagination des documents"></nav>
 </div>
 
-<div id="biblio-plus-app" class="actus biblio-plus" hidden>
+<div id="biblio-plus-app" class="actus biblio-app" hidden>
   <div id="biblio-plus-erreur" class="biblio-plus-erreur" role="alert" hidden></div>
   <div id="biblio-plus-chargement" class="biblio-plus-chargement" role="status" aria-live="polite" hidden>
     <div class="biblio-plus-chargement-boite ksln-popup">
@@ -84,31 +84,31 @@ hide:
     <p id="biblio-plus-lecture" class="biblio-plus-message" hidden>Consultation seule : connectez-vous une fois avec Zotero pour relier votre compte. Ensuite, votre connexion au Parlement ouvrira directement la modification.</p>
     <p id="biblio-plus-zotero-aide" class="biblio-plus-message" hidden>Sur la page Zotero, cochez uniquement le groupe Parlement de la rivière Isère en lecture et écriture, puis acceptez. Votre bibliothèque personnelle n'est pas demandée.</p>
 
-    <div id="biblio-plus-vue-biblio" class="biblio-plus-corps">
-      <aside class="biblio-plus-cote">
-        <div class="biblio-plus-cote-actions">
+    <div id="biblio-plus-vue-biblio" class="biblio-corps">
+      <aside class="biblio-cote">
+        <div class="biblio-cote-actions">
           <button type="button" id="biblio-plus-nouvelle-collection" class="biblio-plus-btn">Nouvelle collection</button>
           <button type="button" id="biblio-plus-renommer-collection" class="biblio-plus-btn" hidden>Renommer</button>
         </div>
         <div id="biblio-plus-collection-form" class="biblio-plus-collection-form" hidden></div>
         <p id="biblio-plus-collections-message" class="biblio-plus-message" hidden></p>
-        <nav id="biblio-plus-collections" class="biblio-plus-collections" aria-label="Collections"></nav>
-        <div class="biblio-plus-filtre-tags">
-          <label class="biblio-plus-lib-label" for="biblio-plus-tag">Tag</label>
-          <select id="biblio-plus-tag" class="biblio-plus-select" aria-label="Filtrer par tag"></select>
+        <nav id="biblio-plus-collections" class="biblio-collections" aria-label="Collections"></nav>
+        <div class="biblio-filtre-tags">
+          <label class="biblio-lib-label" for="biblio-plus-tag">Tag</label>
+          <select id="biblio-plus-tag" class="biblio-select" aria-label="Filtrer par tag"></select>
         </div>
       </aside>
 
-      <main class="biblio-plus-principal">
-        <div class="biblio-plus-barre-items">
+      <main class="biblio-principal">
+        <div class="biblio-barre-items">
           <button type="button" id="biblio-plus-ajouter-item" class="biblio-plus-btn biblio-plus-btn--principal">Ajouter un item</button>
-          <div class="biblio-plus-champ">
-            <input type="search" id="biblio-plus-recherche" class="biblio-plus-recherche" placeholder="Rechercher un titre, un auteur..." autocomplete="off" aria-label="Rechercher un item">
+          <div class="biblio-champ">
+            <input type="search" id="biblio-plus-recherche" class="biblio-recherche" placeholder="Rechercher un titre, un auteur..." autocomplete="off" aria-label="Rechercher un item">
           </div>
           <nav id="biblio-plus-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des items, haut de page"></nav>
           <p id="biblio-plus-compteur" class="actus-compteur">0 items</p>
         </div>
-        <div id="biblio-plus-items" class="actus-grid biblio-plus-items" aria-live="polite"></div>
+        <div id="biblio-plus-items" class="actus-grid biblio-items" aria-live="polite"></div>
         <p id="biblio-plus-items-vide" class="actus-vide" hidden>Aucun item ne correspond à cette recherche.</p>
         <nav id="biblio-plus-pagination" class="actus-pagination" aria-label="Pagination des items"></nav>
       </main>
@@ -121,7 +121,7 @@ hide:
 </div>
 
 <div id="biblio-pied" class="biblio-pied" hidden>
-  <select id="biblio-plus-lib" class="biblio-plus-select biblio-pied-select" aria-label="Bibliothèque" hidden></select>
+  <select id="biblio-plus-lib" class="biblio-select biblio-pied-select" aria-label="Bibliothèque" hidden></select>
   <span class="biblio-pied-ident">Connecté : <span id="biblio-pied-nom" class="biblio-pied-nom"></span></span>
   <a class="biblio-pied-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
   <img class="biblio-pied-logo" src="/media/zotero-logo.svg" alt="Zotero" width="54" height="16">

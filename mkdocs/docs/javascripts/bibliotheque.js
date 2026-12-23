@@ -1385,21 +1385,21 @@
 
         function liPour(cle, nom, nb, noeudsEnfants, aEnfants, ouvert) {
             var actif = etat.collectionActive === cle;
-            var toggle = el("button", { type: "button", className: "biblio-plus-arbre-toggle" +
-                (aEnfants ? "" : " biblio-plus-arbre-toggle--vide"), "aria-label": aEnfants ?
+            var toggle = el("button", { type: "button", className: "biblio-arbre-toggle" +
+                (aEnfants ? "" : " biblio-arbre-toggle--vide"), "aria-label": aEnfants ?
                 (ouvert ? "Replier" : "Déplier") : "Feuille", "aria-expanded": aEnfants ? (ouvert ?
                 "true" : "false") : "false", text: aEnfants ? (ouvert ? "▾" : "▸") : "▸" });
             if (aEnfants) {
                 toggle.addEventListener("click", function (ev) { ev.stopPropagation();
                     etat.expanded[cle] = !etat.expanded[cle]; construireArbre(); });
             }
-            var nomBtn = el("button", { type: "button", className: "biblio-plus-arbre-nom" + (actif
+            var nomBtn = el("button", { type: "button", className: "biblio-arbre-nom" + (actif
                 ? " actif" : ""), title: nom, text: nom });
             nomBtn.setAttribute("data-cle", cle);
             nomBtn.addEventListener("click", function () { selectionnerCollection(cle); });
-            var nbSpan = el("span", { className: "biblio-plus-arbre-nb", text: nb });
+            var nbSpan = el("span", { className: "biblio-arbre-nb", text: nb });
             nbSpan.setAttribute("data-nb-cle", cle);
-            var ligne = el("div", { className: "biblio-plus-arbre-ligne" + (actif ? " actif" : "")
+            var ligne = el("div", { className: "biblio-arbre-ligne" + (actif ? " actif" : "")
                 }, [toggle, nomBtn, nbSpan]);
             var li = el("li", {}, [ligne]);
             if (aEnfants) {
@@ -1421,7 +1421,7 @@
         var nbAll = etat.total ? String(etat.total) : "";
         var liTout = liPour("all", "Toute la bibliothèque", nbAll, [], false, false);
         var tous = [liTout].concat(racines.map(rendreNoeud));
-        collectionsEl.appendChild(el("ul", { className: "biblio-plus-arbre" }, tous));
+        collectionsEl.appendChild(el("ul", { className: "biblio-arbre" }, tous));
     }
 
     function majBoutonRenommer() {
@@ -2686,7 +2686,7 @@
             /* Le socle range la nav du haut dans la barre des items, entre le
                champ de recherche et le compteur, sans jamais la copier. */
             var paginationElHaut = $("biblio-plus-pagination-haut");
-            var barreItems = appPlus.querySelector(".biblio-plus-barre-items");
+            var barreItems = appPlus.querySelector(".biblio-barre-items");
             var compteurPlus = document.getElementById("biblio-plus-compteur");
             G.pagination.ranger(paginationElHaut, barreItems, compteurPlus);
 
@@ -2702,7 +2702,7 @@
                     /* Après le chargement, pas pendant : voir
                        dernierChargementPlus. Sans promesse, on remonte tout
                        de suite comme les autres applications. */
-                    var barre = appPlus.querySelector(".biblio-plus-barre-items") || appPlus;
+                    var barre = appPlus.querySelector(".biblio-barre-items") || appPlus;
                     if (dernierChargementPlus && dernierChargementPlus.then) {
                         dernierChargementPlus.then(function () { G.remonter(barre); });
                     } else {
