@@ -235,8 +235,8 @@
     var etatsCartes = null;
 
     /* --- Références DOM : affichage connecté ----------------------- */
-    var marqueEl = document.querySelector(".biblio-plus-marque");
     var basculeEl = $("biblio-bascule");
+    var basculeGroupe = basculeEl ? basculeEl.querySelector(".biblio-bascule-groupe") : null;
     var basculeBtns = basculeEl ? basculeEl.querySelectorAll(".biblio-bascule-btn") : [];
     var piedEl = $("biblio-pied");
     var piedNomEl = $("biblio-pied-nom");
@@ -2568,8 +2568,10 @@
     }
 
     function majBascule() {
+        var vue = (etat.vue === "privee") ? "privee" : "public";
+        if (basculeGroupe) { basculeGroupe.setAttribute("data-vue", vue); }
         Array.prototype.forEach.call(basculeBtns, function (bouton) {
-            var actif = bouton.getAttribute("data-vue") === etat.vue;
+            var actif = bouton.getAttribute("data-vue") === vue;
             bouton.classList.toggle("actif", actif);
             bouton.setAttribute("aria-pressed", actif ? "true" : "false");
         });
@@ -2579,13 +2581,11 @@
     function afficherVue(vue) {
         if (vue === "privee") {
             montrer(app, false);
-            montrer(marqueEl, true);
             montrer(appPlus, true);
             montrer(dashboardEl, true);
         } else {
             panneauDetail(false);
             montrer(appPlus, false);
-            montrer(marqueEl, false);
             montrer(app, true);
         }
         etat.vue = (vue === "privee") ? "privee" : "public";
@@ -2605,7 +2605,6 @@
         montrer(creationEl, false);
         montrer(activiteEl, false);
         montrer(appPlus, false);
-        montrer(marqueEl, false);
         panneauDetail(false);
         montrer(app, true);
         etat.onglet = "biblio";
@@ -2629,7 +2628,6 @@
     function choisirVueAuChargement() {
         if (!appPlus) { return; }
         if (app) { montrer(app, true); }
-        montrer(marqueEl, false);
         montrer(appPlus, false);
         montrerCompte(false);
         etat.vue = "public";

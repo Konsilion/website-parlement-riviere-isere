@@ -212,22 +212,12 @@
    de défilement dans l'iframe. On l'annule dans le cadre seulement. */
 .ksln-embed .biblio-plus { margin-bottom: 0; }
 
-/* --- Marque : logo Zotero en haut à gauche ---------------------- */
+/* --- Titre de page masqué -------------------------------------- */
 /* Le h1 de mkdocs est masqué dès qu'un des deux conteneurs est présent,
    en DESCENDANT : Markdown enveloppe plusieurs blocs HTML successifs
    dans un <div> unique, un sélecteur `>` ne matcherait rien. */
 .md-content__inner:has(#biblio-app) > h1,
 .md-content__inner:has(#biblio-plus-app) > h1 { display: none; }
-
-.biblio-plus-marque { margin: 0 0 14px; }
-
-.md-typeset .biblio-plus-logo,
-.biblio-plus-logo {
-    display: block;
-    height: 32px;
-    width: auto;
-    margin: 0;
-}
 
 /* --- Messages et chargement ------------------------------------- */
 .md-typeset .biblio-plus-erreur,
@@ -482,60 +472,111 @@
    le display: inline-flex ci-dessus écraserait l'attribut hidden. */
 .biblio-plus-onglets[hidden] { display: none; }
 
+/* --- Palette sur la page Bibliothèque --------------------------- */
+/* actualites.css ne déclare les variables --actus-* que sous .actus. Or la
+   bascule et le pied de compte vivent HORS de .actus : sans ce bloc, leurs
+   `var(--actus-bleu)` tombent en déclaration invalide (texte gris partout,
+   mode actif indistinguable). Mêmes valeurs, thème clair unique. */
+.md-content__inner:has(#biblio-bascule) {
+    --actus-bleu: #0b4387;
+    --actus-bleu-fond: #0b4387;
+    --actus-bord: #e2e8f0;
+    --actus-titre: #12263f;
+    --actus-texte: #596571;
+    --actus-doux: #6b7684;
+}
+
 /* --- Bascule Public / Privée et pied de compte ------------------- */
-/* Posés une seule fois pour les deux affichages : le toggle reste en haut à
-   droite de l'application, la ligne du compte tout en bas de la page. Les
-   deux n'existent que si un compte est reconnu (hidden sinon). */
+/* Posés une seule fois pour les deux affichages : la bascule en haut à
+   GAUCHE, précédée de sa mention, et la ligne du compte tout en bas de la
+   page. Les deux n'existent que si un compte est reconnu (hidden sinon).
+   Le mode actif est ENTOURÉ d'un cadre bleu qui glisse d'un bouton à
+   l'autre : le texte reste bleu foncé sur fond blanc (jamais de blanc). */
 .biblio-bascule {
     display: flex;
-    justify-content: flex-end;
-    margin: 0 0 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 14px;
 }
 
 .biblio-bascule[hidden] { display: none; }
 
 /* Le .actus de la vue publique porte un margin-top de -36 px (il sert à poser
    un bouton sur la ligne du h1 des autres applications). Ici le h1 est masqué
-   et le toggle Public/Privée vit juste au-dessus : sans cette remise à zéro,
-   la barre de filtres recouvre le toggle et le clic ne l'atteint pas. */
+   et la bascule vit juste au-dessus : sans cette remise à zéro, la barre de
+   filtres recouvre le toggle et le clic ne l'atteint pas. */
 #biblio-bascule:not([hidden]) + #biblio-app { margin-top: 0; }
 
+.biblio-bascule-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--actus-titre);
+}
+
 .biblio-bascule-groupe {
-    display: inline-flex;
-    gap: 4px;
+    position: relative;
+    display: inline-grid;
+    grid-template-columns: 1fr 1fr;
     padding: 3px;
-    background: #f1f5fa;
+    background: #e8eef7;
     border-radius: 999px;
+}
+
+/* Curseur du mode actif : cadre bleu de la largeur d'un libellé (les deux
+   colonnes ont la même largeur), qui glisse par translateX. */
+.biblio-bascule-curseur {
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: calc(50% - 3px);
+    height: calc(100% - 6px);
+    box-sizing: border-box;
+    background: #fff;
+    border: 2px solid var(--actus-bleu);
+    border-radius: 999px;
+    pointer-events: none;
+    transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.biblio-bascule-groupe[data-vue="privee"] .biblio-bascule-curseur {
+    transform: translateX(100%);
 }
 
 .md-typeset .biblio-bascule-btn,
 .biblio-bascule-btn {
+    position: relative;
+    z-index: 1;
     margin: 0;
-    padding: 6px 16px;
+    min-width: 92px;
+    padding: 7px 16px;
     font: inherit;
     font-size: 0.85rem;
     font-weight: 600;
     line-height: 1.2;
-    color: var(--actus-texte);
+    color: var(--actus-doux);
     background: none;
     border: 0;
     border-radius: 999px;
     cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
+    transition: color 0.18s ease;
 }
 
 .biblio-bascule-btn:hover {
-    background: #e3ecf7;
+    color: var(--actus-bleu);
 }
 
 .biblio-bascule-btn.actif {
-    color: #fff;
-    background: var(--actus-bleu-fond);
+    color: var(--actus-bleu);
 }
 
 .biblio-bascule-btn:focus-visible {
     outline: 2px solid var(--actus-bleu);
     outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .biblio-bascule-curseur { transition: none; }
 }
 
 .biblio-pied {

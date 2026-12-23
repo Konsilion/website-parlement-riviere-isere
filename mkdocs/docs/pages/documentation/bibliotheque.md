@@ -7,7 +7,9 @@ hide:
 ---
 
 <div id="biblio-bascule" class="biblio-bascule" hidden>
-  <div class="biblio-bascule-groupe" role="group" aria-label="Affichage de la bibliothèque">
+  <span class="biblio-bascule-label" id="biblio-bascule-label">Afficher la vue :</span>
+  <div class="biblio-bascule-groupe" role="group" aria-labelledby="biblio-bascule-label" data-vue="public">
+    <span class="biblio-bascule-curseur" aria-hidden="true"></span>
     <button type="button" class="biblio-bascule-btn actif" data-vue="public" aria-pressed="true">Public</button>
     <button type="button" class="biblio-bascule-btn" data-vue="privee" aria-pressed="false">Privée</button>
   </div>
@@ -66,10 +68,6 @@ hide:
     <p>Vos réglages (documents lus, cartes masquées, affichage choisi) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
     <p>Ils ne suivent pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone a ses propres réglages. Et si vous effacez les données de votre navigateur, ils s'effacent aussi.</p>
   </details>
-</div>
-
-<div class="biblio-plus-marque" hidden>
-  <img class="biblio-plus-logo" src="/media/zotero-logo.svg" alt="Zotero" width="108" height="32">
 </div>
 
 <div id="biblio-plus-app" class="actus biblio-plus" hidden>
