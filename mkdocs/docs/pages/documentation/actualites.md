@@ -63,6 +63,24 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/96E5EBA4-6754-4562-BFF1-4793282DB652/NW_listB/bientot-un-qr-code-pour-ouvrir-les-petites-eglises-desertees-et-isolees-1798046723.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Auvergne-Rhône-Alpes. Bientôt un QR code pour ouvrir les petites églises désertées et isolées</span>
+      <span class="actus-texte">Parce qu’on manque de bénévoles pour les ouvrir à la visite ou la prière, beaucoup de petites églises ou chapelles sur les 8 164 recensées en Auvergne-Rhône-Alpes, restent tout le temps fermées, par peur…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/les-films-de-la-villeneuve-quinze-ans-a-documenter-la-vie-des-quartiers" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/C71FFEB2-61B4-4B32-B570-067A0C20C678/NW_listB/les-films-de-la-villeneuve-quinze-ans-a-documenter-la-vie-des-quartiers-1798046393.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Grenoble. Les Films de la Villeneuve : quinze ans à documenter la vie des quartiers</span>
+      <span class="actus-texte">Depuis quinze ans, ils posent leur caméra dans les quartiers populaires grenoblois. Mais aux Films de la Villeneuve, l’objectif ne consiste pas seulement à raconter des histoires. L’association de…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/un-automobiliste-decede-dans-un-accident-sur-l-autoroute-a49" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/011DC5FD-7AEB-41A5-9CEB-6F6859C1C85D/NW_listB/un-automobiliste-decede-dans-un-accident-sur-l-autoroute-a49-1796796832.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -83,7 +101,7 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/isere-voiron-avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F356B48F-96E6-4990-827F-CC761BEDD6B0/NW_listB/avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite-1798044894.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F356B48F-96E6-4990-827F-CC761BEDD6B0/NW_listB/avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite-1798046963.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Voiron. Avec Le Calao de Voiron, des ateliers pour déployer les ailes de sa créativité</span>
       <span class="actus-texte">Lancée à la rentrée de septembre, l’association Le Calao de Voiron propose des cours de musique et des ateliers d’arts plastiques à la carte pour enfants et adultes. Ils sont encadrés par Léo Vidal…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
@@ -162,29 +180,11 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/le-vienne-photo-festival-des-deux-rives-se-prepare" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/64D84D7C-3659-4FBD-9F4C-7BFA45FA13C1/NW_listB/le-vienne-photo-festival-des-deux-rives-se-prepare-1798024283.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Vienne - Sainte-Colombe. Le Vienne photo festival des deux rives se prépare</span>
-      <span class="actus-texte">Un nouveau festival de photographie va voir le jour en juin prochain à Vienne et Sainte-Colombe. En plus des expositions, il y aura également des conférences et des concours.</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/24F99ECE-39E1-4DCE-AC4C-2326CD115FBE/NW_listB/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-1797870003.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">En images. Ben Dhiman et Blandine L'Hirondel rois de l'UTMB, Aurélien Dunand-Pallaz dompte le GR20... Revivez l'année du trail et de l'athlétisme</span>
       <span class="actus-texte">Des performances, encore et encore, toute l'année, sur toutes les pistes et tous les sentiers. Le record du GR20, battu par François D'Haene avant d'être explosé par Aurélien Dunand-Pallaz. La…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/09/01/les-stats-du-fcg-pour-la-saison-2026-2027" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-lee-warner-davies-et-abescat-leroy-sur-les-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Les stats du FCG pour la saison 2026-2027 : Lee-Warner, Davies et Abescat Leroy sur les sommets</span>
-      <span class="actus-texte">Le FC Grenoble dispute sa huitième saison consécutive en Pro D2. Après chacune des trente journées de championnat, nous vous proposons un focus sur les marqueurs, l'indiscipline et les temps de jeu des…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
   </div>
