@@ -92,9 +92,19 @@ hide:
         <div id="biblio-plus-collection-form" class="biblio-plus-collection-form" hidden></div>
         <p id="biblio-plus-collections-message" class="biblio-plus-message" hidden></p>
         <nav id="biblio-plus-collections" class="biblio-collections" aria-label="Collections"></nav>
-        <div class="biblio-filtre-tags">
-          <label class="biblio-lib-label" for="biblio-plus-tag">Tag</label>
-          <select id="biblio-plus-tag" class="biblio-select" aria-label="Filtrer par tag"></select>
+        <div class="biblio-filtres">
+          <div class="biblio-filtre">
+            <label class="biblio-lib-label" for="biblio-plus-annee">Année</label>
+            <select id="biblio-plus-annee" class="biblio-select" aria-label="Filtrer par année"></select>
+          </div>
+          <div class="biblio-filtre">
+            <label class="biblio-lib-label" for="biblio-plus-type">Type</label>
+            <select id="biblio-plus-type" class="biblio-select" aria-label="Filtrer par type"></select>
+          </div>
+          <div class="biblio-filtre">
+            <label class="biblio-lib-label" for="biblio-plus-tag">Tag</label>
+            <select id="biblio-plus-tag" class="biblio-select" aria-label="Filtrer par tag"></select>
+          </div>
         </div>
       </aside>
 

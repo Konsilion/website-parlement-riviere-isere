@@ -833,8 +833,8 @@
 }
 
 /* --- Filtres Année, Type, Tag sous l'arborescence -------------- */
-/* Conteneur des trois filtres de l'encadré (vue publique), suivi du bloc du
-   tag de la vue privée, qui garde sa classe propre. */
+/* Conteneur des trois filtres de l'encadré, commun aux deux vues
+   (publique et privée), dans l'ordre Année, Type, Tag. */
 .biblio-filtres {
     display: flex;
     flex-direction: column;
@@ -852,21 +852,6 @@
 
 .biblio-filtres .biblio-select,
 .biblio-filtre .biblio-select {
-    width: 100%;
-    min-width: 0;
-}
-
-/* --- Filtre par tag de la vue privée, sous l'arborescence ------ */
-.biblio-filtre-tags {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-    margin-top: 12px;
-    padding-top: 12px;
-    border-top: 1px solid #edf1f6;
-}
-
-.biblio-filtre-tags .biblio-select {
     width: 100%;
     min-width: 0;
 }

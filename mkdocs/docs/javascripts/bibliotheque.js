@@ -190,6 +190,9 @@
            (toute la bibliothèque) ou la clé d'une collection racine */
         niveau1: "all",
         items: [], total: 0, start: 0, q: "", tag: "",
+        /* filtres Année et Type de la vue privée : valeur de l'option
+           (année, "none", ou code Zotero du type), vide si aucun */
+        annee: "", itemType: "",
         minuteurSurvolPrive: null,
         itemTypes: null, itemTypesParType: {}, tagsParLib: {},
         detail: null, creation: null, onglet: "biblio", expanded: {},
@@ -250,6 +253,8 @@
     var collectionsEl = $("biblio-plus-collections");
     var compteurEl = $("biblio-plus-compteur");
     var rechercheEl = $("biblio-plus-recherche");
+    var anneeSelect = $("biblio-plus-annee");
+    var typeSelect = $("biblio-plus-type");
     var tagSelect = $("biblio-plus-tag");
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
     var boutonZotero = $("biblio-plus-zotero");
@@ -330,6 +335,8 @@
         etat.start = 0;
         etat.q = "";
         etat.tag = "";
+        etat.annee = "";
+        etat.itemType = "";
         etat.lib = null;
         etat.collectionActive = "all";
         etat.selectedCollectionObj = null;
@@ -346,6 +353,8 @@
         vider(collectionFormEl);
         if (piedNomEl) { piedNomEl.textContent = ""; }
         if (rechercheEl) { rechercheEl.value = ""; }
+        if (anneeSelect) { vider(anneeSelect); }
+        if (typeSelect) { vider(typeSelect); }
         if (tagSelect) { vider(tagSelect); }
         if (compteurEl) { compteurEl.textContent = "0 items"; }
         montrer(collectionFormEl, false);
@@ -1425,7 +1434,8 @@
             "user"; } var existe = etat.libraries.some(function (lib) { return lib.id === etat.lib;
             }); if (!etat.lib || !existe) { etat.lib = defaut; } libSelect.value = etat.lib; return
             chargerMetaTypes(); }).then(function () { return chargerCollections(); }).then(function
-            () { return chargerTagsFiltre(); }).then(function () { return chargerItems();
+            () { return chargerTagsFiltre(); }).then(function () { return chargerFacettesPrivees();
+            }).then(function () { return chargerItems();
             }).catch(function (err) { if (err.status === 401) { return; } gererErreur(err); });
     }
 
@@ -1494,6 +1504,126 @@
             if (!existe) { etat.tag = ""; } tagSelect.value = etat.tag; }).catch(function () {
             vider(tagSelect); tagSelect.appendChild(el("option", { value: "", text: "Tous les tags" }));
             etat.tag = ""; tagSelect.value = ""; });
+    }
+
+    /* Facettes Année et Type de la vue privée : GET /collections/<cle>/facets
+       suit la collection, le sous-arbre, q et tag, jamais year ni itemType.
+       Repli silencieux : toute erreur (404, 4xx, 5xx, réseau) laisse les
+       listes existantes telles quelles, sans message ni exception. */
+    var facettesSequence = 0;
+    var itemsSequence = 0;
+
+    function optionExiste(select, valeur) {
+        if (!select) { return false; }
+        for (var i = 0; i < select.options.length; i += 1) {
+            if (select.options[i].value === valeur) { return true; }
+        }
+        return false;
+    }
+
+    function majFacettesAnnees(years) {
+        if (!anneeSelect) { return false; }
+        var parAnnee = [];
+        var sansAnnee = 0;
+        var aSansAnnee = false;
+        (years || []).forEach(function (entree) {
+            if (!entree || typeof entree !== "object") { return; }
+            var nb = (typeof entree.count === "number") ? entree.count : 0;
+            if (entree.year === null || entree.year === undefined) {
+                sansAnnee += nb;
+                aSansAnnee = true;
+                return;
+            }
+            var annee = Number(entree.year);
+            if (!isFinite(annee)) { return; }
+            parAnnee.push({ annee: annee, count: nb });
+        });
+        parAnnee.sort(function (a, b) { return b.annee - a.annee; });
+        vider(anneeSelect);
+        anneeSelect.appendChild(el("option", { value: "", text: "Toutes les années" }));
+        parAnnee.forEach(function (entree) {
+            anneeSelect.appendChild(el("option", { value: String(entree.annee),
+                text: entree.annee + " (" + entree.count + ")" }));
+        });
+        if (aSansAnnee) {
+            anneeSelect.appendChild(el("option", { value: "none",
+                text: "Sans année (" + sansAnnee + ")" }));
+        }
+        if (!optionExiste(anneeSelect, etat.annee)) {
+            etat.annee = "";
+            anneeSelect.value = "";
+            return true;
+        }
+        anneeSelect.value = etat.annee;
+        return false;
+    }
+
+    function majFacettesTypes(itemTypes) {
+        if (!typeSelect) { return false; }
+        var liste = [];
+        (itemTypes || []).forEach(function (entree) {
+            if (!entree || typeof entree !== "object" || !entree.itemType) { return; }
+            liste.push({
+                code: String(entree.itemType),
+                label: entree.label ? String(entree.label) : String(entree.itemType),
+                count: (typeof entree.count === "number") ? entree.count : 0
+            });
+        });
+        vider(typeSelect);
+        typeSelect.appendChild(el("option", { value: "", text: "Tous les types" }));
+        liste.forEach(function (entree) {
+            /* La valeur est le code Zotero, jamais le libellé français. */
+            typeSelect.appendChild(el("option", { value: entree.code,
+                text: entree.label + " (" + entree.count + ")" }));
+        });
+        if (!optionExiste(typeSelect, etat.itemType)) {
+            etat.itemType = "";
+            typeSelect.value = "";
+            return true;
+        }
+        typeSelect.value = etat.itemType;
+        return false;
+    }
+
+    function chargerFacettesPrivees() {
+        if ((!anneeSelect && !typeSelect) || !etat.lib || !etat.session) {
+            return Promise.resolve();
+        }
+        facettesSequence += 1;
+        var sequence = facettesSequence;
+        var chemin = "/api/v1/libraries/" + encoder(etat.lib)
+            + "/collections/" + encoder(etat.collectionActive)
+            + "/facets?subtree=1&q=" + encoder(etat.q)
+            + (etat.tag ? "&tag=" + encoder(etat.tag) : "");
+        return requete(chemin).then(function (data) {
+            if (sequence !== facettesSequence) { return; }
+            if (!data || typeof data !== "object") { return; }
+            var aAnnees = Array.isArray(data.years);
+            var aTypes = Array.isArray(data.itemTypes);
+            if (!aAnnees && !aTypes) { return; }
+            var relance = false;
+            if (aAnnees && majFacettesAnnees(data.years)) { relance = true; }
+            if (aTypes && majFacettesTypes(data.itemTypes)) { relance = true; }
+            if (relance) {
+                etat.start = 0;
+                chargerItems();
+            }
+        }).catch(function () { /* repli silencieux */ });
+    }
+
+    /* Changement de collection (arbre, menu niveau 1, bibliothèque) :
+       année, type, tag et recherche reviennent à vide, page 1. */
+    function reinitialiserFiltresPrives() {
+        etat.annee = "";
+        etat.itemType = "";
+        etat.tag = "";
+        etat.q = "";
+        etat.start = 0;
+        window.clearTimeout(etat.rechercheTimer);
+        if (anneeSelect) { anneeSelect.value = ""; }
+        if (typeSelect) { typeSelect.value = ""; }
+        if (tagSelect) { tagSelect.value = ""; }
+        if (rechercheEl) { rechercheEl.value = ""; }
     }
 
     /* Branche affichée dans l'arbre privé : « all » garde toutes les racines,
@@ -1600,7 +1730,7 @@
         var valeur = cle || "all";
         etat.niveau1 = valeur;
         etat.collectionActive = valeur;
-        etat.start = 0;
+        reinitialiserFiltresPrives();
         etat.selectedCollectionObj = null;
         etat.collections.forEach(function (col) { if (col.key === valeur) {
             etat.selectedCollectionObj = col; } });
@@ -1612,6 +1742,7 @@
         majBoutonRenommer();
         fermerPanneauDetail();
         erreurEffacer();
+        chargerFacettesPrivees();
         chargerItems();
     }
 
@@ -1624,7 +1755,7 @@
 
     function selectionnerCollection(cle) {
         etat.collectionActive = cle;
-        etat.start = 0;
+        reinitialiserFiltresPrives();
         etat.selectedCollectionObj = null;
         etat.collections.forEach(function (col) { if (col.key === cle) { etat.selectedCollectionObj
             = col; } });
@@ -1632,6 +1763,7 @@
         majBoutonRenommer();
         fermerPanneauDetail();
         erreurEffacer();
+        chargerFacettesPrivees();
         chargerItems();
     }
 
@@ -1701,11 +1833,16 @@
        requête est rejouée SANS subtree=1, sans message d'erreur. */
     function chargerItems() {
         if (!etat.lib || !etat.session) { return Promise.resolve(); }
+        itemsSequence += 1;
+        var sequence = itemsSequence;
         var base = "/api/v1/libraries/" + encoder(etat.lib)
             + "/collections/" + encoder(etat.collectionActive)
             + "/items?limit=" + PAR_PAGE + "&start=" + etat.start
             + "&q=" + encoder(etat.q)
-            + (etat.tag ? "&tag=" + encoder(etat.tag) : "");
+            + (etat.tag ? "&tag=" + encoder(etat.tag) : "")
+            + (etat.annee ? "&year=" + encoder(etat.annee) : "")
+            + (etat.itemType ? "&itemType=" + encoder(etat.itemType) : "")
+            + "&sort=year";
         function demander(sousArbre) {
             return requete(base + (sousArbre ? "&subtree=1" : ""));
         }
@@ -1716,9 +1853,18 @@
             majPagination();
         }
         return demander(true).then(function (data) {
+            if (sequence !== itemsSequence) { return null; }
             if (data && data.subtree === true) { return data; }
             return demander(false);
-        }).then(appliquer).catch(function (err) { gererErreur(err); });
+        }).then(function (data) {
+            /* Une requête plus récente a pris le relais : ne pas écraser
+               l'affichage avec une réponse périmée. */
+            if (sequence !== itemsSequence) { return; }
+            appliquer(data);
+        }).catch(function (err) {
+            if (sequence !== itemsSequence) { return; }
+            gererErreur(err);
+        });
     }
 
     /* Chemin de l'item dans l'arbre des collections : le bandeau de tête
@@ -2864,10 +3010,7 @@
                 etat.collectionActive = "all";
                 etat.niveau1 = "all";
                 etat.selectedCollectionObj = null;
-                etat.start = 0;
-                etat.q = "";
-                etat.tag = "";
-                if (rechercheEl) { rechercheEl.value = ""; }
+                reinitialiserFiltresPrives();
                 if (niveau1Select) { niveau1Select.value = "all"; }
                 fermerPanneauDetail();
                 etat.creation = null;
@@ -2877,6 +3020,8 @@
                 messageCollections("");
                 chargerCollections().then(function () {
                     return chargerTagsFiltre();
+                }).then(function () {
+                    return chargerFacettesPrivees();
                 }).then(function () {
                     return chargerItems();
                 });
@@ -2947,11 +3092,22 @@
             rechercheEl.addEventListener("input", function () {
                 window.clearTimeout(etat.rechercheTimer); etat.rechercheTimer =
                 window.setTimeout(function () { etat.q = rechercheEl.value.trim(); etat.start = 0;
-                chargerItems(); }, 350); });
+                chargerFacettesPrivees(); chargerItems(); }, 350); });
+        }
+        if (anneeSelect) {
+            /* year ne change pas les facettes : seuls les items suivent. */
+            anneeSelect.addEventListener("change", function () { etat.annee = anneeSelect.value;
+                etat.start = 0; fermerPanneauDetail(); erreurEffacer(); chargerItems(); });
+        }
+        if (typeSelect) {
+            /* itemType ne change pas les facettes : seuls les items suivent. */
+            typeSelect.addEventListener("change", function () { etat.itemType = typeSelect.value;
+                etat.start = 0; fermerPanneauDetail(); erreurEffacer(); chargerItems(); });
         }
         if (tagSelect) {
             tagSelect.addEventListener("change", function () { etat.tag = tagSelect.value;
-                etat.start = 0; fermerPanneauDetail(); erreurEffacer(); chargerItems(); });
+                etat.start = 0; fermerPanneauDetail(); erreurEffacer();
+                chargerFacettesPrivees(); chargerItems(); });
         }
     }
 
