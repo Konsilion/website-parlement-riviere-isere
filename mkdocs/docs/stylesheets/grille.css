@@ -3,17 +3,16 @@
    ------------------------------------------------------------------
    Porte ce que TOUTES les applications partagent : les variables de
    couleur (--actus-*), la barre de filtres et ses menus déroulants, la
-   grille plafonnée à trois colonnes, la carte et son pied, l'interrupteur
-   « non lu / lu », la croix « masquer », les cases du menu « Affichage »,
-   le compteur, l'accordéon d'information, la pagination et l'état vide.
+   grille plafonnée à trois colonnes, la carte et son pied, le compteur,
+   le sélecteur du menu « Affichage », la pagination et l'état vide.
    Ces règles viennent d'actualites.css, déplacées à l'identique : aucun
    style n'a changé, seule la place du fichier change.
 
    Consommateurs : la page Actualités (actualites.css ne garde que ce qui
    lui est propre : bouton RSS, badge de source, vignettes, fondu, menus des
-   sources et des dates, profil de lecture, carrousel d'accueil) et la page
-   Bibliothèque (bibliotheque.css ne garde que le sien : champ de recherche,
-   badge de type, chemin de dossier, arbre des dossiers). Une application
+   sources et des dates, carrousel d'accueil) et la page Bibliothèque
+   (bibliotheque.css ne garde que le sien : champ de recherche, badge de
+   type, chemin de dossier, arbre des dossiers). Une application
    nouvelle se branche dessus sans recopier une ligne : même balisage
    (classes .actus-*), même comportement (javascripts/grille.js).
 
@@ -182,19 +181,13 @@
 }
 
 
-/* Menu « Affichage » : les cases qui règlent ce que la page montre
-   (depuis le 17/12/2026 : Enregistrées, Non-enregistrées et Écartées, sous le
-   sous-titre « Afficher les actualités : »). */
+/* Sélecteur d'affichage : la page Agendas porte la classe d'affichage
+   pour son propre menu (agendas.md, ligne 31). Les règles ci-dessous
+   restent génériques : elles servent aussi ce sélecteur. */
 .actus-dd--affichage .actus-dd-menu {
-    /* 280 px : le sous-titre « AFFICHER LES ACTUALITÉS : » tient sur une
-       ligne et la ligne la plus longue (« Non-enregistrées (123) ») aussi. */
+    /* 280 px : largeur confortable pour les libellés du sélecteur. */
     min-width: 280px;
     max-width: calc(100vw - 40px);
-}
-
-
-.actus-dd--affichage .actus-dd-groupe {
-    padding: 0 10px !important;
 }
 
 
@@ -209,86 +202,6 @@
     font-size: 0.85rem !important;
     line-height: 1.2 !important;
     color: var(--actus-doux) !important;
-}
-
-
-.actus-compteur .actus-compteur-non-lus {
-    color: var(--actus-bleu) !important;
-    font-weight: 600;
-}
-
-
-/* --- Case des lus (« Afficher les lus », cochée par défaut dans le
-       gabarit courant ; l'ancien « Masquer les lus » la révélait dès
-       qu'un article était lu) ---------------------------------------- */
-.actus-masque[hidden] {
-    display: none !important;
-}
-
-
-.actus-masque {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 0.85rem;
-    line-height: 1.2;
-    color: var(--actus-titre);
-    cursor: pointer;
-    white-space: nowrap;
-}
-
-
-.md-typeset .actus-masque span,
-.actus-masque span {
-    font-size: 0.85rem !important;
-    line-height: 1.2 !important;
-    color: inherit !important;
-}
-
-
-.actus-masque input {
-    accent-color: var(--actus-bleu-fond);
-    width: 15px;
-    height: 15px;
-    margin: 0;
-    cursor: pointer;
-}
-
-
-/* --- Accordéon d'information (fermé par défaut) ------------------ */
-.md-typeset .actus-info,
-.actus-info {
-    max-width: 44em;
-    margin: 28px 0 0;
-    padding: 0 16px 2px;
-    background: #f4f8fd;
-    border: 1px solid #d7e3f3;
-    border-radius: 12px;
-}
-
-
-.actus-info > summary {
-    cursor: pointer;
-    padding: 12px 0;
-    font-size: 0.88rem;
-    line-height: 1.35;
-    font-weight: 600;
-    color: var(--actus-bleu);
-}
-
-
-.actus-info[open] > summary {
-    border-bottom: 1px solid #d7e3f3;
-    margin-bottom: 12px;
-}
-
-
-.md-typeset .actus-info p,
-.actus-info p {
-    margin: 0 0 12px !important;
-    font-size: 0.9rem !important;
-    line-height: 1.55 !important;
-    color: #4a5867 !important;
 }
 
 
@@ -356,242 +269,6 @@
     outline: 2px solid var(--actus-bleu);
     outline-offset: 4px;
     border-radius: 8px;
-}
-
-
-/* Carte lue : légèrement estompée, le survol la ravive. Fondu adouci
-   (demande CEO 17/12/2026 : 0,18 s → 0,45 s, opacité 0,55 → 0,74). */
-.md-typeset .actus-card.est-lu .actus-card-lien,
-.actus-card.est-lu .actus-card-lien {
-    opacity: 0.74;
-}
-
-
-.actus-card.est-lu:hover .actus-card-lien {
-    opacity: 0.96;
-}
-
-
-/* --- Interrupteur « non enregistrée » / « enregistrée » ----------- */
-.actus-etats {
-    display: flex;
-    align-items: center;
-    /* Les libellés « non enregistrée » et « écarter » sont plus longs que
-       les anciens « non lu » / « masquer » : sur un écran très étroit le
-       bouton « écarter » passe à la ligne au lieu de déborder de la carte. */
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 8px;
-    padding-top: 11px;
-    border-top: 1px solid #eef2f7;
-}
-
-
-.md-typeset .actus-switch,
-.actus-switch {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    font: inherit;
-    background: none;
-    border: 0;
-    padding: 2px 0;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-}
-
-
-.actus-switch-piste {
-    position: relative;
-    display: block;
-    flex: none;
-    width: 38px;
-    height: 22px;
-    border-radius: 999px;
-    background: #ccd6e2;
-    transition: background-color 0.18s ease;
-}
-
-
-.actus-switch-bouton {
-    position: absolute;
-    top: 3px;
-    left: 3px;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: #fff;
-    box-shadow: 0 1px 3px rgba(16, 35, 60, 0.35);
-    transition: transform 0.18s ease;
-}
-
-
-.md-typeset .actus-switch-mot,
-.actus-switch-mot {
-    font-size: 0.78rem !important;
-    line-height: 1 !important;
-    color: var(--actus-doux) !important;
-    white-space: nowrap;
-}
-
-
-.actus-switch:hover .actus-switch-piste {
-    background: #b9c6d5;
-}
-
-
-.actus-switch.actif .actus-switch-piste {
-    background: var(--actus-bleu-fond);
-}
-
-
-.actus-switch.actif:hover .actus-switch-piste {
-    background: #093a76;
-}
-
-
-.actus-switch.actif .actus-switch-bouton {
-    transform: translateX(16px);
-}
-
-
-.md-typeset .actus-switch.actif .actus-switch-mot,
-.actus-switch.actif .actus-switch-mot {
-    color: var(--actus-bleu) !important;
-    font-weight: 600;
-}
-
-
-.actus-switch:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 3px;
-    border-radius: 999px;
-}
-
-
-/* --- Bouton « masquer la carte » : une croix, rouge brun clair,
-       calée en bas à droite de chaque carte ------------------------- */
-.actus-etats .actus-masquer {
-    margin-left: auto;
-}
-
-
-.md-typeset .actus-masquer,
-.actus-masquer {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    font: inherit;
-    font-size: 0.75rem;
-    line-height: 1;
-    color: var(--actus-brun);
-    background: #fbf1ec;
-    border: 1px solid #ecd5cb;
-    border-radius: 999px;
-    padding: 5px 10px 5px 7px;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-    transition: background-color 0.15s ease, border-color 0.15s ease,
-                color 0.15s ease;
-}
-
-
-.actus-masquer:hover {
-    background: #f6e3db;
-    border-color: #dfbcaa;
-}
-
-
-.actus-masquer:focus-visible {
-    outline: 2px solid var(--actus-brun);
-    outline-offset: 2px;
-}
-
-
-.md-typeset .actus-masquer .actus-masquer-mot,
-.actus-masquer .actus-masquer-mot {
-    font-size: 0.75rem !important;
-    line-height: 1 !important;
-    color: inherit !important;
-    white-space: nowrap;
-}
-
-
-.actus-masquer-croix {
-    width: 12px;
-    height: 12px;
-    flex: none;
-}
-
-
-/* Carte marquée comme masquée (visible seulement via « Afficher les
-   masquées ») : le bouton passe en plein. */
-.md-typeset .actus-masquer.actif,
-.actus-masquer.actif {
-    color: #fff;
-    background: var(--actus-brun-fond);
-    border-color: var(--actus-brun-fond);
-    font-weight: 600;
-}
-
-
-.actus-masquer.actif:hover {
-    background: #8c4a2f;
-    border-color: #8c4a2f;
-}
-
-
-/* Case « Afficher les masquées » (ancien gabarit) et case « Écartées » du
-   gabarit à trois cases : même famille de couleur que la croix. */
-.actus-masque--afficher input,
-.actus-filtre--ecartees input {
-    accent-color: var(--actus-brun);
-}
-
-
-/* --- Compatibilité : anciennes pastilles « à lire / lu » ---------- */
-.actus-etat {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font: inherit;
-    font-size: 0.75rem;
-    line-height: 1;
-    color: var(--actus-doux);
-    background: none;
-    border: 1px solid transparent;
-    border-radius: 999px;
-    padding: 5px 10px 5px 8px;
-    cursor: pointer;
-    transition: color 0.15s ease, background-color 0.15s ease,
-                border-color 0.15s ease;
-}
-
-
-.actus-etat svg {
-    width: 13px;
-    height: 13px;
-    flex: none;
-}
-
-
-.actus-etat:hover {
-    color: var(--actus-bleu);
-    border-color: var(--actus-bord);
-}
-
-
-.actus-etat:focus-visible {
-    outline: 2px solid var(--actus-bleu);
-    outline-offset: 1px;
-}
-
-
-.actus-etat.actif {
-    color: #fff;
-    background: var(--actus-bleu-fond);
-    border-color: var(--actus-bleu-fond);
-    font-weight: 600;
 }
 
 

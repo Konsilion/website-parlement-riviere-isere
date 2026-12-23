@@ -82,20 +82,6 @@
         return encodeURIComponent(String(valeur));
     }
 
-    /* Fragment déjà écrit par le socle (KslnGrille.boutonsEtat,
-       KslnGrille.pagination.html) converti en nœuds DOM : la chaîne vient du
-       socle, jamais d'une donnée Zotero, et aucun HTML n'est injecté dans la
-       page. */
-    function fragment(html) {
-        var frag = document.createDocumentFragment();
-        if (!html) { return frag; }
-        var doc = new DOMParser().parseFromString("<div>" + html + "</div>", "text/html");
-        var boite = doc.body ? doc.body.firstChild : null;
-        if (!boite) { return frag; }
-        while (boite.firstChild) { frag.appendChild(document.adoptNode(boite.firstChild)); }
-        return frag;
-    }
-
     /* Recherche insensible à la casse et aux accents : minuscules, ligatures
        décomposées (œ → oe), apostrophes typographiques ramenées à droite,
        puis retrait des diacritiques par NFD. Sert aussi au filtre des tags. */
@@ -133,18 +119,14 @@
     } catch (e) { /* navigateur sans URLSearchParams : base de production */ }
     var ALLOWED_ORIGIN = new URL(API).origin;
 
-    /* Clés de mémoire : le profil de lecture public garde ses quatre clés,
-       la session et les drapeaux de bascule leur préfixe biblio-plus:. */
+    /* Clés de mémoire : la session et les drapeaux de bascule leur préfixe
+       biblio-plus:. */
     var CLE_SESSION = "biblio-plus:session";
     var CLE_STATE = "biblio-plus:state";
     var CLE_TENTE = "biblio-plus:sso-tente";
     var CLE_DECONNEXION = "biblio-plus:deconnexion";
     /* Vue affichée quand un compte est reconnu : « public » ou « privee ». */
     var CLE_VUE = "biblio-vue.v1";
-    var CLE_LUS = "biblio-lus.v1";
-    var CLE_MASQUEES = "biblio-masquees.v1";
-    var CLE_SEULS_LUS = "biblio-lus-seuls.v1";
-    var CLE_AFFICHE = "biblio-masquees-seules.v1";
 
     var PAR_PAGE_PUBLIC = 12;
     var PAR_PAGE = 25;
@@ -192,7 +174,7 @@
         /* affichage public */
         docs: [], dossiers: [], parId: {}, annees: [], types: [],
         choisisDossiers: {}, choisisAnnees: {}, choisisTypes: {},
-        filtreTexte: "", seulsLus: false, montrerMasquees: false,
+        filtreTexte: "",
         pageCourante: 0, minuteur: null,
         /* affichage connecté */
         session: null, user: null, mode: "lecture", libraries: [], lib: null,
@@ -222,17 +204,9 @@
     var recherchePublique = app ? app.querySelector("#biblio-recherche") : null;
     var compteurNb = app ? app.querySelector(".biblio-compteur-nb") : null;
     var compteurMot = app ? app.querySelector(".biblio-compteur-mot") : null;
-    var compteurLus = app ? app.querySelector(".actus-compteur-non-lus") : null;
-    var nonLusNb = app ? app.querySelector(".biblio-non-lus-nb") : null;
-    var nonLusMot = app ? app.querySelector(".biblio-non-lus-mot") : null;
-    var afficheMasquees = app ? app.querySelector(".actus-afficher-masquees") : null;
-    var afficheMasqueesLabel = app ? app.querySelector(".actus-masque--afficher") : null;
-    var caseLus = app ? app.querySelector(".actus-masque-lus") : null;
     var ddDossiers = null;
     var ddAnnees = null;
     var ddTypes = null;
-    var ddAffichage = null;
-    var etatsCartes = null;
 
     /* --- Références DOM : affichage connecté ----------------------- */
     var basculeEl = $("biblio-bascule");
@@ -663,12 +637,8 @@
             attributs.role = "button";
             attributs["aria-label"] = d.titre || "(Sans titre)";
         }
-        var article = el("article", attributs, [ d.signet ? el("span", { className: "biblio-signet",
+        return el("article", attributs, [ d.signet ? el("span", { className: "biblio-signet",
             title: d.signet.chemin, text: d.signet.racine }) : null, corps ]);
-        /* Interrupteur lu / non lu et croix masquer : balisage du socle,
-           seulement sur la vue publique. */
-        if (d.variante === "public" && G.boutonsEtat) { article.appendChild(fragment(G.boutonsEtat())); }
-        return article;
     }
 
     /* Libellé français d'un type : liste du JSON public (slug -> label), puis
@@ -684,7 +654,7 @@
     }
 
     /* ==================================================================
-       6. VUE PUBLIQUE (JSON statique, filtres, lu / masqué, pagination)
+       6. VUE PUBLIQUE (JSON statique, filtres, pagination)
        ================================================================== */
     function passeDossiers(item) {
         if (!listeCoches(etat.choisisDossiers).length) { return true; }
@@ -716,19 +686,9 @@
         return (item.cherchable || "").indexOf(etat.filtreTexte) !== -1;
     }
 
-    /* La vue du menu « Affichage » : décochée, seuls les non lus ; cochée,
-       seuls les lus. « Afficher les masquées » est une vue EXCLUSIVE. */
-    function passeVue(item) {
-        var masquee = etatsCartes.masquees[item.cle] === true;
-        var lu = etatsCartes.lus[item.cle] === true;
-        if (etat.montrerMasquees) { return masquee; }
-        if (masquee) { return false; }
-        return etat.seulsLus ? lu : !lu;
-    }
-
     function itemsFiltres() {
         return etat.docs.filter(function (item) { return passeTexte(item) && passeDossiers(item) &&
-            passeAnnees(item) && passeTypes(item) && passeVue(item); });
+            passeAnnees(item) && passeTypes(item); });
     }
 
     /* --- Adaptateurs public -> carte commune ----------------------- */
@@ -774,29 +734,9 @@
             racine: premier, chemin: cheminComplet(item) } : null, lien: item.lien || "" });
     }
 
-    function cartesDansLaGrille() {
-        return Array.prototype.slice.call(grille.querySelectorAll(".actus-card"));
-    }
-
     /* --- Rendu ----------------------------------------------------- */
-    /* Une vue « masquées seules » qui ne trouve plus aucune carte masquée
-       (dernière carte démasquée, ou profil rechargé sans carte masquée)
-       retombe sur la vue normale AVANT de calculer la page. */
-    function verifierVueMasquees() {
-        if (!etat.montrerMasquees) { return; }
-        var restantes = 0;
-        etat.docs.forEach(function (item) { if (!passeTexte(item) || !passeDossiers(item) ||
-            !passeAnnees(item) || !passeTypes(item)) { return; } if (etatsCartes.masquees[item.cle]
-            === true) { restantes += 1; } });
-        if (restantes > 0) { return; }
-        etat.montrerMasquees = false;
-        if (afficheMasquees) { afficheMasquees.checked = false; }
-        G.ecrireDrapeau(CLE_AFFICHE, false);
-    }
-
     function rendre() {
         if (!grille) { return; }
-        verifierVueMasquees();
         var visibles = itemsFiltres();
         var totalPages = Math.max(1, Math.ceil(visibles.length / PAR_PAGE_PUBLIC));
         if (etat.pageCourante >= totalPages) { etat.pageCourante = totalPages - 1; }
@@ -806,46 +746,17 @@
         var surPage = visibles.slice(debut, debut + PAR_PAGE_PUBLIC);
 
         /* Les cartes des autres pages sont RETIRÉES du DOM, pas masquées : la
-           grille ne contient que la douzaine affichée. Les états (lu, masquée)
-           sont redessinés après coup : ils vivent dans le navigateur. */
+           grille ne contient que la douzaine affichée. */
         vider(grille);
         surPage.forEach(function (item) { grille.appendChild(cartePublique(item)); });
-        if (etatsCartes) { etatsCartes.dessinerTout(cartesDansLaGrille()); }
 
         if (videEl) { videEl.hidden = visibles.length !== 0; }
         if (compteurNb) { compteurNb.textContent = String(visibles.length); }
         if (compteurMot) { compteurMot.textContent = visibles.length === 1 ? "document" : "documents"; }
 
-        majCompteurLus(visibles);
         rendrePaginationPublique(totalPages);
         majResumes();
         majComptesAnnees();
-        majAffichage();
-    }
-
-    function majCompteurLus(visibles) {
-        if (!compteurLus || !nonLusNb) { return; }
-        var nonLus = 0;
-        visibles.forEach(function (item) { if (etatsCartes.lus[item.cle] !== true) { nonLus += 1; } });
-        nonLusNb.textContent = String(nonLus);
-        if (nonLusMot) { nonLusMot.textContent = nonLus === 1 ? "non lu" : "non lus"; }
-        compteurLus.hidden = nonLus === 0 || nonLus === visibles.length;
-    }
-
-    /* « Afficher les masquées » n'existe que si la croix a servi : la case et
-       sa ligne restent masquées tant qu'aucun document n'est masqué. */
-    function majAffichage() {
-        var masquees = 0;
-        etat.docs.forEach(function (item) { if (!passeTexte(item) || !passeDossiers(item) ||
-            !passeAnnees(item) || !passeTypes(item)) { return; } if (etatsCartes.masquees[item.cle]
-            === true) { masquees += 1; } });
-        if (afficheMasqueesLabel) { afficheMasqueesLabel.hidden = masquees === 0; }
-        if (ddAffichage && ddAffichage.resume) {
-            var mot = etat.montrerMasquees ? "masquées seules"
-                : (etat.seulsLus ? "lus seuls" : "non lus");
-            ddAffichage.resume.textContent = mot;
-            ddAffichage.toggle.classList.toggle("actif", etat.montrerMasquees || etat.seulsLus);
-        }
     }
 
     /* Le socle écrit le même HTML dans la barre du haut et dans celle du bas.
@@ -1042,12 +953,6 @@
             normaliser([ item.titre, item.auteurs, item.resume, item.dossier, tags ].join(" ")); });
         etat.docs.sort(trier);
 
-        /* Purge : un document retiré du dossier Zotero ne laisse pas de trace
-           dans la mémoire du visiteur. */
-        var vivants = {};
-        etat.docs.forEach(function (item) { if (item.cle) { vivants[item.cle] = true; } });
-        etatsCartes.purger(vivants);
-
         var vues = {};
         etat.annees = [];
         etat.docs.forEach(function (item) { if (item.annee === null || item.annee === undefined) {
@@ -1092,35 +997,7 @@
         ddDossiers = G.decrire(app.querySelector(".biblio-dd--dossiers"));
         ddAnnees = G.decrire(app.querySelector(".biblio-dd--annee"));
         ddTypes = G.decrire(app.querySelector(".biblio-dd--type"));
-        ddAffichage = G.decrire(app.querySelector(".biblio-dd--affichage"));
-        G.menus([ddDossiers, ddAnnees, ddTypes, ddAffichage]);
-
-        /* Une clé par application et par état : la bibliothèque ne partage
-           pas ses « lus » avec les actualités. */
-        etatsCartes = G.etats({ cleLus: CLE_LUS, cleMasquees: CLE_MASQUEES, cleDe: function (carte)
-            { return carte.getAttribute("data-cle"); }, surChangement: function () { rendre(); } });
-        etatsCartes.brancher(app);
-
-        /* Profil de lecture : les deux boutons de l'accordéon sont construits
-           par le socle (grille.js). */
-        G.profil({ racine: app.querySelector(".actus-info"), cles: [CLE_LUS, CLE_MASQUEES,
-            CLE_SEULS_LUS, CLE_AFFICHE], application: "bibliotheque-parlement-isere", version: 1,
-            prefixe: "profil-bibliotheque-parlement-isere-" });
-
-        if (caseLus) {
-            etat.seulsLus = G.lireDrapeau(CLE_SEULS_LUS, false);
-            caseLus.checked = etat.seulsLus;
-            caseLus.addEventListener("change", function () { etat.seulsLus = caseLus.checked;
-                G.ecrireDrapeau(CLE_SEULS_LUS, etat.seulsLus); changerFiltre(); });
-        }
-
-        if (afficheMasquees) {
-            etat.montrerMasquees = G.lireDrapeau(CLE_AFFICHE, false);
-            afficheMasquees.checked = etat.montrerMasquees;
-            afficheMasquees.addEventListener("change", function () { etat.montrerMasquees =
-                afficheMasquees.checked; G.ecrireDrapeau(CLE_AFFICHE, etat.montrerMasquees);
-                changerFiltre(); });
-        }
+        G.menus([ddDossiers, ddAnnees, ddTypes]);
 
         if (recherchePublique) {
             recherchePublique.addEventListener("input", function () {

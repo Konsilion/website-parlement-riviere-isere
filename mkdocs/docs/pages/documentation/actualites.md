@@ -57,20 +57,7 @@ hide:
         <div class="actus-dd-dates"></div>
       </div>
     </div>
-    <div class="actus-dd actus-dd--affichage">
-      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="actus-dd-affichage">
-        <span>Affichage</span>
-        <span class="actus-dd-resume">Tout</span>
-        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="actus-dd-menu" id="actus-dd-affichage" hidden>
-        <p class="actus-dd-groupe">Afficher les actualités :</p>
-        <label class="actus-dd-opt"><input type="checkbox" class="actus-filtre-enregistrees" checked><span>Enregistrées</span></label>
-        <label class="actus-dd-opt"><input type="checkbox" class="actus-filtre-non-enregistrees" checked><span>Non-enregistrées</span></label>
-        <label class="actus-dd-opt actus-filtre--ecartees"><input type="checkbox" class="actus-filtre-ecartees"><span>Écartées</span></label>
-      </div>
-    </div>
-    <p class="actus-compteur"><span class="actus-compteur-nb">247</span> <span class="actus-compteur-mot">articles</span><span class="actus-compteur-non-lus" hidden> · <span class="actus-non-lus-nb">0</span> <span class="actus-non-lus-mot">non enregistrées</span></span></p>
+    <p class="actus-compteur"><span class="actus-compteur-nb">247</span> <span class="actus-compteur-mot">articles</span></p>
   </div>
 
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
@@ -83,16 +70,6 @@ hide:
       <span class="actus-texte">Un nouveau festival de photographie va voir le jour en juin prochain à Vienne et Sainte-Colombe. En plus des expositions, il y aura également des conférences et des concours.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/ben-dhiman-et-blandine-l-hirondel-rois-de-l-utmb-aurelien-dunand-pallaz-dompte-le-gr20-revivez-l-annee-du-trail-et-de-l-athletisme-owsx" target="_blank" rel="noopener">
@@ -102,16 +79,6 @@ hide:
       <span class="actus-texte">Des performances, encore et encore, toute l'année, sur toutes les pistes et tous les sentiers. Le record du GR20, battu par François D'Haene avant d'être explosé par Aurélien Dunand-Pallaz. La…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne" target="_blank" rel="noopener">
@@ -121,16 +88,6 @@ hide:
       <span class="actus-texte">Dans Les Contes des deux sœurs , l’ancienne professeure des écoles, Nathalie Jeanne se replonge dans son enfance normande des années 1970. Au fil de quatre récits teintés d’humour, elle redonne voix à la…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027" target="_blank" rel="noopener">
@@ -140,16 +97,6 @@ hide:
       <span class="actus-texte">Qui dit nouvel album dit nouvelle tournée également, pour la bête de scène qu’est l’autrice-compositrice aguerrie Lynda Lemay.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/resultats-objectifs-structures-reforme-les-confidences-du-president-de-cs-vienne-yan-arnaud-apres-la-premiere-partie-de-saison" target="_blank" rel="noopener">
@@ -159,16 +106,6 @@ hide:
       <span class="actus-texte">Après une année 2026 riche en événements, dont une deuxième finale de N2 en trois ans, le co-président du CS Vienne Yan Arnaud dresse un premier bilan et se projette sur la suite des ambitions sportives et…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/videos/risques-d-avalanche-comment-bien-comprendre-le-bera-et-les-pictogrammes-3f8x88u" target="_blank" rel="noopener">
@@ -178,54 +115,6 @@ hide:
       <span class="actus-texte">Dangereux ou pas dangereux ? Quand on va skier, on ne prend pas toujours le temps de lire les informations sur les risques d’avalanches. Pourtant, bien déchiffrées, elles pourraient vous sauver la vie. En…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/23/isere-derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D243F43C-D2AA-431C-886A-C86269A8A74D/NW_listB/derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure-1797978275.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Isère. « Dérive fasciste » ou « leçon de morale politique » ? Un spectacle sème la discorde à La Mure</span>
-      <span class="actus-texte">« La dérive fasciste » menace-t-elle les institutions culturelles ? C’est en tout cas ce que dénonce une compagnie de théâtre, après avoir reçu un courrier du ciné-théâtre de La Mure où elle s’était…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57F56DF8-509D-45D0-93E7-F94D5A20F2CE/NW_listB/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton-1797961233.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Rugby - Pro D2. Le FCG sanctionné quatre fois par le gendarme financier depuis 2022 : récit d'un interminable feuilleton</span>
-      <span class="actus-texte">Depuis plusieurs saisons, l’actualité du FCG se joue aussi en coulisses. En raison de problèmes financiers, le club est passé proche d’une relégation en Nationale à l’issue de la saison 2022-2023. Depuis…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/on-se-repete-depuis-des-annees-un-an-apres-les-manifestations-les-agriculteurs-crient-toujours-leur-detresse" target="_blank" rel="noopener">
@@ -235,16 +124,24 @@ hide:
       <span class="actus-texte">Un an après les importantes mobilisations des agriculteurs en France et dans le Nord-Isère, les agriculteurs regrettent l’absence de changement et dressent un portrait toujours plus critique de leur…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/politique/2026/12/23/isere-derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D243F43C-D2AA-431C-886A-C86269A8A74D/NW_listB/derive-fasciste-ou-lecon-de-morale-politique-un-spectacle-seme-la-discorde-a-la-mure-1797978275.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Dérive fasciste » ou « leçon de morale politique » ? Un spectacle sème la discorde à La Mure</span>
+      <span class="actus-texte">« La dérive fasciste » menace-t-elle les institutions culturelles ? C’est en tout cas ce que dénonce une compagnie de théâtre, après avoir reçu un courrier du ciné-théâtre de La Mure où elle s’était…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57F56DF8-509D-45D0-93E7-F94D5A20F2CE/NW_listB/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton-1797961233.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Le FCG sanctionné quatre fois par le gendarme financier depuis 2022 : récit d'un interminable feuilleton</span>
+      <span class="actus-texte">Depuis plusieurs saisons, l’actualité du FCG se joue aussi en coulisses. En raison de problèmes financiers, le club est passé proche d’une relégation en Nationale à l’issue de la saison 2022-2023. Depuis…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/les-bruleurs-de-loups-enchainent-a-marseille" target="_blank" rel="noopener">
@@ -254,16 +151,6 @@ hide:
       <span class="actus-texte">En déplacement sur la glace des Spartiates de Marseille ce mardi soir, les Grenoblois ont confirmé leur bonne forme du moment en décrochant un troisième succès consécutif (1-4).</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/sanchez-parcours-d-un-passionne" target="_blank" rel="noopener">
@@ -273,16 +160,6 @@ hide:
       <span class="actus-texte">Meilleur entraîneur et champion de la Ligue féminine 2 la saison dernière, Clément Sanchez a grandement participé à la saison historique du Basket club La Tronche/Meylan.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/grenoble-enchaine-briancon-et-chamonix-se-relancent-gap-encore-battu-les-resultats-de-la-24e-journee" target="_blank" rel="noopener">
@@ -292,16 +169,6 @@ hide:
       <span class="actus-texte">Retrouvez tous les résultats de la 24e journée de la Ligue Magnus jouée ce mardi.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/isere-500-000-euros-remportes-dans-un-tabac-presse-a-voiron-un-gain-record-a-quelque-jour-de-la-cession-du-commerce" target="_blank" rel="noopener">
@@ -311,16 +178,6 @@ hide:
       <span class="actus-texte">Le client d’un tabac-presse voironnais, souhaitant préserver son identité, a vu sa vie changer après l’achat d’un célèbre jeu à gratter. Le chanceux a remporté 500 000 euros, fin novembre, de quoi rendre…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/isere-bourgoin-jallieu-je-n-aime-pas-vivre-dans-la-merde-a-bientot-80-ans-il-dort-dans-la-rue" target="_blank" rel="noopener">
@@ -330,16 +187,6 @@ hide:
       <span class="actus-texte">Ils partent à trois ou à quatre bénévoles. Chaque lundi et jeudi soir, jusqu’au 29 mars, les maraudeurs de la Croix-Rouge arpentent les rues de Bourgoin-Jallieu. Ils apportent des boissons chaudes, des…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere" target="_blank" rel="noopener">
@@ -349,16 +196,6 @@ hide:
       <span class="actus-texte">L’Institut national de la statistique et des études économiques (Insee) a publié, mi-décembre, les chiffres du dernier recensement. Au 1er janvier 2027, la population de Vienne va encore augmenter. Dans le…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/22/le-siege-social-de-king-jouet-bientot-transforme-en-pole-sante" target="_blank" rel="noopener">
@@ -368,16 +205,6 @@ hide:
       <span class="actus-texte">Installé depuis 1981 sur la zone des Blanchisseries, le siège social de King Jouet va déménager d’ici quelques mois en centre-ville, à proximité de la gare de Voiron. Le bâtiment, devenu trop exigu pour…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/six-points-retires-et-une-amende-de-20-000-euros-le-fcg-lourdement-sanctionne-par-l-a2r" target="_blank" rel="noopener">
@@ -387,16 +214,6 @@ hide:
       <span class="actus-texte">Le FCG connaît sa sanction. Le club grenoblois, convoqué par le conseil de discipline du rugby français formation “Régulation” a écopé de six points au classement, avec une amende de 20 000 euros, dont 10…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/22/cortege-de-mariage-sur-l-a43-un-participant-condamne-pour-avoir-slalome-en-audi-rs4-dans-le-trafic-pour-echapper-aux-gendarmes" target="_blank" rel="noopener">
@@ -406,16 +223,6 @@ hide:
       <span class="actus-texte">Samedi 19 décembre, les gendarmes de la brigade motorisée des Abrets-en-Dauphiné se sont réunis en nombre au péage de Saint-Quentin-Fallavier, sur l’A43. C’est là qu’ils constatent la présence d’un cortège…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/isere-grenoble-date-d-ouverture-financement-ce-que-l-on-sait-du-projet-de-future-grande-bibliotheque-en-centre-ville" target="_blank" rel="noopener">
@@ -425,16 +232,6 @@ hide:
       <span class="actus-texte">La Ville a désormais acté que la future “Grande bibliothèque” doit s’installer dans l’îlot République et non plus à Chavant. Avant la présentation du projet par la municipalité en janvier, on fait le point…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/avalanches-avec-le-changement-climatique-on-a-de-moins-en-moins-de-certitudes" target="_blank" rel="noopener">
@@ -444,16 +241,6 @@ hide:
       <span class="actus-texte">Loin d’être des souvenirs du passé, les dangers de coulées se transforment. Vent, fluctuations de la limite pluie-neige et redoux modifient l’ampleur, la nature et la temporalité des avalanches.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://symbhi.fr/bourg-doisans-un-mur-ancien-conforte-pour-preserver-la-digue-de-la-romanche/" target="_blank" rel="noopener">
@@ -463,16 +250,6 @@ hide:
       <span class="actus-texte">À Bourg-d’Oisans, sur la rive gauche de la Romanche, un ouvrage discret vient de bénéficier d’une importante opération de confortement. Situé à environ 250 mètres en aval du pont de la RD1091B, cet ancien…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-22">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/735/45-destinations-neige-des-bus-pour-monter-en-station.htm" target="_blank" rel="noopener">
@@ -482,16 +259,6 @@ hide:
       <span class="actus-texte">À partir du 19 décembre*, le SMMAG renouvelle son dispositif Destinations neige. Rejoignez une des cinq stations de ski concernées en bus, au départ de Grenoble ou du Grésivaudan.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.arlysere.fr/animations-seniors-2027/" target="_blank" rel="noopener">
@@ -501,16 +268,6 @@ hide:
       <span class="actus-texte">Découvrez le programme de Janvier et Février 2027 ! Le CIAS d’Arlysère dévoile son nouveau programme d’animations destiné aux personnes de 60 ans et plus, pour les mois de Janvier et Février 2027. Au…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/identification-bacs-les-communes-en-cours/" target="_blank" rel="noopener">
@@ -520,16 +277,6 @@ hide:
       <span class="actus-texte">De novembre 2026 à février 2028, les bacs de collecte à roulettes vont être équipés d’un identifiant électronique. A terme, les camions de collecte seront également dotés d’un système permettant de…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://symbhi.fr/beeelle-initiative-le-symbhi-teste-lecopaturage-sur-ses-digues/" target="_blank" rel="noopener">
@@ -539,16 +286,6 @@ hide:
       <span class="actus-texte">Et si les moutons devenaient de précieux alliés pour entretenir les digues de l’Isère ? Le SYMBHI lance une expérimentation de pâturage ovin sur certains secteurs de son territoire. Déjà en cours sur le…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/740/45-la-nouvelle-decheterie-de-fontaine-a-ouvert-ses-portes.htm" target="_blank" rel="noopener">
@@ -558,16 +295,6 @@ hide:
       <span class="actus-texte">Plus spacieuse, plus pratique et plus sûre, la nouvelle déchèterie métropolitaine de Fontaine a accueilli ses premiers usagers.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/737/45-reconversion-de-friche-industrielle-la-metropole-lance-un-appel-aux-entreprises-pour-fabricalpe.htm" target="_blank" rel="noopener">
@@ -577,16 +304,6 @@ hide:
       <span class="actus-texte">Sur le site de l'ancienne usine Allibert, au sud de Grenoble, la Métropole pilote FabricAlpe, un projet de reconversion industrielle de 10 hectares. Un appel à manifestation d'intérêt vient d'être lancé…</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-21">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/725/45-marches-de-noel-des-communes-de-la-metropole-quand-et-ou.htm" target="_blank" rel="noopener">
@@ -596,16 +313,6 @@ hide:
       <span class="actus-texte">Ho Ho Ho ! Retrouvez ici tous les jours et horaires des marchés de Noël des communes de Grenoble Alpes Métropole.</span>
       <span class="actus-pied"><span class="actus-date">21 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Saint-Marcellin Vercors Isère Communauté" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://saintmarcellin-vercors-isere.fr/" target="_blank" rel="noopener">
@@ -615,16 +322,6 @@ hide:
       <span class="actus-texte">Pour la fin de l'année, une partie des services intercommunaux font une courte pause pour mieux vous retrouver à partir du 4 janvier 2027. Agences de l'eau Fermetures anticipées à 16h, les jeudis 24 et 31…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/le-comite-de-concertation-du-bassin-versant-de-lisere-reuni-pour-la-deuxieme-fois/" target="_blank" rel="noopener">
@@ -634,16 +331,6 @@ hide:
       <span class="actus-texte">Le comité de concertation du bassin versant de l’Isère s’est réuni pour la deuxième fois mercredi 9 décembre, à l’Hôtel du Département de l’Isère. Environ trente structures issues des quatre départements…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/hommage-a-vincent-plauchu/" target="_blank" rel="noopener">
@@ -653,16 +340,6 @@ hide:
       <span class="actus-texte">Triste nouvelle, Vincent PLAUCHU est décédé subitement début décembre.</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.fne-aura.org/publications/isere/livret-daccompagnement-du-sentier-thematique-faune-au-parc-hubert-dubedout/" target="_blank" rel="noopener">
@@ -672,16 +349,6 @@ hide:
       <span class="actus-texte">Ce livret s’inscrit dans un projet plus global de renouvellement de l’arboretum du parc Hubert Dubedout (site géré par Grenoble-Alpes-Métropole). En effet, sur l’année scolaire 2022-2023, une centaine…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/baisse-des-tarifs-cars-r%C3%A9gion/" target="_blank" rel="noopener">
@@ -691,16 +358,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/dates-de-collecte-des-ordures-menageres-noel-et-nouvel-an-2026-2027/" target="_blank" rel="noopener">
@@ -710,16 +367,6 @@ hide:
       <span class="actus-texte">À l’approche des fêtes de fin d’année, nous souhaitons vous informer des changements concernant la collecte des ordures ménagères. En raison des jours fériés de Noël et du Nouvel An, qui tombent…</span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-18">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/d%C3%A9couvrez-le-programme-dactivados-pour-janvier-et-f%C3%A9vrier-2027/" target="_blank" rel="noopener">
@@ -729,16 +376,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">18 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/course-la-resistance-2027-les-inscriptions-sont-ouvertes" target="_blank" rel="noopener">
@@ -748,16 +385,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 8 mai 2027 à Autrans-Méaudre en Vercors !</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/trou-qui-souffle-changement-de-la-pompe-eau-potable/" target="_blank" rel="noopener">
@@ -767,16 +394,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/la-fete-bleu-revient-en-2027-dans-le-vercors-dromois" target="_blank" rel="noopener">
@@ -786,16 +403,6 @@ hide:
       <span class="actus-texte">La Fête du Bleu revient en 2027… dans le Vercors drômois s_collavet jeu, 17/12/2026 - 16:33 Texte Prenez date dès maintenant pour un week-end mémorable autour de l’agriculture et des savoir-faire locaux !…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152848/fr/vote-unanime-en-faveur-du-projet-de-sdage-rhone-mediterranee?xtor=RSS-2" target="_blank" rel="noopener">
@@ -805,16 +412,6 @@ hide:
       <span class="actus-texte">Réuni ce jeudi 17 décembre sous la présidence de Martial Saddier, président du conseil départemental de la Haute-Savoie et en présence du préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152846/fr/le-vote-unanime-en-faveur-du-projet-de-sdage-clot-le-mandat-2021-2026-du-comite-de-bassin-rhone-mediterranee?xtor=RSS-1" target="_blank" rel="noopener">
@@ -824,16 +421,6 @@ hide:
       <span class="actus-texte">Réuni ce jeudi 17 décembre sous la présidence de Martial Saddier, président du conseil départemental de la Haute-Savoie et en présence du préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/on-a-aime-on-vous-en-parle-20/" target="_blank" rel="noopener">
@@ -843,16 +430,6 @@ hide:
       <span class="actus-texte">Cette 20ème chronique de "On a aimé on vous en parle" nous rappelle les impacts du dérèglement climatique sur cette ressource fragile et les questionnements des citoyens face aux grands enjeux sécheresse…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/fermeture-fetes-de-fin-dannee/" target="_blank" rel="noopener">
@@ -862,16 +439,6 @@ hide:
       <span class="actus-texte">A l’occasion des fêtes de fin d’année, le Pays Voironnais adapte exceptionnellement ses horaires et jours d’ouverture</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/collecte-des-dechets-les-jours-feries/" target="_blank" rel="noopener">
@@ -881,16 +448,6 @@ hide:
       <span class="actus-texte">Les agents de collecte ne travaillent pas les jours fériés. Tous les jours fériés sont rattrapés le mercredi de la même semaine. Prochaines dates à retenir N’oubliez pas de sortir impérativement vos bacs…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/une-journee-autour-de-leau-et-de-lamenagement-en-montagne/" target="_blank" rel="noopener">
@@ -900,16 +457,6 @@ hide:
       <span class="actus-texte">Dans le cadre du travail de notre fédération sur les enjeux relatifs à l’eau et à la neige artificielle, une journée d’échanges techniques s’est tenue le 30 novembre 2026 à la Maison de la Nature et de…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-17">
     <a class="actus-card-lien" href="https://symbhi.fr/comite-de-rivieres-du-voironnais-des-actions-concretes-pour-preserver-leau-et-les-milieux-aquatiques/" target="_blank" rel="noopener">
@@ -919,16 +466,6 @@ hide:
       <span class="actus-texte">Le Comité de rivières Paladru-Fure-Morge-Olon s’est réuni ce mardi 15 décembre 2026 à Saint-Cassien. À cette occasion, Laurent Ailloud, vice-président du SYMBHI pour le Pays Voironnais, a été élu président…</span>
       <span class="actus-pied"><span class="actus-date">17 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
@@ -938,16 +475,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 20 mars 2027 toute la journée, Strasbourg. Assemblée des rivières du festival du Rhin, à Strasbourg, du 20 mars au 15 avril 2027. Participation du Parlement de la rivière Isère.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.coursdeau.fr/" target="_blank" rel="noopener">
@@ -957,16 +484,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 26 janvier 2027 de 14h00 à 15h00, En ligne. Webinaire de présentation de Mapd'O, application cartographique en ligne pour connaître et caractériser les corridors fluviaux à partir de…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://formation.ofb.fr/offre-formation/sessions-ouvertes/m-genie-vegetal" target="_blank" rel="noopener">
@@ -976,16 +493,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 9 mars 2027 de 09h00 à 17h00, Grenoble. Formation de trois jours de l'Office français de la biodiversité, organisée par le Centre de ressources Cours d'eau et le Centre de ressources…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/trafic-de-chardonnerets-elegants-trois-affaires-jugees-au-tribunal-judiciaire-de-grenoble/" target="_blank" rel="noopener">
@@ -995,16 +502,6 @@ hide:
       <span class="actus-texte">Fin 2026, les associations de défense de l’environnement FNE Isère, Le Tichodrome et la LPO AURA se sont constituées parties civiles devant le tribunal judiciaire de Grenoble dans 3 affaires portant sur la…</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-16">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/87/45-conseil-metropolitain-suivez-les-debats-en-direct-ce-vendredi.htm" target="_blank" rel="noopener">
@@ -1014,16 +511,6 @@ hide:
       <span class="actus-texte">Vendredi 18 décembre à partir de 10h, suivez les échanges au sein du conseil métropolitain.</span>
       <span class="actus-pied"><span class="actus-date">16 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/appel-a-benevoles-2/" target="_blank" rel="noopener">
@@ -1033,16 +520,6 @@ hide:
       <span class="actus-texte">Le Secrétariat Permanent pour la Prévention des Pollutions et des risques dans la région grenobloise (SPPPY) définit des politiques qui ont un impact dans notre vie quotidienne. Ce sont des lieux où les…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/des-idees-pour-un-noel-zero-dechet/" target="_blank" rel="noopener">
@@ -1052,16 +529,6 @@ hide:
       <span class="actus-texte">À l’approche des fêtes de fin d’année, une nouvelle manière de célébrer Noël séduit de plus en plus de consommateurs : le Noël zéro déchet. L’objectif ? Profiter pleinement des moments de partage et de…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-15">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/et-si-vous-achetiez-local-pour-les-fetes/" target="_blank" rel="noopener">
@@ -1071,16 +538,6 @@ hide:
       <span class="actus-texte">Et si vous alliez plaisir et soutien au commerce local pour les fêtes de fin d’année ? Rien de plus simple avec la carte Voiron Commerces mise en place par l’Union Commerciale Voiron Commerces en…</span>
       <span class="actus-pied"><span class="actus-date">15 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://visio.numerique.gouv.fr/uwf-jhop-sqd" target="_blank" rel="noopener">
@@ -1090,16 +547,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 22 janvier 2027 de 19h00 à 20h00, https://visio.numerique.gouv.fr/uwf-jhop-sqd. Présentation des résultats intermédiaires de la simulation parlementaire. Vendredi 22 janvier 2027…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/cet-hiver-montez-en-station-sans-prendre-le-volant/" target="_blank" rel="noopener">
@@ -1109,16 +556,6 @@ hide:
       <span class="actus-texte">Se rendre en station l’esprit léger, sans se soucier de l’état des routes ni des problèmes de stationnement à l’arrivée, c’est possible du 19 décembre au 11 avril avec les lignes Destinations Neige à…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/grande-region-grenobloise-les-acteurs-de-lalimentation-font-reseau" target="_blank" rel="noopener">
@@ -1128,16 +565,6 @@ hide:
       <span class="actus-texte">Grande région grenobloise : les acteurs de l’alimentation font réseau r_bruyere lun, 14/12/2026 - 12:04 Texte Conseil inter-territorial de l’alimentation : l’élevage et les initiatives locales au cœur des…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/phenoclim-observer-le-rythme-des-arbres-face-au-changement-climatique" target="_blank" rel="noopener">
@@ -1147,16 +574,6 @@ hide:
       <span class="actus-texte">Phénoclim : observer le rythme des arbres face au changement climatique r_bruyere lun, 14/12/2026 - 11:13 Texte En montagne, il n’est pas rare de croiser des arbres âgés de plusieurs centaines d’années…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/cloture-ABC2-20261119" target="_blank" rel="noopener">
@@ -1166,16 +583,6 @@ hide:
       <span class="actus-texte">La réunion de clôture de l’Atlas de la biodiversité communale n°2 r_bruyere lun, 14/12/2026 - 10:12 Texte Le 19 novembre 2026 s’est tenue la réunion de clôture du projet ABC n°2 qui concerne 25 communes du…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.arlysere.fr/osez-la-cohabitation-intergenerationnelle-solidaire/" target="_blank" rel="noopener">
@@ -1185,16 +592,6 @@ hide:
       <span class="actus-texte">C’est l’hébergement d’un jeune entre 18 et 30 ans chez une personne de plus de 60 ans contre un loyer modéré, des temps de partage et une présence rassurante. Soutenez la cohabitation entre générations !…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://symbhi.fr/a-tullins-la-digue-de-lisere-va-faire-lobjet-de-travaux-de-confortement/" target="_blank" rel="noopener">
@@ -1204,16 +601,6 @@ hide:
       <span class="actus-texte">Un diagnostic réalisé sur la digue rive droite de l’Isère, à Tullins, a mis en évidence une fragilisation du talus à la suite de travaux réalisés sur une parcelle privée riveraine. Des travaux de remise en…</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-14">
     <a class="actus-card-lien" href="https://www.consultations-publiques.developpement-durable.gouv.fr/projet-de-decret-relatif-a-la-gestion-quantitative-a3501.html" target="_blank" rel="noopener">
@@ -1223,16 +610,6 @@ hide:
       <span class="actus-texte">Une consultation publique est en cours sur le site du ministère concernant un projet de décret sur la gestion quantitative de l'eau, héritage de la regrettable "Loi d'Urgence Agricole".</span>
       <span class="actus-pied"><span class="actus-date">14 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/comment-utiliser-le-blog-du-parlement-de-la-riviere-isere/" target="_blank" rel="noopener">
@@ -1242,35 +619,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
-  </div>
-  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
-    </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
@@ -1280,16 +628,15 @@ hide:
       <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
+    </a>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/la-banque-alimentaire-lisere-souffle-ses-40-bougies" target="_blank" rel="noopener">
@@ -1299,16 +646,6 @@ hide:
       <span class="actus-texte">40 ans de lutte contre la précarité alimentaire et le gaspillage alimentaire, ça se fête ! La Banque alimentaire de l’Isère (BAI) a organisé une cérémonie dans son entrepôt à Fontaine pour célébrer son 40e…</span>
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/documentation/agendas/" target="_blank" rel="noopener">
@@ -1318,16 +655,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mercredi 17 février 2027 de 18h00 à 22h00, Bar radis à Grenoble 38100.</span>
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-11">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/nouveaute-la-boutique-parc-arrive-chez-vous" target="_blank" rel="noopener">
@@ -1337,16 +664,6 @@ hide:
       <span class="actus-texte">Nouveauté : la Boutique du Parc arrive chez vous ! s_collavet ven, 11/12/2026 - 11:34 Texte Bonne nouvelle pour les amoureux du massif : plus besoin d'attendre votre prochaine escapade dans le Vercors pour…</span>
       <span class="actus-pied"><span class="actus-date">11 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-12-10">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/12/10/fermetures-des-decheteries-les-deux-alpes-et-livet/" target="_blank" rel="noopener">
@@ -1356,16 +673,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-10">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/fermeture-equipements-fin-dannee-2026/" target="_blank" rel="noopener">
@@ -1375,16 +682,6 @@ hide:
       <span class="actus-texte">La médiathèque La Fée Verte sera exceptionnellement fermée les 25 et 26 décembre 2026 et les 1er et 2 janvier 2027. Les déchèteries de Châbons, Apprieu et Beaucroissant seront également fermées les 25, 26…</span>
       <span class="actus-pied"><span class="actus-date">10 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/radio-murmures-la-radio-qui-chuchote-loreille-des-arbres" target="_blank" rel="noopener">
@@ -1394,16 +691,6 @@ hide:
       <span class="actus-texte">Radio Murmures, la radio qui chuchote à l'oreille des arbres r_bruyere mer, 09/12/2026 - 17:10 Texte Durant les vacances de la Toussaint 2026, les jeunes d’ Activ’Ados ont exploré le patrimoine végétal et…</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152520/fr/parution-de-la-plaquette-mon-mandat-pour-l-eau-faire-de-l-eau-un-atout-pour-l-avenir-de-ma-commune?xtor=RSS-1" target="_blank" rel="noopener">
@@ -1413,16 +700,6 @@ hide:
       <span class="actus-texte">Réalisée par les agences de l’eau, la plaquette « Mon mandat pour l’eau » accompagne les élus locaux dans leurs décisions tout au long du mandat. Conçue comme un mémo pratique et synthétique, elle met en…</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.fne-aura.org/publications/savoie/le-herisspoil-n10/" target="_blank" rel="noopener">
@@ -1432,16 +709,6 @@ hide:
       <span class="actus-texte">caresse la nature en SAVOIE</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/24-heures-au-rythme-du-vivant/" target="_blank" rel="noopener">
@@ -1451,16 +718,6 @@ hide:
       <span class="actus-texte">Découvrez un événement phare de FNE Isère : les 24h Naturalistes !</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/bilan-du-40e-festival-du-film-nature-environnement/" target="_blank" rel="noopener">
@@ -1470,16 +727,6 @@ hide:
       <span class="actus-texte">Un 50e anniversaire sous le signe de la réussite avec plus de 1500 spectatrices et spectateurs sur 8 séances thématiques !</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-09">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/cest-bientot-noel-sur-les-lignes-m-reso/" target="_blank" rel="noopener">
@@ -1489,16 +736,6 @@ hide:
       <span class="actus-texte">Avec les lignes M réso en décembre c’est Noël avant l’heure. Pour faciliter vos déplacements dans le Pays Voironnais, l’aire grenobloise et le Grésivaudan à l’occasion des courses de fin d’année, les…</span>
       <span class="actus-pied"><span class="actus-date">9 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/creys-mepieu-choisi-pour-accueillir-une-nouvelle-paire-depr2" target="_blank" rel="noopener">
@@ -1508,16 +745,6 @@ hide:
       <span class="actus-texte">À l’issue du conseil de politique nucléaire de ce 8 décembre, le site de Creys-Mépieu, en Isère, fait partie des quatre sites retenus pour accueillir des réacteurs EPR2.</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/vente-calendriers/" target="_blank" rel="noopener">
@@ -1527,16 +754,6 @@ hide:
       <span class="actus-texte">A l’approche de la fin de l’année, certains agents de collecte du Pays Voironnais ont pour habitude de démarcher les habitants du Pays Voironnais à leur domicile afin de vendre des calendriers. Cette…</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-08">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/nouveau-pont-brignoud-ouverture-en-janvier" target="_blank" rel="noopener">
@@ -1546,16 +763,6 @@ hide:
       <span class="actus-texte">En raison des mauvaises conditions climatiques, le nouveau pont ouvrira en janvier 2027, sauf aléa majeur.</span>
       <span class="actus-pied"><span class="actus-date">8 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-12-07">
     <a class="actus-card-lien" href="https://www.arlysere.fr/postes-a-pourvoir/" target="_blank" rel="noopener">
@@ -1565,16 +772,6 @@ hide:
       <span class="actus-texte">Arlysère et son CIAS recrutent ! Technicien mise en place des points d’apports volontaire – 26CA026 Infos &amp; candidatures…</span>
       <span class="actus-pied"><span class="actus-date">7 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-05">
     <a class="actus-card-lien" href="https://mb.mail-isere.fr/form/47706/1519/form.aspx" target="_blank" rel="noopener">
@@ -1584,16 +781,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 30 janvier 2027 de 17h30 à 21h00, Pipay, Les Sept-Laux. Randonnée à skis nocturne sur deux parcours balisés et sécurisés (3 km et 7 km), organisée par le Département, le Grésivaudan…</span>
       <span class="actus-pied"><span class="actus-date">5 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-exposition-sur-la-riviere-isere-souvre-a-grenoble/" target="_blank" rel="noopener">
@@ -1603,16 +790,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/changement-de-tarifs-des-adhesions-dans-les-bibliotheques-et-mediatheques-du-reseau/" target="_blank" rel="noopener">
@@ -1622,16 +799,6 @@ hide:
       <span class="actus-texte">À partir du 1er janvier 2027, l’accès aux bibliothèques et médiathèques du réseau de lecture publique de Bièvre Est devient gratuit pour tous les enfants jusqu’à 17 ans révolus. Une évolution qui s’inscrit…</span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/le-departement-vote-son-budget-2027" target="_blank" rel="noopener">
@@ -1641,16 +808,6 @@ hide:
       <span class="actus-texte">Le Conseil départemental de l’Isère a voté son budget primitif 2027 à l'issue de la séance publique le 4 décembre 2026. Avec 1,7 milliard pour les Iséroises et les Isérois, le Département restera présent…</span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-04">
     <a class="actus-card-lien" href="https://symbhi.fr/lac-de-paladru-une-operation-de-curage-achevee-le-canal-damenee-remis-en-eau/" target="_blank" rel="noopener">
@@ -1660,16 +817,6 @@ hide:
       <span class="actus-texte">Engagée le 26 octobre 2026, l'opération de curage du canal d'amenée du lac de Paladru est désormais achevée. Après plusieurs semaines d'intervention, les deux buses situées sous le pont de la RD50 ont…</span>
       <span class="actus-pied"><span class="actus-date">4 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152399/fr/mieux-integrer-l-eau-dans-la-planification-et-les-amenagements-urbains?xtor=RSS-2" target="_blank" rel="noopener">
@@ -1679,16 +826,6 @@ hide:
       <span class="actus-texte">L’eau est essentielle à la vie et à l’attractivité des territoires. Pourtant, les tensions sur l’approvisionnement en eau potable étaient encore d’actualité en France cet automne, tandis que 6 millions de…</span>
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/randonner-skis-sous-les-etoiles" target="_blank" rel="noopener">
@@ -1698,16 +835,6 @@ hide:
       <span class="actus-texte">En marge de La Belle Étoile, prestigieuse compétition de ski-alpinisme dans Belledonne, La Rando étoilée revient cet hiver, le samedi 30 janvier, aux Sept-Laux. Une soirée de ski de randonnée sur deux…</span>
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/redevande-ordures-m%C3%A9nag%C3%A8res-comment-payer-ma-facture/" target="_blank" rel="noopener">
@@ -1717,16 +844,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-sortie-les-petites-chouettes-de-montagne-2" target="_blank" rel="noopener">
@@ -1736,16 +853,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 27 mars 2027 de 15h00 à 21h00, Corrençon-en-Vercors. Formation FNE Isère : après-midi théorique puis sortie crépusculaire à la découverte de la Chevêchette d'Europe et de la Chouette…</span>
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-03">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/736/45-prix-icapital-la-metropole-de-grenoble-passe-le-relais-a-valence.htm" target="_blank" rel="noopener">
@@ -1755,16 +862,6 @@ hide:
       <span class="actus-texte">Le Conseil européen de l'innovation a désigné la ville espagnole Capitale européenne de l'innovation 2027. Elle succède à la Métropole de Grenoble.</span>
       <span class="actus-pied"><span class="actus-date">3 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/8-000-m2-dombrieres-solaires-sur-le-parking-laeroport" target="_blank" rel="noopener">
@@ -1774,16 +871,6 @@ hide:
       <span class="actus-texte">Le Département de l’Isère et Elegia Energies ont lancé la construction de l’équivalent d’un terrain de football d’ombrières photovoltaïques sur le parking de l’aéroport Grenoble Alpes Isère. L'inauguration…</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/inauguration-du-pont-bregnier-cordon" target="_blank" rel="noopener">
@@ -1793,16 +880,6 @@ hide:
       <span class="actus-texte">Rouvert à la circulation depuis le 30 octobre dernier après 7 mois de travaux, le pont rénové de Brégnier-Cordon a été inauguré le vendredi 27 novembre.</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://forms.gle/7bp56Jd3JW7q5cPD7" target="_blank" rel="noopener">
@@ -1812,16 +889,6 @@ hide:
       <span class="actus-texte">Rendez-vous le jeudi 4 février 2027 de 18h30 à 21h00, Maison de la nature, Grenoble. Formation gratuite de FNE Isère au protocole CIMaE des mares d'altitude : amphibiens, odonates et macrophytes…</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/le-departement-recompense-pour-son-reseau-dobjets-connectes" target="_blank" rel="noopener">
@@ -1831,16 +898,6 @@ hide:
       <span class="actus-texte">Le Département de l’Isère a reçu, le mardi 24 novembre 2026, le trophée « Espaces publics et services urbains connectés », décerné dans le cadre de l’IoT Business Hub à Paris La Défense.</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/troisieme-edition-de-la-semaine-europeenne-de-la-reduction-des-dechets-pour-bievre-est/" target="_blank" rel="noopener">
@@ -1850,16 +907,6 @@ hide:
       <span class="actus-texte">La communauté de communes Bièvre Est participe pour la 3ᵉ année consécutive à la Semaine Européenne de la Réduction des Déchets (SERD) ! Cette semaine, organisée à l’échelle européenne, a pour objectif de…</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-12-02">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/procedure-frelons-asiatiques-bievre-est/" target="_blank" rel="noopener">
@@ -1869,16 +916,6 @@ hide:
       <span class="actus-texte">Arrivé en Isère en 2015 le frelon asiatique est un redoutable prédateur de tous les insectes. En moyenne, près de 85 % de son alimentation est composée d’abeilles, de guêpes et de mouches, dont environ 40…</span>
       <span class="actus-pied"><span class="actus-date">2 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sortie-nature-le-monde-des-petites-chouettes-2-2/" target="_blank" rel="noopener">
@@ -1888,16 +925,6 @@ hide:
       <span class="actus-texte">samedi 27 mars 2027 - 15h à 21h Corrençon-en-Vercors - A l'occasion d'une après-midi théorique et d'une sortie crépusculaire, nous découvrirons la Chevechette d'Europe et la Chouette de Tengmalm, ces deux…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.fne-aura.org/notre-offre/isere/formations-naturalistes-2027/" target="_blank" rel="noopener">
@@ -1907,16 +934,6 @@ hide:
       <span class="actus-texte">Envie d’aiguiser votre regard sur la nature ? Envie de mieux connaître des espèces fascinantes et parfois méconnues ? Que vous souhaitiez débuter en naturalisme, approfondir vos connaissances ou vous…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/campagne-de-subventions-2027/" target="_blank" rel="noopener">
@@ -1926,16 +943,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/parole-ecoute-jeunes-un-lieu-a-votre-ecoute/" target="_blank" rel="noopener">
@@ -1945,16 +952,6 @@ hide:
       <span class="actus-texte">Vous avez entre 13 et 21 ans et vous rencontrez des difficultés relationnelles ou personnelles ? Vous êtes parents d’un jeune dont le comportement vous préoccupe ou avez besoin de soutien ? Vous êtes un…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/retour-sur-la-premiere-journee-de-chantier-en-faveur-des-bourdons-menaces/" target="_blank" rel="noopener">
@@ -1964,16 +961,6 @@ hide:
       <span class="actus-texte">Le mardi 10 novembre 2026, 3 chantiers organisés par FNE Isère ont eu lieu sur 3 fermes du Sappey-en-Chartreuse. L’objectif ? Planter des haies et des plantes aromatiques pour favoriser les pollinisateurs…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-12-01">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/733/45-heures-creuses-heures-pleines-ce-qui-change-au-1er-decembre-2026.htm" target="_blank" rel="noopener">
@@ -1983,16 +970,6 @@ hide:
       <span class="actus-texte">Depuis un an, le dispositif heures pleines / heures creuses évolue pour s’adapter au changement des modes de vie et à l’essor des énergies renouvelables. La nouvelle phase du déploiement intègre une…</span>
       <span class="actus-pied"><span class="actus-date">1 décembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://festival-autrans.com/fr" target="_blank" rel="noopener">
@@ -2002,16 +979,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 4 décembre 2026 de 20h00 à 21h00, Salle Choranche, L'Escandille, Autrans-Méaudre-en-Vercors. Spectacle « Prélude de Pan », adaptation de Giono par la cie Scène nationale 7, au…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://framaforms.org/inscription-a-la-reunion-dinformation-pour-devenir-referente-metropolitaine-dispositif-sentinelles" target="_blank" rel="noopener">
@@ -2021,16 +988,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 8 décembre 2026 de 18h00 à 19h30, MNEI, Grenoble. Réunion d'information pour rejoindre le groupe des référent·e·s Sentinelles de la nature de la métropole grenobloise : présentation du…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-au-protocole-cimae/" target="_blank" rel="noopener">
@@ -2040,16 +997,6 @@ hide:
       <span class="actus-texte">jeudi 04 février 2027 - 18h30 - 21h - Maison de la nature Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus « Nature culture »…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.isere.fr/actualites/protegeons-les-amphibiens" target="_blank" rel="noopener">
@@ -2059,16 +1006,6 @@ hide:
       <span class="actus-texte">De fin janvier jusqu’au printemps, les amphibiens quittent leur site d’hibernation pour rejoindre les points d’eau et s’y reproduire. Si vous en voyez traverser la route dans le Nord-Isère, contactez…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/mure-enquete-publique-projet-de-revision-plan-local-durbanisme/" target="_blank" rel="noopener">
@@ -2078,16 +1015,6 @@ hide:
       <span class="actus-texte">Une enquête publique concernant le projet de révision du Plan local d’urbanisme (PLU) de La Mure se déroulera du 15 décembre 2026 au 16 janvier 2027. Retrouvez toutes les informations sur le site de…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.arlysere.fr/thermokit/" target="_blank" rel="noopener">
@@ -2097,16 +1024,6 @@ hide:
       <span class="actus-texte">Arlysère vous aide à repérer les déperditions de chaleur de votre logement Du 16 novembre 2026 au 31 mars 2027, Arlysère prête gratuitement aux habitants un Thermo’Kit pour identifier les pertes de chaleur…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-11-30">
     <a class="actus-card-lien" href="https://www.arlysere.fr/velo-station-arlysere-2/" target="_blank" rel="noopener">
@@ -2116,16 +1033,6 @@ hide:
       <span class="actus-texte">Cet automne, pédalez malin avec la Vélo Station Arlysère ! Dès le 1er novembre, la Vélo Station Arlysère propose la location de vélos à assistance électrique (VAE) pour une durée pouvant aller jusqu’à 3…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-29">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes" target="_blank" rel="noopener">
@@ -2135,16 +1042,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 22 mai 2027 de 09h00 à 16h00, Belledonne. Sortie terrain de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins, en Belledonne…</span>
       <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-29">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-les-carnivores-des-alpes" target="_blank" rel="noopener">
@@ -2154,16 +1051,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 18 mai 2027 de 18h00 à 21h00, MNEI, Grenoble. Soirée théorique de la formation « Les carnivores des Alpes » de FNE Isère et de l'Observatoire des carnivores alpins : écologie et…</span>
       <span class="actus-pied"><span class="actus-date">29 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/" target="_blank" rel="noopener">
@@ -2173,16 +1060,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 1 décembre 2026 de 19h00 à 20h00, Salle de l'Ovalie, Izeaux. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service…</span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
@@ -2192,16 +1069,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 4 décembre 2026 de 18h30 à 19h30, Cinéma Les Écrins, Le Bourg-d'Oisans. Conférence-débat du SYMBHI sur le voyage des sédiments et le fonctionnement des rivières. Au cinéma Les…</span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-les-carnivores-des-alpes-3/" target="_blank" rel="noopener">
@@ -2211,16 +1078,6 @@ hide:
       <span class="actus-texte">samedi 22 mai 2027 - 9h - 16h Belledonne - Les carnivores des Alpes nous fascinent autant qu'ils sont méconnus du grand public. FNE Isère, en collaboration avec l'Observatoire des Carnivores Alpins (OCA)…</span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-les-carnivores-des-alpes-2-2/" target="_blank" rel="noopener">
@@ -2230,16 +1087,6 @@ hide:
       <span class="actus-texte">mardi 18 mai 2027 - 18h à 21h - Maison de la Nature et de l'Environnement Grenoble - Les carnivores des Alpes nous fascinent autant qu'ils sont méconnus du grand public. FNE Isère, en collaboration avec…</span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-11-27">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/27/navette-oisans-hiver-2026-2027/" target="_blank" rel="noopener">
@@ -2249,16 +1096,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">27 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-26">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/ripisylves-de-la-vareze-un-milieu-de-vie-aux-habitants-emblematiques/" target="_blank" rel="noopener">
@@ -2268,16 +1105,6 @@ hide:
       <span class="actus-texte">FNE Isère a arpenté les berges de la Varèze pour découvrir leurs richesses. L’intérêt écologique de ces milieux mobilise la fédération pour une protection forte. Afin de mieux les connaître, nous avons…</span>
       <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-26">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/728/45-transports-et-parkings-gratuits-animations-pour-les-fetes-priorite-au-commerce-de-proximite.htm" target="_blank" rel="noopener">
@@ -2287,16 +1114,6 @@ hide:
       <span class="actus-texte">À l'approche des fêtes, la Métropole, la Ville de Grenoble et le Smmag se mobilisent pour soutenir les commerces de proximité : stationnement gratuit, transports en accès libre, animations pour toute la…</span>
       <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-26">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/724/45-poubelles-les-jours-et-horaires-de-collecte-changent-dans-plusieurs-communes.htm" target="_blank" rel="noopener">
@@ -2306,16 +1123,6 @@ hide:
       <span class="actus-texte">À partir du lundi 30 novembre, afin d’optimiser les tournées de collecte des déchets, les jours et horaires de ramassage des poubelles sont modifiés dans 21 communes.</span>
       <span class="actus-pied"><span class="actus-date">26 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Communauté du Pays Voironnais" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.paysvoironnais.com/pucage-des-bacs-ce-quil-faut-savoir/" target="_blank" rel="noopener">
@@ -2325,16 +1132,6 @@ hide:
       <span class="actus-texte">Le Pays Voironnais fait évoluer progressivement son dispositif de suivi de la collecte des déchets. Objectifs : améliorer la qualité du tri, favoriser le recyclage et renforcer la sécurité des agents de…</span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/11/25/truc-pousser-ensemble-la-chansonnette/" target="_blank" rel="noopener">
@@ -2344,16 +1141,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/730/45-transition-ecologique-la-metropole-realise-un-double-inedit-en-france.htm" target="_blank" rel="noopener">
@@ -2363,16 +1150,6 @@ hide:
       <span class="actus-texte">Déjà labellisée par l'Ademe 5 étoiles climat-air-énergie, la Métropole de Grenoble a obtenu le label 5 étoiles économie circulaire. Elle devient la première en France à cumuler les deux distinctions.</span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-25">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/723/45-combattre-le-masculinisme-pour-faire-reculer-les-violences-faites-aux-femmes.htm" target="_blank" rel="noopener">
@@ -2382,16 +1159,6 @@ hide:
       <span class="actus-texte">La lutte contre le masculinisme est mise en lumière à l'occasion de la journée internationale de lutte contre les violences faites aux femmes.</span>
       <span class="actus-pied"><span class="actus-date">25 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Grenoble-Alpes Métropole" data-jour="2026-11-24">
     <a class="actus-card-lien" href="https://www.grenoblealpesmetropole.fr/actualite/727/45-semaine-de-l-industrie-quand-des-collegiens-decouvrent-le-monde-de-l-entreprise.htm" target="_blank" rel="noopener">
@@ -2401,16 +1168,6 @@ hide:
       <span class="actus-texte">À Pont-de-Claix, une trentaine d'élèves ont découvert les coulisses de l'entreprise CERG, un centre d'études spécialisé en mécanique des fluides, dans le cadre de la Semaine de l'industrie.</span>
       <span class="actus-pied"><span class="actus-date">24 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-22">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/" target="_blank" rel="noopener">
@@ -2420,16 +1177,6 @@ hide:
       <span class="actus-texte">Rendez-vous le lundi 30 novembre 2026 de 09h15 à 17h00, Maison de la nature et de l'environnement, Grenoble. Journée de travail des réseaux eau, montagne et aménagement du territoire de FNE…</span>
       <span class="actus-pied"><span class="actus-date">22 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
     <a class="actus-card-lien" href="https://www.festivalfilmfneisere.org/montagne-alpes-29-nov-16h30" target="_blank" rel="noopener">
@@ -2439,16 +1186,6 @@ hide:
       <span class="actus-texte">Rendez-vous le dimanche 29 novembre 2026 de 16h30 à 18h30, Cinéma-Théâtre Le Jeu de Paume, Vizille. Soirée de clôture du 40e Festival du Film Nature &amp; Environnement, thème Montagne Alpes : projection de «…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-ornithologie-oiseaux-forestiers-2-2" target="_blank" rel="noopener">
@@ -2458,16 +1195,6 @@ hide:
       <span class="actus-texte">Rendez-vous le lundi 8 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique de la formation FNE Isère « Les oiseaux forestiers » (salle Orchidée de la MNEI) ; séance de terrain le samedi 20 mars de…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-aux-libellules" target="_blank" rel="noopener">
@@ -2477,16 +1204,6 @@ hide:
       <span class="actus-texte">Rendez-vous le lundi 31 mai 2027 de 18h30 à 21h30, Maison de la Nature et de l'Environnement, Grenoble. Formation FNE Isère de reconnaissance des libellules et demoiselles (odonates) en trois séances…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles" target="_blank" rel="noopener">
@@ -2496,16 +1213,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 11 mai 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux reptiles dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-21">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles" target="_blank" rel="noopener">
@@ -2515,16 +1222,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 2 mars 2027 de 18h30 à 21h30, MNEI, Grenoble. Séance théorique consacrée aux amphibiens dans le cadre de la formation d'initiation à l'herpétologie de FNE Isère. L'inscription engage à…</span>
       <span class="actus-pied"><span class="actus-date">21 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.festivalfilmfneisere.org/fragilit%C3%A9-28-nov-20h30" target="_blank" rel="noopener">
@@ -2534,16 +1231,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 28 novembre 2026 de 20h30 à 23h15, Cinéma Le Club, Grenoble. Sixième soirée du 40e Festival du Film Nature &amp; Environnement, thème Fragilité : projections sur le Pic noir, le Castor…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/faune-sauvage/" target="_blank" rel="noopener">
@@ -2553,16 +1240,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 24 novembre 2026 de 19h00 à 21h00, AQCV, Chambéry. Conférence de Gilles Rayé, écologue spécialiste de la faune sauvage, dans le cadre de l'université populaire. Entrée libre. Lien…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/actu-ram/tabula-spectacle-de-fin-dannee/" target="_blank" rel="noopener">
@@ -2572,16 +1249,6 @@ hide:
       <span class="actus-texte">Chaque année, le Relais Petite Enfance de la Communauté de Communes de la Matheysine propose un spectacle de fin d’année destiné aux familles et aux assistantes maternelles, pour partager un moment…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/le-musee-de-la-prehistoire-vercors-inaugure-son-nouveau-parcours-de-visite" target="_blank" rel="noopener">
@@ -2591,16 +1258,6 @@ hide:
       <span class="actus-texte">Le musée de la Préhistoire du Vercors inaugure son nouveau parcours de visite r_bruyere ven, 20/11/2026 - 10:43 Texte Samedi 14 novembre 2026, de nombreux élus et partenaires se sont réunis pour inaugurer…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/devenez_referent_sentinelles/" target="_blank" rel="noopener">
@@ -2610,16 +1267,6 @@ hide:
       <span class="actus-texte">mardi 08 décembre 2026 - 18h à 19h30 - Maison de la Nature et de l'Environnement Grenoble - Vous vous intéressez aux actions de FNE Isère ? Vous souhaitez aller plus loin en nous aidant à traiter les…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/france-nature-environnement-isere/evenements/randonnee-en-montagne-sur-les-traces-de-la-faune-des-alpes" target="_blank" rel="noopener">
@@ -2629,16 +1276,6 @@ hide:
       <span class="actus-texte">Rendez-vous le dimanche 29 novembre 2026 de 10h00 à 15h00, Secteur de Chamrousse. Sortie nature du 40e Festival du Film Nature &amp; Environnement, encadrée par l'Observatoire des carnivores alpins, sur les…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/experienciel-astronomes-Vercors" target="_blank" rel="noopener">
@@ -2648,16 +1285,6 @@ hide:
       <span class="actus-texte">Experien'Ciel, des astronomes dans le Vercors r_bruyere ven, 20/11/2026 - 09:18 Texte Dans le cadre de sa Réserve internationale de ciel étoilé , le Parc du Vercors souhaite sensibiliser le plus grand…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-20">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/troisieme-edition-de-la-semaine-europeenne-de-la-reduction-des-dechets-pour-bievre-est/" target="_blank" rel="noopener">
@@ -2667,16 +1294,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 28 novembre 2026 de 09h00 à 17h00, Salle J. Aluigi, Renage. Journée des 3 R organisée par la commune de Renage et Bièvre Est : ressourcerie itinérante et expositions de 9h à 17h…</span>
       <span class="actus-pied"><span class="actus-date">20 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/sencabaner-giono-FIFMA-20261204" target="_blank" rel="noopener">
@@ -2686,16 +1303,6 @@ hide:
       <span class="actus-texte">S’encabaner avec Giono au Festival International d’Autrans | 4 décembre r_bruyere jeu, 19/11/2026 - 18:47 Texte S’encabaner avec Giono , suite et fin de la saison 2026 au Festival International d’Autrans !…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parc naturel régional du Vercors" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.parc-du-vercors.fr/parc/tetentaires-cabanes-et-abris" target="_blank" rel="noopener">
@@ -2705,16 +1312,6 @@ hide:
       <span class="actus-texte">Les têtentaires ont retrouvé le chemin de leurs cabanes et abris ! r_bruyere jeu, 19/11/2026 - 18:32 Texte En 2025, le Parc et la compagnie Tête en terre , accompagnés par la Direction régionale des…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-initiation-a-lornithologie-oiseaux-forestiers-3-2/" target="_blank" rel="noopener">
@@ -2724,16 +1321,6 @@ hide:
       <span class="actus-texte">lundi 08 mars 2027 - 18h30 à 21h30 - MNEI Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus « Nature culture » : donner des clés…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-reconnaissance-odonates-2/" target="_blank" rel="noopener">
@@ -2743,16 +1330,6 @@ hide:
       <span class="actus-texte">lundi 31 mai 2027 - 18h30 à 21h30 - Maison de la Nature et de l'Environnement Grenoble - Les formations concoctées par FNE Isère vous proposent d’aller plus loin qu’une sortie classique. Le petit plus «…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-herpeto-seance-theorique-reptiles/" target="_blank" rel="noopener">
@@ -2762,16 +1339,6 @@ hide:
       <span class="actus-texte">mardi 11 mai 2027 - 18h30-21h30 - MNEI Grenoble - Le département de l’Isère, du fait de la diversité de ses habitats et de ses climats, abrite un grand nombre d’espèces de reptiles et d’amphibiens. Souvent…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/formation-herpeto-seance-theorique-amphibien/" target="_blank" rel="noopener">
@@ -2781,16 +1348,6 @@ hide:
       <span class="actus-texte">mardi 02 mars 2027 - 18h30-21h30 - MNEI Grenoble - Le département de l’Isère, du fait de la diversité de ses habitats et de ses climats, abrite un grand nombre d’espèces de reptiles et d’amphibiens…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/isere/bienvenue-aux-nouvelles-recrues-5/" target="_blank" rel="noopener">
@@ -2800,16 +1357,6 @@ hide:
       <span class="actus-texte">Découvrez les portraits de Lucas Teillot, Philia Jost et Sébastien Vales, volontaires en service civique pour nous aider sur la diffusion d'une culture nature, l'animation des Sentinelles de la Nature et…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-19">
     <a class="actus-card-lien" href="https://symbhi.fr/torrent-de-laiguille-a-biviers-des-travaux-pour-renforcer-la-protection-contre-les-crues/" target="_blank" rel="noopener">
@@ -2819,16 +1366,6 @@ hide:
       <span class="actus-texte">Sur les contreforts du Saint-Eynard, le torrent de l’Aiguille fait l’objet d’un programme d’aménagement destiné à stabiliser son lit, préserver les ouvrages existants et limiter les risques d’érosion…</span>
       <span class="actus-pied"><span class="actus-date">19 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-18">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/atelier-danse-parentenfant/" target="_blank" rel="noopener">
@@ -2838,16 +1375,6 @@ hide:
       <span class="actus-texte">Des activités à partager entre parents et enfants, pour vivre des moments privilégiés et ludiques : c’est l’idée de ces ateliers danse, animés par un danseur professionnel. Mercredi 9 décembre : de 9h à…</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-18">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/technolac-chautagne-maurienne-qui-veut-un-data-center/" target="_blank" rel="noopener">
@@ -2857,16 +1384,6 @@ hide:
       <span class="actus-texte">Président de CGLE (Chambéry Grand Lac Economie), Luc Berthoud confirme les informations recueillies par FNE Savoie. Oui il y a bien eu des contacts entre deux porteurs de projets juste avant l’été 2026…</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-17">
     <a class="actus-card-lien" href="https://symbhi.fr/des-rivieres-en-mouvement-partez-a-la-decouverte-du-voyage-des-sediments/" target="_blank" rel="noopener">
@@ -2876,16 +1393,6 @@ hide:
       <span class="actus-texte">Pourquoi trouve-t-on des galets dans le lit des rivières ? D'où viennent-ils ? Comment se déplacent-ils et pourquoi sont-ils indispensables au bon fonctionnement des cours d'eau ? Rendez-vous le 4 décembre…</span>
       <span class="actus-pied"><span class="actus-date">17 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/" target="_blank" rel="noopener">
@@ -2895,16 +1402,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mercredi 25 novembre 2026 de 19h00 à 20h00, Salle des mariages, Bizonnes. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service…</span>
       <span class="actus-pied"><span class="actus-date">16 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-16">
     <a class="actus-card-lien" href="https://symbhi.fr/le-symbhi-inaugure-son-nouveau-siege/" target="_blank" rel="noopener">
@@ -2914,16 +1411,6 @@ hide:
       <span class="actus-texte">Mardi 10 novembre 2026, le SYMBHI a inauguré son nouveau siège à Saint-Martin-d’Hères, en présence de nombreux élus, partenaires institutionnels et agents du syndicat. Un moment clef dans le développement…</span>
       <span class="actus-pied"><span class="actus-date">16 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-15">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/" target="_blank" rel="noopener">
@@ -2933,16 +1420,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 24 novembre 2026 de 18h00 à 19h00, Quai Verdun, Chambéry. Sortie de terrain sur la pollution lumineuse dans les rues de Chambéry, animée par FNE Savoie et le service…</span>
       <span class="actus-pied"><span class="actus-date">15 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-14">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/" target="_blank" rel="noopener">
@@ -2952,16 +1429,6 @@ hide:
       <span class="actus-texte">Rendez-vous le lundi 23 novembre 2026 de 19h00 à 20h00, Salle polyvalente, Colombe. Soirée d'information et d'échanges sur le service de l'eau et de l'assainissement : fonctionnement du service…</span>
       <span class="actus-pied"><span class="actus-date">14 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-13">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
@@ -2971,16 +1438,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 20 novembre 2026 de 17h30 à 18h30, Salle des fêtes, Pierre-Châtel. Réunion publique du SYMBHI et de la commune de Pierre-Châtel pour présenter le projet d'aménagement de la Jonche…</span>
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-11-13">
     <a class="actus-card-lien" href="https://www.arlysere.fr/information-facturation-de-leau/" target="_blank" rel="noopener">
@@ -2990,16 +1447,6 @@ hide:
       <span class="actus-texte">Information sur votre facture d'eau.</span>
       <span class="actus-pied"><span class="actus-date">13 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-12">
     <a class="actus-card-lien" href="https://forms.gle/4TdqBRbztPY2UBZs9" target="_blank" rel="noopener">
@@ -3009,16 +1456,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mercredi 6 janvier 2027 de 18h30 à 20h30, Maison de la Nature, Grenoble. Soirée jeux de FNE Isère : Coexistence (sports de montagne et biodiversité), Au fil de l'eau (truite fario) et…</span>
       <span class="actus-pied"><span class="actus-date">12 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-11-10">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/une-soiree-pour-comprendre-les-enjeux-de-leau-et-de-lassainissement-de-votre-territoire/" target="_blank" rel="noopener">
@@ -3028,16 +1465,6 @@ hide:
       <span class="actus-texte">D’où vient l’eau que nous consommons ? Comment est-elle acheminée, traitée puis restituée au milieu naturel ? Quels sont les défis à relever pour préserver cette ressource et garantir un service de qualité…</span>
       <span class="actus-pied"><span class="actus-date">10 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-11-10">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-jeux/" target="_blank" rel="noopener">
@@ -3047,16 +1474,6 @@ hide:
       <span class="actus-texte">mercredi 06 janvier 2027 - 18h30 à 20h30 - Maison de la Nature GRENOBLE - 🎲 Une soirée pour passer un moment convivial en jouant ! Découvrez un aperçu des jeux qui vous seront proposés pour cette soirée…</span>
       <span class="actus-pied"><span class="actus-date">10 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-11-09">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152284/fr/documentation-technique-sur-l-eau-votre-avis-compte?xtor=RSS-1" target="_blank" rel="noopener">
@@ -3066,16 +1483,6 @@ hide:
       <span class="actus-texte">Afin d'accompagner au mieux les acteurs des territoires face aux défis de l'eau et du changement climatique, l’agence de l’eau produit et diffuse régulièrement des guides méthodologiques, fiches de retour…</span>
       <span class="actus-pied"><span class="actus-date">9 novembre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-08">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/recherche-lynx/" target="_blank" rel="noopener">
@@ -3085,16 +1492,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 14 novembre 2026 de 20h00 à 22h00, Salle des fêtes, Saint-Jean-d'Arvey. Projection-conférence du collectif Lynx/Loup de Savoie, animée par le naturaliste Yves Jorand, avec le…</span>
       <span class="actus-pied"><span class="actus-date">8 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-08">
     <a class="actus-card-lien" href="https://www.helloasso.com/associations/blairoudeurs-chambery/evenements/loup-biologie-ecologie-les-bases-pour-comprendre-la-bestiole" target="_blank" rel="noopener">
@@ -3104,16 +1501,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 13 novembre 2026 de 19h00 à 21h00, Salle polyvalente, Vérel-Pragondran. Conférence du collectif Lynx/Loup animée par le naturaliste Philippe Poiré, sur la biologie et l'écologie du…</span>
       <span class="actus-pied"><span class="actus-date">8 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/pierre-chatel-reunion-publique-pour-projet-damenagement-de-la-jonche/" target="_blank" rel="noopener">
@@ -3123,16 +1510,6 @@ hide:
       <span class="actus-texte">Une réunion publique est organisée le vendredi 20 novembre 2026 à 17h30, à la salle des fêtes de Pierre-Châtel, pour présenter aux habitants le projet d’aménagement de la Jonche porté par le SYMBHI et la…</span>
       <span class="actus-pied"><span class="actus-date">6 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-11-06">
     <a class="actus-card-lien" href="https://symbhi.fr/malentraz-la-digue-confortee-pour-mieux-proteger-le-hameau-des-faures/" target="_blank" rel="noopener">
@@ -3142,16 +1519,6 @@ hide:
       <span class="actus-texte">À Valjouffrey, au hameau des Faures, le SYMBHI a engagé des travaux de confortement de la digue en rive gauche du Malentraz. L'objectif : consolider deux secteurs fragilisés par l'érosion et préserver le…</span>
       <span class="actus-pied"><span class="actus-date">6 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-05">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/procedure-inscription-dechetteries/" target="_blank" rel="noopener">
@@ -3161,16 +1528,6 @@ hide:
       <span class="actus-texte">À partir du 1er janvier 2027, l’accès aux déchetteries de la Communauté de Communes de la Matheysine sera conditionné à une inscription obligatoire sur le site internet dédié. Vous pouvez des à présent…</span>
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-05">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/appel-a-projet-residence-actions/" target="_blank" rel="noopener">
@@ -3180,16 +1537,6 @@ hide:
       <span class="actus-texte">La Communauté de Communes de la Matheysine lance un nouvel appel à candidature pour la nouvelle résidence-actions d’éducation artistique et culturelle 2027-2029 (Culture scientifique Technique et…</span>
       <span class="actus-pied"><span class="actus-date">5 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/alaune/inscription-vehicule-dechetteries-nouvelles-permanences/" target="_blank" rel="noopener">
@@ -3199,16 +1546,6 @@ hide:
       <span class="actus-texte">Sans internet, ni smartphone, ni ordinateur… … ou juste besoin d’aide pour inscrire votre véhicule, venez rencontrer l’ambassadrice. En 2026, des permanences sont organisées dans les déchetteries pendant…</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/dechets/nouveaute/faq-modernisation-dechetteries/" target="_blank" rel="noopener">
@@ -3218,16 +1555,6 @@ hide:
       <span class="actus-texte">Les déchetteries du territoire se modernisent. À partir de 2027, l’accès se fera via un système de lecture de plaque d’immatriculation. Pour utiliser les déchetteries, vous pourrez inscrire votre véhicule…</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/revision-allegee-n3-du-plui-de-grand-lac-2/" target="_blank" rel="noopener">
@@ -3237,16 +1564,6 @@ hide:
       <span class="actus-texte">Contribution de FNE Savoie</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-11-04">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/changement-climatique-confusion-du-local-a-linternational/" target="_blank" rel="noopener">
@@ -3256,16 +1573,6 @@ hide:
       <span class="actus-texte">Relayées et parfois « revisitées » par la plate-forme holidu, spécialiste de la location, les données fournies par une autre plate-forme, world weather online, ont été largement reprises et extrapolées par…</span>
       <span class="actus-pied"><span class="actus-date">4 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-11-03">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/soir%C3%A9e-jeux-le-2011/" target="_blank" rel="noopener">
@@ -3275,16 +1582,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-11-03">
     <a class="actus-card-lien" href="https://www.arlysere.fr/podcasts-pastoralisme/" target="_blank" rel="noopener">
@@ -3294,16 +1591,6 @@ hide:
       <span class="actus-texte">À l’occasion de l’Année internationale du pastoralisme, la Société d’économie alpestre de la Savoie (SEA73) propose « À pas de troupeau », une série de podcasts à la rencontre de celles et ceux qui font…</span>
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-11-03">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/chantier-participatif-en-chartreuse-des-plantations-pour-les-bourdons/" target="_blank" rel="noopener">
@@ -3313,16 +1600,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 10 novembre 2026 de 09h00 à 17h00, Le Sappey-en-Chartreuse. Chantier participatif de plantations sur des parcelles agricoles du Sappey-en-Chartreuse, pour favoriser les pollinisateurs…</span>
       <span class="actus-pied"><span class="actus-date">3 novembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-11-02">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/vercors-terre-de-pastoralisme/" target="_blank" rel="noopener">
@@ -3332,16 +1609,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">2 novembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sortie_nature_ffne26/" target="_blank" rel="noopener">
@@ -3351,16 +1618,6 @@ hide:
       <span class="actus-texte">dimanche 29 novembre 2026 - 10h - 15h Secteur Chamrousse - Et si la montagne vous racontait les secrets de ses habitants les plus discrets ? Dans le cadre du Festival du Film Nature &amp; Environnement, FNE…</span>
       <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Isère" data-jour="2026-10-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/journee-neige-artificielle-2026/" target="_blank" rel="noopener">
@@ -3370,16 +1627,6 @@ hide:
       <span class="actus-texte">lundi 30 novembre 2026 - 9h15 à 17h - Maison de la nature et de l'environnement GRENOBLE - Notre fédération souhaite rassembler les réseaux eau, montagne et aménagement du territoire, de FNE AURA, de ses…</span>
       <span class="actus-pied"><span class="actus-date">30 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/saint-sorlin-darves-alerte-sur-des-betons-fibres-pas-du-tout-inertes/" target="_blank" rel="noopener">
@@ -3389,16 +1636,6 @@ hide:
       <span class="actus-texte">Durant le mois d’août 2026, des citoyens habitants de St Sorlin d’Arves en Savoie signalent à l’association Vivre et Agir en Maurienne -association adhérente à FNE Savoie- et à Jean-François Coulomme…</span>
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-28">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/les-enquetes-publiques-et-consultations-en-cours/" target="_blank" rel="noopener">
@@ -3408,16 +1645,6 @@ hide:
       <span class="actus-texte">Aidez-nous à faire entendre la voix de la nature dans les enquêtes publiques et consultations proches de chez vous.</span>
       <span class="actus-pied"><span class="actus-date">28 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/" target="_blank" rel="noopener">
@@ -3427,16 +1654,6 @@ hide:
       <span class="actus-texte">Rendez-vous le dimanche 1 novembre 2026 de 14h00 à 16h00, Grésy-sur-Aix. Balade d'observation le long du Sierroz, à la découverte du patrimoine culturel et naturel du site classé. Dès 10 ans ; 4 € adultes…</span>
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/faune-sauvage/" target="_blank" rel="noopener">
@@ -3446,16 +1663,6 @@ hide:
       <span class="actus-texte">mardi 24 novembre 2026 - De 19h à 21h - AQCV CHAMBÉRY - Conférence</span>
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-27">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/recherche-lynx/" target="_blank" rel="noopener">
@@ -3465,16 +1672,6 @@ hide:
       <span class="actus-texte">samedi 14 novembre 2026 - De 20h à 22h - Salle des fêtes ST JEAN D'ARVEY - Projection-conférence</span>
       <span class="actus-pied"><span class="actus-date">27 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/projet-de-veloroute-via-maurienne/" target="_blank" rel="noopener">
@@ -3484,16 +1681,6 @@ hide:
       <span class="actus-texte">Enquête publique</span>
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/a-partir-du-26-octobre-2026-les-decheteries-passent-a-lheure-dhiver/" target="_blank" rel="noopener">
@@ -3503,16 +1690,6 @@ hide:
       <span class="actus-texte">Du 26 octobre 2026 au 26 mars 2027, les trois déchèteries de Bièvre Est passent en horaires d’hiver. lundi 13h30 à 16h30 mardi 9h à 12h30 mercredi 9h à 12h30 et 13h30 à 16h30 jeudi fermé vendredi 9h à…</span>
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-26">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/le-mag-n105-octobre-2026/" target="_blank" rel="noopener">
@@ -3522,16 +1699,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">26 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/inauguration-du-transport-%C3%A0-la-demande-1/" target="_blank" rel="noopener">
@@ -3541,16 +1708,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-21">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/soiree-loup/" target="_blank" rel="noopener">
@@ -3560,16 +1717,6 @@ hide:
       <span class="actus-texte">vendredi 13 novembre 2026 - De 19h à 21h - Salle polyvalente Vérel-Pragondran - Conférence</span>
       <span class="actus-pied"><span class="actus-date">21 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC du Massif du Vercors" data-jour="2026-10-20">
     <a class="actus-card-lien" href="https://vercors.org/fr/actualites/o%C3%B9-vont-nos-ordures-m%C3%A9nag%C3%A8res/" target="_blank" rel="noopener">
@@ -3579,16 +1726,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">20 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-19">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/la-pollution-lumineuse-et-le-lac-du-bourget/" target="_blank" rel="noopener">
@@ -3598,16 +1735,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 27 octobre 2026 de 18h00 à 19h00, Port de Charpignat, Le Bourget-du-Lac. Sortie nocturne sur le port de Charpignat pour découvrir le compromis trouvé entre éclairage et préservation de…</span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-19">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/" target="_blank" rel="noopener">
@@ -3617,16 +1744,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mercredi 28 octobre 2026 de 14h30 à 16h30, Châbons. Atelier IBP Kids (indice de biodiversité potentielle) en forêt de Châbons, dans le cadre du festival Les Forestivités. Lien…</span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de la Matheysine" data-jour="2026-10-19">
     <a class="actus-card-lien" href="https://www.ccmatheysine.fr/web/controle-dechetterie/creation-de-compte-acces-dechetterie/" target="_blank" rel="noopener">
@@ -3636,16 +1753,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">19 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-14">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/gorges-du-sierroz-2-2-2-2/" target="_blank" rel="noopener">
@@ -3655,16 +1762,6 @@ hide:
       <span class="actus-texte">dimanche 01 novembre 2026 - De 14h à 16h Grésy-sur-Aix - sortie nature</span>
       <span class="actus-pied"><span class="actus-date">14 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-14">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/" target="_blank" rel="noopener">
@@ -3674,16 +1771,6 @@ hide:
       <span class="actus-texte">Rendez-vous le vendredi 23 octobre 2026 de 10h00 à 12h00, ENS du Mas des Béroudières, Saint-Didier-de-Bizonnes. Balade commentée « À la découverte des milieux humides en forêt » à l'Espace naturel sensible…</span>
       <span class="actus-pied"><span class="actus-date">14 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-13">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/" target="_blank" rel="noopener">
@@ -3693,16 +1780,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mercredi 21 octobre 2026 de 10h00 à 10h20, Médiathèque de la Fée Verte, Le Grand-Lemps. Lecture Cultipouce « Promenons-nous dans les bois » à la médiathèque de la Fée Verte, dans le cadre du…</span>
       <span class="actus-pied"><span class="actus-date">13 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-11">
     <a class="actus-card-lien" href="https://framaforms.org/15-octobre-webinaire-livret-eau-et-neige-artificielle-1789633804" target="_blank" rel="noopener">
@@ -3712,16 +1789,6 @@ hide:
       <span class="actus-texte">Rendez-vous le jeudi 15 octobre 2026 de 18h00 à 19h30, En ligne. Webinaire de présentation du livret « Eau et Neige artificielle » sur la gestion quantitative de l'eau et la neige artificielle, par les…</span>
       <span class="actus-pied"><span class="actus-date">11 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-09">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/" target="_blank" rel="noopener">
@@ -3731,16 +1798,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 17 octobre 2026 de 14h30 à 15h30, Médiathèque de la Fée Verte, Le Grand-Lemps. Projection du film documentaire « Le Chêne » à la médiathèque de la Fée Verte, dans le cadre du festival…</span>
       <span class="actus-pied"><span class="actus-date">9 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/solideo-alpes-2030/" target="_blank" rel="noopener">
@@ -3750,16 +1807,6 @@ hide:
       <span class="actus-texte">Ouvrages olympiques</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/enquete-publique-installations-classees-modane/" target="_blank" rel="noopener">
@@ -3769,16 +1816,6 @@ hide:
       <span class="actus-texte">ARRÊTÉ PRÉFECTORAL DU 05 AOUT 2026 ICPE 2026.065</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/collectif-lynx-loup-2-2-2-2/" target="_blank" rel="noopener">
@@ -3788,16 +1825,6 @@ hide:
       <span class="actus-texte">mardi 17 novembre 2026 - De 18h à 20h - Salle Raoul Villot LA MOTTE SERVOLEX - Réunion</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152035/fr/le-comite-de-bassin-rhone-mediterranee-se-reunit-dans-un-contexte-hydrologique-degrade?xtor=RSS-2" target="_blank" rel="noopener">
@@ -3807,16 +1834,6 @@ hide:
       <span class="actus-texte">Le comité de bassin Rhône-Méditerranée s’est réuni, ce jeudi 8 octobre 2026, sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence d’Étienne GUYOT…</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_152031/fr/reunion-du-comite-de-bassin-rhone-mediterranee-dans-un-contexte-hydrologique-degrade?xtor=RSS-1" target="_blank" rel="noopener">
@@ -3826,16 +1843,6 @@ hide:
       <span class="actus-texte">Le comité de bassin Rhône-Méditerranée s’est réuni, ce jeudi 8 octobre 2026, sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence d’Étienne GUYOT…</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/delais-paiement-factures-eau/" target="_blank" rel="noopener">
@@ -3845,16 +1852,6 @@ hide:
       <span class="actus-texte">Pour les factures d’eau reçues en boîtes aux lettres après le 12 octobre, la date d’échéance pour le règlement est exceptionnellement fixée au 15 novembre, contrairement à la date du 23 octobre indiquée…</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-10-08">
     <a class="actus-card-lien" href="https://docs.google.com/forms/d/e/1FAIpQLSelcoQKLRk_v9ikC7tbx5w9GS_3QXH_R-qwbCSIC1UBpIpRxg/viewform" target="_blank" rel="noopener">
@@ -3864,16 +1861,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 13 octobre 2026 de 09h00 à 17h00, Maison de l'Oisans et du PNE, salle des Uissans. Animation ludique gratuite sur inscription autour du jeu « Prevento » pour comprendre les risques…</span>
       <span class="actus-pied"><span class="actus-date">8 octobre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-10-06">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/bievre-est-et-le-festival-les-forestivites/" target="_blank" rel="noopener">
@@ -3883,16 +1870,6 @@ hide:
       <span class="actus-texte">Les Forestivités est un festival qui propose un programme riche en animations, visites, rencontres et ateliers pour plonger dans l’univers de la forêt et du bois local dans tout l’Isère. Le fil conducteur…</span>
       <span class="actus-pied"><span class="actus-date">6 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC Bièvre Est" data-jour="2026-10-05">
     <a class="actus-card-lien" href="https://www.bievre-est.fr/blog/vigilance-secheresse/" target="_blank" rel="noopener">
@@ -3902,16 +1879,6 @@ hide:
       <span class="actus-texte">Izeaux : sécheresse ! Appel aux usagers de l’eau potable La commune d’Izeaux est placée en restriction sécheresse niveau CRISE (niveau le plus haut) depuis le 13/07/2026. Du fait de l’absence de pluies…</span>
       <span class="actus-pied"><span class="actus-date">5 octobre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/sous-les-lampadaires-2-2/" target="_blank" rel="noopener">
@@ -3921,16 +1888,6 @@ hide:
       <span class="actus-texte">mardi 24 novembre 2026 - 18h - Quai Verdun CHAMBERY - Sortie sur le terrain</span>
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/la-pollution-lumineuse-et-le-lac-du-bourget/" target="_blank" rel="noopener">
@@ -3940,16 +1897,6 @@ hide:
       <span class="actus-texte">mardi 27 octobre 2026 - De 18h à 19h - Port de Charpignat Le Bourget du Lac - Sortie nocturne</span>
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-30">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/eaux-traitees-des-stations-depuration-la-renovation-de-la-galerie-devacuation-pas-neutre-pour-la-sante-du-lac-du-bourget/" target="_blank" rel="noopener">
@@ -3959,16 +1906,6 @@ hide:
       <span class="actus-texte">Le camping du Bourget-du-Lac, en bord de la Leysse et du lac a été fermé depuis dimanche soir 27 septembre. Le lendemain lundi, 200 mètres en amont, la Leysse commençait à mousser. La grande lessive…</span>
       <span class="actus-pied"><span class="actus-date">30 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-29">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/29/journee-nationale-de-la-resilience-actions-en-oisans/" target="_blank" rel="noopener">
@@ -3978,16 +1915,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">29 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-09-25">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale-en-oisans/" target="_blank" rel="noopener">
@@ -3997,16 +1924,6 @@ hide:
       <span class="actus-texte">Rendez-vous le mardi 29 septembre 2026 de 09h00 à 14h00, Foyer municipal, Le Bourg-d'Oisans. 6es Rencontres de l'Économie Territoriale en Oisans : tables rondes sur vivre et travailler en montagne et sur…</span>
       <span class="actus-pied"><span class="actus-date">25 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-23">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/" target="_blank" rel="noopener">
@@ -4016,16 +1933,6 @@ hide:
       <span class="actus-texte">Après l’été que nous venons de vivre, il est plus que jamais temps d’agir. FNE Savoie sera présente à Chambéry : venez toutes et tous nous rejoindre, seuls ou en famille !</span>
       <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-09-23">
     <a class="actus-card-lien" href="https://www.arlysere.fr/ateliers-numeriques-septembre-et-decembre-2026-sur-le-territoire/" target="_blank" rel="noopener">
@@ -4035,16 +1942,6 @@ hide:
       <span class="actus-texte">Venez participer à nos ateliers numériques ! Ils sont ouverts à l'ensemble des habitants de notre territoire. Inscrivez-vous !</span>
       <span class="actus-pied"><span class="actus-date">23 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-09-22">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/" target="_blank" rel="noopener">
@@ -4054,16 +1951,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 14h00 à 15h00, Hôtel de ville, Albertville. Rassemblement à 14h devant l'hôtel de ville. FNE Savoie appelle à rejoindre la marche. Lien…</span>
       <span class="actus-pied"><span class="actus-date">22 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-22">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/microcentrale-hydroelectrique-sur-le-reclard-aval/" target="_blank" rel="noopener">
@@ -4073,16 +1960,6 @@ hide:
       <span class="actus-texte">CHAMPAGNY EN VANOISE et LE PLANAY</span>
       <span class="actus-pied"><span class="actus-date">22 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-09-21">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/" target="_blank" rel="noopener">
@@ -4092,16 +1969,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 10h30 à 11h30, Champ de foire, Saint-Jean-de-Maurienne. Rassemblement à 10h30 au champ de foire. FNE Savoie appelle à rejoindre la marche. Lien…</span>
       <span class="actus-pied"><span class="actus-date">21 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-17">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/bonne-nouvelle-a-aix-les-bains/" target="_blank" rel="noopener">
@@ -4111,16 +1978,6 @@ hide:
       <span class="actus-texte">Est-ce la pétition (qui a obtenu autour de 5500 signatures) ? La canicule ? La présence des oiseaux ? L’action de certains élus réticents au projet d’agrandissement du parking compromettant la vie de 6…</span>
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-09-17">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/apero-benevoles-4-2-2-2-2-2-2/" target="_blank" rel="noopener">
@@ -4130,16 +1987,6 @@ hide:
       <span class="actus-texte">Rendez-vous le lundi 21 septembre 2026 de 18h30 à 19h30, Local FNE Savoie, Chambéry. Apéro de présentation des actions de FNE Savoie et des missions bénévoles possibles (Sentinelles, mares, appui…</span>
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-09-17">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/fne-savoie-appelle-a-rejoindre-la-marche-du-26-septembre-pour-le-climat-le-vivant-la-paix-et-la-justice-sociale/" target="_blank" rel="noopener">
@@ -4149,16 +1996,6 @@ hide:
       <span class="actus-texte">Rendez-vous le samedi 26 septembre 2026 de 14h00 à 18h00, Parc du Verney, Chambéry. Rassemblement à 14h au parc du Verney avec animations, suivi à 16h d'une assemblée citoyenne et de 16h30 à 18h d'ateliers…</span>
       <span class="actus-pied"><span class="actus-date">17 septembre 2026</span><span class="actus-sous-tag">Événement</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-16">
     <a class="actus-card-lien" href="https://www.fne-aura.org/actualites/savoie/projet-dune-unite-de-pompage-turbinage-du-mont-du-chat-un-dossier-tres-electrique/" target="_blank" rel="noopener">
@@ -4168,16 +2005,6 @@ hide:
       <span class="actus-texte">Une Station de Transfert d’Energie par Pompage (STEP), au doux nom de BatChaO, est en projet sur la montagne du Mont-du-Chat au-dessus du Bourget-du-Lac.</span>
       <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-16">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/apero-benevoles-4-2-2-2-2-2-2/" target="_blank" rel="noopener">
@@ -4187,16 +2014,6 @@ hide:
       <span class="actus-texte">lundi 21 septembre 2026 - A 18h30 - Local FNE Savoie CHAMBERY - Venez découvrir les actions de FNE Savoie et échangez avec nous sur vos motivations, vous trouverez sûrement une mission qui vous plaît pour…</span>
       <span class="actus-pied"><span class="actus-date">16 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-14">
     <a class="actus-card-lien" href="https://www.fne-aura.org/evenement/webinaire-presentation-du-livret-eau-et-neige-artificielle-2/" target="_blank" rel="noopener">
@@ -4206,16 +2023,6 @@ hide:
       <span class="actus-texte">jeudi 15 octobre 2026 - 18h à 19H30 En ligne - Découvrez notre nouveau livret sur la gestion quantitative de l'eau et la neige artificielle et échangeons sur les enjeux environnementaux que soulève la…</span>
       <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="FNE Savoie" data-jour="2026-09-14">
     <a class="actus-card-lien" href="https://www.fne-aura.org/nos-avis/savoie/projet-de-microcentrale-electrique-sur-le-torrent-du-bugeon-portee-par-la-sem-des-demoiselles/" target="_blank" rel="noopener">
@@ -4225,16 +2032,6 @@ hide:
       <span class="actus-texte">Commune de St François Longchamp</span>
       <span class="actus-pied"><span class="actus-date">14 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-09">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/09/atelier-facturation-electronique/" target="_blank" rel="noopener">
@@ -4244,16 +2041,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">9 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-09-03">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/09/03/grandir-en-oisans-2/" target="_blank" rel="noopener">
@@ -4263,16 +2050,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">3 septembre 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-08-31">
     <a class="actus-card-lien" href="https://www.arlysere.fr/complementaire-sante/" target="_blank" rel="noopener">
@@ -4282,16 +2059,6 @@ hide:
       <span class="actus-texte">Afin de faciliter l’accès à une complémentaire santé adaptée et à des tarifs maîtrisés, Arlysère, en partenariat avec la mutuelle savoyarde Entre Nous, propose deux dispositifs : « Mutuelle intercommunale…</span>
       <span class="actus-pied"><span class="actus-date">31 août 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-08-26">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/26/conference-logement-a-livet-et-gavet/" target="_blank" rel="noopener">
@@ -4301,16 +2068,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Arlysère" data-jour="2026-08-26">
     <a class="actus-card-lien" href="https://www.arlysere.fr/employeur-financement-velo/" target="_blank" rel="noopener">
@@ -4320,16 +2077,6 @@ hide:
       <span class="actus-texte">Vous souhaitez utiliser le vélo pour vos trajets domicile-travail ? Que vous soyez salarié du secteur privé ou agent du service public, une partie de vos frais de transport peut être prise en charge par…</span>
       <span class="actus-pied"><span class="actus-date">26 août 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-08-24">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151694/fr/emmanuel-donnaint-nouveau-directeur-en-rhone-alpes-de-l-agence-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4339,16 +2086,6 @@ hide:
       <span class="actus-texte">Emmanuel Donnaint, ingénieur divisionnaire de l’Industrie et des Mines, est le nouveau directeur de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Lyon depuis le 1er juillet dernier. Il…</span>
       <span class="actus-pied"><span class="actus-date">24 août 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-08-06">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/08/06/ateliers-lego/" target="_blank" rel="noopener">
@@ -4358,16 +2095,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">6 août 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="CC de l&#x27;Oisans" data-jour="2026-07-29">
     <a class="actus-card-lien" href="https://www.ccoisans.fr/2026/07/29/rencontres-de-leconomie-territoriale-en-oisans/" target="_blank" rel="noopener">
@@ -4377,16 +2104,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">29 juillet 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-07-23">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/signature-dune-convention-de-partenariat-entre-leptb-isere-et-edf-hydro-alpes/" target="_blank" rel="noopener">
@@ -4396,16 +2113,6 @@ hide:
       <span class="actus-texte">Le mercredi 22 juillet 2026, Christophe REVIL, Président de l’EPTB Isère et Vincent RIVIERE, Directeur de l’unité EDF Hydro Alpes ont signé une convention cadre de partenariat entre HYDRO Alpes et l’EPTB…</span>
       <span class="actus-pied"><span class="actus-date">23 juillet 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-07-23">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/christophe-revil-elu-president-de-leptb-isere/" target="_blank" rel="noopener">
@@ -4415,16 +2122,6 @@ hide:
       <span class="actus-texte">Réuni pour la première fois dans sa nouvelle composition, le comité syndical de l'EPTB Isère s'est tenu ce lundi 16 juillet 2026</span>
       <span class="actus-pied"><span class="actus-date">23 juillet 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151504/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-preserver-les-ressources-en-eau-face-au-changement-climatique?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4434,16 +2131,6 @@ hide:
       <span class="actus-texte">Catherine Lagneau, Présidente-Directrice générale du BRGM (Bureau de Recherches Géologiques et Minières) et Nicolas Mourlon, Directeur général de l’Agence de l’eau Rhône Méditerranée Corse ont signé le 9…</span>
       <span class="actus-pied"><span class="actus-date">16 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-16">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151502/fr/le-brgm-et-l-agence-de-l-eau-rhone-mediterranee-corse-renforcent-leur-partenariat-pour-la-preservation-des-ressources-en-eau-face-au-changement-climatique?xtor=RSS-1" target="_blank" rel="noopener">
@@ -4453,16 +2140,6 @@ hide:
       <span class="actus-texte">Catherine Lagneau, Présidente-Directrice générale du BRGM (Bureau de Recherches Géologiques et Minières) et Nicolas Mourlon, Directeur général de l’Agence de l’eau Rhône Méditerranée Corse ont signé le 9…</span>
       <span class="actus-pied"><span class="actus-date">16 juillet 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-03">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151377/fr/conseil-d-administration-de-l-agence-de-l-eau-bilan-2025-et-vote-du-budget-rectificatif-2026-pour-la-gestion-de-l-eau?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4472,16 +2149,6 @@ hide:
       <span class="actus-texte">Ce vendredi 3 juillet, le conseil d’administration de l’agence de l’eau Rhône Méditerranée Corse s’est réuni pour la première fois sous la présidence du préfet Etienne Guyot, préfet de la région…</span>
       <span class="actus-pied"><span class="actus-date">3 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151367/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-dans-les-territoires?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4491,16 +2158,6 @@ hide:
       <span class="actus-texte">Réuni ce jour sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence de Etienne GUYOT, préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur du…</span>
       <span class="actus-pied"><span class="actus-date">2 juillet 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-07-02">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151364/fr/le-comite-de-bassin-rhone-mediterranee-s-engage-pour-l-avenir-de-l-eau-et-l-habitabilite-des-territoires?xtor=RSS-1" target="_blank" rel="noopener">
@@ -4510,16 +2167,6 @@ hide:
       <span class="actus-texte">Réuni ce jour sous la présidence de Martial SADDIER, président du Conseil départemental de la Haute-Savoie, en présence de Etienne GUYOT, préfet de la région Auvergne-Rhône-Alpes, préfet coordonnateur du…</span>
       <span class="actus-pied"><span class="actus-date">2 juillet 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-06-29">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/situation-de-secheresse-sur-le-bassin-versant-de-lisere/" target="_blank" rel="noopener">
@@ -4529,16 +2176,6 @@ hide:
       <span class="actus-texte actus-texte--vide"><em>(aucune description fournie)</em></span>
       <span class="actus-pied"><span class="actus-date">29 juin 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151248/fr/l-agence-de-l-eau-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4548,16 +2185,6 @@ hide:
       <span class="actus-texte">L’agence de l’eau récompense tous les 2 ans les acteurs des territoires engagés dans la préservation de leurs milieux aquatiques en décernant la distinction "Rivière en bon état" aux cours d’eau des…</span>
       <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-26">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151243/fr/l-agence-de-l-eau-rhone-mediterranee-corse-devoile-le-palmares-2026-de-la-distinction-ecologique-riviere-en-bon-etat?xtor=RSS-1" target="_blank" rel="noopener">
@@ -4567,16 +2194,6 @@ hide:
       <span class="actus-texte">L’agence de l’eau récompense tous les 2 ans les acteurs des territoires engagés dans la préservation de leurs milieux aquatiques en décernant la distinction "Rivière en bon état" aux cours d’eau des…</span>
       <span class="actus-pied"><span class="actus-date">26 juin 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151022/fr/plan-de-bassin-d-adaptation-au-changement-climatique-amplifier-massivement-l-action?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4586,16 +2203,6 @@ hide:
       <span class="actus-texte">Le changement climatique impacte fortement les ressources en eau et les milieux aquatiques, en particulier sur le bassin Rhône-Méditerranée qui couvre le quart sud-est de la France. Tous les territoires…</span>
       <span class="actus-pied"><span class="actus-date">16 juin 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-06-16">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_151019/fr/bilan-a-2-ans-du-plan-de-bassin-d-adaptation-au-changement-climatique-en-rhone-mediterranee-changer-de-braquet-et-amplifier-massivement-l-action?xtor=RSS-1" target="_blank" rel="noopener">
@@ -4605,16 +2212,6 @@ hide:
       <span class="actus-texte">Le changement climatique impacte fortement les ressources en eau et les milieux aquatiques, en particulier sur le bassin Rhône-Méditerranée qui couvre le quart sud-est de la France. Tous les territoires…</span>
       <span class="actus-pied"><span class="actus-date">16 juin 2026</span><span class="actus-sous-tag">Actualités</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2026-05-05">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/une-premiere-etude-portee-par-leptb-isere-pour-une-vision-globale-et-partagee-de-la-ressource-en-eau/" target="_blank" rel="noopener">
@@ -4624,16 +2221,6 @@ hide:
       <span class="actus-texte">Le 27 janvier 2026 s’est tenue, à Barraux (38), la première réunion du comité de suivi de l’étude sur la ressource en eau à l’échelle du bassin versant de l’Isère, portée par l’EPTB</span>
       <span class="actus-pied"><span class="actus-date">5 mai 2026</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Agence de l&#x27;eau Rhône Méditerranée Corse" data-jour="2026-04-21">
     <a class="actus-card-lien" href="https://www.eaurmc.fr/jcms/pro_150740/fr/julie-colomb-est-la-nouvelle-directrice-de-l-agence-de-l-eau-a-montpellier?xtor=RSS-2" target="_blank" rel="noopener">
@@ -4643,16 +2230,6 @@ hide:
       <span class="actus-texte">Julie Colomb, ingénieure en chef des ponts, des eaux et des forêts, est la nouvelle directrice de la délégation de l’agence de l’eau Rhône Méditerranée Corse à Montpellier depuis le 16 mars dernier. Elle…</span>
       <span class="actus-pied"><span class="actus-date">21 avril 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-03-21">
     <a class="actus-card-lien" href="https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe" target="_blank" rel="noopener">
@@ -4662,16 +2239,6 @@ hide:
       <span class="actus-texte">Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif…</span>
       <span class="actus-pied"><span class="actus-date">21 mars 2026</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2025-11-18">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/premier-comite-de-concertation-reuni-par-letablissement-public-territorial-de-bassin-de-la-riviere-isere/" target="_blank" rel="noopener">
@@ -4681,16 +2248,6 @@ hide:
       <span class="actus-texte">Le 12 novembre 2025, le tout premier comité de concertation du bassin versant de l’Isère s’est réuni dans l’hémicycle du Département de l’Isère. Cette rencontre a rassemblé plus d’une trentaine de…</span>
       <span class="actus-pied"><span class="actus-date">18 novembre 2025</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2025-07-21">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/signature-de-laccord-cadre-entre-leptb-isere-et-lagence-de-leau-rhone-mediterranee-corse/" target="_blank" rel="noopener">
@@ -4700,16 +2257,6 @@ hide:
       <span class="actus-texte">Le jeudi 10 juillet à Grand-Aigueblanche, l’EPTB Isère (Établissement Public Territorial du bassin versant de l’Isère) et l’Agence de l’eau Rhône Méditerranée Corse ont officialisé la signature d’un…</span>
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2025-07-21">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/conseil-syndical-du-2-juillet-2025/" target="_blank" rel="noopener">
@@ -4719,16 +2266,6 @@ hide:
       <span class="actus-texte">Présentation du comité syndical de l’EPTB Isère du 2 juillet 2025</span>
       <span class="actus-pied"><span class="actus-date">21 juillet 2025</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="EPTB Isère" data-jour="2025-05-12">
     <a class="actus-card-lien" href="https://www.eptb-isere.fr/conseil-syndical-du-26-mars-2025/" target="_blank" rel="noopener">
@@ -4738,16 +2275,6 @@ hide:
       <span class="actus-texte">Réuni le 26 mars 2025, le comité syndical de l’EPTB Isère a adopté une série de décisions structurantes pour l’année à venir</span>
       <span class="actus-pied"><span class="actus-date">12 mai 2025</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2025-03-22">
     <a class="actus-card-lien" href="https://parlement-isere.org/pages/sessions/deuxieme_session/" target="_blank" rel="noopener">
@@ -4757,24 +2284,9 @@ hide:
       <span class="actus-texte">Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</span>
       <span class="actus-pied"><span class="actus-date">22 mars 2025</span><span class="actus-sous-tag">Communiqués</span></span>
     </a>
-    <div class="actus-etats">
-      <button type="button" class="actus-switch" role="switch" aria-checked="false" title="Marquer comme enregistrée">
-        <span class="actus-switch-piste" aria-hidden="true"><span class="actus-switch-bouton"></span></span>
-        <span class="actus-switch-mot">non enregistrée</span>
-      </button>
-      <button type="button" class="actus-masquer" role="switch" aria-checked="false" title="Écarter cette carte">
-        <svg class="actus-masquer-croix" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-        <span class="actus-masquer-mot">écarter</span>
-      </button>
-    </div>
   </div>
   </div>
   <nav id="actus-pagination" class="actus-pagination" aria-label="Pagination"></nav>
   <p class="actus-vide" hidden>Aucun article pour cette sélection.</p>
 
-  <details class="actus-info">
-    <summary>Gérer votre profil de lecture</summary>
-    <p>Vos réglages (actualités enregistrées, actualités écartées, sources affichées, période affichée) sont enregistrés dans votre navigateur, sur cet appareil. Rien n'est envoyé au Parlement.</p>
-    <p>Ils ne suivent pas d'un appareil à l'autre : un autre navigateur, un autre ordinateur ou un autre téléphone a ses propres réglages. Et si vous effacez les données de votre navigateur, ils s'effacent aussi.</p>
-  </details>
 </div>

@@ -1,9 +1,8 @@
 /* Carrousel de la page d'accueil : les six dernières actualités sur une
    seule ligne, en défilement automatique.
    Le contenu N'EST PAS recopié ici : le script lit la page Actualités
-   (même origine) et y prend ses cartes, filtrées avec les réglages du
-   visiteur quand il en a enregistré, sinon avec le défaut de la page
-   Actualités (window.KSLN_ACTUS, publié par actualites.js). Une seule
+   (même origine) et y retient les six cartes les plus récentes des sources
+   par défaut (window.KSLN_ACTUS, publié par actualites.js). Une seule
    source de vérité pour les articles et pour le défaut de sources.
    Sans le bloc #actus-accueil dans la page, ce script ne fait rien. */
 (function () {
@@ -20,9 +19,6 @@
     var DEFAUT = ["EPTB Isère", "SYMBHI (Isère et Drac)", "Parlement de la rivière Isère"];
     var conf = window.KSLN_ACTUS || {};
     var sourcesDefaut = conf.sourcesDefaut || DEFAUT;
-    var cleSources = conf.cleSources || "actus-sources.v1";
-    var cleMasquees = conf.cleMasquees || "actus-masquees.v1";
-    var cleDate = conf.cleDate || "actus-date.v1";
 
     /* Adresse de la page Actualités, déduite de l'emplacement de ce script :
        le site fonctionne à la racine comme dans un sous-dossier. */
@@ -34,24 +30,6 @@
         pageUrl = new URL("../pages/documentation/actualites/", moi).href;
     } catch (e) {
         pageUrl = "/pages/documentation/actualites/";
-    }
-
-    function lireObjet(cle, defaut) {
-        try {
-            var brut = window.localStorage.getItem(cle);
-            if (!brut) { return defaut; }
-            var objet = JSON.parse(brut);
-            return (objet && typeof objet === "object") ? objet : defaut;
-        } catch (e) { return defaut; }
-    }
-
-    function lireTexte(cle) {
-        try { return window.localStorage.getItem(cle) || ""; } catch (e) { return ""; }
-    }
-
-    function cleDeLien(href) {
-        try { return new URL(href, pageUrl).href.split("#")[0]; }
-        catch (e) { return (href || "").split("#")[0]; }
     }
 
     /* Une image du site Actualités s'écrit parfois en chemin relatif
@@ -66,31 +44,19 @@
         try { return new URL(adresse, pageUrl).href; } catch (e) { return adresse; }
     }
 
-    /* Une carte retenue = sa source est active (préférence du visiteur,
-       sinon le défaut), elle tombe dans la période choisie et elle n'a pas
-       été masquée depuis la page Actualités.
-       Les six retenues sont les plus RÉCENTES par date : la page Actualités
-       épingle ses propres annonces en tête de grille quel que soit leur âge,
-       un ordre voulu pour la page mais trompeur ici, où « les dernières
-       actualités » veut dire les plus récentes. Les cartes sans date
-       passent en dernier. */
+    /* Une carte retenue = sa source est dans les sources par défaut et son
+       lien porte une adresse. Les six retenues sont les plus RÉCENTES par
+       date : la page Actualités épingle ses propres annonces en tête de
+       grille quel que soit leur âge, un ordre voulu pour la page mais
+       trompeur ici, où « les dernières actualités » veut dire les plus
+       récentes. Les cartes sans date passent en dernier. */
     function retenir(cartes) {
-        var ecartees = lireObjet(cleSources, null);
-        var masquees = lireObjet(cleMasquees, {}) || {};
-        var periode = lireTexte(cleDate);
         var gardees = cartes.filter(function (carte) {
             var source = carte.getAttribute("data-source") || "";
-            if (ecartees) {
-                if (ecartees[source] === true) { return false; }
-            } else if (sourcesDefaut.indexOf(source) === -1) {
-                return false;
-            }
-            var jour = carte.getAttribute("data-jour") || "";
-            if (periode && jour.indexOf(periode) !== 0) { return false; }
+            if (sourcesDefaut.indexOf(source) === -1) { return false; }
             var lien = carte.querySelector(".actus-card-lien");
-            var href = lien ? lien.getAttribute("href") : "";
-            if (!href) { return false; }
-            return masquees[cleDeLien(href)] !== true;
+            var href = lien ? (lien.getAttribute("href") || "") : "";
+            return href !== "";
         });
         gardees.sort(function (a, b) {
             var ja = a.getAttribute("data-jour") || "";
