@@ -12,8 +12,6 @@ nav:
         - Artistique : pages/commissions/artistique/index.md
         - Scientifique : pages/commissions/scientifique/index.md
 
-    - Bibliothèque : pages/documentation/bibliotheque.md
-    - Actualités : pages/documentation/actualites.md
     - Contact : pages/contact.md
 
 site_name: Parlement de la rivière Isère
