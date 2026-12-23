@@ -152,24 +152,6 @@
     position: relative;
 }
 
-/* --- Menu « Dossier » : indentation par profondeur -------------- */
-.biblio-dd--dossiers .actus-dd-menu {
-    min-width: 290px;
-    max-width: calc(100vw - 40px);
-}
-
-.biblio-dd--dossiers .actus-dd-opt { font-size: 0.86rem; }
-
-.biblio-opt-n1 { padding-left: 24px; }
-
-.biblio-opt-n2 { padding-left: 40px; }
-
-.biblio-dd--dossiers .biblio-opt-n1:hover,
-.biblio-dd--dossiers .biblio-opt-n2:hover { background: #eef3fb; }
-
-/* Le compte d'un dossier reste lisible sur deux chiffres. */
-.biblio-dd--dossiers .actus-dd-nb { flex: none; }
-
 /* --- Paragraphes d'état (aucun résultat, chargement en échec) ---- */
 .md-typeset .biblio-vide,
 .biblio-vide,
@@ -206,7 +188,11 @@
    AFFICHAGE CONNECTÉ (#biblio-plus-app)
    ================================================================== */
 
-.biblio-app { margin-top: 0; }
+/* La vue privée seule remet la marge haute à zéro : la vue publique garde le
+   margin-top de -36 px de .actus (actualites.css), le h1 masqué laisse la
+   place. Quand un compte est reconnu, la bascule visible vit juste au-dessus
+   et #biblio-bascule:not([hidden]) + #biblio-app ramène la marge à zéro. */
+#biblio-plus-app { margin-top: 0; }
 
 /* En mode embarqué (iframe WordPress), la marge basse de 40 px héritée de
    .actus (actualites.css) dépasse du dernier enfant mesuré par embed.js :
@@ -635,18 +621,20 @@
     margin: 0;
 }
 
-/* --- Corps : collections à gauche, items à droite --------------- */
+/* --- Corps : encadré à gauche, items à droite ------------------- */
 /* Arborescence à GAUCHE dès qu'il y a de la place ; sous 950 px de largeur
-   d'écran, elle passe EN HAUT de la grille. Minimum 400 px sur grand écran. */
+   d'écran, elle passe EN HAUT de la grille. Encadré de 350 px sur grand
+   écran (même largeur pour les deux vues). */
 .biblio-corps {
     display: grid;
-    grid-template-columns: minmax(400px, 400px) minmax(0, 1fr);
+    grid-template-columns: minmax(350px, 350px) minmax(0, 1fr);
     gap: 22px;
     align-items: start;
     margin-top: 18px;
 }
 
 .biblio-cote {
+    --biblio-cote-survol: 460px;
     position: relative;
     z-index: 3;
     box-sizing: border-box;
@@ -659,13 +647,16 @@
     transition: width 0.16s ease, box-shadow 0.16s ease;
 }
 
-/* Survol du cadre des collections : il s'élargit à 460 px au-dessus du
-   contenu pour laisser les noms se déplier. focus-within couvre le clavier. */
-.biblio-cote:hover,
-.biblio-cote:focus-within {
-    width: 460px;
-    max-width: calc(100vw - 32px);
-    box-shadow: 0 10px 26px rgba(11, 67, 135, 0.16);
+/* Survol du cadre des collections : il s'élargit à la largeur calculée par
+   majLargeurSurvol() (plancher 460 px, plafond 640 px, jamais plus que la
+   fenêtre moins 32 px) au-dessus du contenu pour laisser les noms se déplier.
+   focus-within couvre le clavier. Sous 951 px : pas d'élargissement. */
+@media screen and (min-width: 951px) {
+    .biblio-cote:hover,
+    .biblio-cote:focus-within {
+        width: min(var(--biblio-cote-survol), calc(100vw - 32px));
+        box-shadow: 0 10px 26px rgba(11, 67, 135, 0.16);
+    }
 }
 
 .biblio-cote-actions {
@@ -760,6 +751,18 @@
 
 .biblio-arbre-toggle--vide { visibility: hidden; }
 
+/* Case à cocher de l'arbre public : 16 px, la largeur retenue par le calcul
+   de majLargeurSurvol(). Le nom porte l'attribut for de la case. */
+.biblio-arbre-case {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    accent-color: var(--actus-bleu);
+    cursor: pointer;
+}
+
 .biblio-arbre-nom {
     flex: 1 1 auto;
     min-width: 0;
@@ -819,7 +822,31 @@
     color: var(--actus-doux);
 }
 
-/* --- Filtre par tag, sous l'arborescence ------------------------ */
+/* --- Filtres Année, Type, Tag sous l'arborescence -------------- */
+/* Conteneur des trois filtres de l'encadré (vue publique), suivi du bloc du
+   tag de la vue privée, qui garde sa classe propre. */
+.biblio-filtres {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #edf1f6;
+}
+
+.biblio-filtre {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.biblio-filtres .biblio-select,
+.biblio-filtre .biblio-select {
+    width: 100%;
+    min-width: 0;
+}
+
+/* --- Filtre par tag de la vue privée, sous l'arborescence ------ */
 .biblio-filtre-tags {
     display: flex;
     flex-direction: column;
@@ -1302,11 +1329,6 @@ textarea.ksln-popup-champ.biblio-plus-resume { min-height: 190px; }
         width: 100%;
     }
 
-    .biblio-dd--dossiers .actus-dd-menu {
-        min-width: 0;
-        width: calc(100vw - 60px);
-    }
-
     .biblio-signet {
         font-size: 0.66rem;
         padding: 6px 16px 5px;
@@ -1329,18 +1351,12 @@ textarea.ksln-popup-champ.biblio-plus-resume { min-height: 190px; }
     }
 }
 
-/* Sous 950 px de largeur d'écran, une seule colonne : l'arborescence en
-   haut, les items dessous. Plus de grossissement au survol. */
+/* Sous 950 px de largeur d'écran, une seule colonne : l'encadré en haut,
+   les items dessous. Aucun élargissement au survol (la règle :hover ne vit
+   qu'au-dessus de 950 px). */
 @media screen and (max-width: 950px) {
     .biblio-corps {
         grid-template-columns: 1fr;
-    }
-
-    .biblio-cote:hover,
-    .biblio-cote:focus-within {
-        width: 100%;
-        max-width: none;
-        box-shadow: none;
     }
 }
 

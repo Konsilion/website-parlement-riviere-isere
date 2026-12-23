@@ -179,10 +179,10 @@
 
     var etat = {
         /* affichage public */
-        docs: [], dossiers: [], parId: {}, annees: [], types: [],
-        choisisDossiers: {}, choisisAnnees: {}, choisisTypes: {},
+        docs: [], dossiers: [], parId: {}, annees: [], types: [], tags: [],
+        choisisDossiers: {}, filtreAnnee: "", filtreType: "", filtreTag: "",
         filtreTexte: "",
-        pageCourante: 0, minuteur: null,
+        pageCourante: 0, minuteur: null, minuteurSurvol: null,
         /* affichage connecté */
         session: null, user: null, mode: "lecture", libraries: [], lib: null,
         collections: [], collectionActive: "all", selectedCollectionObj: null,
@@ -211,9 +211,13 @@
     var recherchePublique = app ? app.querySelector("#biblio-recherche") : null;
     var compteurNb = app ? app.querySelector(".biblio-compteur-nb") : null;
     var compteurMot = app ? app.querySelector(".biblio-compteur-mot") : null;
-    var ddDossiers = null;
-    var ddAnnees = null;
-    var ddTypes = null;
+    /* Encadré de gauche de la vue publique : arbre des dossiers à cases et
+       filtres Année, Type, Tag. */
+    var cotePublique = $("biblio-cote-publique");
+    var arbreDossiers = app ? app.querySelector("#biblio-dossiers") : null;
+    var selectAnnee = app ? app.querySelector("#biblio-annee") : null;
+    var selectType = app ? app.querySelector("#biblio-type") : null;
+    var selectTag = app ? app.querySelector("#biblio-tag") : null;
 
     /* --- Références DOM : affichage connecté ----------------------- */
     var basculeEl = $("biblio-bascule");
@@ -677,15 +681,28 @@
     }
 
     function passeAnnees(item) {
-        if (!listeCoches(etat.choisisAnnees).length) { return true; }
-        /* Un document sans année ne sort que si aucune année n'est cochée. */
+        if (!etat.filtreAnnee) { return true; }
+        /* Le seau « Sans année » (valeur none) garde les documents dont
+           l'année est absente. */
+        if (etat.filtreAnnee === "none") {
+            return item.annee === null || item.annee === undefined;
+        }
         if (item.annee === null || item.annee === undefined) { return false; }
-        return etat.choisisAnnees[String(item.annee)] === true;
+        return String(item.annee) === etat.filtreAnnee;
     }
 
     function passeTypes(item) {
-        if (!listeCoches(etat.choisisTypes).length) { return true; }
-        return etat.choisisTypes[item.type_slug] === true;
+        if (!etat.filtreType) { return true; }
+        return item.type_slug === etat.filtreType;
+    }
+
+    function passeTags(item) {
+        if (!etat.filtreTag) { return true; }
+        var tags = item.tags || [];
+        for (var i = 0; i < tags.length; i += 1) {
+            if (String(tags[i]) === etat.filtreTag) { return true; }
+        }
+        return false;
     }
 
     function passeTexte(item) {
@@ -695,7 +712,7 @@
 
     function itemsFiltres() {
         return etat.docs.filter(function (item) { return passeTexte(item) && passeDossiers(item) &&
-            passeAnnees(item) && passeTypes(item); });
+            passeAnnees(item) && passeTypes(item) && passeTags(item); });
     }
 
     /* --- Adaptateurs public -> carte commune ----------------------- */
@@ -762,8 +779,7 @@
         if (compteurMot) { compteurMot.textContent = visibles.length === 1 ? "document" : "documents"; }
 
         rendrePaginationPublique(totalPages);
-        majResumes();
-        majComptesAnnees();
+        majOptionsAnnees();
     }
 
     /* Le socle écrit le même HTML dans la barre du haut et dans celle du bas.
@@ -792,16 +808,25 @@
     function ecrireFiltres() {
         var vue = {
             dossiers: listeCoches(etat.choisisDossiers),
-            annees: listeCoches(etat.choisisAnnees),
-            types: listeCoches(etat.choisisTypes),
+            annees: etat.filtreAnnee ? [etat.filtreAnnee] : [],
+            types: etat.filtreType ? [etat.filtreType] : [],
+            tags: etat.filtreTag ? [etat.filtreTag] : [],
             texte: etat.filtreTexte || ""
         };
         try { window.localStorage.setItem(CLE_FILTRES, JSON.stringify(vue)); } catch (e) {}
     }
 
-    /* Appliquée une fois, après la construction des menus et avant le premier
-       rendu. Les valeurs qui ne correspondent plus à rien (dossier supprimé
-       de Zotero, nouvelle année) sont ignorées sans bruit. */
+    /* Les champs annees, types et tags sont des LISTES d'au plus un élément :
+       une mémoire plus ancienne qui en portait plusieurs reste lisible, seul
+       le premier élément est retenu, le reste est ignoré sans bruit. */
+    function premierChoisi(liste) {
+        if (!liste || !liste.join || !liste.length) { return ""; }
+        return String(liste[0]);
+    }
+
+    /* Appliquée une fois, après la construction de l'arbre et des menus et
+       avant le premier rendu. Les valeurs qui ne correspondent plus à rien
+       (dossier supprimé de Zotero, nouvelle année) sont ignorées sans bruit. */
     function restaurerFiltres() {
         var vue = lireFiltres();
         if (!vue) { return; }
@@ -815,27 +840,23 @@
         etat.dossiers.forEach(function (d) {
             if (d.champ && d.champ.checked) { majAncetres(d.id); }
         });
-        var annees = (vue.annees && vue.annees.join) ? vue.annees : [];
-        if (ddAnnees) {
-            annees.forEach(function (an) {
-                var bouton = ddAnnees.menu.querySelector('button[data-annee="' + an + '"]');
-                if (!bouton) { return; }
-                etat.choisisAnnees[String(an)] = true;
-                bouton.classList.add("actif");
-                bouton.setAttribute("aria-pressed", "true");
-            });
+        var annee = premierChoisi(vue.annees);
+        if (annee && selectAnnee) {
+            etat.filtreAnnee = annee;
+            selectAnnee.value = annee;
+            if (selectAnnee.value !== annee) { selectAnnee.value = ""; etat.filtreAnnee = ""; }
         }
-        var types = (vue.types && vue.types.join) ? vue.types : [];
-        if (ddTypes) {
-            types.forEach(function (slug) {
-                Array.prototype.forEach.call(
-                    ddTypes.menu.querySelectorAll('input[type="checkbox"]'),
-                    function (champ) {
-                        if (champ.value !== slug) { return; }
-                        champ.checked = true;
-                        etat.choisisTypes[slug] = true;
-                    });
-            });
+        var type = premierChoisi(vue.types);
+        if (type && selectType) {
+            etat.filtreType = type;
+            selectType.value = type;
+            if (selectType.value !== type) { selectType.value = ""; etat.filtreType = ""; }
+        }
+        var tag = premierChoisi(vue.tags);
+        if (tag && selectTag) {
+            etat.filtreTag = tag;
+            selectTag.value = tag;
+            if (selectTag.value !== tag) { selectTag.value = ""; etat.filtreTag = ""; }
         }
         if (vue.texte && recherchePublique) {
             recherchePublique.value = vue.texte;
@@ -843,54 +864,59 @@
         }
     }
 
-    /* --- Résumés de la barre et comptes des années ------------------ */
-    function majResumes() {
-        if (ddDossiers) {
-            var ids = listeCoches(etat.choisisDossiers);
-            if (!ids.length) {
-                ddDossiers.resume.textContent = "Tous";
-            } else if (ids.length === 1) {
-                ddDossiers.resume.textContent = etat.parId[ids[0]]
-                    ? etat.parId[ids[0]].nom : "1 dossier";
-            } else {
-                ddDossiers.resume.textContent = ids.length + " dossiers";
-            }
-            ddDossiers.toggle.classList.toggle("actif", ids.length > 0);
-        }
-        if (ddAnnees) {
-            var ans = listeCoches(etat.choisisAnnees);
-            if (!ans.length) {
-                ddAnnees.resume.textContent = "Toutes";
-            } else if (ans.length === 1) {
-                ddAnnees.resume.textContent = ans[0];
-            } else {
-                ddAnnees.resume.textContent = ans.length + " années";
-            }
-            ddAnnees.toggle.classList.toggle("actif", ans.length > 0);
-        }
-        if (ddTypes) {
-            var ts = listeCoches(etat.choisisTypes);
-            if (!ts.length) {
-                ddTypes.resume.textContent = "Tous";
-            } else if (ts.length === 1) {
-                ddTypes.resume.textContent = libelleType(ts[0]);
-            } else {
-                ddTypes.resume.textContent = ts.length + " types";
-            }
-            ddTypes.toggle.classList.toggle("actif", ts.length > 0);
-        }
+    /* --- Menus Année, Type et Tag de l'encadré ---------------------- */
+    /* Options des trois select de l'encadré. Les comptes de l'année suivent
+       les autres filtres actifs (texte, dossiers, type, tag), jamais l'année
+       elle-même : recalculés après chaque rendu. Les comptes du type et du
+       tag sont ceux du JSON, figés à la construction. */
+    function majOptionsAnnees() {
+        if (!selectAnnee) { return; }
+        var comptes = {};
+        var sansAnnee = 0;
+        etat.docs.forEach(function (item) {
+            if (!passeTexte(item) || !passeDossiers(item) || !passeTypes(item)
+                || !passeTags(item)) { return; }
+            if (item.annee === null || item.annee === undefined) { sansAnnee += 1; return; }
+            var cle = String(item.annee);
+            comptes[cle] = (comptes[cle] || 0) + 1;
+        });
+        vider(selectAnnee);
+        selectAnnee.appendChild(el("option", { value: "", text: "Toutes" }));
+        etat.annees.forEach(function (an) {
+            var cle = String(an);
+            selectAnnee.appendChild(el("option", { value: cle,
+                text: cle + " (" + (comptes[cle] || 0) + ")" }));
+        });
+        selectAnnee.appendChild(el("option", { value: "none",
+            text: "Sans année (" + sansAnnee + ")" }));
+        selectAnnee.value = etat.filtreAnnee;
+        if (selectAnnee.value !== etat.filtreAnnee) { selectAnnee.value = ""; }
     }
 
-    function majComptesAnnees() {
-        if (!ddAnnees) { return; }
-        var comptes = {};
-        etat.docs.forEach(function (item) { if (!passeTexte(item) || !passeDossiers(item) ||
-            !passeTypes(item)) { return; } if (item.annee === null || item.annee === undefined) {
-            return; } var an = String(item.annee); comptes[an] = (comptes[an] || 0) + 1; });
-        Array.prototype.forEach.call(ddAnnees.menu.querySelectorAll("button[data-annee]"), function
-            (bouton) { var spanNb = bouton.querySelector(".actus-dd-nb"); var nb =
-            comptes[bouton.getAttribute("data-annee")] || 0; if (spanNb) { spanNb.textContent = nb ?
-            "(" + nb + ")" : ""; } });
+    function construireFiltresPublics() {
+        if (selectType) {
+            vider(selectType);
+            selectType.appendChild(el("option", { value: "", text: "Tous" }));
+            etat.types.forEach(function (t) {
+                selectType.appendChild(el("option", { value: t.slug,
+                    text: t.label + " (" + t.nb + ")" }));
+            });
+            selectType.value = "";
+        }
+        if (selectTag) {
+            vider(selectTag);
+            selectTag.appendChild(el("option", { value: "", text: "Tous" }));
+            etat.tags.forEach(function (t) {
+                selectTag.appendChild(el("option", { value: t.nom,
+                    text: t.nom + " (" + t.nb + ")" }));
+            });
+            selectTag.value = "";
+        }
+        if (selectAnnee) {
+            vider(selectAnnee);
+            selectAnnee.appendChild(el("option", { value: "", text: "Toutes" }));
+        }
+        majOptionsAnnees();
     }
 
     /* --- Menu « Dossier » ------------------------------------------ */
@@ -929,26 +955,27 @@
             etat.choisisDossiers[d.id] = true; } });
     }
 
-    function construireMenuDossiers() {
-        if (!ddDossiers) { return; }
-        vider(ddDossiers.menu);
-        var tout = el("button", { type: "button", className: "actus-dd-all", text: "Tout afficher" });
-        tout.addEventListener("click", function () { etat.dossiers.forEach(function (d) { if
-            (d.champ) { d.champ.checked = false; d.champ.indeterminate = false; } });
-            majChoisisDossiers(); changerFiltre(); });
-        ddDossiers.menu.appendChild(tout);
+    /* --- Arbre des dossiers à cases à cocher ------------------------ */
+    function construireArbrePublic() {
+        if (!arbreDossiers) { return; }
+        vider(arbreDossiers);
+        var liste = el("div", { className: "biblio-arbre" });
         etat.dossiers.forEach(function (d) {
             /* Un dossier sans enfant annonce ses propres documents ; un dossier
                à enfants annonce tout son sous-arbre. */
             var nb = (d.enfants && d.enfants.length) ? d.items_total : d.items;
-            var niveau = Math.min(2, Math.max(0, d.profondeur || 0));
-            var champ = el("input", { type: "checkbox", value: d.id });
+            var profondeur = Math.max(0, d.profondeur || 0);
+            var champ = el("input", { type: "checkbox", className: "biblio-arbre-case",
+                id: "biblio-dossier-" + d.id, value: d.id, "aria-label": d.nom });
             d.champ = champ;
-            ddDossiers.menu.appendChild(el("label", { className: "actus-dd-opt biblio-opt-n" + niveau }, [
+            var nom = el("label", { className: "biblio-arbre-nom", "for": "biblio-dossier-" + d.id,
+                title: d.nom, text: d.nom });
+            var ligne = el("div", { className: "biblio-arbre-ligne" }, [
                 champ,
-                el("span", { text: d.nom }),
-                el("em", { className: "actus-dd-nb", text: "(" + (nb || 0) + ")" })
-            ]));
+                nom,
+                el("span", { className: "biblio-arbre-nb", text: "(" + (nb || 0) + ")" })
+            ]);
+            ligne.style.paddingLeft = (4 + 10 * profondeur) + "px";
             champ.addEventListener("change", function () {
                 var fils = descendants(champ.value);
                 /* Cocher un parent coche tout son sous-arbre, le décocher
@@ -966,35 +993,52 @@
                 majChoisisDossiers();
                 changerFiltre();
             });
+            liste.appendChild(ligne);
         });
+        arbreDossiers.appendChild(liste);
+        majLargeurSurvol(cotePublique, etat.dossiers);
     }
 
-    /* --- Menu « Année » -------------------------------------------- */
-    function construireMenuAnnees() {
-        if (!ddAnnees) { return; }
-        vider(ddAnnees.menu);
-        var zone = el("div", { className: "actus-dd-dates" });
-        etat.annees.forEach(function (an) { var bouton = el("button", { type: "button", className:
-            "actus-dd-date actus-dd-date--an", "data-annee": an, "aria-pressed": "false" }, [el("span",
-            { text: an }), el("span", { className: "actus-dd-nb" })]); bouton.addEventListener("click",
-            function () { var cle = bouton.getAttribute("data-annee"); if (etat.choisisAnnees[cle] ===
-            true) { delete etat.choisisAnnees[cle]; } else { etat.choisisAnnees[cle] = true; } var actif
-            = etat.choisisAnnees[cle] === true; bouton.classList.toggle("actif", actif);
-            bouton.setAttribute("aria-pressed", actif ? "true" : "false"); changerFiltre(); });
-            zone.appendChild(bouton); });
-        ddAnnees.menu.appendChild(zone);
-    }
-
-    /* --- Menu « Type » --------------------------------------------- */
-    function construireMenuTypes() {
-        if (!ddTypes) { return; }
-        vider(ddTypes.menu);
-        etat.types.forEach(function (t) { var champ = el("input", { type: "checkbox", value: t.slug
-            }); champ.addEventListener("change", function () { if (champ.checked) {
-            etat.choisisTypes[champ.value] = true; } else { delete etat.choisisTypes[champ.value]; }
-            changerFiltre(); }); ddTypes.menu.appendChild(el("label", { className: "actus-dd-opt" },
-            [ champ, el("span", { text: t.label }), el("em", { className: "actus-dd-nb", text: "(" +
-            t.nb + ")" }) ])); });
+    /* --- Largeur de l'encadré au survol ----------------------------- */
+    /* Calculée sur les DONNÉES (jamais sur les lignes du DOM) : un span de
+       mesure .biblio-arbre-nom vit dans document.body, hors de l'encadré.
+       Besoin d'une ligne = 4 + 10 * profondeur + 16 (case) + 2 + largeurNom
+       + 2 + largeurCompteur, plus 26 de cadre. Plancher 460, plafond 640,
+       borné à la largeur de fenêtre moins 32. Mesure à zéro : rien d'écrit,
+       le repli CSS de 460 px reste. */
+    function majLargeurSurvol(coteEl, entrees) {
+        if (!coteEl || !entrees || !entrees.length) { return; }
+        var sonde = el("span", { className: "biblio-arbre-nom" });
+        var compteur = el("span", { className: "biblio-arbre-nb", text: "(000)" });
+        [sonde, compteur].forEach(function (n) {
+            n.style.position = "absolute";
+            n.style.visibility = "hidden";
+            n.style.left = "-9999px";
+            n.style.top = "0";
+            n.style.whiteSpace = "nowrap";
+            document.body.appendChild(n);
+        });
+        var largeurCompteur = compteur.offsetWidth;
+        var largeurNomMax = 0;
+        var besoin = 0;
+        entrees.forEach(function (entree) {
+            if (!entree) { return; }
+            var nom = (entree.nom !== undefined && entree.nom !== null) ? entree.nom : entree.name;
+            sonde.textContent = String(nom || "");
+            var largeurNom = sonde.offsetWidth;
+            if (largeurNom > largeurNomMax) { largeurNomMax = largeurNom; }
+            var profondeur = Math.max(0, Number(entree.profondeur) || 0);
+            var total = 4 + 10 * profondeur + 16 + 2 + largeurNom + 2 + largeurCompteur + 26;
+            if (total > besoin) { besoin = total; }
+        });
+        document.body.removeChild(sonde);
+        document.body.removeChild(compteur);
+        if (!largeurNomMax || !besoin) { return; }
+        var largeur = Math.max(460, Math.ceil(besoin));
+        if (largeur > 640) { largeur = 640; }
+        var plafond = document.documentElement.clientWidth - 32;
+        if (plafond > 0 && largeur > plafond) { largeur = plafond; }
+        coteEl.style.setProperty("--biblio-cote-survol", largeur + "px");
     }
 
     /* --- Préparation des données ----------------------------------- */
@@ -1042,9 +1086,18 @@
             normaliser(a.label); var lb = normaliser(b.label); if (la < lb) { return -1; } return la
             > lb ? 1 : 0; });
 
-        construireMenuDossiers();
-        construireMenuAnnees();
-        construireMenuTypes();
+        var parTag = {};
+        etat.docs.forEach(function (item) { (item.tags || []).forEach(function (nom) { var cle =
+            String(nom); if (!parTag[cle]) { parTag[cle] = { nom: cle, nb: 0 }; } parTag[cle].nb
+            += 1; }); });
+        etat.tags = Object.keys(parTag).map(function (cle) { return parTag[cle]; });
+        etat.tags.sort(function (a, b) { var la = normaliser(a.nom); var lb = normaliser(b.nom);
+            if (la < lb) { return -1; } return la > lb ? 1 : 0; });
+
+        /* L'arbre est construit AVANT restaurerFiltres() : sans ses cases,
+           la mémoire des dossiers échoue en silence. */
+        construireArbrePublic();
+        construireFiltresPublics();
         restaurerFiltres();
         rendre();
     }
@@ -1067,10 +1120,41 @@
             erreurPublique("Le socle des applications (grille.js) n'a pas pu être chargé.");
             return;
         }
-        ddDossiers = G.decrire(app.querySelector(".biblio-dd--dossiers"));
-        ddAnnees = G.decrire(app.querySelector(".biblio-dd--annee"));
-        ddTypes = G.decrire(app.querySelector(".biblio-dd--type"));
-        G.menus([ddDossiers, ddAnnees, ddTypes]);
+        /* Les trois menus déroulants de la barre ont laissé la place à
+           l'encadré de gauche : arbre à cases, puis filtres Année, Type et
+           Tag. Leurs options sont écrites par construireFiltresPublics(). */
+        if (selectAnnee) {
+            selectAnnee.addEventListener("change", function () {
+                etat.filtreAnnee = selectAnnee.value;
+                changerFiltre();
+            });
+        }
+        if (selectType) {
+            selectType.addEventListener("change", function () {
+                etat.filtreType = selectType.value;
+                changerFiltre();
+            });
+        }
+        if (selectTag) {
+            selectTag.addEventListener("change", function () {
+                etat.filtreTag = selectTag.value;
+                changerFiltre();
+            });
+        }
+
+        /* Largeur de l'encadré au survol : recalculée après un redimensionnement
+           (minuteur 150 ms) et dès que les polices sont prêtes. */
+        window.addEventListener("resize", function () {
+            window.clearTimeout(etat.minuteurSurvol);
+            etat.minuteurSurvol = window.setTimeout(function () {
+                majLargeurSurvol(cotePublique, etat.dossiers);
+            }, 150);
+        });
+        if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+            document.fonts.ready.then(function () {
+                majLargeurSurvol(cotePublique, etat.dossiers);
+            });
+        }
 
         if (recherchePublique) {
             recherchePublique.addEventListener("input", function () {

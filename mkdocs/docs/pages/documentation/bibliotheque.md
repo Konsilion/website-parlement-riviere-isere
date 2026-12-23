@@ -16,41 +16,37 @@ hide:
 </div>
 
 <div id="biblio-app" class="actus biblio-app">
-  <div class="actus-bar">
-    <div class="biblio-champ">
-      <input type="search" id="biblio-recherche" class="biblio-recherche" placeholder="Titre, auteur, mot-clé…" autocomplete="off" aria-label="Rechercher un document">
-    </div>
-    <div class="actus-dd biblio-dd--dossiers">
-      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="biblio-dd-dossiers">
-        <span>Dossier</span>
-        <span class="actus-dd-resume">Tous</span>
-        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="actus-dd-menu" id="biblio-dd-dossiers" hidden></div>
-    </div>
-    <div class="actus-dd biblio-dd--annee">
-      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="biblio-dd-annees">
-        <span>Année</span>
-        <span class="actus-dd-resume">Toutes</span>
-        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="actus-dd-menu" id="biblio-dd-annees" hidden></div>
-    </div>
-    <div class="actus-dd biblio-dd--type">
-      <button type="button" class="actus-dd-toggle" aria-expanded="false" aria-haspopup="true" aria-controls="biblio-dd-types">
-        <span>Type</span>
-        <span class="actus-dd-resume">Tous</span>
-        <svg class="actus-dd-chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 3.5 6 8.5l5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <div class="actus-dd-menu" id="biblio-dd-types" hidden></div>
-    </div>
-    <nav id="biblio-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des documents, haut de page"></nav>
-    <p class="actus-compteur"><span class="biblio-compteur-nb">—</span> <span class="biblio-compteur-mot">documents</span></p>
+  <div class="biblio-corps">
+    <aside class="biblio-cote" id="biblio-cote-publique">
+      <nav id="biblio-dossiers" class="biblio-collections" aria-label="Dossiers"></nav>
+      <div class="biblio-filtres">
+        <div class="biblio-filtre">
+          <label class="biblio-lib-label" for="biblio-annee">Année</label>
+          <select id="biblio-annee" class="biblio-select" aria-label="Filtrer par année"></select>
+        </div>
+        <div class="biblio-filtre">
+          <label class="biblio-lib-label" for="biblio-type">Type</label>
+          <select id="biblio-type" class="biblio-select" aria-label="Filtrer par type"></select>
+        </div>
+        <div class="biblio-filtre">
+          <label class="biblio-lib-label" for="biblio-tag">Tag</label>
+          <select id="biblio-tag" class="biblio-select" aria-label="Filtrer par tag"></select>
+        </div>
+      </div>
+    </aside>
+    <main class="biblio-principal">
+      <div class="actus-bar biblio-barre-items">
+        <div class="biblio-champ">
+          <input type="search" id="biblio-recherche" class="biblio-recherche" placeholder="Titre, auteur, mot-clé…" autocomplete="off" aria-label="Rechercher un document">
+        </div>
+        <nav id="biblio-pagination-haut" class="actus-pagination ksln-pagination--haut" aria-label="Pagination des documents, haut de page"></nav>
+        <p class="actus-compteur"><span class="biblio-compteur-nb">—</span> <span class="biblio-compteur-mot">documents</span></p>
+      </div>
+      <div class="actus-grid biblio-items" id="biblio-grille" aria-live="polite"></div>
+      <p class="biblio-vide" hidden>Aucun document ne correspond à ces filtres.</p>
+      <nav id="biblio-pagination" class="actus-pagination" aria-label="Pagination des documents"></nav>
+    </main>
   </div>
-
-  <div class="actus-grid" id="biblio-grille" aria-live="polite"></div>
-  <p class="biblio-vide" hidden>Aucun document ne correspond à ces filtres.</p>
-  <nav id="biblio-pagination" class="actus-pagination" aria-label="Pagination des documents"></nav>
 </div>
 
 <div id="biblio-plus-app" class="actus biblio-app" hidden>
