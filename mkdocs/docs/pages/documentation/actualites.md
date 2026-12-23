@@ -63,6 +63,24 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/un-automobiliste-decede-dans-un-accident-sur-l-autoroute-a49" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/011DC5FD-7AEB-41A5-9CEB-6F6859C1C85D/NW_listB/un-automobiliste-decede-dans-un-accident-sur-l-autoroute-a49-1796796832.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Un automobiliste décède dans un accident sur l'autoroute A49</span>
+      <span class="actus-texte">Les sapeurs-pompiers ont été avisés qu'un accident de la circulation venait de se produire sur l'autoroure A49, dans le sens Grenoble-Valence, à la hauteur de la commune de L'Albenc, vers 16h45 ce mercredi…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/isere-quand-on-monte-le-lego-il-n-y-a-que-ca-qui-importe-kidultes-ces-adultes-qui-cultivent-leur-passion-du-jeu" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/DAA0905A-3306-48E3-B2C0-30135D29E39C/NW_listB/quand-on-monte-le-lego-il-n-y-a-que-ca-qui-importe-kidultes-ces-adultes-qui-cultivent-leur-passion-du-jeu-1798045146.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. « Quand on monte le Lego®, il n’y a que ça qui importe : kidultes, ces adultes qui cultivent leur passion du jeu</span>
+      <span class="actus-texte">Les Lego® séduisent aujourd’hui un public toujours plus large d’adultes. Entre nostalgie, créativité et envie de déconnecter du quotidien, ces “kidultes” revendiquent une passion qui n’a plus rien…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/isere-voiron-avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F356B48F-96E6-4990-827F-CC761BEDD6B0/NW_listB/avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite-1798044894.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -171,15 +189,6 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1D4FE97-F893-46C3-B397-081078BA4FD8/NW_listB/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne-1798045198.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Pontcharra. On ne s’ennuie pas avec Les Contes des deux sœurs de Nathalie Jeanne</span>
-      <span class="actus-texte">Dans Les Contes des deux sœurs , l’ancienne professeure des écoles, Nathalie Jeanne se replonge dans son enfance normande des années 1970. Au fil de quatre récits teintés d’humour, elle redonne voix à la…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/9D3266E2-830E-47B1-A55B-3D017CCA8CCC/NW_listB/lynda-lemay-sera-en-concert-a-grenoble-en-septembre-2027-1798042091.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,15 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/57F56DF8-509D-45D0-93E7-F94D5A20F2CE/NW_listB/le-fcg-sanctionne-quatre-fois-par-le-gendarme-financier-depuis-2022-recit-d-un-interminable-feuilleton-1797961233.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Rugby - Pro D2. Le FCG sanctionné quatre fois par le gendarme financier depuis 2022 : récit d'un interminable feuilleton</span>
       <span class="actus-texte">Depuis plusieurs saisons, l’actualité du FCG se joue aussi en coulisses. En raison de problèmes financiers, le club est passé proche d’une relégation en Nationale à l’issue de la saison 2022-2023. Depuis…</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/les-bruleurs-de-loups-enchainent-a-marseille" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E8AB9E49-3C1D-4D01-926F-5584175BC098/NW_listB/comment-les-bruleurs-de-loups-ont-profite-des-erreurs-de-marseille-pour-s-offrir-un-troisieme-succes-de-rang-1797980651.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Comment les Brûleurs de loups ont profité des erreurs de Marseille pour s'offrir un troisième succès de rang</span>
-      <span class="actus-texte">En déplacement sur la glace des Spartiates de Marseille ce mardi soir, les Grenoblois ont confirmé leur bonne forme du moment en décrochant un troisième succès consécutif (1-4).</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
   </div>
@@ -621,20 +621,20 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
-      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
       <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
+      <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
   </div>
