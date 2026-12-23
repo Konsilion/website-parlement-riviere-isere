@@ -1,0 +1,481 @@
+{
+ "genere": "2026-12-16T22:12:03+01:00",
+ "total": 42,
+ "carnets": [
+  {
+   "cle": "autres-collectifs-des-rivieres",
+   "nom": "Autres collectifs des rivières",
+   "type": "collectifs",
+   "mot": "collectif",
+   "mot_pluriel": "collectifs",
+   "total": 27
+  },
+  {
+   "cle": "comite-de-pilotage-grenoble",
+   "nom": "Comité de pilotage - Grenoble",
+   "type": "personnes",
+   "mot": "membre",
+   "mot_pluriel": "membres",
+   "total": 9
+  },
+  {
+   "cle": "acteurs-territoriaux",
+   "nom": "Acteurs territoriaux",
+   "type": "collectifs",
+   "mot": "collectif",
+   "mot_pluriel": "collectifs",
+   "total": 6
+  }
+ ],
+ "entrees": [
+  {
+   "nom": "Agence Bipolar",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Structure de production artistique basée à Montpellier qui consacre plusieurs projets aux rivières et aux fleuves, dont la fiction sonore « Quand un fleuve se met en grève » sur le Lez. Elle travaille avec des collectifs et des habitants sur les récits de rivière, les procès fictifs et les atlas culturels, comme celui de la Mosson.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://bipolar-production.com/projets"
+    }
+   ],
+   "email": "contact@bipolar-production.com"
+  },
+  {
+   "nom": "Appel du Rhône",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Mobilisation citoyenne et populaire pour la reconnaissance d'une personnalité juridique au Rhône, animée par l'association suisse id·eau, basée à Lausanne. Elle rassemble des signataires autour d'un appel et organise une assemblée populaire du Rhône, à l'échelle du bassin et au-delà des frontières.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.appeldurhone.org/"
+    }
+   ],
+   "email": "appeldurhone@id-eau.org"
+  },
+  {
+   "nom": "Assemblée des Parlements des Fleuves et des Rivières",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Rencontre annuelle organisée à Strasbourg par la Haute école des arts du Rhin dans le cadre du Festival du Rhin, des fleuves et des rivières. Elle réunit étudiants, artistes, chercheurs et collectifs de cours d'eau autour des droits et des récits des fleuves, avec une première édition en 2025 et une deuxième en 2026.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.hear.fr/agenda/festival-du-rhin-des-fleuves-et-des-rivieres-2026/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Collectif pour les droits du fleuve Charente",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Association créée en février 2025 à Rochefort, issue d'un mouvement lancé en 2023, qui veut doter la Charente d'une personnalité juridique. Elle a élaboré une charte des droits du fleuve, ouvert une pétition et interpellé en 2026 les candidats aux élections municipales de tout le bassin. Ses membres fondateurs comptent des élus écologistes et des associations environnementales.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.collectifdroitsfleuvecharente.fr/"
+    }
+   ],
+   "email": "droitsfleuvecharente@gmail.com"
+  },
+  {
+   "nom": "Conseil diplomatique des bassins versants",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Institution en devenir, imaginée comme un miroir biorégionaliste de l'ONU, dont les rencontres fondatrices se sont tenues à Genève du 20 au 23 avril 2024. Portée depuis l'association genevoise Utopiana, elle explore une diplomatie des bassins versants et l'idée de réseaux d'écoles-territoires.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.utopiana.art/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Déclaration des droits de la Têt",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Déclaration proclamée le 26 novembre 2021 à Perpignan par les associations En Commun 66 et Notre Affaire à Tous, qui reconnaît des droits au fleuve Têt et prévoit que des gardiens les défendent en justice. Elle a vocation à être intégrée dans les documents d'urbanisme des Pyrénées-Orientales et s'inscrit dans le mouvement des droits de la nature.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://encommun66.org/droitsdelatet/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Eau Bien Commun Lyon-Métropole",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Association loi 1901 qui défend le droit d'accès à l'eau, la préservation de la ressource et une gestion publique et participative dans la métropole de Lyon. Elle a accompagné la création de la régie publique de l'eau du Grand Lyon et de l'Assemblée des usagers de l'eau. Son siège est à la Maison des Passages, à Lyon.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.helloasso.com/associations/eau-bien-commun-lyon-metropole"
+    }
+   ],
+   "email": "eaubiencommunlyon@protonmail.com"
+  },
+  {
+   "nom": "Eau et Services Publics",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Association stéphanoise de défense des usagers de l'eau, qui réclame une gestion publique, démocratique et transparente du service et un juste prix. Elle édite le site eaucitoyenne-biencommun.org, qui documente l'état des eaux et des milieux humides dans la Loire. Son siège est au 43 boulevard Alexandre de Fraissinette, à Saint-Étienne.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://eaucitoyenne-biencommun.org/"
+    }
+   ],
+   "email": "contact@eaucitoyenne-biencommun.org"
+  },
+  {
+   "nom": "Gardiennes et Gardiens de Garonne",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif girondin constitué en 2022 qui réunit associations, élus et citoyens pour faire reconnaître les droits de la Garonne. Il a lancé une pétition en 2023, puis proclamé et fait signer une Déclaration des droits de Garonne en mai 2025 à Bordeaux, sur le pont Simone-Veil. Wild Legal, la Fondation Danielle Mitterrand, Darwin Climax Coalitions, France Libertés Gironde et Sepanso Gironde en sont partenaires.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.wildlegal.eu/post/proclamation-et-signature-de-la-d%C3%A9claration-des-droits-de-garonne"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Gardiennes et Gardiens de la Seine",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif francilien pour la défense de la Seine et de ses droits, constitué en association de protection du fleuve. Il publie une déclaration des droits de la Seine, une pétition et des décryptages sur l'eau, et invite à adhérer ou à soutenir financièrement la démarche.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://laseineencommun.org/"
+    }
+   ],
+   "email": "bonjour@laseineencommun.org"
+  },
+  {
+   "nom": "Hydromondes",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif franco-suisse qui mène des enquêtes biorégionales sur l'eau en croisant arts, sciences et éducation populaire. Il travaille depuis octobre 2024 sur « Léman, être vivant » et a organisé en juin 2026 la première Assemblée biorégionale du Léman au théâtre de Vidy, à Lausanne.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://hydromondes.org/"
+    }
+   ],
+   "email": "contact@hydromondes.org"
+  },
+  {
+   "nom": "L'Appel à la Vienne",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif limougeaud né en 2024 autour d'une baignade mensuelle dans la Vienne, pour réhabiliter la baignade en rivière au cœur de Limoges. Il demande un espace aménagé et gratuit et s'inspire du Parlement de Loire pour porter l'idée d'une personnalité juridique de la Vienne.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.ici.fr/emissions/l-info-d-ici-ici-limousin/se-baigner-dans-la-vienne-a-limoges-rien-ne-l-interdit-assurent-les-habitues-2313444"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "La rivière Drôme, donner une voix au vivant",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Cycle de six rendez-vous autour de l'eau organisé en 2026 dans la vallée de la Drôme par l'association Biovallée, sur la place du vivant dans la gouvernance des territoires et des organisations. L'initiative est relatée par Médias Citoyens Diois et ne dispose pas de site propre.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://mediascitoyens-diois.info/2026/01/die-la-riviere-drome-donner-une-voix-au-vivant-et-6-rendez-vous-autour-de-leau/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Les Hommes Fourmillent",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Association d'éducation à l'environnement basée à L'Aigle, dans l'Orne, qui encourage de nouveaux rapports aux espaces urbains et ruraux pour un développement local et durable. Elle est recensée dans l'annuaire des acteurs de l'éducation à l'environnement de Graine Normandie, qui publie ses coordonnées. Son lien avec la Risle, mentionné dans le recensement interne, n'est pas confirmé par cette fiche.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://graine-normandie.net/acteurs-graine/les-hommes-fourmillent/"
+    }
+   ],
+   "email": "leshommesfourmillent@free.fr"
+  },
+  {
+   "nom": "Mar Menor",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "La lagune du Mar Menor et son bassin, en Murcie, ont obtenu la personnalité juridique par la loi espagnole 19/2022 du 30 septembre 2022, issue d'une initiative législative populaire. Le texte reconnaît à l'écosystème le droit d'exister, de se régénérer, d'être protégé et restauré, et confie sa représentation à une tutelle associant un comité de représentants, une commission de suivi formée de gardiens et un comité scientifique.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-16019"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Nous sommes Orne",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Dynamique habitante et culturelle à l'échelle du bassin-versant de l'Orne, de la forêt d'Écouves à la Manche, en Normandie. Ce projet culturel de bassin-versant est initié par Territoires pionniers avec le Muséum national d'histoire naturelle et les CPIE de la vallée de l'Orne et des Collines normandes, autour d'un manifeste de l'Orne.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://noussommesorne.org/"
+    }
+   ],
+   "email": "contact@territoirespionniers.fr"
+  },
+  {
+   "nom": "Osoba Odra",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Fondation polonaise qui milite pour la reconnaissance de l'Odra, l'Oder, comme personne juridique et pour une loi en ce sens, en travail à la Diète. Elle est le partenaire polonais de l'initiative citoyenne européenne Rights for Nature et porte une initiative législative « Czysta Odra ».",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://osobaodra.pl/"
+    }
+   ],
+   "email": "kontakt@osobaodra.pl"
+  },
+  {
+   "nom": "Parlement d'Isle",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Démarche participative portée par le Syndicat mixte du bassin de l'Isle, en Dordogne et en Gironde, pour ouvrir un espace de discussion entre habitants, élus et acteurs du bassin. Née après une résidence naviguée en 2023, elle veut donner plus de droits à la rivière et associer le public aux décisions qui engagent son avenir.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://bassin-isle.fr/parlement-de-lisle/"
+    }
+   ],
+   "email": "syndicat@bassin-isle.fr"
+  },
+  {
+   "nom": "Parlement de Creuse",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif d'une cinquantaine d'acteurs du bassin de la Creuse, citoyens, élus, artistes, juristes, naturalistes et scientifiques, constitué en 2024 en écho au Parlement de Loire. Son premier Manifeste des droits de la rivière Creuse a été signé au festival Chapitre Nature à Argenton-sur-Creuse. La démarche est accompagnée par Wild Legal et soutenue par Indre Nature et plusieurs CPIE.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.wildlegal.eu/post/creuse-le-tout-premier-manifeste-des-droits-de-la-rivi%C3%A8re-creuse-sign%C3%A9-au-festival-chapitre-nature"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Parlement de Loire",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Démarche initiée en 2019 par le POLAU pour donner une voix au fleuve et faire reconnaître ses droits sur l'ensemble du bassin versant. Depuis 2022, le collectif « Vers un parlement de Loire » réunit le POLAU, la Mission Val de Loire, l'Université populaire pour la Terre de Tours, la Rabouilleuse, Ligere, la Maison des sciences de l'homme Val de Loire, le Petit monde et Natexplorers. Le site permet de signer le manifeste de Loire.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.parlementdeloire.fr/"
+    }
+   ],
+   "email": "parlementdeloire@gmail.com"
+  },
+  {
+   "nom": "Rechte der Spree",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Initiative berlinoise qui demande que la Spree obtienne des droits propres et une représentation, en Saxe, en Brandebourg et à Berlin. Portée par le Verein Rechte der Natur avec Symbiotic Lab et Green Legal Impact, elle a rédigé un projet de loi, le SpRG, et lancé une pétition qui approche 20 000 signatures. Elle annonce vouloir construire un parlement de la Spree avec les habitants et les initiatives du fleuve.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.rechte-der-natur.org/projekt/rechte-der-spree/"
+    }
+   ],
+   "email": "info@rechte-der-natur.org"
+  },
+  {
+   "nom": "RiVIVE",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Projet de recherche européen coordonné par l'Université polytechnique de Valence de 2025 à 2028, qui expérimente des assemblées riveraines pour une restauration des rivières plus juste. Il est financé par Biodiversa+ et travaille sur six cours d'eau, l'Auzon, la Rize, l'Aurino, le Serpis, le Ter et la Regge. Il ne s'agit pas d'un parlement de fleuve.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://rivive.es/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Sambre 2030",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Projet belge pour le bassin versant de la Sambre, qui associe recherche juridique, culture et acteurs socio-économiques autour des droits de la nature. Il porte un manifeste et un travail de proposition législative pour donner une identité juridique à la Sambre, en lien avec les initiatives internationales. La rivière circule aussi en France.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://sambre2030.org/"
+    }
+   ],
+   "email": "sambre2030@gmail.com"
+  },
+  {
+   "nom": "SOS Durance Vivante",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Association de protection de la Durance, entre Alpes et Provence, dont la formule est « La parole à la rivière ». Elle suit les projets d'aménagement du lit et des plaines alluviales, les pollutions et les débits, et porte la campagne « Durance, sujet de droit » avec une pétition pour les droits du fleuve. Son siège est à Villelaure, dans le Vaucluse.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.sosdurancevivante.org/"
+    }
+   ],
+   "email": "contact@sosdurancevivante.org"
+  },
+  {
+   "nom": "Tavignanu Vivu",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Collectif corse né pour s'opposer à un projet de centres d'enfouissement de déchets dans un méandre du Tavignanu, à Giuncaggio. La préfecture de Haute-Corse a refusé en 2023 la dérogation à la destruction d'espèces protégées et le tribunal administratif de Bastia a confirmé ce refus, avant l'appel de la société. Le collectif porte aussi une démarche « Des droits pour le Tavignanu ».",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.tavignanuvivu.com/"
+    }
+   ],
+   "email": "tavignanu.vivu@gmail.com"
+  },
+  {
+   "nom": "Vers un parlement de Rhin",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Démarche naissante en Alsace pour sensibiliser le public et protéger le Rhin, relatée par les Dernières Nouvelles d'Alsace en mars 2024. Le collectif n'était pas constitué à cette date. Alsace Nature relaie de son côté les discussions sur une personnalité juridique du Rhin.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.dna.fr/culture-loisirs/2024/03/19/vers-un-parlement-de-rhin-sensibiliser-et-proteger-notre-fleuve"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Vers une Internationale des rivières",
+   "carnet": "autres-collectifs-des-rivieres",
+   "description": "Projet porté de 2023 à 2026 par l'Institut d'études avancées de Nantes, le Lieu unique et Notre Affaire à Tous, sous l'impulsion de l'écrivain Camille de Toledo. Par des auditions publiques et des ateliers, il explore l'extension des droits de la nature et l'hypothèse d'une internationale des rivières.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.iea-nantes.fr/fr/projets-scientifiques/vers-une-internationale-des-rivieres-et-autres-elements-nature"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Delphine Astier",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "François Bernigaud",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Mariette Chapel",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Maximin Enjoiras",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Nicolas Brémond",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Philippe Dubois",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Pierre Louis Serero",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Regis Moreira",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "Zelda Soussan",
+   "carnet": "comite-de-pilotage-grenoble",
+   "description": "",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "ARRA² — Association Rivière Rhône-Alpes Auvergne",
+   "carnet": "acteurs-territoriaux",
+   "description": "Association d'élu·e·s et de techniciens consacrée à la gestion des rivières et à la compétence GEMAPI en Auvergne-Rhône-Alpes. Elle anime des journées techniques et des séminaires, comme « Eau & GEMAPI » pour les élu·e·s à Grenoble, relayés dans les actualités du Parlement.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.arraa.org"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Collectif des \"Gens qui ont chaud\"",
+   "carnet": "acteurs-territoriaux",
+   "description": "",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.instagram.com/lesgensquiontchaud/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Collectif UV LAB",
+   "carnet": "acteurs-territoriaux",
+   "description": "UV LAB — laboratoire de design et d'architecture transdisciplinaire (association loi 1901 fondée en 2014), auteur de la sculpture monumentale « Le Dragon et le Serpent » au parvis de MUSE (Saint-Martin-d'Hères) : deux spirales entrelacées inspirées du Drac et de l'Isère, façonnée avec plus de 1300 personnes via un questionnaire ; lauréat du 1 % artistique de l'UGA.",
+   "urls": [],
+   "email": ""
+  },
+  {
+   "nom": "France Nature Environnement Isère",
+   "carnet": "acteurs-territoriaux",
+   "description": "Fédération départementale des associations de protection de la nature et de l'environnement de l'Isère, hébergée à la Maison de la Nature et de l'Environnement (MNEI). Acteur engagé du Parlement de la rivière Isère : elle anime notamment le réseau eau Isère et la commission juridique.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.fne-aura.org/isere/"
+    }
+   ],
+   "email": "isere@fne-aura.org"
+  },
+  {
+   "nom": "Grenoble-Alpes Métropole",
+   "carnet": "acteurs-territoriaux",
+   "description": "Intercommunalité grenobloise, engagée sur l'eau dans la ville : gestion des eaux de pluie (forum « Eau dans la ville »), travaux du programme d'ambiance Grenoble 2040 sur la baignade urbaine dans l'Isère et le Drac et sur l'accès à la fraîcheur.",
+   "urls": [
+    {
+     "libelle": "Lien web",
+     "url": "https://www.grenoblealpesmetropole.fr/"
+    }
+   ],
+   "email": ""
+  },
+  {
+   "nom": "Grésille",
+   "carnet": "acteurs-territoriaux",
+   "description": "",
+   "urls": [],
+   "email": "contact@gresille.org"
+  }
+ ]
+}

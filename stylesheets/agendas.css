@@ -1,0 +1,1246 @@
+/* ------------------------------------------------------------------
+   Page « Agendas » — styles PROPRES aux agendas.
+
+   Ce fichier ne porte QUE ce qui n'existe pas ailleurs. La barre de filtres,
+   les menus déroulants, la carte, le compteur et la pagination viennent de
+   `stylesheets/grille.css`, hérités par la classe `actus` portée par la
+   racine de la page. Aucune variable --actus-* n'est redéfinie.
+
+   Depuis le 16/12/2026 la page porte QUATRE affichages : calendrier du mois
+   (par défaut), semaine, liste et grille de cartes. Les blocs `.agendas-cal*`,
+   `.agendas-sem*` et `.agendas-liste*` sont ceux des trois vues neuves, plus
+   le panneau de détail `.agendas-detail`.
+   ------------------------------------------------------------------ */
+
+
+/* --- Grille : deux colonnes au plus ------------------------------ */
+/* Un événement se lit dans l'ordre (quand, quoi, où, combien de temps). Trois
+   colonnes comme les actualités rendraient les descriptions trop étroites. */
+.agendas-grid {
+    grid-template-columns: repeat(auto-fill,
+        minmax(max(340px, calc((100% - 20px) / 2)), 1fr));
+}
+
+
+/* --- Une carte d'événement --------------------------------------- */
+/* Date à gauche (bloc fixe), contenu à droite. Le corps prend la place libre
+   pour que le pied (étiquette et lien) reste collé en bas d'une rangée. */
+.agendas-card {
+    display: grid !important;
+    grid-template-columns: 62px 1fr;
+    align-items: start;
+    gap: 14px;
+    height: 100%;
+    /* La carte est un élément de grille : `min-width: 0` l'autorise à se
+       rétrécir sous sa largeur de contenu au lieu de pousser la page. */
+    min-width: 0;
+}
+
+.agendas-card .agendas-titre-lien,
+.agendas-card .agendas-meta,
+.agendas-card .agendas-lieu {
+    min-width: 0;
+}
+
+/* Un lieu ou un lien collé très long ne peut pas casser la largeur de la
+   carte : il se coupe. */
+.agendas-card p.actus-texte {
+    overflow-wrap: anywhere;
+}
+
+.agendas-quand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    padding: 8px 4px 9px;
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 8px;
+    color: var(--actus-bleu);
+    line-height: 1.05;
+}
+
+.md-typeset .agendas-jour,
+.agendas-jour {
+    margin: 0 !important;
+    font-size: 26px !important;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    color: var(--actus-bleu) !important;
+}
+
+.md-typeset .agendas-mois,
+.agendas-mois {
+    margin: 0 !important;
+    font-size: 12px !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--actus-bleu) !important;
+}
+
+.md-typeset .agendas-annee,
+.agendas-annee {
+    margin: 2px 0 0 !important;
+    font-size: 11px !important;
+    color: var(--actus-doux) !important;
+}
+
+.agendas-corps {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.md-typeset .agendas-titre,
+.agendas-titre {
+    margin: 0 !important;
+    font-size: 18px !important;
+    line-height: 1.35 !important;
+    font-weight: 400;
+    color: var(--actus-titre) !important;
+}
+
+.agendas-titre-lien {
+    text-decoration: none !important;
+    color: inherit;
+}
+
+.agendas-titre-lien:hover .agendas-titre {
+    color: var(--actus-bleu) !important;
+    text-decoration: underline;
+}
+
+.md-typeset .agendas-meta,
+.agendas-meta {
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    font-weight: 600;
+    color: var(--actus-bleu) !important;
+}
+
+.md-typeset .agendas-lieu,
+.agendas-lieu {
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+    /* Le lieu est publié tel quel, même quand c'est une longue adresse web :
+       l'épingle reste à gauche et le texte se coupe pour ne pas élargir la
+       carte. */
+    display: inline-flex;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Épingle de localisation grise, devant le texte du lieu (demande CEO du
+   16/12/2026) : elle prend la couleur du texte qui la porte. */
+.md-typeset .agendas-epingle,
+.agendas-epingle {
+    flex: none;
+    width: 14px;
+    height: 14px;
+    margin: 2px 0 0 !important;
+    color: var(--actus-doux);
+}
+
+.agendas-lieu-texte {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.agendas-texte {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-top: 3px;
+    min-width: 0;
+}
+
+/* `personnel.css` impose `article p { font-size: 19px !important }` : sans
+   cette règle la description sortirait hors de l'échelle des cartes. */
+.agendas-card p.actus-texte {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 4;
+    overflow: hidden;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.55 !important;
+    color: var(--actus-texte);
+}
+
+.agendas-card p.agendas-texte--vide {
+    color: var(--actus-doux) !important;
+}
+
+.agendas-pied {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+
+/* --- Étiquette de l'agenda d'origine ---------------------------- */
+/* Elle dit d'où vient l'événement quand les deux agendas sont mêlés. Elle
+   reste affichée quand un seul agenda est choisi : c'est un repère, pas un
+   doublon gênant. */
+.md-typeset .agendas-etiquette,
+.agendas-etiquette {
+    display: inline-block;
+    margin: 0 !important;
+    padding: 3px 9px;
+    font-size: 12px !important;
+    line-height: 1.3 !important;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: var(--actus-bleu) !important;
+    background: #eef4fc;
+    border: 1px solid #d7e6ff;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+/* L'agenda du Parlement porte son logo à la place de l'étiquette. Le logo est
+   rond et porte le nom du Parlement écrit à l'intérieur : à 24 px (la hauteur
+   de la pastille) ce texte serait illisible, d'où 34 px. Le pied de carte
+   s'aligne en hauteur de ligne, la différence ne se voit pas. */
+.md-typeset .agendas-logo,
+.agendas-logo {
+    display: block;
+    width: 34px;
+    height: 34px;
+    margin: 0 !important;
+}
+
+.md-typeset .agendas-suite,
+.agendas-suite {
+    margin-left: auto;
+    font-size: 13px !important;
+    font-weight: 600;
+    color: var(--actus-bleu) !important;
+    text-decoration: none;
+}
+
+.md-typeset .agendas-suite:hover,
+.agendas-suite:hover {
+    text-decoration: underline;
+}
+
+.md-typeset .agendas-suite::after {
+    content: " ↗";
+    font-weight: 400;
+}
+
+
+/* --- Bouton « Ajouter cet événement à votre agenda » ------------- */
+/* Construit un fichier iCalendar dans le navigateur et le remet à
+   l'application agenda de l'appareil. Même dessin que les boutons du
+   panneau de détail, en plus petit dans le pied d'une carte. */
+.md-typeset .agendas-ajout,
+.agendas-ajout {
+    display: inline-flex;
+    align-items: center;
+    max-width: 100%;
+    padding: 4px 10px;
+    text-decoration: none !important;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 12.5px !important;
+    font-weight: 600;
+    line-height: 1.35 !important;
+    text-align: left;
+    color: var(--actus-bleu) !important;
+    background: #fff;
+    border: 1px solid #cbd8e8;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.agendas-ajout:hover {
+    border-color: var(--actus-bleu);
+}
+
+.agendas-ajout:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+
+/* --- Menu « Agendas » : nom + une phrase de description ---------- */
+/* `min-width` plafonné par la largeur de l'écran : un menu de 340 px sur un
+   téléphone de 320 px débordait de la page. */
+.agendas-dd--agendas .actus-dd-menu {
+    min-width: min(340px, 92vw);
+    max-width: min(460px, 92vw);
+}
+
+.agendas-dd-mots {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+}
+
+.agendas-dd-nom {
+    font-weight: 600;
+}
+
+.md-typeset .agendas-dd-desc,
+.agendas-dd-desc {
+    margin: 0 !important;
+    font-size: 12px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+}
+
+
+/* --- Hauteur minimale : la page annonce sa hauteur au cadre hôte ---
+   Même raison que sur l'annuaire : une page presque vide n'annonce pas sa
+   hauteur au cadre WordPress (le socle ignore les mesures sous 300 px). */
+.agendas {
+    min-height: 320px;
+}
+
+
+/* --- Messages d'état -------------------------------------------- */
+.md-typeset .agendas-attente,
+.agendas-attente,
+.md-typeset .agendas-erreur,
+.agendas-erreur {
+    grid-column: 1 / -1;
+    margin: 0 !important;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    color: var(--actus-doux) !important;
+}
+
+
+/* --- Téléphone --------------------------------------------------- */
+@media screen and (max-width: 600px) {
+
+    /* En mode embarqué, la page hôte donne la largeur et l'application
+       prenait tout le cadre sans aucune marge : sur un téléphone le contenu
+       touchait les deux bords (mesuré à 390 px : contenu à x=0). */
+    .agendas {
+        box-sizing: border-box;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .agendas-card {
+        grid-template-columns: 54px 1fr;
+        gap: 11px;
+    }
+
+    .md-typeset .agendas-jour,
+    .agendas-jour {
+        font-size: 22px !important;
+    }
+
+    .md-typeset .agendas-titre,
+    .agendas-titre {
+        font-size: 17px !important;
+    }
+
+    .agendas-card p.actus-texte {
+        -webkit-line-clamp: 3;
+    }
+
+    .md-typeset .agendas-logo,
+    .agendas-logo {
+        width: 30px;
+        height: 30px;
+    }
+}
+
+
+/* ==================================================================
+   Vues calendrier : mois, semaine, liste, panneau de détail
+   ================================================================== */
+
+
+/* --- Tête de navigation (‹ période ›  Aujourd'hui) ---------------- */
+.agendas-cal {
+    margin: 0 0 6px;
+    min-width: 0;
+}
+
+.agendas-cal-tete {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin: 0 0 14px;
+}
+
+.agendas-cal-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+}
+
+/* `personnel.css` impose aux h3 une couleur, une graisse et des marges : la
+   tête de calendrier doit les reprendre explicitement. */
+.md-typeset .agendas-cal-titre,
+.agendas-cal-titre {
+    margin: 0 !important;
+    padding: 0 !important;
+    min-width: 214px;
+    text-align: center;
+    font-size: 19px !important;
+    line-height: 1.3 !important;
+    font-weight: 700 !important;
+    color: var(--actus-titre) !important;
+}
+
+.agendas-cal-fleche {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    font: inherit;
+    font-size: 20px;
+    line-height: 1;
+    color: var(--actus-bleu);
+    background: #fff;
+    border: 1px solid #b4bec9;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.agendas-cal-fleche:hover {
+    background: #eef4fc;
+    border-color: var(--actus-bleu);
+}
+
+.agendas-cal-fleche:focus-visible,
+.agendas-cal-auj:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.agendas-cal-auj {
+    padding: 7px 14px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--actus-bleu);
+    background: #fff;
+    border: 1px solid #b4bec9;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.agendas-cal-auj:hover {
+    background: #eef4fc;
+    border-color: var(--actus-bleu);
+}
+
+
+/* --- Grille du mois ---------------------------------------------- */
+/* Sept colonnes égales : `minmax(0, 1fr)` et non `1fr`, sinon un titre long
+   dans une case élargit sa colonne et la page déborde. */
+.agendas-cal-grille {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 6px;
+    min-width: 0;
+}
+
+.md-typeset .agendas-cal-entete,
+.agendas-cal-entete {
+    margin: 0 !important;
+    padding: 2px 0 4px;
+    font-size: 11.5px !important;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--actus-doux) !important;
+}
+
+.agendas-cal-case {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+    min-height: 104px;
+    padding: 6px 6px 8px;
+    background: #fff;
+    border: 1px solid #dde4ec;
+    border-radius: 8px;
+}
+
+.agendas-cal-case--we {
+    background: #f9fbfd;
+}
+
+.agendas-cal-case--hors {
+    background: #f5f7fa;
+}
+
+.md-typeset .agendas-cal-case--hors .agendas-cal-num,
+.agendas-cal-case--hors .agendas-cal-num {
+    color: #a8b2bf !important;
+}
+
+.agendas-cal-case--auj {
+    border-color: var(--actus-bleu);
+    box-shadow: inset 0 0 0 1px var(--actus-bleu);
+}
+
+.agendas-cal-case-tete {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+    min-height: 22px;
+}
+
+.agendas-cal-sem {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    color: #a8b2bf;
+}
+
+.md-typeset .agendas-cal-num,
+.agendas-cal-num {
+    margin: 0 0 0 auto !important;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 5px;
+    font: inherit;
+    font-size: 12.5px !important;
+    font-weight: 700;
+    line-height: 22px !important;
+    text-align: center;
+    color: var(--actus-titre) !important;
+    background: none;
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.agendas-cal-num:hover {
+    color: var(--actus-bleu) !important;
+    background: #eef4fc;
+}
+
+.agendas-cal-case--auj .agendas-cal-num {
+    color: #fff !important;
+    background: var(--actus-bleu-fond);
+}
+
+.agendas-cal-evts {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+}
+
+
+/* --- Une pastille d'événement ------------------------------------ */
+/* Trois teintes, attribuées dans l'ordre des agendas du JSON : la couleur dit
+   d'où vient l'événement, sans ajouter un texte dans une case étroite. */
+.agendas-cal-ev--t0 {
+    --teinte: #0b4387;
+    --fond: #eef4fc;
+    --bord: #d7e6ff;
+}
+
+.agendas-cal-ev--t1 {
+    --teinte: #1f6f5c;
+    --fond: #eaf5f1;
+    --bord: #cfe7de;
+}
+
+.agendas-cal-ev--t2 {
+    --teinte: #8a5a12;
+    --fond: #fbf3e4;
+    --bord: #eddfc4;
+}
+
+.agendas-cal-ev {
+    display: flex;
+    align-items: baseline;
+    gap: 5px;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 2px 6px;
+    font: inherit;
+    font-size: 12px;
+    line-height: 1.35;
+    text-align: left;
+    color: var(--teinte, var(--actus-bleu));
+    background: var(--fond, #eef4fc);
+    border: 1px solid var(--bord, #d7e6ff);
+    border-left-width: 3px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.agendas-cal-ev:hover {
+    filter: brightness(0.965);
+}
+
+.agendas-cal-ev:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 1px;
+}
+
+.agendas-cal-heure {
+    flex: none;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.agendas-cal-intitule {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 12px;
+    font-weight: 400;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.agendas-cal-plus {
+    align-self: flex-start;
+    margin: 0;
+    padding: 1px 4px;
+    font: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--actus-bleu);
+    background: none;
+    border: 0;
+    cursor: pointer;
+}
+
+.agendas-cal-plus:hover {
+    text-decoration: underline;
+}
+
+
+/* --- Vue semaine -------------------------------------------------- */
+.agendas-sem-jours {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+    min-width: 0;
+}
+
+.agendas-sem-jour {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+    min-height: 130px;
+    padding: 8px 8px 10px;
+    background: #fff;
+    border: 1px solid #dde4ec;
+    border-radius: 8px;
+}
+
+.agendas-sem-jour--auj {
+    border-color: var(--actus-bleu);
+    box-shadow: inset 0 0 0 1px var(--actus-bleu);
+}
+
+.agendas-sem-tete {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    flex-wrap: wrap;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #eef2f7;
+}
+
+.agendas-sem-nom {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: capitalize;
+    color: var(--actus-doux);
+}
+
+.agendas-sem-num {
+    margin-left: auto;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--actus-titre);
+}
+
+.agendas-sem-mois {
+    width: 100%;
+    font-size: 11px;
+    color: var(--actus-doux);
+}
+
+.agendas-sem-evts {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.agendas-sem-ev {
+    align-items: flex-start;
+}
+
+.agendas-sem .agendas-cal-intitule {
+    overflow: visible;
+    white-space: normal;
+    text-overflow: clip;
+}
+
+.md-typeset .agendas-sem-vide,
+.agendas-sem-vide {
+    margin: 0 !important;
+    font-size: 11.5px !important;
+    line-height: 1.4 !important;
+    color: #a8b2bf !important;
+}
+
+
+/* --- Vue liste ---------------------------------------------------- */
+.agendas-liste {
+    min-width: 0;
+}
+
+.md-typeset .agendas-liste-mois,
+.agendas-liste-mois {
+    margin: 30px 0 8px !important;
+    padding: 0 0 6px !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--actus-bleu) !important;
+    border-bottom: 2px solid #dbe6f4;
+}
+
+/* Seul le PREMIER titre de mois (enfant direct du bloc liste) supprime sa
+   marge haute : l'ancien selecteur .agendas-liste:first-child .agendas-liste-mois
+   visait TOUS les titres du premier bloc, et l'espace avant les mois suivants
+   restait a zero. */
+.agendas-liste-mois:first-child {
+    margin-top: 0 !important;
+}
+
+.agendas-liste-groupe {
+    display: flex;
+    flex-direction: column;
+}
+
+.agendas-liste-ligne {
+    display: grid;
+    grid-template-columns: 82px 60px minmax(0, 1fr) minmax(0, 24%);
+    align-items: baseline;
+    gap: 4px 12px;
+    width: 100%;
+    margin: 0;
+    padding: 10px 8px;
+    font: inherit;
+    text-align: left;
+    background: #fff;
+    border: 0;
+    border-bottom: 1px solid #e7edf5;
+    cursor: pointer;
+}
+
+.agendas-liste-ligne:hover {
+    background: #f4f8fd;
+}
+
+.agendas-liste-ligne:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+/* La dernière ligne d'un mois ne trace pas de trait : le séparateur du mois
+   suivant (le titre) suffit, et un trait orphelin en bas de mois alourdit. */
+.agendas-liste-groupe .agendas-liste-ligne:last-child {
+    border-bottom: 0;
+}
+
+.md-typeset .agendas-liste-date,
+.agendas-liste-date {
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 700;
+    line-height: 1.4 !important;
+    color: #000 !important;
+    text-transform: capitalize;
+}
+
+.md-typeset .agendas-liste-heure,
+.agendas-liste-heure {
+    margin: 0 !important;
+    font-size: 13px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Le titre et son logo forment une ligne souple : le texte garde la coupe
+   avec points de suspension, le logo reste visible à sa droite. */
+.agendas-liste-titre {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 !important;
+    min-width: 0;
+    font-size: 15px !important;
+    font-weight: 400;
+    line-height: 1.45 !important;
+    color: var(--actus-titre) !important;
+}
+
+.agendas-liste-titre-texte {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.md-typeset .agendas-liste-logo,
+.agendas-liste-logo {
+    flex: none;
+    display: block;
+    width: 16px;
+    height: 16px;
+    margin: 0 !important;
+}
+
+.md-typeset .agendas-liste-lieu,
+.agendas-liste-lieu {
+    margin: 0 !important;
+    min-width: 0;
+    font-size: 13px !important;
+    line-height: 1.45 !important;
+    color: var(--actus-doux) !important;
+    text-align: right;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-end;
+    gap: 4px;
+}
+
+.agendas-liste-lieu .agendas-epingle {
+    width: 12px;
+    height: 12px;
+    margin-top: 3px !important;
+}
+
+.agendas-liste-lieu .agendas-lieu-texte {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+
+/* --- Panneau de détail (événement ou journée) --------------------- */
+.agendas-detail {
+    max-width: 58em;
+    margin: 22px 0 0;
+    padding: 16px 18px 18px;
+    background: #f4f8fd;
+    border: 1px solid #d7e3f3;
+    border-left: 4px solid var(--actus-bleu);
+    /* Coins droits (demande CEO 16/12/2026) : le panneau se lit comme un
+       encadré, pas comme une carte. */
+    border-radius: 0;
+}
+
+.agendas-detail-tete {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 8px;
+    border-radius: 0;
+}
+
+.agendas-detail-mot {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--actus-doux);
+}
+
+.agendas-detail-fermer {
+    flex: none;
+    margin-left: auto;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    font: inherit;
+    font-size: 19px;
+    line-height: 1;
+    color: var(--actus-titre);
+    background: #fff;
+    border: 1px solid #cbd8e8;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.agendas-detail-fermer:hover {
+    color: var(--actus-bleu);
+    border-color: var(--actus-bleu);
+}
+
+.agendas-detail-fermer:focus-visible,
+.agendas-detail-retour:focus-visible,
+.agendas-detail-ligne:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+.md-typeset .agendas-detail-titre,
+.agendas-detail-titre {
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+    font-size: 21px !important;
+    line-height: 1.3 !important;
+    font-weight: 400 !important;
+    color: var(--actus-titre) !important;
+}
+
+.md-typeset .agendas-detail-quand,
+.agendas-detail-quand {
+    margin: 0 0 4px !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+    font-weight: 600;
+    color: var(--actus-bleu) !important;
+}
+
+.md-typeset .agendas-detail-lieu,
+.agendas-detail-lieu {
+    margin: 0 0 10px !important;
+    font-size: 14px !important;
+    line-height: 1.45 !important;
+    color: var(--actus-doux) !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 5px;
+    min-width: 0;
+}
+
+.md-typeset .agendas-detail-texte p,
+.agendas-detail-texte p {
+    margin: 0 0 10px !important;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: var(--actus-texte) !important;
+}
+
+.md-typeset .agendas-detail-texte p.agendas-detail-vide,
+.agendas-detail-texte p.agendas-detail-vide {
+    color: var(--actus-doux) !important;
+}
+
+.agendas-detail-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.agendas-detail-actions .agendas-suite {
+    margin-left: 0;
+    font-size: 13px !important;
+}
+
+.agendas-detail-actions .agendas-ajout {
+    padding: 6px 12px;
+    font-size: 13px !important;
+}
+
+.agendas-detail-retour {
+    padding: 6px 12px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--actus-bleu);
+    background: #fff;
+    border: 1px solid #cbd8e8;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.agendas-detail-retour:hover {
+    border-color: var(--actus-bleu);
+}
+
+.agendas-detail-jour {
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid #dde7f3;
+}
+
+.agendas-detail-ligne {
+    display: grid;
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: baseline;
+    gap: 2px 12px;
+    width: 100%;
+    margin: 0;
+    padding: 9px 2px;
+    font: inherit;
+    text-align: left;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid #dde7f3;
+    cursor: pointer;
+}
+
+.agendas-detail-ligne:hover {
+    background: #fff;
+}
+
+.md-typeset .agendas-detail-heure,
+.agendas-detail-heure {
+    grid-row: 1 / span 2;
+    margin: 0 !important;
+    font-size: 13px !important;
+    font-weight: 700;
+    line-height: 1.4 !important;
+    color: var(--actus-bleu) !important;
+    font-variant-numeric: tabular-nums;
+}
+
+.md-typeset .agendas-detail-ligne-titre,
+.agendas-detail-ligne-titre {
+    margin: 0 !important;
+    font-size: 15px !important;
+    font-weight: 400;
+    line-height: 1.4 !important;
+    color: var(--actus-titre) !important;
+}
+
+.md-typeset .agendas-detail-ligne-lieu,
+.agendas-detail-ligne-lieu {
+    grid-column: 2;
+    margin: 0 !important;
+    font-size: 12.5px !important;
+    line-height: 1.4 !important;
+    color: var(--actus-doux) !important;
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+    min-width: 0;
+}
+
+.agendas-detail-ligne-lieu .agendas-epingle {
+    width: 12px;
+    height: 12px;
+    margin-top: 2px !important;
+}
+
+
+/* --- Téléphone : cases compactes --------------------------------- */
+/* Sous 600 px, sept colonnes ne tiennent que si la case se réduit au numéro
+   du jour et à une pastille par événement. Le libellé complet s'obtient en
+   touchant le numéro : la journée s'ouvre dans le panneau de détail. */
+@media screen and (max-width: 600px) {
+
+    /* Toute la tête tient sur une ligne : ‹ mois › puis « Aujourd'hui ». La
+       règle garde `.md-typeset` devant, sinon les tailles posées plus haut
+       pour le bureau (mêmes !important, plus spécifiques) l'emportent. */
+    .agendas-cal-tete {
+        flex-wrap: nowrap;
+        gap: 6px;
+        margin-bottom: 10px;
+    }
+
+    .agendas-cal-nav {
+        flex: 1 1 auto;
+        gap: 4px;
+    }
+
+    .md-typeset .agendas-cal-titre,
+    .agendas-cal-titre {
+        flex: 1 1 auto;
+        min-width: 0;
+        font-size: 14.5px !important;
+        text-align: left;
+    }
+
+    .agendas-cal-fleche {
+        width: 28px;
+        height: 28px;
+        font-size: 17px;
+    }
+
+    .agendas-cal-auj {
+        flex: none;
+        padding: 6px 10px;
+        font-size: 12.5px;
+    }
+
+    .agendas-cal-grille {
+        gap: 2px;
+    }
+
+    /* PIÈGE MESURÉ (16/12/2026) : `.agendas-grid` impose un minimum de 340 px
+       par colonne, et il est chargé APRÈS `grille.css` dont la media query
+       « une colonne sous 600 px » perd à spécificité égale : la vue grille
+       débordait de 36 px à 320 px de large. La colonne se déclare donc ici. */
+    .agendas-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .md-typeset .agendas-cal-entete,
+    .agendas-cal-entete {
+        padding: 0 0 3px;
+        font-size: 9.5px !important;
+        letter-spacing: 0.02em;
+    }
+
+    .agendas-cal-case {
+        min-height: 58px;
+        gap: 3px;
+        padding: 3px 3px 5px;
+        border-radius: 6px;
+    }
+
+    .agendas-cal-case-tete {
+        min-height: 15px;
+    }
+
+    .agendas-cal-sem {
+        display: none;
+    }
+
+    .md-typeset .agendas-cal-num,
+    .agendas-cal-num {
+        min-width: 17px;
+        height: 17px;
+        margin: 0 0 0 auto !important;
+        padding: 0 2px;
+        font-size: 11px !important;
+        line-height: 17px !important;
+    }
+
+    .agendas-cal--mois .agendas-cal-evts {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 3px;
+        padding: 0 1px;
+    }
+
+    .agendas-cal--mois .agendas-cal-ev {
+        width: 8px;
+        height: 8px;
+        padding: 0;
+        font-size: 0;
+        border: 0;
+        border-radius: 999px;
+        background: var(--teinte, var(--actus-bleu));
+    }
+
+    .agendas-cal--mois .agendas-cal-ev .agendas-cal-heure,
+    .agendas-cal--mois .agendas-cal-ev .agendas-cal-intitule {
+        display: none;
+    }
+
+    .agendas-cal--mois .agendas-cal-plus {
+        display: none;
+    }
+
+    /* Une semaine sur un téléphone : une colonne par jour, empilées. */
+    .agendas-sem-jours {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 6px;
+    }
+
+    .agendas-sem-jour {
+        min-height: 0;
+        padding: 7px 9px 9px;
+    }
+
+    .agendas-sem-tete {
+        padding-bottom: 5px;
+    }
+
+    .agendas-sem-nom {
+        font-size: 12.5px;
+    }
+
+    .agendas-sem-num {
+        font-size: 15px;
+    }
+
+    .agendas-sem-mois {
+        width: auto;
+        margin-left: 4px;
+    }
+
+    /* Liste : le lieu passe sous le titre, plus de colonne de droite. */
+    .agendas-liste-ligne {
+        grid-template-columns: 60px 46px minmax(0, 1fr);
+        gap: 2px 8px;
+        padding: 10px 4px;
+    }
+
+    .md-typeset .agendas-liste-date,
+    .agendas-liste-date {
+        font-size: 13px !important;
+    }
+
+    .md-typeset .agendas-liste-heure,
+    .agendas-liste-heure {
+        font-size: 12px !important;
+    }
+
+    .md-typeset .agendas-liste-titre,
+    .agendas-liste-titre {
+        align-items: flex-start;
+        font-size: 14.5px !important;
+    }
+
+    .agendas-liste-titre-texte {
+        white-space: normal;
+    }
+
+    .md-typeset .agendas-liste-lieu,
+    .agendas-liste-lieu {
+        grid-column: 3;
+        padding-top: 1px;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .agendas-detail {
+        padding: 14px 14px 16px;
+    }
+
+    .agendas-detail-titre {
+        font-size: 18px !important;
+    }
+}

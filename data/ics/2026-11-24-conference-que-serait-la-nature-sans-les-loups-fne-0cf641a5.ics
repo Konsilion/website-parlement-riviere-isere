@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261124-conference-que-serait-la-nature-sans-48f5bdddfc@parlemen
+ t-isere.org@20261124T1900
+DTSTAMP:20261124T180000Z
+DTSTART:20261124T180000Z
+DTEND:20261124T200000Z
+SUMMARY:Conférence : que serait la nature sans les loups ? (FNE Savoie)
+LOCATION:AQCV\, Chambéry
+DESCRIPTION:Conférence de Gilles Rayé\, écologue spécialiste de la faun
+ e sauvage\, dans le cadre de l'université populaire. Entrée libre.\n\nLi
+ en : https://www.fne-aura.org/evenement/faune-sauvage/
+URL:https://www.fne-aura.org/evenement/faune-sauvage/
+END:VEVENT
+END:VCALENDAR

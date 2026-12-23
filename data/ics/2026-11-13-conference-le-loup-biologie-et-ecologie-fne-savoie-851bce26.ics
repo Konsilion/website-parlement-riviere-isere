@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20261113-conference-le-loup-biologie-et-ecolo-5c932bd61b@parlemen
+ t-isere.org@20261113T1900
+DTSTAMP:20261113T180000Z
+DTSTART:20261113T180000Z
+DTEND:20261113T200000Z
+SUMMARY:Conférence : le loup\, biologie et écologie (FNE Savoie)
+LOCATION:Salle polyvalente\, Vérel-Pragondran
+DESCRIPTION:Conférence du collectif Lynx/Loup animée par le naturaliste P
+ hilippe Poiré\, sur la biologie et l'écologie du loup. Réservation obli
+ gatoire en ligne.\n\nInscription : https://www.helloasso.com/associations/
+ blairoudeurs-chambery/evenements/loup-biologie-ecologie-les-bases-pour-com
+ prendre-la-bestiole
+URL:https://www.helloasso.com/associations/blairoudeurs-chambery/evenements
+ /loup-biologie-ecologie-les-bases-pour-comprendre-la-bestiole
+END:VEVENT
+END:VCALENDAR

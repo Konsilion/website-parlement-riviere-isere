@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Communiqués du Parlement de la rivière Isère</title>
+    <link>https://parlement-isere.org/pages/documentation/actualites/</link>
+    <description>Les communiqués du Parlement de la rivière Isère : sessions, enquêtes citoyennes, prises de position, rendez-vous et publications.</description>
+    <language>fr</language>
+    <atom:link href="https://parlement-isere.org/flux/communiques.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0100</lastBuildDate>
+    <generator>Parlement de la rivière Isère</generator>
+    <item>
+      <title>Consultation publique gestion quantitative de l’eau</title>
+      <link>https://www.consultations-publiques.developpement-durable.gouv.fr/projet-de-decret-relatif-a-la-gestion-quantitative-a3501.html</link>
+      <guid isPermaLink="false">e2ad9b9e2f0e7ed0c4090816d4a5cdea8a860b61</guid>
+      <category>Communiqués</category>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Une consultation publique est en cours sur le site du ministère concernant un projet de décret sur la gestion quantitative de l'eau, héritage de la regrettable "Loi d'Urgence Agricole".</description>
+    </item>
+    <item>
+      <title>La déambulation au bord de l'Isère en vidéo</title>
+      <link>https://nuage.parlement-isere.org/index.php/s/J8rWSaQkPF3EeDe</link>
+      <guid isPermaLink="false">0055e7ea1a01bb929286457281fbb00e11357ee2</guid>
+      <category>Communiqués</category>
+      <pubDate>Sat, 21 Mar 2026 09:00:00 +0100</pubDate>
+      <description>Le 21 mars 2026, le Parlement a déambulé le long de l'Isère, à la veille de sa troisième session consacrée aux usages de l'eau. La vidéo de la journée est en ligne. Elle montre l'approche du collectif…</description>
+    </item>
+    <item>
+      <title>La Déclaration des droits de la rivière Isère</title>
+      <link>https://parlement-isere.org/pages/sessions/deuxieme_session/</link>
+      <guid isPermaLink="false">7d47eef4fa5e0d525cf18a2bfd7037dc2f32cce4</guid>
+      <category>Communiqués</category>
+      <pubDate>Sat, 22 Mar 2025 09:00:00 +0100</pubDate>
+      <description>Présentée et lue lors de la deuxième session, le 22 mars 2025, la Déclaration des droits de la rivière Isère reconnaît la rivière comme sujet de droit. Elle est le fruit de la commission juridique et reste…</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,3824 @@
+{
+ "genere_le": "2026-12-22T21:22:39+01:00",
+ "racine": "Documentation partagée",
+ "racine_id": "HBHK4NL2",
+ "count": 116,
+ "dossiers": [
+  {
+   "id": "etudes-rapports",
+   "nom": "Etudes & Rapports",
+   "parent": null,
+   "profondeur": 0,
+   "chemin": [
+    "Etudes & Rapports"
+   ],
+   "items": 16,
+   "items_total": 72
+  },
+  {
+   "id": "etudes-rapports-departement-de-l-isere",
+   "nom": "Département de l'Isère",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère"
+   ],
+   "items": 1,
+   "items_total": 26
+  },
+  {
+   "id": "etudes-rapports-departement-de-l-isere-livrets-methodologiques",
+   "nom": "Livrets méthodologiques",
+   "parent": "etudes-rapports-departement-de-l-isere",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Livrets méthodologiques"
+   ],
+   "items": 2,
+   "items_total": 2
+  },
+  {
+   "id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "nom": "Résultats à l'échelle des bassins versants",
+   "parent": "etudes-rapports-departement-de-l-isere",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "items": 22,
+   "items_total": 22
+  },
+  {
+   "id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude",
+   "nom": "Résultats à l'échelle du périmètre de l'étude",
+   "parent": "etudes-rapports-departement-de-l-isere",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle du périmètre de l'étude"
+   ],
+   "items": 2,
+   "items_total": 2
+  },
+  {
+   "id": "etudes-rapports-ensag",
+   "nom": "ENSAG",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "ENSAG"
+   ],
+   "items": 4,
+   "items_total": 4
+  },
+  {
+   "id": "etudes-rapports-marcel-macaire",
+   "nom": "Marcel Macaire",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "Marcel Macaire"
+   ],
+   "items": 4,
+   "items_total": 4
+  },
+  {
+   "id": "etudes-rapports-mepag",
+   "nom": "MEPAG",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "items": 6,
+   "items_total": 6
+  },
+  {
+   "id": "etudes-rapports-ptge",
+   "nom": "PTGE",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE"
+   ],
+   "items": 0,
+   "items_total": 9
+  },
+  {
+   "id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "nom": "DCE Etude quantitative",
+   "parent": "etudes-rapports-ptge",
+   "profondeur": 2,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "items": 4,
+   "items_total": 9
+  },
+  {
+   "id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "nom": "Annexes",
+   "parent": "etudes-rapports-ptge-dce-etude-quantitative",
+   "profondeur": 3,
+   "chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "items": 6,
+   "items_total": 6
+  },
+  {
+   "id": "etudes-rapports-un-parlement-pour-l-isere",
+   "nom": "Un parlement pour l'Isère",
+   "parent": "etudes-rapports",
+   "profondeur": 1,
+   "chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "items": 7,
+   "items_total": 7
+  },
+  {
+   "id": "gestion-de-l-eau",
+   "nom": "Gestion de l'eau",
+   "parent": null,
+   "profondeur": 0,
+   "chemin": [
+    "Gestion de l'eau"
+   ],
+   "items": 18,
+   "items_total": 27
+  },
+  {
+   "id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "nom": "Le prix de l'eau",
+   "parent": "gestion-de-l-eau",
+   "profondeur": 1,
+   "chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "items": 9,
+   "items_total": 9
+  },
+  {
+   "id": "services-climatiques",
+   "nom": "Services climatiques",
+   "parent": null,
+   "profondeur": 0,
+   "chemin": [
+    "Services climatiques"
+   ],
+   "items": 0,
+   "items_total": 14
+  },
+  {
+   "id": "services-climatiques-donnees-brutes",
+   "nom": "Données brutes",
+   "parent": "services-climatiques",
+   "profondeur": 1,
+   "chemin": [
+    "Services climatiques",
+    "Données brutes"
+   ],
+   "items": 3,
+   "items_total": 3
+  },
+  {
+   "id": "services-climatiques-etudes",
+   "nom": "Etudes",
+   "parent": "services-climatiques",
+   "profondeur": 1,
+   "chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "items": 5,
+   "items_total": 5
+  },
+  {
+   "id": "services-climatiques-visualisations",
+   "nom": "Visualisations",
+   "parent": "services-climatiques",
+   "profondeur": 1,
+   "chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "items": 6,
+   "items_total": 6
+  },
+  {
+   "id": "travaux-academiques",
+   "nom": "Travaux académiques",
+   "parent": null,
+   "profondeur": 0,
+   "chemin": [
+    "Travaux académiques"
+   ],
+   "items": 11,
+   "items_total": 11
+  }
+ ],
+ "items": [
+  {
+   "cle": "MGH3Z57B",
+   "titre": "Carte du bassin versant de l'Isère",
+   "type": "map",
+   "type_label": "Carte",
+   "type_slug": "carte",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Carte de situation du bassin versant de la rivière Isère, des Alpes jusqu'à sa confluence avec le Rhône. Le relief est représenté en couleurs, du vert des vallées au blanc des sommets, avec le nom des massifs : Vercors, Chartreuse, Belledonne, Taillefer, Grandes Rousses, Écrins, Vanoise, Beaufortin, Bornes, Cerces, Queyras.\n\nLe réseau des rivières est tracé : l'Isère et ses affluents, le Drac, l'Arc, la Romanche, l'Arly, la Bourne, puis le Rhône en aval ; la Saône et la Durance apparaissent en dehors du bassin. Les villes repères sont marquées : Grenoble, Chambéry, Albertville, Valence, Romans-sur-Isère, Vienne, Lyon, Briançon. Les grandes vallées alpines sont nommées : Tarentaise, Maurienne, Combe de Savoie, Grésivaudan, basse vallée de l'Isère.\n\nUne ligne en pointillés délimite le bassin versant, c'est-à-dire le territoire dont toutes les eaux rejoignent l'Isère. L'image ne porte ni titre, ni légende, ni nom d'auteur.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/mJ4ybGQQZmTAZS4",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "M4IVIM4F",
+   "titre": "Concertation sur la stratégie énergie climat : le développement de l'hydroélectricité",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "FNE Auvergne-Rhône-Alpes",
+   "date": "",
+   "annee": null,
+   "resume": "Contribution de l'association France Nature Environnement Auvergne-Rhône-Alpes (FNE AURA) à la concertation gouvernementale sur la stratégie énergie-climat, volet « Le développement de l'hydroélectricité ». L'association part d'un constat : plus de 50 % de nos cours d'eau sont en mauvais état, et la vie aquatique est menacée. Au-delà de la pollution, toujours présente, c'est l'artificialisation des rivières qui est en cause : des prélèvements excessifs qui les assèchent, des variations rapides des débits qui perturbent la faune et la flore, des obstacles qui les cloisonnent, des digues qui enserrent leur lit.\n\nSelon FNE AURA, augmenter ces pressions avec de nouvelles installations hydroélectriques serait fatal à la biodiversité et n'apporterait qu'une contribution dérisoire à la transition écologique. L'association propose au contraire de concentrer les moyens sur les centrales existantes — le parc de centrales publiques en représente 90 % — pour améliorer leurs performances énergétiques et réduire leurs impacts sur les milieux aquatiques. Dans le questionnaire de la concertation, FNE AURA recommande de sélectionner la réponse A, et renvoie à sa publication « En revenir à la raison » sur son site pour aller plus loin.",
+   "lien": "https://www.fne-aura.org/nos-avis/region/hydroelectricite-en-revenir-a-la-raison/",
+   "editeur": "",
+   "revue": "concertation-strategie-energie-climat.gouv.fr",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "HQ77RJHB",
+   "titre": "Etat_des_eaux_Situation2023",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "https://qualite-eau.eaurmc.fr/rapports/",
+   "editeur": "AERMC",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-11-29"
+  },
+  {
+   "cle": "J26XAL6L",
+   "titre": "Etat_des_eaux_Situation2025",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Ce document dresse l'état des eaux superficielles et souterraines des bassins Rhône-Méditerranée et de Corse, tel qu'il peut être constaté pour l'année 2025 au travers des résultats recueillis dans le cadre du programme de surveillance en application de la Directive Cadre sur l'Eau (DCE). Cependant, et conformément aux textes en vigueur, les états calculés avec ces données sont nommés différemment :\n\n    Cours d'eau : Etat 2025 évalué avec les données acquises en 2022, 2023 et 2024\n\n    Plans d'eau : Etat 2025 évalué avec les données acquises en 2024\n\n    Eaux souterraines : Etat 2024 évalué avec les données acquises en 2019, 2020, 2021, 2022, 2023 et 2024.\n\n    Eaux côtières et de transition : Etat 2026 évalué avec les données acquises en 2023, 2024 et 2025.",
+   "lien": "https://qualite-eau.eaurmc.fr/rapports/qualite-eau/index.html",
+   "editeur": "AERMC",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-11-29"
+  },
+  {
+   "cle": "QGRKJCDD",
+   "titre": "ETUDE PROSPECTIVE POUR L’ADAPTATION DES USAGES DE L’EAU AU CHANGEMENT CLIMATIQUE DANS LE BASSIN VERSANT DE LA DRÔME",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "https://www.gesteau.fr/sites/default/files/gesteau/content_files/document/Synthese_Rapport_Diagnostic_SAGE_DROME__A4_Paysage_CLE.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-11-29"
+  },
+  {
+   "cle": "QNT7DG3M",
+   "titre": "I.S.Rivers 2022 | Quel est le 2ème thème de la conférence ?",
+   "type": "letter",
+   "type_label": "Lettre",
+   "type_slug": "lettre",
+   "auteurs": "I.S.Rivers",
+   "date": "2022-06-08",
+   "annee": 2022,
+   "resume": "Courriel envoyé le 8 juin 2022 par le secrétariat de la conférence internationale I.S.Rivers, « Recherches et actions au service des fleuves et grandes rivières », dont la quatrième édition se tient à Lyon, entre Rhône et Saône. À un mois de l'événement, plus de 300 participants sont déjà inscrits : 60 % de Français, 25 % d'Européens et 15 % venus d'autres régions du monde — acteurs de l'eau et scientifiques à part égale. Le message présente plusieurs sessions. Une base de données de plus de 12 000 échantillons étudie les facteurs qui influencent la qualité des sédiments le long de 7 grands fleuves d'Europe occidentale — Rhône, Seine, Lot-Garonne, Loire, Escaut, Meuse et Rhin — entre 1945 et 2020.\n\nLe programme « Rivières 100 plastiques » travaille depuis 3 ans à établir une première référence mondiale de la pollution par les microplastiques dans les rivières du monde entier. L'indice des services écosystémiques des rivières (RESI) — un outil pour mesurer ce que les cours d'eau apportent aux sociétés — est testé sur 80 km du Danube en Bavière. Sont aussi présentés les enseignements des crues exceptionnelles de la Vésubie et de la Roya, la gestion des sédiments du Rhône, et un protocole de suivi des milieux aquatiques expérimenté sur la Loire.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/7ddXTPdecHRGcnX",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "II8MAUP2",
+   "titre": "L'état des eaux des bassins Rhône-Méditerranée et de Corse",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2024-11",
+   "annee": 2024,
+   "resume": "Ce rapport présente l'état des rivières et des nappes d'eau souterraine — les nappes sont les réserves d'eau stockées dans le sous-sol — des bassins Rhône-Méditerranée et de Corse, ainsi que son évolution. Il repose sur l'exploitation de 6,5 millions d'analyses annuelles de paramètres physico-chimiques et biologiques, c'est-à-dire des mesures de la chimie de l'eau et des observations du vivant qu'elle abrite. Ces données massives permettent de décrire l'état de l'eau sur ces bassins et de suivre son évolution.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/6Ja72mXMGAFWPGf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "JREW4NGG",
+   "titre": "La gestion quantitative de l'eau",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2025-02",
+   "annee": 2025,
+   "resume": "Document de cadrage sur la gestion quantitative de l'eau en France. Les grands chiffres annuels : 510 milliards de m3 de précipitations (900 mm de pluie par an en moyenne), dont 210 milliards (40 %) de « pluies efficaces », celles qui alimentent vraiment les nappes et les rivières ; 32,8 milliards de m3 prélevés, dont 80 % en eau de surface et plus de 50 % pour refroidir les centrales électriques ; 4,1 milliards de m3 consommés, dont 60 % en été, surtout pour l'agriculture. La France ne stocke que 7,5 % de ce flux annuel, contre presque 50 % en Espagne.\n\nUn rapport du Sénat (novembre 2022) cité en ouverture juge impossible d'atteindre en 2027 les objectifs de bon état des masses d'eau au sens de la directive-cadre sur l'eau (DCE), la grande loi européenne de l'eau. L'agriculture prélève 9 % de l'eau (environ 3 milliards de m3 par an) mais en consomme plus de la moitié l'été : environ 18 % des exploitations sont irriguées, et le maïs grain occupe 33 % des surfaces irriguées. À pratiques inchangées, le seul changement climatique pourrait faire bondir la demande d'irrigation de 161 % à l'horizon 2050 selon France Stratégie, voire de 300 % selon l'INRAE (l'institut national de recherche pour l'agriculture, l'alimentation et l'environnement).\n\nLe « Plan eau » (mars 2023) vise une baisse de 10 % des prélèvements d'ici 2030. L'eau est juridiquement le « patrimoine commun de la Nation » ; les prélèvements sont encadrés (autorisations, seuils, débits réservés) et les stratégies passent par la sobriété — les fuites des réseaux perdent 1 milliard de m3 par an, soit 20 % de l'eau distribuée —, l'efficience et de nouvelles ressources.",
+   "lien": "https://agriculture.gouv.fr/telecharger/136452",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "WPWQXMPU",
+   "titre": "Le bassin versant de l'Isère",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Document de présentation du bassin versant de l'Isère, le territoire dont toutes les eaux convergent vers la rivière. L'Isère s'écoule sur 286 km au coeur d'un bassin de 11 800 km² au relief très contrasté. Elle prend sa source à 3 482 m d'altitude et descend en torrent dans la Tarentaise. La pente s'adoucit vers Albertville ; elle traverse ensuite la plaine jusqu'au Rhône, qu'elle rejoint à 8 km au nord de Valence.\n\nSes principaux affluents sont l'Arly, l'Arc, le Drac (qui reçoit les eaux de la Romanche) et la Bourne. Son régime est « pluvio-nival » : plus hautes eaux au printemps et en début d'été ; étiage — plus bas niveau — en hiver. Le document distingue rivière, torrent et rivière torrentielle (pentes entre 1 et 6 %).\n\nPuis l'histoire de la conquête de la plaine : levées de terres au Moyen-Age, canalisation, endiguement à partir du 19e siècle, puis urbanisation — l'agglomération grenobloise dépasse aujourd'hui 400 000 habitants. Barrages hydroélectriques et prélèvements de graviers ont bouleversé le fonctionnement naturel : sur le Drac, les barrages du Sautet, de Saint-Pierre-de-Cognet, de Monteynard-Avignonet et de Notre-Dame-de-Commiers ont très nettement diminué la quantité d'eau à l'aval. Des photos rappellent la maison emportée par l'Isère à Veurey-Voroize en juin 1928 et Grenoble inondée lors de la grande crue de 1733.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/G5aADyYyttHGMMs",
+   "editeur": "Institut des risques majeurs",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "GICK6C54",
+   "titre": "L’ÉTAT DES EAUX DES BASSINS RHÔNE-MÉDITERRANÉE ET DE CORSE",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "novembre 2024",
+   "annee": 2024,
+   "resume": "",
+   "lien": "https://www.eaurmc.fr/upload/docs/application/pdf/2024-11/rapportetatdeseaux-situation2024-web.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-11-29"
+  },
+  {
+   "cle": "VX4T3INA",
+   "titre": "Retour d'expérience sur la gestion de l'eau lors de la sécheresse 2022",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Nathalie Bertrand, Patricia Blanc, Pascale Cazin, Céline Debrieu-Levrat, Virginie Kles, Sophie Plante",
+   "date": "2023-03",
+   "annee": 2023,
+   "resume": "Rapport de retour d'expérience sur la sécheresse de 2022. Cette année-là, l'Europe et particulièrement la France ont connu une sécheresse probablement la plus sévère depuis au moins un demi-siècle. Le document en tire les enseignements sur deux plans : la gestion de crise, c'est-à-dire la façon de réagir quand l'eau vient à manquer, mais aussi les évolutions plus structurelles de nos usages de l'eau — changer nos façons de consommer pour que le manque d'eau ne redevienne pas une urgence.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/n33pnXCxkqfaQxJ",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "JVI56VBP",
+   "titre": "Retour d’expérience sur la gestion de l’eau lors de la sécheresse 2022",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Nathalie Bertrand, Patricia Blanc, Céline Debrieu-Levrat, IGEDD ; Pascale Cazin, CGAAER ; Virginie Kles, Sophie Plante,",
+   "date": "12 avril 2023",
+   "annee": 2023,
+   "resume": "La sécheresse qu’a connue l’Europe et particulièrement la France en 2022 est probablement la plus sévère depuis au moins un demi-siècle, conjuguant déficit de précipitations et températures records. Elle fait suite à plusieurs années de sécheresses récurrentes depuis 2018, à la seule exception de l’année 2021.\nPourtant, ce phénomène aujourd’hui considéré comme extrême pourrait n’être qu’un épisode moyen d’ici la fin du XXIe siècle. Il est donc nécessaire d’en tirer tous les enseignements en termes de gestion de crise mais aussi d’évolutions plus structurelles de nos usages de l’eau, pour mieux nous préparer aux épisodes à venir. Le présent rapport dresse, pour la première fois dans un cadre interministériel, un retour d’expérience partagé de la gestion de l’eau lors de cet épisode de sécheresse.\n\nLe premier constat est celui de la persistance de vulnérabilités dans notre système de production et de distribution d’eau potable face au changement climatique : plus d’un millier de communes ont dû mettre en place, durant l’été 2022, des mesures de gestion exceptionnelles pour approvisionner leurs habitants. Certaines filières agricoles ont connu des baisses importantes de rendements, de 10 à 30 %, mais c’est surtout la situation des prairies qui marquera l’année 2022 ; la production cumulée a été inférieure de 33 % à la moyenne des vingt dernières années.\nLa production d’électricité d’origine hydraulique a été, selon RTE, inférieure de 20% par rapport à la moyenne 2014-2019. Certains territoires qui pensaient disposer de ressources durables et sécurisées, notamment en aval de secteurs de montagne, se sont trouvés pour la première fois confrontés à la sécheresse.\n\nLa mission formule des recommandations pour améliorer l’anticipation et la gestion pluriannuelle de ces épisodes de sécheresse, connaître en temps réel les impacts et les réduire, et enfin objectiver les enjeux de partage et prévenir les conflits d’usages de l’eau. Parallèlement aux dispositifs de gestion de crise, seules des politiques de transformation de nos usages de l’eau dans la durée permettront d’éviter les ruptures brutales.",
+   "lien": "https://www.igedd.developpement-durable.gouv.fr/retour-d-experience-sur-la-gestion-de-l-eau-lors-a3735.html",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [],
+   "date_ajout": "2026-11-29"
+  },
+  {
+   "cle": "DSDWKGCZ",
+   "titre": "SAGE Drôme 2050 — Quelle sensibilité au changement climatique des usages et ressources en eau du bassin versant de la Drôme ? (synthèse du rapport diagnostic)",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2023-01",
+   "annee": 2023,
+   "resume": "Document de synthèse du SAGE Drôme : un SAGE (schéma d'aménagement et de gestion des eaux) est le plan qui organise la gestion de l'eau d'un bassin versant. Il présente les résultats et messages clés de la première étape de la démarche : l'analyse de la sensibilité au changement climatique des usages et des ressources en eau du bassin versant de la Drôme, autrement dit la mesure de la vulnérabilité de l'eau et de ses usages face au réchauffement.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/ndjW8HB6koiScJD",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "J3CN3M54",
+   "titre": "« Penser comme un fleuve ». Le rôle de l'imagination dans l'agir environnemental : prévision, prospective, rêverie",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Jean-Philippe Pierron",
+   "date": "2018",
+   "annee": 2018,
+   "resume": "Article du philosophe Jean-Philippe Pierron dans la revue Géocarrefour. Il demande ce que vaut l'invitation à « imaginer une rivière » quand on parle d'agir pour l'environnement : appelle-t-elle une nouvelle méthode, plus adaptée à la transition écologique ?\n\nÀ l'idée que la nature serait notre « autre », un dualisme hérité, l'auteur oppose une attention aux relations vécues avec le territoire que nous habitons. L'imagination rompt avec les façons de raisonner de l'ingénierie et de la gestion environnementale, mais elle n'est pas irrationnelle : elle ouvre sur une « rationalité métisse », une intelligence sensible qui a ses méthodes, de la simulation à la prospective utopique.\n\nCette intelligence s'appuie sur les expériences sensibles racontées par la littérature et les arts, les pratiques sociales, les systèmes techniques et les imaginaires. L'objectif : se donner des outils pour décrire les différentes formes de violence environnementale et tracer des chemins de solution.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/96cgfWMQEwQXEZY",
+   "editeur": "",
+   "revue": "Géocarrefour",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports",
+    "travaux-academiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "IVI5HDDZ",
+   "titre": "À la rencontre des rivières : imaginaires croisés du Drac et de l'Isère chez des acteurs urbains de Grenoble et de la métropole grenobloise",
+   "type": "thesis",
+   "type_label": "Thèse",
+   "type_slug": "these",
+   "auteurs": "Galina Zhukova",
+   "date": "2025-09-12",
+   "annee": 2025,
+   "resume": "Mémoire de fin d'études soutenu le 12/09/2025 par Galina Zhukova (master Urbanisme et Aménagement, Institut d'Urbanisme et Géographie Alpine, Université Grenoble Alpes, direction Karine Basset), réalisé lors d'un stage à la Ville de Grenoble. Après des siècles de lutte contre les inondations, Grenoble a construit avec l'Isère et le Drac une relation singulière : elle leur a tourné le dos. Dans un contexte de changement climatique et de tensions sur l'accès à l'eau, l'agglomération cherche à renouer le lien entre la ville et ses rivières.\n\nS'inscrivant dans la dynamique internationale de défense des droits de la nature, le mémoire confronte, via des entretiens, les points de vue de personnes impliquées dans la gestion des rivières — dont Salomé Tessanne, chargée de projets risque inondation au Symbhi (le syndicat des bassins hydrauliques de l'Isère), l'élue Katia Bacher, Elise Lemercier du projet Isère Baignable et le militant Pierre-Louis Serero, qui raconte l'apparition de l'idée du Parlement de la rivière Isère. Les analyses portent sur le risque et la sécurité (plus on canalise un cours d'eau, plus sa vitesse et sa hauteur augmentent en crue ; derrière les digues, le courant gagne vitesse et force pendant une crue ; programmes d'actions de prévention des inondations (PAPI) Isère amont et Drac, renaturation des berges), la fabrique urbaine, la rivière-société, le devenir sujet de droit et la gouvernance de l'eau : les rivières peuvent-elles servir de médiatrices et former une communauté pour une gestion durable ?",
+   "lien": "https://dumas.ccsd.cnrs.fr/dumas-05271843v1",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports",
+    "travaux-academiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "VB9ZFK9U",
+   "titre": "État des lieux et formes de régulations des usages de l'eau dans le bassin versant de l'Isère",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Kokou Fogan AKPADJEVI, Zoé BATTANDIER FERBUS, Ronaldine BOGNAHO, Julien CHAMOUSSET, Hugo COURTIN, Salma ELIMAM, Forouza ESSO ERATEI, Alassane KEITA, Nephtalie KIAWETE KIGANA, Tatiana NICOLAS, Marie Daphka PAUL, Rojo Armel RAVELOSON, Arnaud Buchs",
+   "date": "2026",
+   "annee": 2026,
+   "resume": "Rapport réalisé par douze étudiant·es du master ETD de la Faculté d'Économie de l'Université Grenoble Alpes (2025/2026), encadré par le professeur Arnaud Buchs, sur commande du Parlement de l'Isère. Il fait l'état des lieux des usages de l'eau dans le bassin versant de l'Isère et des façons de les réguler. Première partie : ajuster la gestion de l'eau pour les enjeux de 2050 — climat des bassins isérois, projections à l'horizon 2050, participation citoyenne.\n\nDeuxième partie : la méthode, fondée sur les « services écosystémiques », tout ce que la rivière apporte aux humains. Troisième partie : les résultats. Les aménagements « de sécurisation » (chemins, enrochements) rigidifient les berges et réduisent l'espace de mobilité du cours d'eau.\n\nL'usage industriel menace l'eau potable : rejets de polluants comme les PFAS — les « polluants éternels » —, produits chimiques, métaux lourds, eutrophisation (excès de nutriments) ; un enquêté affirme que « STMicroelectronics met en danger l'avenir de l'eau potable à cause de son usage massif ». Même les usages « culturels », souvent perçus comme moins impactants, transforment la rivière. Le rapport propose une typologie des régulations de l'eau en Isère et des recommandations ; une annexe récapitule les données de la ressource en eau en 2050 sur les onze bassins versants de l'Isère.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/yH8zTGCJQd9x5fG",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports",
+   "dossier_id": "etudes-rapports",
+   "dossier_chemin": [
+    "Etudes & Rapports"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports",
+    "travaux-academiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "LF7UTNNN",
+   "titre": "Avis du conseil scientifique",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Avis rendu en janvier 2025 par le conseil scientifique créé par le Département de l'Isère pour accompagner l'étude prospective sur la ressource en eau et le changement climatique. Le Conseil départemental a commandé cette étude à partir de septembre 2023 au groupement Auxilia-Hydroclimat-Confluences, assisté de Julie Fabre, pour évaluer le futur de la ressource en eau et la vulnérabilité de ses usages à l'échelle du département et de ses onze sous-bassins versants. Quatre scientifiques — Juliette Blanchet, Guillaume Evin, Mathieu Le Lay et Sophie Tessier — devaient valider les données sources et donner un avis sur la méthodologie et le travail réalisé.\n\nLeur verdict est positif : la méthodologie est jugée satisfaisante, construite sur des données de référence recommandées en France (la réanalyse SAFRAN et l'ensemble de projections Explore 2), avec des calculs de tendances rigoureux et une analyse prudente des incertitudes. Le conseil souligne des limites : les précipitations en montagne sont probablement sous-estimées dans SAFRAN ; les résultats selon la TRACC (la trajectoire de réchauffement de référence pour l'adaptation au changement climatique) et selon les scénarios RCP ne sont pas comparables ; et les modèles hydrologiques ne sont pas conçus pour la haute montagne (glaciers) ni pour les bassins karstiques, des terrains calcaires où l'eau s'infiltre.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/20250523_avis_cs_etude_cc_cd38_vf_ge_jb_st_mll.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Livrets méthodologiques",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-livrets-methodologiques",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Livrets méthodologiques"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-livrets-methodologiques",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-livrets-methodologiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-10"
+  },
+  {
+   "cle": "KFQFTAT8",
+   "titre": "Livrets méthodologiques",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Document qui présente les méthodologies mises en oeuvre pour mener l'étude prospective sur la ressource en eau et le changement climatique en Isère. Il est constitué de deux parties : d'une part le livret méthodologique du diagnostic hydroclimatique, c'est-à-dire de l'analyse du climat et de la ressource en eau ; d'autre part le livret méthodologique du diagnostic et de la qualification des grands enjeux pour la gestion de l'eau face au changement climatique, à l'échelle du bassin versant. Les résultats de l'étude sont présentés à part, dans des rapports détaillés spécifiques à chacun des 11 bassins versants de l'étude et à l'échelle du périmètre de l'étude.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/livrets-methodologiques.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Livrets méthodologiques",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-livrets-methodologiques",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Livrets méthodologiques"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-livrets-methodologiques",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-livrets-methodologiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-10"
+  },
+  {
+   "cle": "Z3TEUFE5",
+   "titre": "Bassin versant : 4 Vallées Bas Dauphiné",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé de l'étude « ressource en eau et changement climatique en Isère », volet consacré au bassin versant 4 Vallées Bas Dauphiné. Il se compose de deux parties. La première dresse un diagnostic du climat et de l'eau : comment température, pluies et débits ont déjà évolué, puis ce qui est projeté à court, moyen et long terme selon les scénarios d'émissions du GIEC, le groupe d'experts internationaux sur le climat. La deuxième identifie les grands enjeux pour gérer l'eau face au changement climatique : quantité disponible, qualité, biodiversité, avec les enseignements du comité des usagers.\n\nLa méthode est décrite dans un livret séparé ; l'étude est financée à hauteur de 50 % par l'agence de l'eau Rhône Méditerranée Corse. Les débits sont analysés notamment à la station la Véga à Pont-Évêque. Constat clé : depuis 1960, la température moyenne du bassin a augmenté de +0,46 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-4valleesbasdauphine.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-11"
+  },
+  {
+   "cle": "ADBE7QAZ",
+   "titre": "Bassin versant : Bièvre Liers Valloire",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant Bièvre Liers Valloire. Le document est constitué de deux parties. La première dresse le diagnostic du climat et de la ressource en eau : l'évolution passée de la température, des pluies et des débits depuis 1960, puis des projections à des échéances courtes, moyennes et longues selon les scénarios d'émissions du GIEC, le groupe d'experts internationaux sur le climat. L'analyse des débits s'appuie notamment sur deux stations de mesure : les Eydoches à Faramans et le Rival à Brézins.\n\nLa seconde partie identifie les grands enjeux pour la gestion de l'eau face au changement climatique : quantité, qualité et biodiversité, avec les enseignements du comité des usagers. La méthodologie est présentée dans un livret séparé et l'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse. Depuis 1960, la température moyenne du bassin a augmenté de +0,44 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-blv.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "HUGBL4EX",
+   "titre": "Bassin versant : Bourbre",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé des résultats de l'étude prospective sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant de la Bourbre. Le document comprend deux parties : une fiche technique du diagnostic hydroclimatique (évolution passée du climat et de la ressource en eau, puis analyse prospective à court, moyen et long terme selon les scénarios d'émissions du groupe d'experts intergouvernemental sur le climat, le GIEC), puis l'analyse du bassin versant consacrée aux grands enjeux de la gestion de l'eau face au changement climatique : présentation du territoire, enjeux de quantité, de qualité et de biodiversité, enseignements du comité des usagers. La méthodologie est présentée dans un livret séparé ; l'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse.\n\nL'analyse des débits s'appuie notamment sur les stations de la Bourbre à Cessieu et de l'Hien à Saint-Victor-de-Cessieu. Premier constat : depuis 1960, la température moyenne du bassin a augmenté de +0,46 °C par décennie, et le besoin en eau des plantes de +32 mm par décennie. À moyen terme, le débit d'étiage de référence — le plus faible débit mensuel, qui revient en moyenne une année sur cinq — pourrait baisser de -35 % en médiane, et la période de sol sec s'allonger d'environ 1 mois.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-bourbre.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "9L7JFN37",
+   "titre": "Bassin versant : Drac-aval",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant du Drac aval, le territoire dont toutes les eaux rejoignent ce cours d'eau. Le document est constitué de deux parties. La première dresse le diagnostic du climat et de la ressource en eau : l'évolution passée de la température, des pluies et des débits depuis 1960, puis des projections à des échéances courtes, moyennes et longues selon les scénarios d'émissions du GIEC, le groupe d'experts internationaux sur le climat.\n\nLa seconde partie identifie les grands enjeux pour la gestion de l'eau face au changement climatique : quantité, qualité et biodiversité, avec les enseignements du comité des usagers. La méthodologie est présentée dans un livret séparé et l'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse. Constat de départ : depuis 1960, la température moyenne du bassin a augmenté de +0,33 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-drac-aval.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "2P7NLKVV",
+   "titre": "Bassin versant : Grésivaudan",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé des résultats de l'étude prospective sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant du Grésivaudan, l'un des 11 bassins versants étudiés dans le département. Le document se compose de deux parties. La première dresse le diagnostic du climat et de la ressource en eau (mission 1) : l'évolution passée depuis 1960, puis des projections à court, moyen et long terme selon deux scénarios de changement climatique. La seconde analyse le bassin versant (mission 4) : présentation du territoire, enjeux de quantité, de qualité et de biodiversité pour la gestion de l'eau face au changement climatique, enseignements du comité des usagers.\n\nL'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse ; la méthodologie fait l'objet d'un livret séparé. Les analyses des débits s'appuient notamment sur les stations de l'Isère à Barraux et du Bréda à Allevard. Un constat ressort : depuis 1960, la température moyenne du bassin a augmenté de +0,33 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-gresivaudan.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "UXV7IR6J",
+   "titre": "Bassin versant : Guiers-Aiguebelette",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé de l'étude « ressource en eau et changement climatique en Isère », volet consacré au bassin versant Guiers-Aiguebelette (le territoire dont toutes les eaux rejoignent le Guiers ou le lac d'Aiguebelette). Il se compose de deux parties. La première dresse un diagnostic du climat et de l'eau : comment température, pluies et débits ont déjà évolué, puis ce qui est projeté à court, moyen et long terme selon les scénarios d'émissions du GIEC, le groupe d'experts internationaux sur le climat. La deuxième identifie les grands enjeux pour gérer l'eau face au changement climatique : quantité disponible, qualité, biodiversité, avec les enseignements du comité des usagers.\n\nLa méthode est décrite dans un livret séparé ; l'étude est financée à hauteur de 50 % par l'agence de l'eau Rhône Méditerranée Corse. Les débits sont analysés notamment à la station du Guiers Vif aux Échelles. Constat clé : depuis 1960, la température moyenne du bassin a augmenté de +0,38 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-guiers-aiguebelette.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-11"
+  },
+  {
+   "cle": "LBC57G5Z",
+   "titre": "Bassin versant : Isle Crémieu Pays des couleurs",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude prospective sur la ressource en eau et le changement climatique menée en Isère, ici pour le bassin versant Isle Crémieu Pays des Couleurs. L'étude est financée à hauteur de 50 % par l'agence de l'eau Rhône Méditerranée Corse ; sa méthodologie est présentée dans un livret séparé. Le document comporte deux parties. La première dresse le diagnostic du climat et de la ressource en eau du bassin : évolution passée depuis 1960, puis projections à court, moyen et long terme selon les scénarios d'émissions du GIEC (le groupe d'experts intergouvernemental sur l'évolution du climat).\n\nÀ l'horizon moyen terme, la température moyenne annuelle pourrait augmenter de +1 à +2,8 °C selon le scénario RCP 4.5, et de +1,6 à +3,4 °C selon le scénario RCP 8.5. Constat déjà mesuré : depuis 1960, la température moyenne du bassin a augmenté de +0,42 °C par décennie. La seconde partie identifie les grands enjeux pour gérer l'eau face au changement climatique : présentation du territoire, enjeux de quantité, de qualité et de biodiversité, avec les enseignements du comité des usagers.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-isle-cremieu-pays-couleurs.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "IX2R5BS4",
+   "titre": "Bassin versant : Isère aval Bas Grésivaudan",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé des résultats de l'étude prospective sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant Isère aval Bas Grésivaudan. Le document comprend deux parties : une fiche technique du diagnostic hydroclimatique (évolution passée du climat et de la ressource en eau, puis analyse prospective à court, moyen et long terme selon les scénarios d'émissions du groupe d'experts intergouvernemental sur le climat, le GIEC), puis l'analyse du bassin versant consacrée aux grands enjeux de la gestion de l'eau face au changement climatique : présentation du territoire, enjeux de quantité, de qualité et de biodiversité, enseignements du comité des usagers. La méthodologie est détaillée dans un livret séparé ; l'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse.\n\nDepuis 1960, la température moyenne du bassin a augmenté de +0,33 °C par décennie, et le besoin en eau des plantes de +27 mm par décennie. À moyen terme (2041-2070 par rapport à la référence 1976-2005), le débit d'étiage de référence de l'Isère à Saint-Gervais pourrait baisser de -20 % en médiane, la période de sol sec s'allonger d'environ 1 mois, tandis que les pluies augmenteraient de novembre à avril.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-isere-aval-bas-gresivaudan.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "SD3NEQZR",
+   "titre": "Bassin versant : Paladru Fure",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude prospective sur la ressource en eau et le changement climatique menée en Isère, ici pour le bassin versant Paladru Fure, un territoire de 102 km² marqué par le lac de Paladru. L'étude est financée à hauteur de 50 % par l'agence de l'eau Rhône Méditerranée Corse ; sa méthodologie est présentée dans un livret séparé. Le document comporte deux parties. La première dresse le diagnostic du climat et de la ressource en eau du bassin : évolution passée depuis 1960, puis projections à court, moyen et long terme selon les scénarios d'émissions du GIEC (le groupe d'experts intergouvernemental sur l'évolution du climat).\n\nConstat déjà mesuré : la température moyenne du bassin a augmenté de +0,42 °C par décennie depuis 1960. À moyen terme, le débit d'étiage — le débit des basses eaux — de la Fure à Charavines pourrait baisser de 21 % en médiane, entre +4 % et -37 % selon les simulations ; les assecs de cours d'eau sont de plus en plus fréquents sur le bassin. La seconde partie identifie les grands enjeux pour gérer l'eau face au changement climatique : présentation du territoire, enjeux de quantité, de qualité et de biodiversité, avec les enseignements du comité des usagers.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-paladru-fure.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "B9AC9R88",
+   "titre": "Bassin versant : Romanche",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude sur la ressource en eau et le changement climatique en Isère, consacré au bassin versant de la Romanche. Le document est constitué de deux parties. La première dresse le diagnostic du climat et de la ressource en eau : l'évolution passée de la température, des pluies et des débits depuis 1960, puis des projections à des échéances courtes, moyennes et longues selon les scénarios d'émissions du GIEC, le groupe d'experts internationaux sur le climat.\n\nL'analyse des débits s'appuie notamment sur deux stations de mesure : la Romanche à Mizoen et le Vénéon à Saint-Christophe-en-Oisans. La seconde partie identifie les grands enjeux pour la gestion de l'eau face au changement climatique : quantité, qualité et biodiversité, avec les enseignements du comité des usagers. La méthodologie est présentée dans un livret séparé et l'étude est financée à 50 % par l'agence de l'eau Rhône Méditerranée Corse.\n\nBassin de haute montagne, la Romanche présente un régime hydrologique largement influencé par les ouvrages hydroélectriques situés en amont. Depuis 1960, la température moyenne du bassin a augmenté de +0,35 °C par décennie.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-romanche.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "M4MH2HSP",
+   "titre": "Bassin versant : Vercors",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Rapport détaillé publié en 2025 dans le cadre de l'étude prospective sur la ressource en eau et le changement climatique menée en Isère, ici pour le bassin versant du Vercors. L'étude est financée à hauteur de 50 % par l'agence de l'eau Rhône Méditerranée Corse ; sa méthodologie est présentée dans un livret séparé. Le document comporte deux parties. La première dresse le diagnostic du climat et de la ressource en eau du bassin : évolution passée depuis 1960, puis projections à court, moyen et long terme selon les scénarios d'émissions du GIEC (le groupe d'experts intergouvernemental sur l'évolution du climat).\n\nL'analyse des débits s'appuie notamment sur les stations de la Bourne à Saint-Just-de-Claix, la Vernaison et la Martinière. Constats marquants : la température moyenne du bassin a déjà augmenté de +0,34 °C par décennie depuis 1960, et à l'horizon moyen terme le stock d'eau sous forme de neige diminue dans toutes les simulations, de l'ordre de -56 % en mars en médiane selon le scénario RCP 4.5. La seconde partie identifie les grands enjeux pour gérer l'eau face au changement climatique : présentation du territoire, enjeux de quantité, de qualité et de biodiversité, avec les enseignements du comité des usagers.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-vercors.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "JAMDRK5E",
+   "titre": "Synthèse — Bassin versant 4 Vallées Bas Dauphiné",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats, pour le bassin versant 4 Vallées Bas Dauphiné, de l'étude menée en 2023-2024 par le Département de l'Isère avec le soutien de l'Agence de l'eau sur l'évolution de la ressource en eau. Les projections sont calculées pour trois horizons selon deux scénarios d'émissions de gaz à effet de serre du groupe d'experts intergouvernemental sur le climat (GIEC) ; la fiche présente l'horizon moyen terme (2041-2071), par rapport à la référence 1976-2005, les deux scénarios donnant des résultats peu différents à 2050. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,46 °C par décennie ; on observe aussi une baisse tendancielle des précipitations sur la période 1960-2023, avec des baisses récurrentes à partir de 2003. À l'horizon 2050, le besoin en eau des plantes (l'évapotranspiration potentielle) augmentera nettement en saison agricole (mars à octobre) et les sols seront plus secs : jusqu'à 28 jours de sol sec en plus par an.\n\nLes pluies seront plus contrastées : baisse des cumuls de juillet à septembre (-13 mm en juillet en médiane), hausse de novembre à avril (+23 mm en janvier en médiane) ; sur la saison agricole, -18 mm en médiane, avec de fortes incertitudes. Pour les débits naturels (stations la Véga et la Gère à Pont-Évêque), les projections ne convergent pas : étiage de référence entre -21 % et +24 %, crue décennale entre +91 % et -17 %. Les enjeux de gestion de l'eau du bassin, en quantité comme en qualité, ont été discutés en atelier avec le comité des usagers (COUS, 70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-4vallees-bas-dauphine.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "UBKHPW9G",
+   "titre": "Synthèse — Bassin versant Bièvre Liers Valloire",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude prospective sur l'eau et le changement climatique, pour le bassin versant Bièvre Liers Valloire. Le Département de l'Isère l'a réalisée en 2023-2024 avec le soutien de l'Agence de l'eau. Les projections couvrent trois horizons selon deux scénarios d'émissions du GIEC (le groupe d'experts intergouvernemental sur l'évolution du climat) ; peu différentes à 2050, elles sont présentées ici à l'horizon moyen terme (2041-2071) par rapport à la référence 1976-2005.\n\nDepuis 1960, la température moyenne du bassin a déjà augmenté de +0,44 °C par décennie. À l'horizon 2050, le besoin en eau des plantes augmentera surtout de mars à octobre, avec jusqu'à 30 jours de sol sec en plus par an. Les pluies annuelles resteront globalement constantes mais plus contrastées : baisse de juillet à septembre (-12 mm en juillet en médiane), hausse de novembre à avril (+23 mm en janvier) ; sur la saison agricole, forte incertitude (-29 mm en médiane, entre -154 mm et +107 mm).\n\nPour les débits, pas de convergence : étiage (basses eaux) entre -42 % et +16 %, crue décennale entre -22 % et +82 %. La fiche identifie les enjeux de gestion de l'eau du bassin, discutés avec le comité des usagers (70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-blv.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "SE8V5864",
+   "titre": "Synthèse — Bassin versant Bourbre",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude prospective sur l'eau et le changement climatique, pour le bassin versant de la Bourbre. Le Département de l'Isère a réalisé cette étude en 2023-2024 avec le soutien de l'Agence de l'eau. Les projections couvrent trois horizons selon deux scénarios d'émissions de gaz à effet de serre du GIEC (le groupe d'experts intergouvernemental sur l'évolution du climat), avec ou sans politique mondiale de diminution ; peu différentes à 2050, elles sont présentées ici à l'horizon moyen terme (2041-2071) par rapport à la référence 1976-2005.\n\nDepuis 1960, la température moyenne du bassin a déjà augmenté de +0,46 °C par décennie. À l'horizon 2050, le besoin en eau des plantes augmentera surtout de mars à octobre, et les sols seront plus secs : jusqu'à 32 jours de sol sec en plus par an. Les précipitations annuelles resteront globalement les mêmes mais plus contrastées selon les saisons : +22 mm en janvier, -15 mm en juillet en médiane.\n\nPour les débits, pas de convergence : étiage (basses eaux) entre -38 % et +18 %, crue décennale entre -19 % et +86 %. La fiche identifie six enjeux de gestion (connaissances sur les eaux, partage de la ressource, capacité de dilution, zones humides, milieux aquatiques), discutés avec le comité des usagers (70 structures).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-bourbre.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "CIQLTYAV",
+   "titre": "Synthèse — Bassin versant Drac-aval",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude sur l'eau et le changement climatique, pour le bassin versant du Drac aval. Le Département de l'Isère a réalisé cette étude en 2023-2024 avec le soutien de l'Agence de l'eau ; les projections sont établies à trois échéances selon deux scénarios d'émissions de gaz à effet de serre du GIEC, le groupe d'experts internationaux sur le climat. La fiche présente l'horizon moyen terme (2041-2071), comparé à la période de référence 1976-2005. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,33 °C par décennie ; à l'horizon 2050, le besoin en eau des plantes augmentera sensiblement et les sols seront plus secs, avec jusqu'à 23 jours de sol sec en plus par an.\n\nLes pluies annuelles resteront globalement constantes mais plus contrastées selon les saisons : davantage en hiver (+25 mm en janvier en médiane), moins en été (-17 mm en juillet). Les débits d'étiage, les plus bas de l'année, devraient baisser (entre -47 % et -9 %) ; les crues décennales, celles qui surviennent en moyenne tous les dix ans, augmenteraient avec une forte incertitude (entre -6 % et +41 %). Les enjeux de gestion de l'eau du bassin ont été discutés avec le comité des usagers, qui regroupe 70 structures représentant la diversité des usages de l'eau.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-drac-aval.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-13"
+  },
+  {
+   "cle": "GKDIX5RU",
+   "titre": "Synthèse — Bassin versant Grésivaudan",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats, pour le bassin versant du Grésivaudan, de l'étude menée en 2023-2024 par le Département de l'Isère avec le soutien de l'Agence de l'eau sur l'évolution de la ressource en eau. Les projections sont calculées pour trois horizons selon deux scénarios d'émissions de gaz à effet de serre du groupe d'experts intergouvernemental sur le climat (GIEC) ; la fiche présente l'horizon moyen terme (2041-2071), par rapport à la référence 1976-2005, les deux scénarios donnant des résultats peu différents à 2050. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,33 °C par décennie. À l'horizon 2050, le besoin en eau des plantes (l'évapotranspiration potentielle) augmentera nettement en saison agricole (mars à octobre) et les sols seront plus secs : jusqu'à 28 jours de sol sec en plus par an.\n\nLes pluies annuelles resteront globalement constantes mais plus contrastées : baisse des cumuls de juin à octobre (-19 mm en juillet en médiane), hausse de novembre à mai (+40 mm en janvier en médiane). Pour les débits naturels, les modèles convergent vers une baisse de l'étiage de référence (les résultats varient entre -39 % et +7 %), tandis que la crue décennale tend à la hausse mais avec une forte incertitude (entre -12 % et +50 %). Les enjeux de gestion de l'eau du bassin, en quantité comme en qualité, ont été discutés en atelier avec le comité des usagers (COUS, 70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-gresivaudan.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "Z5NYUEDA",
+   "titre": "Synthèse — Bassin versant Guiers-Aiguebelette",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude prospective sur l'eau et le changement climatique, pour le bassin versant Guiers-Aiguebelette. Le Département a réalisé en 2023-2024, avec le soutien de l'Agence de l'eau, une étude sur l'évolution de la ressource en eau. Les projections sont établies à trois horizons selon deux scénarios d'émissions de gaz à effet de serre du GIEC, le groupe d'experts internationaux sur le climat ; la fiche présente l'horizon moyen terme (2041-2071) par rapport à la référence 1976-2005.\n\nDepuis 1960, la température moyenne du bassin a déjà augmenté de +0,38 °C par décennie. À l'horizon 2050, le besoin en eau des plantes augmentera en saison agricole, de mars à octobre, et les sols seront plus secs : jusqu'à 29 jours de sol sec supplémentaires par an. Les pluies resteront constantes mais plus contrastées : baisse de juillet à août (-19 mm en médiane), hausse de novembre à mai (+38 mm en janvier en médiane).\n\nCôté débits — simulations sur le Guiers Vif à Saint-Christophe-sur-Guiers —, les projections ne convergent pas : débit d'étiage entre -66 % et +7 %, débit de crue décennale entre -9 % et +47 %. La fiche identifie les enjeux de gestion de l'eau (quantité et qualité), recueillis avec le comité des usagers, qui réunit 70 structures représentant les usages de l'eau.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-guiers-aiguebelette.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "I44ZY93U",
+   "titre": "Synthèse — Bassin versant Isle Crémieu Pays des couleurs",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats, pour le bassin versant Isle Crémieu Pays des Couleurs, de l'étude menée en 2023-2024 par le Département de l'Isère avec le soutien de l'Agence de l'eau sur l'évolution de la ressource en eau. Les projections sont calculées pour trois horizons selon deux scénarios d'émissions de gaz à effet de serre du groupe d'experts intergouvernemental sur le climat (GIEC) ; la fiche présente l'horizon moyen terme (2041-2071), par rapport à la référence 1976-2005, les deux scénarios donnant des résultats peu différents à 2050. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,42 °C par décennie. À l'horizon 2050, le besoin en eau des plantes (l'évapotranspiration potentielle) augmentera nettement en saison agricole (mars à octobre) et les sols seront plus secs : jusqu'à 32 jours de sol sec en plus par an.\n\nLes pluies annuelles resteront globalement constantes mais plus contrastées : baisse des cumuls de juillet à septembre (-15 mm en juillet en médiane), hausse de novembre à avril (+25 mm en janvier en médiane). Pour les débits naturels, les projections ne convergent pas : étiage de référence entre -47 % et +40 %, crue décennale entre +58 % et -16 %. Les enjeux de gestion de l'eau du bassin, en quantité comme en qualité, ont été discutés en atelier avec le comité des usagers (COUS, 70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-isle-cremieu-pays-des-couleurs.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "5IXQMFN6",
+   "titre": "Synthèse — Bassin versant Isère aval Bas Grésivaudan",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude prospective sur l'eau et le changement climatique, pour le bassin versant Isère aval – Bas Grésivaudan. Le Département a réalisé en 2023-2024, avec le soutien de l'Agence de l'eau, une étude sur l'évolution de la ressource en eau. Le volet prospectif est produit à trois horizons selon deux scénarios d'émissions de gaz à effet de serre (GES) du GIEC (groupe d'experts intergouvernemental sur l'évolution du climat) ; la fiche présente l'horizon moyen terme (2041-2071) par rapport à la référence 1976-2005, les différences entre scénarios étant peu significatives à 2050.\n\nDepuis 1960, la température moyenne du bassin a déjà augmenté de +0,33 °C par décennie. À l'horizon 2050, le besoin en eau des plantes augmentera sensiblement en saison agricole (mars à octobre) et les sols seront plus secs, avec jusqu'à 34 jours de sol sec supplémentaires par an. Les projections ne convergent pas sur le sens d'évolution des précipitations de saison agricole (-29 mm en médiane) ; les écarts saisonniers seront plus contrastés : +27 mm en janvier, -18 mm en juillet en médiane.\n\nLes modèles convergent globalement vers une baisse des débits d'étiage — les débits les plus faibles de l'année — entre -2 % et -41 % ; pour les débits de crue décennale, les projections ne convergent pas (entre -11 % et +45 %). La fiche identifie les enjeux de gestion de l'eau du bassin (quantité, qualité, biodiversité), dont le degré de consensus a été recueilli en atelier avec le comité des usagers (COUS, 70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-isere-aval-bas-gresivaudan.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "XCGFVBSV",
+   "titre": "Synthèse — Bassin versant Paladru Fure",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude prospective sur l'eau et le changement climatique, pour le bassin versant Paladru Fure. Le Département a réalisé en 2023-2024, avec le soutien de l'Agence de l'eau, une étude sur l'évolution de la ressource en eau. Les projections sont établies à trois horizons selon deux scénarios d'émissions de gaz à effet de serre du GIEC, le groupe d'experts internationaux sur le climat ; la fiche présente l'horizon moyen terme (2041-2071) par rapport à la référence 1976-2005.\n\nDepuis 1960, la température moyenne du bassin a déjà augmenté de +0,42 °C par décennie. À l'horizon 2050, le besoin en eau des plantes augmentera en saison agricole, de mars à octobre, et les sols seront plus secs : jusqu'à 36 jours de sol sec supplémentaires par an. Les pluies resteront constantes mais plus contrastées : hausse de novembre à avril (+25 mm en janvier en médiane), baisse de juillet à octobre (-16 mm en juillet en médiane).\n\nCôté débits, les projections ne convergent pas : débit d'étiage entre -37 % et +4 %, débit de crue décennale entre -15 % et +79 %. La fiche identifie les enjeux de gestion de l'eau (quantité et qualité), recueillis avec le comité des usagers, qui réunit 70 structures représentant la diversité des usages de l'eau.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-paladru-fure.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "DGFPTWH8",
+   "titre": "Synthèse — Bassin versant Romanche",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats clés de l'étude sur l'eau et le changement climatique, pour le bassin versant de la Romanche. Le Département de l'Isère l'a réalisée en 2023-2024 avec le soutien de l'Agence de l'eau ; les projections sont établies à trois échéances selon deux scénarios d'émissions de gaz à effet de serre du GIEC, le groupe d'experts du climat. La fiche présente l'horizon moyen terme (2041-2071), comparé à la période de référence 1976-2005. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,35 °C par décennie ; à l'horizon 2050, le besoin en eau des plantes augmentera sensiblement et les sols seront plus secs, avec jusqu'à 31 jours de sol sec en plus par an.\n\nBassin de montagne : le stock d'eau sous forme de neige diminuera (-52 % en avril), les précipitations tomberont davantage en pluie qu'en neige, la fonte interviendra plus tôt et les cumuls de pluie baisseront de juillet à septembre (-15 mm en médiane). L'étiage, la période des débits les plus bas, qui survenait en février (1982-2021), se décalerait vers la fin de l'été et le début de l'automne ; pour les crues décennales, les projections ne convergent pas (entre +26 % et -24 %). Les enjeux de gestion du bassin ont été discutés avec le comité des usagers (70 structures).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-romanche.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-14"
+  },
+  {
+   "cle": "KBU8LJ27",
+   "titre": "Synthèse — Bassin versant Vercors",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Département de l'Isère",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Fiche de synthèse des résultats, pour le bassin versant du Vercors, de l'étude menée en 2023-2024 par le Département de l'Isère avec le soutien de l'Agence de l'eau sur l'évolution de la ressource en eau. Les projections sont calculées pour trois horizons selon deux scénarios d'émissions de gaz à effet de serre du groupe d'experts intergouvernemental sur le climat (GIEC) ; la fiche présente l'horizon moyen terme (2041-2071), par rapport à la référence 1976-2005, les deux scénarios donnant des résultats peu différents à 2050. Depuis 1960, la température moyenne du bassin a déjà augmenté de +0,34 °C par décennie.\n\nÀ l'horizon 2050, le besoin en eau des plantes (l'évapotranspiration potentielle) augmentera nettement en saison agricole (mars à octobre) et les sols seront plus secs : jusqu'à 32 jours de sol sec en plus par an. Le stock d'eau sous forme de neige diminuera fortement (-66 % en février), les précipitations en montagne tombant davantage sous forme de pluie. Les pluies seront plus contrastées : baisse des cumuls de juillet à octobre (-16 mm en juillet en médiane), hausse de novembre à avril (+8 mm en avril en médiane) et en juin.\n\nPour les débits naturels (station du Meaudret à Meaudre), les projections divergent : l'étiage de référence, déjà en baisse depuis 1974, pourrait fortement baisser (entre -63 % et +8 %) ; la crue décennale est très incertaine (entre -38 % et +88 %). Les enjeux de gestion de l'eau du bassin, en quantité comme en qualité, ont été discutés en atelier avec le comité des usagers (COUS, 70 structures représentant la diversité des usages de l'eau).",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese-vercors.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle des bassins versants",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle des bassins versants"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-des-bassins-versants"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-13"
+  },
+  {
+   "cle": "JF4GCW57",
+   "titre": "Rapport détaillé - Périmètre de l'étude",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Magali Troin Hydroclimat, Julie Fabre AMO, Caroline Marchal MOU CD38",
+   "date": "Mars 2025",
+   "annee": 2025,
+   "resume": "Rapport détaillé des résultats de l'étude prospective sur la ressource en eau et le changement climatique en Isère, à l'échelle du périmètre de l'étude (le département). Il réunit deux volets : la fiche technique du diagnostic hydroclimatique — évolution passée du climat et de la ressource en eau, puis projections futures selon les scénarios d'émissions du groupe d'experts intergouvernemental sur le climat (GIEC) — et le rapport d'analyse des grands enjeux de gestion de l'eau face au changement climatique, avec leur degré de consensus. L'étude s'inscrit dans la politique de transition écologique du Département (axe 4.1 d'« Isère durable », septembre 2024), face aux évolutions de la ressource : sécheresses, baisse des débits des cours d'eau et des nappes.\n\nSes objectifs : partager les grands enjeux de la gestion de l'eau face au changement climatique, objectiver la vulnérabilité des territoires et des usages, et diffuser ces informations pour susciter le passage à l'action. Le Département s'y positionne en facilitateur de la connaissance, pour appuyer les structures gemapiennes (celles qui gèrent les rivières et préviennent les inondations), les collectivités en charge du petit cycle de l'eau (l'eau potable et sa gestion) et les usagers économiques. Les résultats sont déclinés pour chacun des bassins versants de l'étude.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/rapport-detaille-perimetre-etude.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle du périmètre de l'étude",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle du périmètre de l'étude"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude"
+   ],
+   "tags": [],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "GC8TYS59",
+   "titre": "Synthèse de l'étude",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "2025-05",
+   "annee": 2025,
+   "resume": "Synthèse départementale de l'étude menée en 2023-2024 par le Département de l'Isère, avec le soutien de l'Agence de l'eau, pour objectiver les enjeux de la gestion de l'eau face au changement climatique ; la méthode a été validée par un comité scientifique indépendant. Les grands enjeux sont présentés à partir des forces et des sensibilités des 11 bassins isérois. Depuis 1981, les débits évoluent de façon hétérogène : baisse des débits printaniers des cours d'eau de plaine et de moyenne montagne ; en montagne, fonte des neiges moins intense et étiage (la période des plus basses eaux) qui se prolonge jusqu'au début de l'automne. À l'horizon moyen terme (2041-2070, par rapport à la référence 1976-2005), le débit d'étiage de référence baisse de -20 à -35 % pour la majorité des cours d'eau, sauf la Romanche où l'étiage hivernal augmente, la neige devenant pluie ; les baisses les plus fortes concernent Guiers-Aiguebelette (-40 à -50 %) et le Breda.\n\nLes crues décennales, la crue majeure attendue une fois tous les 10 ans, augmentent légèrement de +5 à +15 %, sauf sur le Drac et la Romanche. Les projections s'accordent sur une hausse de la pluie efficace en hiver et au printemps, celle qui peut s'infiltrer vers les nappes, sans présager de l'évolution des eaux souterraines. Les enjeux identifiés — évolution des objectifs d'étiage, conciliation des usages, sécurisation de l'existant, partage de la ressource, connaissances — font globalement consensus auprès des acteurs du territoire.",
+   "lien": "https://www.isere.fr/sites/default/files/2025-05/synthese_perimetre-etude.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Département de l'Isère › Résultats à l'échelle du périmètre de l'étude",
+   "dossier_id": "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Département de l'Isère",
+    "Résultats à l'échelle du périmètre de l'étude"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude",
+    "etudes-rapports-departement-de-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-departement-de-l-isere-resultats-a-l-echelle-du-perimetre-de-l-etude"
+   ],
+   "tags": [],
+   "date_ajout": "2026-09-10"
+  },
+  {
+   "cle": "IE3XRK6U",
+   "titre": "Expo Après l'or blanc, l'or bleu - Master DESIGN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Charlotte Perriand",
+   "date": "2025",
+   "annee": 2025,
+   "resume": "Dossier de l'exposition « #2 Après l'or blanc, l'or bleu. Les berges de l'Isère », produite par les étudiantes et étudiants du master Design, Résilience, Habiter de l'ENSAG, l'école nationale supérieure d'architecture de Grenoble, dans le cadre de leur atelier de design. Le point de départ est la démarche de la créatrice Charlotte Perriand : concevoir des objets et des espaces en dialogue étroit avec leurs contextes naturels, sociaux et culturels, en mêlant modernité et traditions locales, flexibilité et sobriété.\n\nSuivant cette pensée, les étudiants imaginent des projets de design adaptés aux contextes locaux, respectueux des ressources et porteurs d'une nouvelle relation entre humains et nature. La montagne a inspiré Charlotte Perriand toute sa carrière, mais la neige, « l'or blanc », se fait rare avec le changement climatique et le réchauffement global. Leurs projets s'ancrent donc au pied de la montagne, là où « l'or bleu », l'eau, sculpte les vallées : la vallée de l'Isère, du Versoud à St Egrève en passant par Grenoble, soit environ 27 km de berges, témoins des activités humaines et de leurs interactions avec les milieux naturels.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/sztxJR6i4X3rwZG",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › ENSAG",
+   "dossier_id": "etudes-rapports-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ensag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ensag",
+    "travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "76C89JAX",
+   "titre": "L'Isère, de rivière pratiquée à rivière société.",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Fatima Lydia Gacem",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Mémoire de fin d'étude (2022-2023) de Fatima Lydia Gacem, « Pour un parlement de la rivière Isère », qui porte sur l'Isère comme rivière pratiquée et société. La démarche vise à personnifier la rivière Isère en lui attribuant une personnalité juridique — un statut permettant à la rivière d'être représentée, et à ses droits et intérêts d'être discutés, débattus, reconnus et défendus auprès de différents acteurs et institutions. L'autrice situe cette initiative dans le sillage d'autres démarches françaises (appel du Rhône, auditions du parlement de Loire) et des exemples internationaux, notamment les tribus maories du fleuve Whanganui en Nouvelle-Zélande, dont les gardiens représentent le fleuve auprès des institutions.\n\nFace à l'absence, dans les visions occidentales, de relations particulières avec la rivière, le mémoire explore les relations entre humains et rivière ancrées dans le territoire isérois : qu'est-ce qu'un parlement, pourquoi créer un parlement de la rivière Isère, ce qu'est une personnalité juridique, et une lecture de la rivière par le corps, l'âme et l'esprit. L'exploration porte sur les pratiques quotidiennes de la rivière comme forme visible des relations entre espèces, jusqu'aux expérimentations d'une « rivière sublime ».",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/cngaHLAXprqWG25",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › ENSAG",
+   "dossier_id": "etudes-rapports-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ensag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ensag",
+    "travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "A6IZETNE",
+   "titre": "La rivière sublime",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "TRACY HAMZO",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "PROJET PERSONNEL DE FIN D’ÉTUDE 2022-2023\nMASTER DESIGN - PARCOURS DESIGN, RÉSILIENCE, HABITER\nCourte contribution qui réfléchit à la façon de représenter la rivière Isère au sein du Parlement de la rivière Isère. Pour que ce parlement en soit vraiment un, l'auteur juge primordial de donner à la rivière une forme de représentativité.\n\nSon hypothèse construit cette représentation autour du corps, de l'âme et de l'esprit : le « corps » renvoie aux caractéristiques du biotope de l'Isère, le milieu naturel où vit la rivière ; l'« âme », aux relations interspécifiques de la rivière, c'est-à-dire aux relations entre les espèces qui la peuplent. Reste l'« esprit » : en Isère, les relations d'esprit entre l'homme et les entités naturelles, comme le chamanisme, n'existent pas ; l'auteur conclut qu'il est donc difficile d'interpréter ce paramètre dans l'ensemble représentatif de la rivière.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/49gHCtpZ89q9Wai",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › ENSAG",
+   "dossier_id": "etudes-rapports-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ensag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ensag",
+    "travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "2ALBHW2Z",
+   "titre": "Rencontrer le vivant",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "AURÉLIE PIEDERRIERE",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Mémoire et projet de fin d'étude (2022-2023) d'Aurélie Piederriere, réalisé dans le cadre du master Design Résilience Habiter de l'École nationale supérieure d'architecture de Grenoble (ENSAG // UGA), avec le soutien de France Nature Environnement, sur le parlement de la rivière Isère, « à l'épreuve du sac à dos sociétal ». L'idée directrice : la rationalisation et l'optimisation du temps, de l'espace et des ressources que nous connaissons aujourd'hui sont le fruit d'une longue construction de croyances, un « sac à dos sociétal » que chaque société porte. Le mémoire retrace comment l'Occident a constitué le sien : peuples animistes, révolution agricole, Grèce antique et ses dieux à forme humaine, monothéismes, puis technosphère et techno-fiction de la révolution industrielle à nos jours.\n\nIl confronte ce bagage à d'autres sacs à dos sociétaux constitutifs d'autres mondes : le dao des philosophies de l'Asie de l'Est, le buen vivir des philosophies des Suds. La dernière partie explore comment influencer ce bagage pour changer de monde : la politique et l'évolution de la structure de la rivière Isère, les enjeux politiques et médiatiques, et la mise en scène médiatique comme condition de la rencontre avec les vivants — jusqu'au « parle-vivant ».",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/kniRebBxmcsXP2G",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › ENSAG",
+   "dossier_id": "etudes-rapports-ensag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "ENSAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ensag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ensag",
+    "travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "IXSRMV28",
+   "titre": "Carte de navigation Gren-Val",
+   "type": "map",
+   "type_label": "Carte",
+   "type_slug": "carte",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Carte de navigation illustrée sur l'Isère, entre Grenoble et Valence. Le lit de la rivière y est dessiné et présenté tel qu'il était au début du XIXe siècle ; les scènes de navigation représentées sont, elles, d'époques variables. Ce document cartographique (une planche) complète le recueil « La Navigation sur l'Isère », un ensemble de textes commentés par Marcel Macaire.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/x7qWfabLdzZtN6r",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Marcel Macaire",
+   "dossier_id": "etudes-rapports-marcel-macaire",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Marcel Macaire"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-marcel-macaire",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-marcel-macaire"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "XP582MUZ",
+   "titre": "La Navigation sur l'Isère — couverture du recueil",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Marcel Macaire",
+   "date": "2003",
+   "annee": 2003,
+   "resume": "Couverture du recueil « La Navigation sur l'Isère » (2003), recueil de textes commentés par Marcel Macaire. Cette unique page reproduit le titre du recueil, son illustration, et une citation de Frédéric Mistral (Poème du Rhône, traduit par J.\n\nLafitte) sur ce qui subsiste d'une navigation aujourd'hui disparue : « Tout cela aujourd'hui est mort, muet et vaste, et de ce mouvement, hélas tout ce qui reste, c'est la trace rongée, c'est le sillon que le câble a creusé contre les pierres. Oui un frottis, c'est tout ce qui subsiste d'une navigation qui eut pour cri Empire ! » La sélection de textes complète est référencée séparément dans la bibliothèque.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/dGbSbNa6Q72MdFc",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Marcel Macaire",
+   "dossier_id": "etudes-rapports-marcel-macaire",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Marcel Macaire"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-marcel-macaire",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-marcel-macaire"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "2QDGJ2UP",
+   "titre": "La Navigation sur l'Isère — Sélection de textes avec commentaires",
+   "type": "book",
+   "type_label": "Livre",
+   "type_slug": "livre",
+   "auteurs": "Marcel Macaire",
+   "date": "2003-11",
+   "annee": 2003,
+   "resume": "Recueil de textes avec commentaires sur la navigation sur l'Isère, réunis par Marcel Macaire (novembre 2003). \nNe disposant d'aucun ouvrage complet sur le sujet, l'auteur a regroupé des écrits trouvés dans les livres, revues, journaux et dossiers d'archives, en incluant pour certains aspects des cours d'eau comparables comme le Rhône. L'introduction rappelle le contraste entre la vie qui animait la rivière au siècle dernier et l'Isère endiguée, abandonnée, polluée, « pratiquement morte » des années 70. Le mémoire de l'ingénieur Gaduel (1842) fournit des repères précieux : la navigation cessait quand il y avait à Grenoble moins de 40 cm d'eau au-dessus de l'étiage — le niveau d'eau le plus bas de la rivière — et était suspendue quand le niveau était à 2 mètres au-dessus.\n\nLes gravures montrent la remonte des convois : vingt paires de bœufs halant par une corde de plus de 350 m un train de 8 ou 9 bateaux. Bouchayer décrit l'Isère comme la véritable voie provinciale pénétrant au cœur des Alpes : minerai de fer transporté par des bêtes au port de Goncelin puis par l'Isère et le Rhône jusqu'à Avignon, fonte des hauts fourneaux d'Allevard et de St Vincent de Mercuze descendue vers Rives et St Gervais, canons de marine coulés à St Gervais partant vers la mer, convois de sel remontant vers Grenoble et Montmélian, trains de bois glissant au fil de l'eau. Une pétition des maires de St-Quentin, Veurey, Noyarey et St Gervais (20 décembre 1832) décrit l'Isère comme une des rivières navigables de France les plus parsemées d'écueils.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/4TFsxap5rwBN37Q",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Marcel Macaire",
+   "dossier_id": "etudes-rapports-marcel-macaire",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Marcel Macaire"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-marcel-macaire",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-marcel-macaire"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "43RMCG28",
+   "titre": "Une gestion globale pour l'Isère — état cible d'Albertville à Valence",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Marcel Macaire",
+   "date": "2018-02",
+   "annee": 2018,
+   "resume": "Propositions de la FRAPNA (fédération Rhône-Alpes de protection de la nature), rédigées par Marcel Macaire en février 2018, pour une gestion globale de la rivière Isère, d'Albertville à Valence. La première partie retrace son histoire : un lit en tresse — un cours d'eau qui se divise en plusieurs bras — endigué au XVIIIe siècle, un endiguement trop local au XIXe, la fin de la navigation au XXe ; le plan Durance et le plan Rhône n'ont pas d'équivalent pour l'Isère. Constat : une gestion actuelle locale et sectorielle sans cohérence — trois départements, une gestion des crues départementalisée, EDF contrôlant presque totalement l'Isère aval, des collectivités peu impliquées. L'état et le fonctionnement écologiques sont dégradés : 5 barrages au fil de l'eau sans passes à poissons sur la basse Isère, dérivations Isère-Arc et Arc-Isère alimentant les centrales de Randens et du Cheylas, variations de débit et de température.\n\nLe barrage de St Egrève, par ses chasses annuelles, injecte en 2 ou 3 jours un à trois millions de tonnes de sédiments fins ; en 2008, plus de 4 millions de tonnes en une semaine, contre les 9 millions de tonnes amenées à la mer par le Rhône pendant toute l'année 2008. La FRAPNA s'oppose à tout nouveau barrage en aval de l'Echaillon (le projet Isère moyenne aval de 1981 prévoyait 3 barrages ; seul St Egrève fut réalisé) pour préserver le réservoir biologique Echaillon–pont de St Gervais, où le blageon, espèce protégée, est le poisson le plus abondant. Elle propose un état cible pour 2027 : un SAGE (schéma d'aménagement et de gestion des eaux) et un EPTB (établissement public territorial de bassin) à l'échelle du bassin, un contrat de rivière entre Grenoble et St Gervais, des reculs de digues et l'équipement des barrages et seuils en passes.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/k4xfp2HDJbXQwWe",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Marcel Macaire",
+   "dossier_id": "etudes-rapports-marcel-macaire",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Marcel Macaire"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-marcel-macaire",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-marcel-macaire"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "3SURTBU9",
+   "titre": "De la sécheresse à la pénurie : Une histoire de l’alimentation en eau de l’agglomération grenobloise (1880-2026)",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Antoine Brochet",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "E8K9XXRD",
+   "titre": "Etude des évènements de sécheresse et de leurs conséquences dans le bassin versant du Drac de la fin du XIXe à la fin du XXe siècle par le prisme de la presse quotidienne locale",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Julie Guettaz",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "P9SZWJD8",
+   "titre": "La fin de l’abondance ou le début d’une nouvelle : Grenoble, le Drac et la sécheresse (1962-1964)",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Sébastien Salomon",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "FKAZCA36",
+   "titre": "Les sécheresses du passé sur le Drac et la Romanche (1877-2025) : analyse hydroclimatique",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Juliette Blanchet",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "SMYV2GX8",
+   "titre": "Manquer d'eau potable à Grenoble ? Une géohistoire des sécheresses pour éclairer le risque futur (XIX-XXIe siècles)",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Antoine Brochet, Julie Guerraz",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "6BA975T8",
+   "titre": "Sécheresses historiques : Panel de sources",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "Alexis Metzger",
+   "date": "27 novembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › MEPAG",
+   "dossier_id": "etudes-rapports-mepag",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "MEPAG"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-mepag",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-mepag"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-14"
+  },
+  {
+   "cle": "3I3QBGR2",
+   "titre": "CCAP - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "F9EZNJDS",
+   "titre": "CCTP - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "Q4SPHICF",
+   "titre": "DPGF - Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "ND84A59H",
+   "titre": "Annexe 1 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "WHWB7VXC",
+   "titre": "Annexe 2 : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Documents et études fournies au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "TRNSJZS4",
+   "titre": "Annexe 3 Données brutes.pdf",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "Annexe 3 - Données brutes fournies au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "2QIMNCZS",
+   "titre": "Annexe 4 Compte-rendus.pdf",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "Compte rendu des acteurs rencontrés fournis au prestataire",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "DRHCYYRM",
+   "titre": "Annexe 5 Dispositions particulières",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "IEQQU4FS",
+   "titre": "Annexes : Etude : ETAT DES LIEUX ET ANALYSE PROSPECTIVE DE LA RESSOURCE EN EAU ET DE SES USAGES – TERRITOIRES DE GRENOBLE ALPES METROPOLE ET DE LA COMMUNAUTE DE COMMUNES LE GRESIVAUDAN",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "",
+   "date": "12 décembre 2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Etudes & Rapports › PTGE › DCE Etude quantitative › Annexes",
+   "dossier_id": "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "PTGE",
+    "DCE Etude quantitative",
+    "Annexes"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes",
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-ptge-dce-etude-quantitative",
+    "etudes-rapports-ptge-dce-etude-quantitative-annexes"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-22"
+  },
+  {
+   "cle": "58W2QA45",
+   "titre": "Fiche annuaire — le Parlement de l'Isère",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Fiche de présentation rédigée pour un annuaire d'initiatives, « Se compter, se raconter… vers une carte des initiatives pour les droits de la nature ». Elle décrit le Parlement de l'Isère comme un espace public de discussion sur l'eau ouvert à tous, adossé à un observatoire de l'eau qui rassemblerait et vulgariserait les données de façon neutre et indépendante, avec une dimension artistique et culturelle autour du « fluvio-sensible ». L'objectif final est de protéger la rivière et le bien commun qu'est l'eau, en reconnaissant des droits aux entités naturelles.\n\nLe document liste les partenaires (FNE Isère, Civipole, le Jardin des Initiatives, l'Assemblée des communs, le Pacte pour le pouvoir de vivre Isère), un lien vers le site de FNE et une vidéo, puis les rendez-vous à venir : ateliers « porteur de paroles » sur l'eau les 14, 15 et 16 mars, « À l'écoute de la rivière » le 23 mars avec projection du film La Rivière, et une première session du Parlement prévue à l'automne.\n\nIl se termine par les contacts de chaque structure et par un lien d'inscription à la lettre d'information.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/tPaboktaAqL8pRe",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "7EHUD8WQ",
+   "titre": "Fiche projet — Parlement de l'Isère (version 8)",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Fiche projet décrivant le Parlement de l'Isère, porté par quatre associations : France Nature Environnement Isère, l'Assemblée des Communs, CIVIPOLE et le Jardin des Initiatives. Le point de départ est l'inquiétude du public sur les usages de l'eau dans la vallée du Grésivaudan et les bassins grenoblois et voironnais : nappes phréatiques polluées, polluants éternels, rejets industriels dans les cours d'eau, sécheresses à venir. Le déficit d'information est jugé criant.\n\nLe projet prévoit un observatoire de l'eau (rassembler et diffuser de façon neutre et indépendante les informations sur les cours d'eau et les nappes), l'animation d'une mobilisation citoyenne, une programmation culturelle pour révéler les attachements à la rivière, un travail de plaidoyer auprès des instances publiques de l'eau et un groupe de réflexion sur les droits de la nature.\n\nLe document détaille cinq « fiches action », chacune avec son contexte, son contenu, sa durée, son financement et ses partenaires. Deux affichent un budget : 21 000 € pour le plaidoyer et la communication, 9 000 € pour la réflexion et l'innovation écologique. Une annexe présente l'architecture du Parlement et les structures porteuses.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/ZEoyHXyXFmmEMp6",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "2KKVXPUA",
+   "titre": "Le Parlement de la rivière Isère — présentation des avancées pour les partenaires",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Document de présentation du projet de Parlement de la rivière Isère à destination des partenaires. Il rappelle d'où vient l'idée : les initiatives qui donnent une personnalité juridique à des fleuves (Parlement de Loire, Appel du Rhône, Tavignanu Vivu) et la volonté de réappropriation démocratique des enjeux de l'eau.\n\nIl décrit les inquiétudes qui motivent le projet : pollution des nappes, polluants éternels (les PFAS, substances qui ne se dégradent pas et présentent des risques pour la santé), rejets industriels dans le Drac et la Romanche, sécheresses à venir. Quatre zones au sud de Grenoble sont citées comme « hot spots », c'est-à-dire des points où la concentration de PFAS atteint un niveau jugé dangereux.\n\nLe Parlement y est présenté comme multidimensionnel : une dimension démocratique et politique (ateliers citoyens, futur groupe de gardiennes et gardiens de l'Isère), une dimension écologique (suivi des pollutions avec des scientifiques, dialogue avec les industriels qui captent l'eau), une dimension artistique et culturelle autour du sensible et du « fluvio-sensible », et une dimension prospective pour imaginer un avenir souhaitable pour la rivière.\n\nLe texte précise que le Parlement ne se substitue pas aux institutions décisionnaires. Il s'appuie sur les collectivités compétentes, sur un réseau d'associations animé par FNE Isère et sur des personnes engagées. Des collaborations sont évoquées avec Sciences Po Grenoble, l'ENSAG, Hydromondes et l'Institut écocitoyen.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/igo3yTBcZeb4GBR",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "JF2KUUQ6",
+   "titre": "Présentation du Parlement de la rivière Isère",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Court texte de présentation du Parlement de la rivière Isère, né des inquiétudes des citoyen·ne·s sur la raréfaction, les pollutions et l'accaparement de l'eau. Son objectif : protéger la rivière et le bien commun qu'est l'eau, par la reconnaissance de droits à la nature et par la réappropriation démocratique des enjeux de l'eau.\n\nLe texte décline quatre dimensions. Politique et citoyenne : créer un espace public de discussion ouvert à tous, qui porte la parole citoyenne auprès des institutions. Scientifique : constituer un observatoire de l'eau neutre et indépendant. Juridique : réfléchir aux droits de la nature et à la personnalité juridique de la rivière. Culturelle et artistique : développer l'attachement à l'eau et de nouveaux imaginaires autour du « fluvio-sensible » (récits, peinture, podcast, balades, spectacles).\n\nIl nomme le collectif porteur (FNE Isère, Civipole, l'Assemblée des communs, le Jardin des Initiatives, le Pacte du Pouvoir de Vivre Isère), rappelle que des étudiant·e·s de Sciences Po Grenoble et de l'ENSAG ont travaillé sur le projet, et précise que la gouvernance reste à déterminer. Le Parlement ne remplace pas les institutions décisionnaires : il veut être une instance de plaidoyer. Une première session à l'automne 2024 doit le lancer.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/rqBQcSMF8QC67s9",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "ZH8TQGU5",
+   "titre": "Recommandations pour un Parlement de la rivière Isère",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Eglantine Maucuit",
+   "date": "",
+   "annee": null,
+   "resume": "Recommandations d'Eglantine Maucuit pour le Parlement de la rivière Isère, tirées de son mémoire sur le projet et des premières semaines de son stage au POLAU (pôle arts et urbanisme), membre du collectif « Vers un parlement de Loire ».\n\nLa méthode proposée va du plus proche au plus lointain. D'abord agir de l'intérieur, entre associations : construire un récit commun (approche juridique, vocabulaire, buts du Parlement), construire un langage commun (mots-clés, images, charte graphique, identité textuelle) et ménager un temps dédié au projet dans la vie des associations grenobloises.\n\nEnsuite convaincre le citoyen et agir avec lui : clarté du message, signalétique, communication, gazette. Puis s'adresser aux institutions en tenant une ligne claire et en entretenant le dialogue, même quand elles déclinent une invitation. Enfin faire « déborder » l'Isère : faire surgir l'attachement citoyen par des récits locaux, des légendes, et par un dispositif de « balade-récit » construit avec les habitants autour de lieux clés (amphithéâtre, pont Saint-Laurent, Fontaine au Lion).",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/MQAZwdgxfQKZd9z",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "I9BQN6DJ",
+   "titre": "Réponse à l'appel à projets « participation citoyenne » de l'Agence de l'eau — Parlement de l'Isère",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "France Nature Environnement Isère",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Dossier de réponse à l'appel à projets « participation citoyenne » de l'Agence de l'eau Rhône Méditerranée Corse, porté par France Nature Environnement Isère avec l'Assemblée des Communs, Civipole et le Jardin des Initiatives.\n\nLe document présente le Parlement de l'Isère, les raisons de le créer et ses objectifs : construire collectivement un projet autour de la rivière en associant les citoyens, préfigurer le Parlement et y associer des gardiens de la rivière, intégrer les dimensions culturelle, scientifique et de débat. Il détaille ensuite les objectifs opérationnels : site Internet, flyer, porteurs de paroles, micro-trottoirs, pièce de théâtre, deux tables rondes, trois formations, cinq balades pédagogiques, deux ramassages de déchets.\n\nLa démarche est organisée en sept étapes : écoute du territoire (porteurs de paroles dans dix lieux de la métropole, enquête sur les usages de l'eau visant 100 à 500 réponses, micro-trottoirs), débats (restitutions publiques avec des élus, tables rondes sur les données de l'eau et les droits de la nature), expérimentation (formations, ramassages, balades, actions artistiques, première séance du Parlement), restitution aux élus, participation au groupe d'échanges de bassin, communication, puis budget et calendrier. Le budget détaille notamment un poste de chargé·e de mission coordinateur à temps plein pour FNE Isère et la participation de chaque structure.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/2g5ZDtfNoqoxwqr",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-11"
+  },
+  {
+   "cle": "ET4J3QSW",
+   "titre": "Un Parlement pour l'Isère",
+   "type": "presentation",
+   "type_label": "Présentation",
+   "type_slug": "presentation",
+   "auteurs": "SciencePo",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Diaporama présenté au Printemps des Pensées 2023, lors d'une discussion « au fil de l'eau » sur la création d'un parlement pour la rivière Isère. Il passe en revue des initiatives comparables : le parlement de Loire, l'appel du Rhône (reconnaître une personnalité juridique du fleuve pour défendre ses droits), les ambassadeurs de l'Aire (10 ambassadeurs citoyens et 25 citoyens réunis à Saint-Julien-en-Genevois) et le fleuve Tavignanu en Corse, dont la déclaration des droits du 29 juillet 2021 reconnaît le droit d'exister, de vivre et de s'écouler, de ne pas être pollué et d'ester en justice. Suivent la carte d'identité de l'Isère (286 km, source dans le parc national de la Vanoise, confluence avec le Rhône, bassin versant de 10 800 km², plus de 350 communes traversées) et le cadre de gestion de l'eau : directive-cadre sur l'eau, SAGE (schémas d'aménagement et de gestion des eaux) et la question d'un futur EPTB pour gérer tout le bassin.\n\nSont aussi présentés les impacts du changement climatique (baisse des pluies, de l'enneigement et du niveau des rivières ; conflits d'usage) et trois scénarios de gouvernance : un organe citoyen dans le futur EPTB, un panel citoyen métropolitain, ou un collectif autonome avec comité juridique « gardien » — sans scénario idéal. Le diaporama conclut sur la réappropriation de l'Isère par les citoyens.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/e4fnrbqrtJQDmz8",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Etudes & Rapports › Un parlement pour l'Isère",
+   "dossier_id": "etudes-rapports-un-parlement-pour-l-isere",
+   "dossier_chemin": [
+    "Etudes & Rapports",
+    "Un parlement pour l'Isère"
+   ],
+   "dossiers_ids": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "etudes-rapports"
+   ],
+   "dossiers_membres": [
+    "etudes-rapports-un-parlement-pour-l-isere",
+    "travaux-academiques"
+   ],
+   "tags": [
+    "google_drive"
+   ],
+   "date_ajout": "2026-08-23"
+  },
+  {
+   "cle": "CKDMSR7X",
+   "titre": "Dessaler l'eau de mer : fausse solution, vraie catastrophe écologique",
+   "type": "newspaperArticle",
+   "type_label": "Article de presse",
+   "type_slug": "article-presse",
+   "auteurs": "Hortense Chauvin",
+   "date": "2023-04-19",
+   "annee": 2023,
+   "resume": "Article de presse sur le dessalement de l'eau de mer, un procédé qui retire le sel de l'eau de mer pour la rendre buvable. Face à la sécheresse, des communes françaises s'y sont récemment mises. Mais l'article met en garde : ce procédé a des répercussions écologiques néfastes, d'où son titre — « fausse solution, vraie catastrophe écologique ».",
+   "lien": "https://reporterre.net/Dessaler-l-eau-de-mer-fausse-solution-vraie-catastrophe-ecologique",
+   "editeur": "",
+   "revue": "Reporterre",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "MR93MNT8",
+   "titre": "Directive 2000/60/CE du Parlement européen et du Conseil du 23 octobre 2000 établissant un cadre pour une politique communautaire dans le domaine de l'eau",
+   "type": "statute",
+   "type_label": "Texte juridique",
+   "type_slug": "texte-juridique",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Texte fondateur adopté le 23 octobre 2000 par l'Union européenne : la directive-cadre sur l'eau (DCE), la grande loi européenne de l'eau. Elle pose d'emblée son principe : « L'eau n'est pas un bien marchand comme les autres mais un patrimoine qu'il faut protéger, défendre et traiter comme tel. » Elle s'appuie sur des travaux antérieurs : un séminaire ministériel sur la politique de l'eau à Francfort en 1988, un séminaire sur les eaux souterraines à La Haye en 1991, la révision de la directive 80/68/CEE sur les substances dangereuses, et un rapport de l'Agence européenne de l'environnement (1995) confirmant la nécessité d'agir. La DCE réorganise toute la politique de l'eau autour des districts hydrographiques — les grands bassins dont toutes les eaux se rejoignent.\n\nDans chaque district : recenser les masses d'eau et étudier leurs impacts, surveiller en continu les eaux de surface et les eaux souterraines (celles stockées sous terre), et rédiger un plan de gestion accompagné de programmes de contrôles. Pour les eaux souterraines, la surveillance mesure notamment l'oxygène, l'acidité (pH), la conductivité, le nitrate et l'ammonium, avec deux objectifs : donner une image fidèle de l'état de chaque district et repérer à temps toute pollution qui s'installe durablement.",
+   "lien": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32000L0060",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "ZNDC7J5S",
+   "titre": "Décrypt'Eau n°1 — Les statuts juridiques de l'eau et des milieux aquatiques",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Les Gardien·ne·s de la Seine",
+   "date": "2024-06",
+   "annee": 2024,
+   "resume": "Fiche Décrypt'Eau n°1 sur les statuts juridiques de l'eau : à qui appartient l'eau en France ? Longtemps, le droit s'est intéressé exclusivement à la quantité d'eau. Trois textes ont marqué la prise en compte de la qualité : la loi de 1964, contre la pollution des cours d'eau ; la loi de 1992 : « l'eau est le patrimoine commun de la nation » ; la directive-cadre sur l'eau (DCE) de 2000, la grande loi européenne de l'eau, pour laquelle l'eau « n'est pas un bien marchand comme les autres ». La fiche classe les eaux en trois régimes : « choses communes » (à personne, usage à tous), « choses appropriées » (à quelqu'un) et « choses sans maître ».\n\nLes eaux courantes sont communes ; les eaux closes (fossé, canal, étang) sont appropriées ou communes selon leur alimentation ; les eaux souterraines, stockées sous le sol, sont appropriées et couvrent près de 60 % des besoins en eau potable du bassin Seine-Normandie ; les eaux pluviales sont sans maître. Glaciers, nuages et océans restent peu définis : une résolution de l'ONU de 1967 voit les océans comme patrimoine commun de l'humanité, repris par la Convention de Montego Bay de 1982. Un tableau récapitulatif clôt la fiche.",
+   "lien": "https://drive.google.com/file/d/1eiKD4QGltQs78dbFjIoMUY3k-LcOPAW9/view",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "ARR9F3JA",
+   "titre": "Décrypt'Eau n°2 — Les acteurs de la gestion de l'eau en France",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Les Gardien·ne·s de la Seine",
+   "date": "2024-11",
+   "annee": 2024,
+   "resume": "Fiche Décrypt'Eau n°2, consacrée aux acteurs de la gestion de l'eau en France, c'est-à-dire à toutes les actions qui protègent, planifient, distribuent et gèrent l'eau. Certaines compétences relèvent des découpages administratifs habituels (État, régions, départements), d'autres de structures calquées sur les zones fixées par la nature : les bassins et les rivières. Côté État, le Premier ministre et le ministre chargé de l'environnement énoncent les règles de la police de l'eau, par exemple l'arrêté du 30 juin 2023 sur les restrictions en période de sécheresse ; le Comité National de l'eau, créé en 1964, donne son avis sur le prix de l'eau et la qualité des services publics ; l'Office Français de la Biodiversité, créé au 1er janvier 2020, est chargé de cinq missions.\n\nCôté bassins, la France organise depuis 1964 la gestion de l'eau par bassins hydrographiques : les six agences de l'eau collectent des redevances selon le principe « l'eau paye l'eau » ; les EPAGE (établissements publics d'aménagement et de gestion de l'eau) gèrent les cours d'eau non domaniaux ; les commissions locales de l'eau (CLE) élaborent et suivent les SAGE, les schémas d'aménagement et de gestion des eaux, à l'échelle d'un sous-bassin. Seule la moitié du territoire français est couverte par des CLE : la fiche propose de les généraliser.",
+   "lien": "https://drive.google.com/file/d/1PI1RdYAhsJr7GwJUeGuIkm__xbP9w2lc/view",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "IEUKZQSB",
+   "titre": "Décrypt'Eau n°3 — Les outils de planification de l'urbanisme et de la gestion de l'eau",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Les Gardien·ne·s de la Seine",
+   "date": "2025-01",
+   "annee": 2025,
+   "resume": "Fiche Décrypt'Eau n°3, qui passe en revue les documents qui encadrent l'urbanisme et la gestion de l'eau. Point de départ : les « droits de Seine », c'est-à-dire la reconnaissance de droits fondamentaux pour le fleuve. De tels droits ne peuvent pas, à ce stade, être inscrits en tant que tels dans les documents d'urbanisme, qui doivent rester compatibles avec les textes qui les dominent ; mais leurs orientations peuvent être guidées par ces droits. La fiche décrit ensuite la hiérarchie des documents : le SRADDET (schéma régional d'aménagement, de développement durable et d'égalité du territoire) fixe les objectifs de moyen et long terme de la région, hors Île-de-France ; approuvé par le préfet, il s'impose aux documents d'urbanisme locaux (schémas de cohérence territoriale ou SCoT, plans locaux d'urbanisme ou PLU, cartes communales) et doit être compatible avec les objectifs du SDAGE, le document qui fixe pour six ans les orientations de l'eau à l'échelle du grand bassin.\n\nSans SCoT, le PLU doit prendre en compte le SRADDET, le SDAGE et le SAGE — la déclinaison locale du SDAGE, élaborée par la commission locale de l'eau et instituée par la loi sur l'eau de 1992. Le juge administratif peut annuler un PLU incompatible avec le SAGE, par exemple s'il omet l'inventaire des zones humides. Problème de calendrier : le SDAGE se révise tous les six ans alors qu'un SAGE demande en moyenne neuf à dix ans d'élaboration ; en 2024, seuls 55 % du territoire français est couvert par des SAGE, d'où l'idée d'en simplifier l'élaboration pour les généraliser.",
+   "lien": "https://drive.google.com/file/d/1E7MqBERNWoP6Tc6myiLQZl_eW6JwM8Sv/view",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "75SCGBKJ",
+   "titre": "Démarche AWS — STMicroelectronics / FNE / CIVIPOLE",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "",
+   "date": "2025-07-29",
+   "annee": 2025,
+   "resume": "Transcription (29 juillet 2025) d'un échange entre l'entreprise STMicroelectronics et une délégation du Parlement de la rivière Isère : Pierre-Louis Serrero, président de l'association CIVIPOLE, et Nicolas Brémond, référent du comité Sciences du Parlement, ingénieur de formation en système énergétique reconverti dans l'analyse des risques territoriaux industriels sur un site Seveso (une catégorie de sites industriels à risques). L'entreprise présente sa démarche de certification AWS, une certification internationale qui promeut la gestion responsable de l'eau, non pas seulement sur son site mais à l'échelle de tout un bassin versant. Le site de Crolles serait l'un des premiers du groupe à la viser, accompagné par un cabinet ayant déjà passé ces certifications ; en France, seulement deux ou trois sociétés, essentiellement dans l'agroalimentaire, sont certifiées, et un site à Shenzhen (Chine) a été le premier site du groupe certifié. La démarche s'inscrit dans la lignée des concertations préalables et des enquêtes publiques, au cours desquelles l'industriel a rencontré les associations et lu leurs contributions.\n\nL'échange détaille les usages de l'eau du site : tours aéroréfrigérantes et réseaux froids et chauds pour réguler la température des installations, consommation dépendante des conditions climatiques (davantage de déshumidification et de refroidissement quand il fait chaud et humide, moindre consommation en hiver). Le site a fait le choix de consommer plus d'énergie pour recycler l'eau — l'objectif est de dépasser 60 % de taux de recyclage —, le prix du mètre cube d'eau recyclée étant bien plus élevé que le prix de l'eau potable à l'entrée du site. L'industriel soulève aussi un problème pour les collectivités locales : quand il aura accès à un réseau d'eau non potable, il utilisera moins d'eau potable et contribuera donc moins financièrement, le principe étant que « l'eau paye l'eau ».",
+   "lien": "https://drive.google.com/file/d/1HZ-hIr6Q3krD5tByK5tXTmhMaB4I2ap7/view",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "C52F57I9",
+   "titre": "En Haute-Garonne, une opération de recharge des nappes phréatiques unique en France par son ampleur",
+   "type": "newspaperArticle",
+   "type_label": "Article de presse",
+   "type_slug": "article-presse",
+   "auteurs": "Philippe Gagnebet",
+   "date": "2023-05-08",
+   "annee": 2023,
+   "resume": "Article de presse : en Haute-Garonne, le conseil départemental a lancé une opération de recharge artificielle des nappes phréatiques, une technique qui consiste à envoyer de l'eau dans les nappes souterraines pour les remplir. Unique en France par son ampleur, ce projet de quatre ans vise à soutenir l'étiage de la Garonne en été, c'est-à-dire la période où le débit du fleuve est au plus bas.",
+   "lien": "https://drive.google.com/file/d/1_Pt77ad7mdtXErwfkZrcdnyhRSwevKhi/view",
+   "editeur": "",
+   "revue": "Le Monde",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "VGEV2RGU",
+   "titre": "Gestion de l'eau : plongée en Absurdistan",
+   "type": "magazineArticle",
+   "type_label": "Article de magazine",
+   "type_slug": "article-magazine",
+   "auteurs": "Beatrice Parrino",
+   "date": "2023-03-10",
+   "annee": 2023,
+   "resume": "Article de Béatrice Parrino paru le 10/03/2023 dans Le Point sur le rapport de la Cour des comptes consacré à la gestion de l'eau. Le constat : « l'efficacité de la politique de l'eau souffre de la complexité et du manque de lisibilité de son organisation », à clarifier « autour du périmètre des sous-bassins versants ». L'État (directions régionales, agences de l'eau, directions départementales) pèse lourd, mais aucune collectivité locale n'est cheffe de file.\n\nLes ministères (Transition écologique, Agriculture, Santé notamment) défendent des intérêts divergents, et les décisions sont « le fruit de compromis entre ces intérêts et priorités contradictoires ». Des préfets de départements limitrophes prennent des mesures contradictoires pour un même cours d'eau — d'où une procédure de crise imaginée en 2019 pour désigner des préfets coordonnateurs de sous-bassins interdépartementaux. Les chiffres : 43,3 % des masses d'eau de surface sont touchées par des pollutions diffuses (nitrates, pesticides), 25,4 % par des pollutions ponctuelles, 19,4 % par des prélèvements excessifs ; 10,7 % des masses d'eau souterraine aussi.\n\nEn 2027, 67 % des masses d'eau de surface et 40 % des masses d'eau souterraine risquent de ne pas atteindre le bon état fixé par la directive-cadre européenne. La Cour nuance : cela s'explique aussi par la lenteur de la prise de conscience et le changement climatique.",
+   "lien": "https://drive.google.com/file/d/11_98I54XYLlo9uKrbfeY5XOExmQR9Dez/view",
+   "editeur": "",
+   "revue": "Le Point",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "VMQHVRQA",
+   "titre": "Guide technique pour la mesure du colmatage en rivière",
+   "type": "book",
+   "type_label": "Livre",
+   "type_slug": "livre",
+   "auteurs": "Benoît Camenen, Gabriel Melun, Dorian Hernandez, Adrien Bonnefoy, Junjian Deng",
+   "date": "2026-11-30",
+   "annee": 2026,
+   "resume": "Le colmatage désigne le comblement des interstices du lit d'une rivière par des particules fines. Il dégrade la qualité des habitats aquatiques et perturbe la vie des espèces qui vivent dans le substrat, comme les invertébrés et les poissons qui y frayent.\n\nCe guide technique, destiné aux techniciens, aux gestionnaires de cours d'eau et aux chargés d'étude, explique comment comprendre et caractériser l'état de colmatage d'un lit, puis comment suivre son évolution. Il permet ainsi de mieux appréhender la qualité des habitats benthiques, leur degré de dégradation et les modalités de gestion envisageables.\n\nLe document est publié par INRAE et l'Office français de la biodiversité. Il fait partie des documents d'appui du centre de ressources Cours d'eau pour le diagnostic du milieu.",
+   "lien": "https://ofb.hal.science/hal-05884902",
+   "editeur": "Office français de la biodiversité",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Hydromorphologie"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
+   "cle": "VG7CJR3V",
+   "titre": "Haro sur l'eau — Défaillances de l'État et mauvaise organisation des collectivités territoriales !",
+   "type": "magazineArticle",
+   "type_label": "Article de magazine",
+   "type_slug": "article-magazine",
+   "auteurs": "Julien Dezécot",
+   "date": "2023",
+   "annee": 2023,
+   "resume": "Article de magazine revenant sur le rapport public de la Cour des comptes de mars 2023 consacré à l'eau. \nSon titre donne le ton : « Haro sur l'eau — Défaillances de l'État et mauvaise organisation des collectivités territoriales ! » \nLa Cour, qui vérifie l'usage de l'argent public, y pointe deux maux : des manquements de l'État et la désorganisation des collectivités territoriales — communes, départements, régions — dans la gestion du « grand cycle de l'eau », c'est-à-dire l'ensemble du parcours de l'eau, du ciel jusqu'aux rivières, nappes et réseaux d'eau potable.",
+   "lien": "https://www.sans-transition-magazine.info/debat/thema-haro-sur-leau",
+   "editeur": "",
+   "revue": "Sans transition !",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "B2CFKMU3",
+   "titre": "La démocratie de l'eau est-elle en danger ?",
+   "type": "podcast",
+   "type_label": "Audio",
+   "type_slug": "audio",
+   "auteurs": "France culture",
+   "date": "2026",
+   "annee": 2026,
+   "resume": "Podcast qui interroge la gouvernance de l'eau en France. La gestion de l'eau est le point central de la loi dite d'urgence agricole tout juste adoptée au Parlement : elle est réformée pour répondre aux besoins de l'agriculture, dans un contexte de multiplication des épisodes de sécheresse. La question posée : l'eau est-elle toujours un bien commun, une ressource partagée par tous ?",
+   "lien": "https://www.radiofrance.fr/franceculture/podcasts/questions-du-soir-le-debat/quelle-place-pour-l-agriculture-dans-la-gouvernance-de-l-eau-9656256",
+   "editeur": "France Culture",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-08-19"
+  },
+  {
+   "cle": "2QZPD6GJ",
+   "titre": "La démocratie de l'eau, une promesse inachevée",
+   "type": "newspaperArticle",
+   "type_label": "Article de presse",
+   "type_slug": "article-presse",
+   "auteurs": "Claire Legros",
+   "date": "2024-09-06",
+   "annee": 2024,
+   "resume": "Article de presse consacré à la « démocratie de l'eau » à la française, que son titre présente comme une promesse inachevée. La gouvernance de l'eau mise en place en France est née dans l'abondance des « trente glorieuses », ces longues décennies de forte croissance économique.\n\nAujourd'hui, ce système est mis à l'épreuve : il est contourné par les lobbys, ces groupes de pression qui cherchent à influencer les décisions publiques, et il doit s'adapter aux crises globales, celles qui traversent les frontières. De là le constat que dresse le titre : la promesse démocratique attachée à la gestion de l'eau reste, pour une part, à réaliser.",
+   "lien": "https://drive.google.com/file/d/10gKyDCXT_Tpt5Kc1PBH1wCwwcruEOrJQ/view",
+   "editeur": "",
+   "revue": "Le Monde",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "DE6AH3EE",
+   "titre": "Les défis de la gestion de l'eau en France : un enjeu pour l'avenir",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Article sur les défis de la gestion de l'eau en France, ouvert par une citation de Jean Claude Van Damme : « Moi j'adore l'eau, dans 20 ou 30 ans il n'y en aura plus. » En 2023, la France a manqué d'eau : 68 % de ses nappes phréatiques, les réserves d'eau souterraines, étaient sous les normales de saison. Les pluies de l'automne-hiver 2023-2024 puis un juin très humide ont inversé le rapport, mais le réchauffement climatique menace la disponibilité future de l'eau. Les projections sont préoccupantes : d'ici 2070, une baisse moyenne de 10 à 25 % de la recharge des nappes, de 10 à 40 % du débit des cours d'eau et de 30 à 60 % des débits d'été.\n\nEn mars 2023, Emmanuel Macron a lancé un « plan eau » : réduire de 10 % la consommation d'eau d'ici 2030. L'été 2024, des restrictions sévères ont frappé les départements en « crise » (Bouches-du-Rhône, Gard, Pyrénées-Orientales, Var), où seuls les usages indispensables restaient autorisés ; la plateforme VigiEau, lancée en juillet 2023, informe sur les restrictions locales. L'agriculture domine la consommation (58 % des ressources en eau douce), devant l'eau potable (26 %), le refroidissement des centrales (12 %) et l'industrie (4 %) ; l'article juge essentiels l'agriculture de précision et l'irrigation goutte à goutte.",
+   "lien": "https://drive.google.com/file/d/1eizks1x32MRRCxh1GFYvGz1v4Bg5sM_i/view",
+   "editeur": "",
+   "revue": "Voxcitizen",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "8NJBV69N",
+   "titre": "Les rivières à l'épreuve du changement climatique — Agir pour l'adaptation et la résilience",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Laurent Basilico, Josée Peress",
+   "date": "2026-11",
+   "annee": 2026,
+   "resume": "Cette synthèse revient sur la journée d'échanges techniques « Changement climatique et résilience des cours d'eau », organisée par le centre de ressources Cours d'eau de l'Office français de la biodiversité le 13 octobre 2025.\n\nLe point de départ est simple. D'ici 2050, la baisse annoncée des précipitations annuelles s'accompagnera d'une hausse des besoins en eau pour les usages humains. Les rivières françaises pourraient alors connaître un réchauffement des eaux et un stress hydrique sans précédent dans l'histoire récente.\n\nLe document se lit en quatre temps. Anticiper malgré l'incertitude, avec la question « comment sera ma rivière en 2050 », du niveau national au cas du bassin de la Moselle et de la Réserve naturelle régionale Confluence Garonne-Ariège. Atténuer les effets du climat et favoriser la résilience, avec des clés pour l'action. Restaurer en priorité là où c'est le plus utile, en protégeant d'abord les refuges thermiques et les espaces de bon fonctionnement, et en passant pour les bois flottants de l'« autoroute » au « labyrinthe ».\n\nLa dernière partie porte sur les acteurs et les perceptions, avec l'arpentage photographique sur les berges de l'Yerres et une contribution qui intéressera directement le Parlement : « De l'anthropocentrisme à l'écocentrisme. Et si les rivières avaient des droits ? »",
+   "lien": "https://ofb.gouv.fr/doc/les-rivieres-a-epreuve-du-changement-climatique-agir-pour-adaptation-et-la-resilience",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Changement climatique",
+    "Cours d'eau"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
+   "cle": "92W5USPX",
+   "titre": "Sensibilisation sur les cours d'eau : comment mieux atteindre sa cible ? Guide pratique",
+   "type": "document",
+   "type_label": "Document",
+   "type_slug": "document",
+   "auteurs": "Office français de la biodiversité",
+   "date": "2026-09",
+   "annee": 2026,
+   "resume": "Ce guide pratique a été élaboré par le groupe de travail « Sensibilisation et médiation » du Centre de ressources sur les cours d'eau, animé par l'Office français de la biodiversité.\n\nIl part d'une difficulté de terrain. Les gestionnaires de cours d'eau mènent beaucoup d'actions de communication vers des publics très divers, et parviennent mal à toucher réellement le public visé. Le guide a été écrit pour combler ce manque.\n\nIl traite six publics cibles identifiés comme prioritaires : la presse et les médias, les riverains de cours d'eau, les élus locaux, les exploitants agricoles, les acteurs de l'urbanisme et les corps des hauts fonctionnaires d'État.\n\nPour chacun, il rassemble sur une grille d'une page, à imprimer recto verso, cinq informations concrètes : les thématiques qui intéressent ce public, les outils de communication adaptés, le type d'informations pertinentes, les modes de diffusion et les acteurs relais sur lesquels s'appuyer. Une bibliographie complémentaire accompagne chaque cible.\n\nLe guide signale aussi ce qu'il vaut mieux éviter pour chaque public. Neuf structures l'ont testé, dont des parcs naturels régionaux, des syndicats de rivières et un centre permanent d'initiatives pour l'environnement.",
+   "lien": "https://professionnels.ofb.fr/sites/default/files/pdf/cdr-ce/20261015_Guide%20pratique%20CDR%20Cours%20deau%20-sensibilisation_VF.pdf",
+   "editeur": "Office français de la biodiversité — Centre de ressources Cours d'eau",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Sensibilisation"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
+   "cle": "ZVAQUVQJ",
+   "titre": "Sécheresse : un rapport interministériel appelle à un « changement radical » dans la gestion de l'eau",
+   "type": "newspaperArticle",
+   "type_label": "Article de presse",
+   "type_slug": "article-presse",
+   "auteurs": "Audrey Garric, Mathilde Gérard",
+   "date": "2023-04-12",
+   "annee": 2023,
+   "resume": "Article de presse sur un rapport interministériel — c'est-à-dire rédigé par plusieurs inspections de l'État ensemble — qui tire les leçons de la sécheresse de 2022. Publié deux semaines après la présentation du plan « eau » par le gouvernement, il appelle à un « changement radical » dans la gestion de l'eau et à décliner la sobriété dans tous les usages : consommer moins d'eau, partout, de l'agriculture aux foyers.",
+   "lien": "https://www.lemonde.fr/planete/article/2023/04/12/secheresse-un-rapport-interministeriel-appelle-a-un-changement-radical-dans-la-gestion-de-l-eau_6169157_3244.html#xtor=AL-32280270-",
+   "editeur": "",
+   "revue": "Le Monde",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "F7JFXMJI",
+   "titre": "Transport solide grossier et seuils artificiels sur les rivières caillouteuses de faible à moyenne énergie — Recommandations pour le diagnostic de la continuité sédimentaire",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Anne-Julia Rollet, Frédéric Gob, Thomas Dépret, Gabriel Melun",
+   "date": "2026-12-01",
+   "annee": 2026,
+   "resume": "Les seuils artificiels, construits dans les rivières à charriage caillouteux de faible à moyenne énergie, modifient le transport des graviers et des galets et la connectivité sédimentaire.\n\nCette note technique vise à mieux appréhender cette influence. Elle propose un état de l'art sur la question de la continuité sédimentaire au droit des seuils en rivière, puis formule des recommandations à destination des praticiens chargés du diagnostic.\n\nLe document est publié par le CNRS et l'Office français de la biodiversité. Il fait partie des documents d'appui du centre de ressources Cours d'eau pour le diagnostic hydromorphologique.",
+   "lien": "https://ofb.hal.science/hal-05889109",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [
+    "Cours d'eau",
+    "Hydromorphologie"
+   ],
+   "date_ajout": "2026-12-16"
+  },
+  {
+   "cle": "STQXNPU3",
+   "titre": "« L'eau doit être une priorité nationale avec une gestion décentralisée »",
+   "type": "newspaperArticle",
+   "type_label": "Article de presse",
+   "type_slug": "article-presse",
+   "auteurs": "Anne Le Strat",
+   "date": "2023-08-18",
+   "annee": 2023,
+   "resume": "Entretien donné à Libération par Anne Le Strat, docteure en géopolitique, ex-adjointe au maire de Paris, qui a mené la remunicipalisation du service de l'eau avec la création d'Eau de Paris, et autrice de « Eau : l'état d'urgence ». Alors qu'un « convoi de l'eau » de dizaines de tracteurs et de centaines de cyclistes s'élance de Lezay (Deux-Sèvres) vers Paris, à l'initiative de Bassines non merci et des Soulèvements de la terre, elle affirme que l'eau doit être une priorité nationale avec une gestion décentralisée. Malgré des épisodes pluvieux, 72 % des nappes phréatiques sont en dessous des normales de saison : les activités humaines ont bouleversé les cycles de l'eau, et la majorité des limites planétaires, notamment celle de l'eau verte (l'eau stockée dans le sol, disponible pour les plantes), sont dépassées.\n\nSur la pollution — l'épreuve de natation en eau libre des JO 2024 annulée le 6 août, la Seine étant trop polluée ; de nouveaux polluants chimiques détectés dans l'eau potable —, elle estime qu'on aura toujours « une longueur de retard » et qu'aucun traitement ne suffira sans réduire la pollution à la source. Elle critique la logique techno-solutionniste du plan eau et s'inquiète que Bercy ponctionne les redevances des agences de l'eau plutôt que de faire contribuer les pollueurs industriels et agricoles.",
+   "lien": "https://drive.google.com/file/d/1GzTC6ck2v6fsSR6h5kTgX0vVU27P3jcl/view",
+   "editeur": "",
+   "revue": "Libération",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau",
+   "dossier_id": "gestion-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-08"
+  },
+  {
+   "cle": "KJI8BJM6",
+   "titre": "An Exploration in the Theory of Optimum Income Taxation",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "J. A. Mirrlees",
+   "date": "04/1971",
+   "annee": 1971,
+   "resume": "",
+   "lien": "https://academic.oup.com/restud/article-lookup/doi/10.2307/2296779",
+   "editeur": "",
+   "revue": "The Review of Economic Studies",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "TX5QL8VS",
+   "titre": "Effets redistributifs de la tarification progressive : le cas d’une ville moyenne",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "B. Barraqué",
+   "date": "05/2016",
+   "annee": 2016,
+   "resume": "",
+   "lien": "https://astee-tsm.fr/numeros/tsm-5-2016/barraque/",
+   "editeur": "",
+   "revue": "Techniques Sciences Méthodes",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "6DR38PR5",
+   "titre": "La gestion du manque d'eau structurel et des sécheresses en France",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Katrin Erdlenbruch, Sébastien Loubier, Marielle Montginoul, Sylvie Morardet, Marianne Lefebvre",
+   "date": "2013-10-22",
+   "annee": 2013,
+   "resume": "",
+   "lien": "https://www.cairn.info/revue-sciences-eaux-et-territoires-2013-2-page-78.htm?ref=doi",
+   "editeur": "",
+   "revue": "Sciences Eaux & Territoires",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "XUFCX8YF",
+   "titre": "Le prix de l’eau :  état des lieux et perspectives pour une gestion durable  de la ressource",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "ALF6GQ63",
+   "titre": "Les limites à la discrimination par les prix",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Malin, Martimort",
+   "date": "2001",
+   "annee": 2001,
+   "resume": "",
+   "lien": "https://www.jstor.org/stable/10.2307/20076288",
+   "editeur": "",
+   "revue": "Annales d'Économie et de Statistique",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "KH6CFJY2",
+   "titre": "L’eau sous tension : concilier sobriété hydrique, équité et investissement",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Anne Perrot, Arnaud Reynaud, Stéphane Saussier",
+   "date": "2026",
+   "annee": 2026,
+   "resume": "",
+   "lien": "https://cae-eco.fr/static/pdf/CAE087_Eau_260127.pdf",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "BGJIGTCK",
+   "titre": "Tarif progressif, efficience et équité",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Claude Crampes, Jean-Marie Lozachmeur",
+   "date": "2014",
+   "annee": 2014,
+   "resume": "Cet article est consacré à l’analyse des avantages et des inconvénients des tarifs linéaires croissant par blocs et des tarifs convexes. Nous montrons que, contrairement aux attentes des politiques, les tarifs progressifs ne permettent pas de lutter contre la précarité énergétique et, simultanément, de réduire la consommation totale d’énergie. Nous faisons aussi apparaitre les différences entre le tarif de première nécessité actuellement utilisé en France pour l’électricité, applicable sous conditions de ressources, et le système de bonus-malus sur les consommations domestiques d’énergie préconisé par la loi du 15 avril 2013.\n          , \n            This article is devoted to the analysis of the advantages and disadvantages of convex pricing, more particularly Increasing-Block Pricing. We show that, contrary to the expectations of public authorities, progressive rates do not allow to both fighting against energy poverty and reducing total energy consumption. We also analyse the differences between the means-tested tariff for low-income households currently used in France for electricity, and the bonus-malus system on energy consumption by households stated by the law of April 15, 2013 and cancelled later.",
+   "lien": "https://journals.openedition.org/rei/5956",
+   "editeur": "",
+   "revue": "Revue d'économie industrielle",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "33RSVY4P",
+   "titre": "Tarifs discriminants et monopoles de l’eau potable : une analyse de la réaction des consommateurs face aux distorsions du signal-prix",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "Alexandre Mayol, Simon Porcher",
+   "date": "2019-6-12",
+   "annee": 2019,
+   "resume": "L’approche des tarifs de l’eau potable en France a changé depuis 2010, puisque les collectivités peuvent recourir à des tarifs progressifs croissants par blocs. Ces tarifs, bien qu’initialement conçus comme des solutions de second rang aux pertes sèches du monopole, se révèlent complexes à mettre en œuvre pour satisfaire d’autres objectifs. La réaction sous-optimale des consommateurs au signal-prix et les problématiques de redistribution questionnent l’efficacité du mécanisme. Cette contribution analyse théoriquement les propriétés d’un tarif progressif, puis évalue empiriquement la réaction des consommateurs au signal-prix à partir d’une expérience naturelle menée à Dunkerque. Les résultats indiquent une bonne réaction au prix marginal des consommateurs situés dans les tranches extrêmes, tout en questionnant l’équité d’un mécanisme fortement distorsif. Classification JEL  : D04, D42, D63, D22.",
+   "lien": "https://www.cairn.info/revue-economique-2019-4-page-461.htm?ref=doi",
+   "editeur": "",
+   "revue": "Revue économique",
+   "langue": "",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "XGUWSWW6",
+   "titre": "The design of tax structure: Direct versus indirect taxation",
+   "type": "journalArticle",
+   "type_label": "Article de revue",
+   "type_slug": "article-revue",
+   "auteurs": "A.B. Atkinson, J.E. Stiglitz",
+   "date": "07/1976",
+   "annee": 1976,
+   "resume": "",
+   "lien": "https://linkinghub.elsevier.com/retrieve/pii/0047272776900414",
+   "editeur": "",
+   "revue": "Journal of Public Economics",
+   "langue": "en",
+   "dossier": "Gestion de l'eau › Le prix de l'eau",
+   "dossier_id": "gestion-de-l-eau-le-prix-de-l-eau",
+   "dossier_chemin": [
+    "Gestion de l'eau",
+    "Le prix de l'eau"
+   ],
+   "dossiers_ids": [
+    "gestion-de-l-eau-le-prix-de-l-eau",
+    "gestion-de-l-eau"
+   ],
+   "dossiers_membres": [
+    "gestion-de-l-eau-le-prix-de-l-eau"
+   ],
+   "tags": [],
+   "date_ajout": "2026-10-26"
+  },
+  {
+   "cle": "X3QIXFUA",
+   "titre": "Dataverse Project",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Dataverse est une plateforme open source facilitant partage, gestion et citation des données de recherche.\n\nElle s'inscrit dans le principe FAIR et renforce la visibilité et collaboration scientifique.",
+   "lien": "https://dataverse.org/",
+   "editeur": "",
+   "revue": "dataverse.org",
+   "langue": "fr",
+   "dossier": "Services climatiques › Données brutes",
+   "dossier_id": "services-climatiques-donnees-brutes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Données brutes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-donnees-brutes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-donnees-brutes"
+   ],
+   "tags": [
+    "Données brutes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "7MQ2X78J",
+   "titre": "Hub'Eau – API",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Hub'Eau met à disposition des API Rest favorisant l'accès aux données du Service Information sur l'Eau (SIE), dans des formats simples d'emploi et propices à la réutilisation.",
+   "lien": "https://hubeau.eaufrance.fr/",
+   "editeur": "",
+   "revue": "hubeau.eaufrance.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Données brutes",
+   "dossier_id": "services-climatiques-donnees-brutes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Données brutes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-donnees-brutes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-donnees-brutes"
+   ],
+   "tags": [
+    "Données brutes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "R6JP8STI",
+   "titre": "OpenDataSoft",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Opendatasoft démocratise l'usage des données à l'échelle pour les utilisateurs grâce à des données publiques prêtes à l'emploi.",
+   "lien": "https://public.opendatasoft.com/explore/",
+   "editeur": "",
+   "revue": "public.opendatasoft.com",
+   "langue": "fr",
+   "dossier": "Services climatiques › Données brutes",
+   "dossier_id": "services-climatiques-donnees-brutes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Données brutes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-donnees-brutes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-donnees-brutes"
+   ],
+   "tags": [
+    "Données brutes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "RK7FGA4A",
+   "titre": "Climat HD",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Climat HD synthétise les derniers travaux des climatologues : des messages clés et des graphiques pour mieux appréhender le changement climatique et ses impacts.",
+   "lien": "https://meteofrance.com/climathd",
+   "editeur": "",
+   "revue": "meteofrance.com",
+   "langue": "fr",
+   "dossier": "Services climatiques › Etudes",
+   "dossier_id": "services-climatiques-etudes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-etudes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-etudes"
+   ],
+   "tags": [
+    "Etudes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "88QK4E6E",
+   "titre": "Drias",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Drias – Futur de l'eau a pour vocation de mettre à disposition des projections hydrologiques des eaux de surface et souterraines, réalisées dans le cadre du projet national Explore2.",
+   "lien": "https://www.drias-eau.fr/",
+   "editeur": "",
+   "revue": "drias-eau.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Etudes",
+   "dossier_id": "services-climatiques-etudes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-etudes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-etudes"
+   ],
+   "tags": [
+    "Etudes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "DD29QHM6",
+   "titre": "Explore2",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Le projet a pour objectifs d'actualiser les connaissances sur l'impact du changement climatique sur l'hydrologie, et d'accompagner leur compréhension et utilisation.",
+   "lien": "https://entrepot.recherche.data.gouv.fr/dataverse/explore2",
+   "editeur": "",
+   "revue": "entrepot.recherche.data.gouv.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Etudes",
+   "dossier_id": "services-climatiques-etudes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-etudes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-etudes"
+   ],
+   "tags": [
+    "Etudes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "Z5AZDRUR",
+   "titre": "GREC Alpes-Auvergne",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Son objectif est de rendre les recherches sur le changement climatique plus concrètes et accessibles à l'échelle régionale, et de mettre en relation chercheurs, collectivités, entreprises et citoyens pour mieux agir ensemble.",
+   "lien": "https://grec-alpes-auvergne.osug.fr/",
+   "editeur": "",
+   "revue": "grec-alpes-auvergne.osug.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Etudes",
+   "dossier_id": "services-climatiques-etudes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-etudes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-etudes"
+   ],
+   "tags": [
+    "Etudes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "B9K4ARIJ",
+   "titre": "HydroPortail",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Accédez gratuitement aux données publiques quantitatives relatives à l'écoulement des cours d'eau.",
+   "lien": "https://www.hydro.eaufrance.fr/",
+   "editeur": "",
+   "revue": "hydro.eaufrance.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Etudes",
+   "dossier_id": "services-climatiques-etudes",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Etudes"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-etudes",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-etudes"
+   ],
+   "tags": [
+    "Etudes",
+    "Services climatiques"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "5H8MQ3GB",
+   "titre": "Aquarepère",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Comprendre et anticiper la gestion de l'eau sur votre territoire.\n\nDonne des points de repère sur l'évolution de la ressource en eau sur votre territoire.",
+   "lien": "https://aquarepere.banquedesterritoires.fr/",
+   "editeur": "",
+   "revue": "aquarepere.banquedesterritoires.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "7FR6QRM7",
+   "titre": "Dans mon Eau",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Des PFAS et pesticides dans votre eau ? Accédez aux informations de votre eau du robinet.",
+   "lien": "https://dansmoneau.fr/",
+   "editeur": "",
+   "revue": "dansmoneau.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "HU95NZWU",
+   "titre": "MétéEau – Nappes",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Outil de suivi en temps réel et de prévision du niveau des nappes, développé par le BRGM.\n\nLes mesures du réseau piézométrique national sont mises à disposition sous forme de cartes et de courbes dynamiques. Les prévisions, lancées sur six mois, sont comparées aux seuils piézométriques de sécheresse issus des arrêtés préfectoraux de restriction d'usage.",
+   "lien": "https://app.meteeaunappes.brgm.fr/desktop",
+   "editeur": "",
+   "revue": "meteeaunappes.brgm.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "4UBSPG9X",
+   "titre": "Naïades",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Accédez simplement aux relevés d'observation sur la qualité des cours d'eau et des plans d'eau.",
+   "lien": "https://naiades.eaufrance.fr/",
+   "editeur": "",
+   "revue": "naiades.eaufrance.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "ENJKCB9D",
+   "titre": "Sispea",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Diffuser la connaissance du petit cycle de l'eau, de la tarification de l'eau et plus généralement des performances des collectivités organisatrices.",
+   "lien": "https://www.services.eaufrance.fr/sispea/",
+   "editeur": "",
+   "revue": "services.eaufrance.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "93UJ8X8T",
+   "titre": "VigiCrues – Flash",
+   "type": "webpage",
+   "type_label": "Page web",
+   "type_slug": "page-web",
+   "auteurs": "",
+   "date": "",
+   "annee": null,
+   "resume": "Carte interactive du service public d'information de référence sur les risques de crues et de pluies intenses en France.",
+   "lien": "https://apic-vigicruesflash.fr/",
+   "editeur": "",
+   "revue": "apic-vigicruesflash.fr",
+   "langue": "fr",
+   "dossier": "Services climatiques › Visualisations",
+   "dossier_id": "services-climatiques-visualisations",
+   "dossier_chemin": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "dossiers_ids": [
+    "services-climatiques-visualisations",
+    "services-climatiques"
+   ],
+   "dossiers_membres": [
+    "services-climatiques-visualisations"
+   ],
+   "tags": [
+    "Services climatiques",
+    "Visualisations"
+   ],
+   "date_ajout": "2026-12-13"
+  },
+  {
+   "cle": "7V4RBIS2",
+   "titre": "From the river-object to the river-person? The emergence of discourses on the rights of nature and legal personhood of the Rhône River",
+   "type": "thesis",
+   "type_label": "Thèse",
+   "type_slug": "these",
+   "auteurs": "Cyrille Vallet",
+   "date": "2025",
+   "annee": 2025,
+   "resume": "Thèse de doctorat en géographie de Cyrille Vallet, soutenue en 2025 en cotutelle entre l'École normale supérieure de Lyon et l'Université de Genève, déposée en accès ouvert sur HAL.\n\nLa thèse prend pour objet l'idée qu'un fleuve peut être une personne juridique. Elle demande comment ce discours est né, comment il circule d'un pays à l'autre, et comment il se traduit dans un bassin précis, celui du Rhône.\n\nLe travail combine trois entrées : l'écologie politique, l'analyse des processus de décision publique, et la géographie politique des territoires. Il compare les processus de reconnaissance engagés dans plusieurs pays, puis suit la manière dont la personnalité juridique du Rhône est portée par des collectifs, des juristes et des élus.\n\nL'auteure défend une thèse précise : la personnalité juridique n'est pas seulement un symbole. C'est un instrument de réforme de la gouvernance, qui redistribue la parole entre usagers, institutions et milieux.\n\nVersion de diffusion HAL, identifiant tel-05298947.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/JoqNHC9BeTjPisz",
+   "editeur": "",
+   "revue": "",
+   "langue": "en",
+   "dossier": "Travaux académiques",
+   "dossier_id": "travaux-academiques",
+   "dossier_chemin": [
+    "Travaux académiques"
+   ],
+   "dossiers_ids": [
+    "travaux-academiques"
+   ],
+   "dossiers_membres": [
+    "travaux-academiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-15"
+  },
+  {
+   "cle": "3F8EN92U",
+   "titre": "Le Parlement de l'Isère dans le cadre d'une biorégion",
+   "type": "report",
+   "type_label": "Rapport",
+   "type_slug": "rapport",
+   "auteurs": "Émilien Chevalier, Clément Delabaere, Léa Morel, Pierre Houver, Pierre-Thomas Demars, Colas Sigel, Noémie Soson Texereau, Arnaud Buchs",
+   "date": "2024",
+   "annee": 2024,
+   "resume": "Projet tuteuré de sept étudiantes et étudiants de Sciences Po Grenoble, encadré par Arnaud Buchs, réalisé pour France Nature Environnement Isère.\n\nLe rapport part d'une question simple : le Parlement de la rivière Isère peut-il s'inscrire dans une biorégion, c'est-à-dire dans un territoire défini par ses milieux de vie plutôt que par ses limites administratives ?\n\nIl présente d'abord le biorégionalisme et ses usages, puis mobilise le cadre d'analyse d'Elinor Ostrom sur la gouvernance des communs pour situer le Parlement parmi les expériences de personnification des rivières.\n\nLa troisième partie décrit le bassin versant de l'Isère et ses usages, du tourisme de neige au canyoning, en passant par l'eau potable, l'agriculture et les ouvrages de protection contre les crues.\n\nLe rapport se termine par des recommandations d'architecture pour le Parlement : périmètre, commissions, articulation avec les acteurs institutionnels déjà en place.\n\nDocument publié sous licence Creative Commons BY-NC-SA.",
+   "lien": "https://nuage.parlement-isere.org/index.php/s/cKMGtWB5jtQb3yK",
+   "editeur": "",
+   "revue": "",
+   "langue": "fr",
+   "dossier": "Travaux académiques",
+   "dossier_id": "travaux-academiques",
+   "dossier_chemin": [
+    "Travaux académiques"
+   ],
+   "dossiers_ids": [
+    "travaux-academiques"
+   ],
+   "dossiers_membres": [
+    "travaux-academiques"
+   ],
+   "tags": [],
+   "date_ajout": "2026-12-15"
+  },
+  {
+   "cle": "GB475VKC",
+   "titre": "Mémoire de M2 de Justin Soubanere — sociologie politique de l'engagement pour les droits de la nature",
+   "type": "thesis",
+   "type_label": "Thèse",
+   "type_slug": "these",
+   "auteurs": "Justin Soubanere",
+   "date": "",
+   "annee": null,
+   "resume": "Mémoire de M2 de sociologie politique de l'engagement pour les droits de la nature, salué par son jury et transmis par son auteur pour mise en ligne sur le site internet du Parlement (PDF joint).",
+   "lien": "",
+   "editeur": "",
+   "revue": "",
+   "langue": "",
+   "dossier": "Travaux académiques",
+   "dossier_id": "travaux-academiques",
+   "dossier_chemin": [
+    "Travaux académiques"
+   ],
+   "dossiers_ids": [
+    "travaux-academiques"
+   ],
+   "dossiers_membres": [
+    "travaux-academiques"
+   ],
+   "tags": [
+    "droits de la nature",
+    "mémoire",
+    "sociologie"
+   ],
+   "date_ajout": "2026-10-18"
+  }
+ ]
+}

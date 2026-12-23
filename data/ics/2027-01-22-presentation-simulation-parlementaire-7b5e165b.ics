@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5b4d72c-fe99-4799-af42-f78a1ec317a6@20270122T1900
+DTSTAMP:20270122T180000Z
+DTSTART:20270122T180000Z
+DTEND:20270122T190000Z
+SUMMARY:Présentation simulation Parlementaire
+LOCATION:https://visio.numerique.gouv.fr/uwf-jhop-sqd
+DESCRIPTION:Présentation des résultats intermédiaires de la simulation p
+ arlementaire.\n\nVendredi 22 janvier 2027\, de 19h à 20h.
+URL:https://visio.numerique.gouv.fr/uwf-jhop-sqd
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270511-formation-herpeto-seance-theorique-r-eb65c49f9b@parlemen
+ t-isere.org@20270511T1830
+DTSTAMP:20270511T163000Z
+DTSTART:20270511T163000Z
+DTEND:20270511T193000Z
+SUMMARY:Formation herpéto – Séance théorique reptiles (FNE Isère)
+LOCATION:MNEI\, Grenoble
+DESCRIPTION:Séance théorique consacrée aux reptiles dans le cadre de la 
+ formation d'initiation à l'herpétologie de FNE Isère. L'inscription eng
+ age à suivre les deux séances théoriques et au moins deux sorties de te
+ rrain. 110 € adhérents.\n\nInscription : https://www.helloasso.com/asso
+ ciations/france-nature-environnement-isere/evenements/formation-initiation
+ -a-l-herpetologie-amphibiens-reptiles
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/formation-initiation-a-l-herpetologie-amphibiens-reptiles
+END:VEVENT
+END:VCALENDAR

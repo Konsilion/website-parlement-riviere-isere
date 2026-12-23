@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Parlement de la riviere Isere//Agendas//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:actus-20270327-formation-les-petites-chouettes-de-m-a36a8c085d@parlemen
+ t-isere.org@20270327T1500
+DTSTAMP:20270327T140000Z
+DTSTART:20270327T140000Z
+DTEND:20270327T200000Z
+SUMMARY:Formation « Les petites chouettes de montagne » (FNE Isère)
+LOCATION:Corrençon-en-Vercors
+DESCRIPTION:Formation FNE Isère : après-midi théorique puis sortie crép
+ usculaire à la découverte de la Chevêchette d'Europe et de la Chouette 
+ de Tengmalm. Dès 12 ans\, environ 6 km et 300 m de dénivelé. Inscriptio
+ n en ligne \; 20 € adhérents\, 30 € sinon.\n\nInscription : https://w
+ ww.helloasso.com/associations/france-nature-environnement-isere/evenements
+ /formation-sortie-les-petites-chouettes-de-montagne-2
+URL:https://www.helloasso.com/associations/france-nature-environnement-iser
+ e/evenements/formation-sortie-les-petites-chouettes-de-montagne-2
+END:VEVENT
+END:VCALENDAR

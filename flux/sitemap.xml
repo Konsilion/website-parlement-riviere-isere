@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Fichier technique, sans contenu métier.
+
+  Le thème (Material for MkDocs) lit chaque <link rel="alternate"> du <head>
+  comme une version alternative du site et appelle « sitemap.xml » dans le
+  dossier de l'adresse déclarée. Les flux RSS de /flux/ étant déclarés en
+  <link rel="alternate"> dans overrides/main.html, la page appelait
+  /flux/sitemap.xml et le navigateur enregistrait un 404 en console.
+
+  Ce fichier répond 200 avec un plan vide : il ne déclare aucune version
+  alternative, donc rien ne change à l'affichage. Le plan du site lui-même
+  reste /sitemap.xml, en racine.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"></urlset>

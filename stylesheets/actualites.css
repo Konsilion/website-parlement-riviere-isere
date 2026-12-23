@@ -1,0 +1,945 @@
+/* ------------------------------------------------------------------
+   Page « Actualités » — cartes et filtre de sources.
+   Le HTML de cette page est généré par scripts/actualites_rss.py
+   (profil parlement-isere), qui réécrit aussi le bloc #actus-app.
+   Styles inspirés des grilles Zotero (survol bleu, cartes blanches).
+   ------------------------------------------------------------------ */
+
+.actus {
+    /* Deux bleus : --actus-bleu pour les TEXTES, liserés et focus,
+       --actus-bleu-fond pour les FONDS pleins (badge, page active).
+       Le mode sombre les sépare, le clair les confond. */
+    --actus-bleu: #0b4387;
+    --actus-bleu-fond: #0b4387;
+    --actus-bord: #e2e8f0;
+    --actus-titre: #12263f;
+    --actus-texte: #596571;
+    --actus-doux: #6b7684;
+    /* Rouge brun clair du bouton « masquer » (croix en bas de carte). */
+    --actus-brun: #a45a3c;
+    --actus-brun-fond: #a45a3c;
+    margin-bottom: 40px;
+    /* Rapproche le bloc du titre : l'espace sous le h1 était trop grand. */
+    margin-top: -36px;
+}
+
+
+/* --- En-tête : abonnement au flux, sur la ligne du titre --------- */
+.actus-tete::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
+.md-typeset .actus-tete .actus-rss,
+.actus-tete .actus-rss {
+    float: right;
+    /* Remonté sur la ligne du titre h1 (voir la recette : centres confondus). */
+    margin: -59px 0 14px 18px;
+}
+
+
+/* Bouton icône seule : le libellé « Flux RSS » reste dans le HTML pour les
+   lecteurs d'écran (aria-label + title), mais ne s'affiche pas. Le
+   sélecteur ne nomme plus `.actus-tete` : en mode embarqué le bouton est
+   déplacé dans la barre de filtres (voir plus bas), et le libellé
+   réapparaissait alors dans le rond de 40 px, débordant en colonne. */
+.md-typeset .actus-rss > span,
+.actus-rss > span {
+    display: none;
+}
+
+
+
+/* --- Intro ------------------------------------------------------- */
+.md-typeset .actus-intro,
+.actus-intro {
+    font-size: 19px !important;
+    line-height: 1.55 !important;
+    color: #46525f !important;
+    max-width: 44em;
+    margin: 0 0 28px !important;
+}
+
+
+/* Noms des médias (13/12/2026) : un cran sous le titre de sa famille, et
+   décalés pour que le nom s'aligne sous celui de la famille. Seul le menu
+   des sources est concerné, les cases du menu « Affichage » gardent leur
+   alignement. */
+.actus-dd--sources .actus-dd-opt {
+    font-size: 0.84rem;
+    padding-left: 26px;
+}
+
+
+/* Une famille qui ne porte QU'UN média du même nom n'a pas d'intertitre :
+   l'intertitre est retiré par le JS et sa ligne remonte au premier niveau,
+   sans indentation (demande CEO 13/12/2026, cas de « Le Parlement »). */
+.actus-dd--sources .actus-dd-opt--racine {
+    /* 10 px : cale la CASE À COCHER de cette ligne sur celle des titres de
+       famille (mesuré : 56 px des deux côtés, base du menu à 46). Aligner les
+       cases est ce qui empêche de lire le titre de section comme un enfant de
+       cette ligne (demande CEO 13/12/2026). */
+    padding-left: 10px;
+}
+
+
+/* Espace avant la première section : la ligne sans intertitre et le titre
+   suivant ne doivent pas se coller, sinon le titre paraît subordonné. */
+.actus-dd--sources .actus-dd-opt--racine + .actus-dd-groupe {
+    margin-top: 14px !important;
+}
+
+
+/* Le menu s'élargit pour que « ÉTABLISSEMENTS PUBLICS » tienne sur une
+   ligne, sans jamais dépasser l'écran. */
+.actus-dd--sources .actus-dd-menu {
+    max-width: calc(100vw - 40px);
+}
+
+
+/* Titre de famille dans le menu « Sources » (Collectivités, Établissements
+   publics, Médias). Depuis le 13/12/2026 ce n'est plus un simple intertitre :
+   il porte un bouton qui coche ou décoche d'un coup toute la famille. Il ne
+   porte AUCUN nombre (décision CEO du 13/12/2026) et la pastille verte de
+   volume a été retirée le même soir : la ligne de section reste nue, seuls
+   les médias affichent leur compte. La marge est portée par le paragraphe,
+   le rembourrage par le bouton, pour que le survol couvre toute la ligne. */
+.actus-dd-groupe {
+    display: flex;
+    margin: 10px 0 2px !important;
+    padding: 0 !important;
+    font-size: 0.72rem !important;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--actus-texte);
+    line-height: 1.3 !important;
+}
+
+
+.actus-dd-groupe:first-of-type {
+    margin-top: 4px !important;
+}
+
+
+.actus-famille {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    padding: 5px 10px 4px;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    text-align: left;
+    color: var(--actus-texte);
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.actus-famille:hover {
+    background: #f4f7fc;
+    color: var(--actus-titre);
+}
+
+
+.actus-famille:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: -2px;
+}
+
+
+/* Case d'état de la famille : cochée (tout affiché), barre (une partie),
+   vide (rien d'affiché). Elle annonce ce que le clic va faire ou défaire. */
+.actus-famille-case {
+    position: relative;
+    flex: 0 0 auto;
+    width: 13px;
+    height: 13px;
+    background: #fff;
+    border: 1.5px solid #b9c3d1;
+    border-radius: 4px;
+}
+
+
+.actus-famille--toutes .actus-famille-case {
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+}
+
+
+.actus-famille--toutes .actus-famille-case::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 3px;
+    width: 4px;
+    height: 7px;
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+
+.actus-famille--partielle .actus-famille-case {
+    border-color: var(--actus-bleu);
+}
+
+
+.actus-famille--partielle .actus-famille-case::after {
+    content: "";
+    position: absolute;
+    top: 4.5px;
+    left: 2px;
+    right: 2px;
+    height: 2px;
+    background: var(--actus-bleu-fond);
+    border-radius: 1px;
+}
+
+
+.actus-famille-nom {
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: normal;
+}
+
+
+/* Le nombre entre parenthèses de chaque média, toujours calé en fin de ligne,
+   en italique et d'un demi-point plus petit que le texte de sa ligne
+   (13/12/2026). Les lignes de section n'en portent pas. */
+.actus-dd-nb {
+    margin-left: auto;
+    font-weight: 400;
+    font-size: 0.66rem;
+    font-style: italic;
+    letter-spacing: 0;
+    color: var(--actus-doux);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+
+/* Menu « Date » : un choix unique, dessiné comme une liste de boutons. Le
+   mois est décalé sous son année pour montrer la hiérarchie. */
+.actus-dd--date .actus-dd-menu {
+    min-width: 216px;
+}
+
+
+.actus-dd-date {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    width: 100%;
+    text-align: left;
+    font: inherit;
+    font-size: 0.9rem;
+    line-height: 1.35;
+    color: var(--actus-titre);
+    background: none;
+    border: 0;
+    border-radius: 8px;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+
+.actus-dd-date:hover {
+    background: #f4f7fc;
+}
+
+
+.actus-dd-date--an {
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+
+.actus-dd-date--mois {
+    padding-left: 24px;
+    color: var(--actus-texte);
+}
+
+
+.actus-dd-date.actif {
+    background: #e8f0fb;
+    color: var(--actus-bleu);
+    font-weight: 600;
+}
+
+
+/* Une date sans article est masquée par le JS (demande CEO 13/12/2026).
+   Le bouton porte un display explicite, qui l'emporterait sur le
+   display:none de l'attribut hidden : la règle est donc écrite ici. */
+.actus-dd-date[hidden] {
+    display: none;
+}
+
+
+/* --- Abonnement au flux RSS (bouton icône, 40 × 40) --------------- */
+.md-typeset .actus-rss,
+.actus-rss {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 40px;
+    height: 40px;
+    font-size: 0.9rem !important;
+    line-height: 1 !important;
+    font-weight: 600;
+    color: var(--actus-bleu) !important;
+    background: #fff;
+    border: 1px solid var(--actus-bord);
+    border-radius: 50%;
+    padding: 0;
+    text-decoration: none !important;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease,
+                background-color 0.15s ease;
+}
+
+
+.md-typeset .actus-rss:hover,
+.actus-rss:hover {
+    border-color: rgba(11, 67, 135, 0.45);
+    background: #f4f7fc;
+    box-shadow: 0 0 0 1px rgba(11, 67, 135, 0.18);
+}
+
+
+.actus-rss:focus-visible {
+    outline: 2px solid var(--actus-bleu);
+    outline-offset: 2px;
+}
+
+
+.actus-rss-ico {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    color: #e8710a;
+}
+
+/* En mode embarqué (iframe du WordPress), embed.js sort ce bouton de
+   l'en-tête et le pose dans la barre de filtres, juste après le compteur :
+   le titre h1 n'existe pas dans le cadre, et le bouton posé dessus tombait
+   hors de l'iframe (mesuré à y = -39 px). Il y redevient un élément flex
+   ordinaire, sans flottement ni marge négative, et prend la HAUTEUR des
+   pilules de la barre (43,25 px mesurés) pour que le rond s'aligne sur
+   elles au lieu de flotter 3 px trop petit. */
+.actus-bar .actus-rss {
+    float: none;
+    margin: 0;
+    flex: none;
+    width: 43px;
+    height: 43px;
+}
+
+
+/* Badge de source : rectangle bleu collé au bord GAUCHE de la carte
+   (demande CEO 13/12/2026). Quand la carte porte une vignette, il est POSÉ
+   SUR l'image, au tiers inférieur de sa hauteur, avec un liseré blanc sur
+   ses bords haut, droit et bas. Sans image il reste dans le flux, sous le
+   haut de carte. Tout est calculé en CSS : le générateur ne change pas. */
+.actus-tag {
+    align-self: flex-start;
+    max-width: calc(100% + var(--actus-pad));
+    margin-left: calc(-1 * var(--actus-pad));
+    font-size: 0.66rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    line-height: 1.25;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--actus-bleu-fond);
+    border-radius: 0;
+    /* Pas de liseré à gauche : ce bord est collé au filet de la carte. */
+    border: 0 solid #fff;
+    border-width: 2px 2px 2px 0;
+    /* Texte calé sur la colonne du titre (marge intérieure gauche). */
+    padding: 3px 14px 4px var(--actus-pad);
+}
+
+
+/* Avec une vignette : le badge quitte le flux et vient sur l'image. */
+.actus-card-lien:has(.actus-vignette) .actus-tag {
+    position: absolute;
+    left: 0;
+    top: calc(var(--actus-h-img) * 2 / 3);
+    margin-left: 0;
+    z-index: 2;
+}
+
+
+/* Fondu blanc sur le bas de la vignette : transparent à hauteur du badge,
+   blanc plein au bas de l'image (demande CEO 13/12/2026). */
+.actus-card-lien:has(.actus-vignette)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: calc(var(--actus-h-img) * 2 / 3);
+    width: calc(100cqw + 2 * var(--actus-pad));
+    height: calc(var(--actus-h-img) / 3 + 1px);
+    background: linear-gradient(to bottom,
+                rgba(255, 255, 255, 0) 0%,
+                rgba(255, 255, 255, 0.82) 78%,
+                #fff 100%);
+    pointer-events: none;
+    z-index: 1;
+}
+
+
+/* ------------------------------------------------------------------
+   Visuel de remplacement (colonne F du classeur) : quand l'article n'a pas
+   de photo, la carte affiche le logo du média ou sa bannière. L'image est
+   alors cadrée EN ENTIER sur un panneau, jamais rognée. Le badge de source
+   reste posé dessus, comme sur une photo (15/12/2026).
+   ------------------------------------------------------------------ */
+.actus-card .actus-vignette.actus-vignette--defaut {
+    /* Un LOGO n'est pas une photo : il reste vu EN ENTIER (jamais rogné),
+       sur son panneau clair, avec de l'air autour. Le cadrage `contain` de la
+       règle générale est donc rétabli ici (la vignette photo, elle, est en
+       `cover` depuis le 15/12/2026). Deux classes sur la vignette exprès :
+       à spécificité égale, la règle `cover` écrite PLUS BAS gagnerait. */
+    object-fit: contain;
+    background: #eef2f7;
+    padding: 22px 26px;
+    box-sizing: border-box;
+}
+
+
+/* Logo blanc ou très clair : panneau bleu foncé (mot « sombre » dans la
+   colonne F du classeur). */
+.actus-card .actus-vignette--defaut.actus-vignette--sombre {
+    background: #12263f;
+}
+
+
+/* Pas de fondu sur un panneau : il sert à dissoudre une photo dans la carte. */
+.actus-card-lien:has(.actus-vignette--defaut)::after {
+    display: none;
+}
+
+
+/* Le badge de source reste POSÉ SUR le visuel de remplacement, comme sur une
+   photo (demande CEO 15/12/2026 : le bandeau doit être dessus, pas en dessous).
+   L'ancienne règle qui le renvoyait dans le flux est supprimée : la règle
+   `:has(.actus-vignette)` ci-dessus s'applique donc aussi au logo. */
+
+
+/* Toutes les sources portent le même bleu, y compris Le Parlement. */
+.actus-tag--parlement,
+.actus-tag.src-1,
+.actus-tag.src-2,
+.actus-tag.src-3,
+.actus-tag.src-4,
+.actus-tag.src-5,
+.actus-tag.src-6,
+.actus-tag.src-7 { background: var(--actus-bleu-fond); }
+
+
+/* Étiquette de sous-source (colonne « Tag » du classeur) : posée à DROITE,
+   sur la même ligne que la date. Purement indicative, elle ne filtre rien.
+   Fond blanc et texte bleu pour se distinguer du badge de source. */
+.actus-card .actus-sous-tag {
+    display: inline-block;
+    padding: 1px 7px;
+    border: 1px solid #9cb8d8;
+    border-radius: 999px;
+    background: #fff;
+    color: var(--actus-bleu);
+    font-size: 0.62rem !important;
+    line-height: 1.5 !important;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+
+/* Vignette du flux, EN TÊTE de carte (elle passe devant le badge de source
+   par `order: -1`, la carte étant une colonne flex). Depuis le 13/12/2026
+   elle touche les bordures : pleine largeur, collée au haut du cadre, coins
+   du haut suivant l'arrondi de la carte et COINS DU BAS DROITS. Absente
+   quand le flux n'expose pas d'image : aucune réserve de place, aucune
+   icône cassée (`onerror` retire l'image si le site refuse le lien). */
+.actus-card .actus-vignette {
+    display: block;
+    order: -1;
+    width: calc(100% + 2 * var(--actus-pad));
+    /* Material impose `max-width: 100%` aux images : sans cette ligne, la
+       vignette reste à la largeur de la colonne de texte. */
+    max-width: none;
+    /* Cadre 20/9 depuis le 14/12/2026 (demande CEO : « réduire la hauteur
+       des images de 20 % ») : 16/9 ramené à 80 %, soit 9/20 de la largeur.
+       La vignette reste pleine largeur et `contain` continue d'afficher
+       l'image entière. La position du badge et du fondu suit par
+       --actus-h-img dans grille.css : les deux valeurs vont ensemble. */
+    aspect-ratio: 20 / 9;
+    /* La PHOTO remplit tout le cadre, quitte à être rognée (demande CEO
+       15/12/2026 : « zoomée, pas déformée, pour remplir toute la largeur »).
+       `cover` ne déforme jamais : il agrandit l'image et coupe ce qui dépasse.
+       Les logos (classe --defaut) restent en `contain`, eux, pour être vus en
+       entier : la règle plus bas les rétablit. */
+    object-fit: cover;
+    margin: calc(-1 * var(--actus-haut)) 0 0 calc(-1 * var(--actus-pad));
+    border-radius: 5px 5px 0 0;
+    background: #eef2f7;
+}
+
+
+@media screen and (max-width: 600px) {
+    .md-typeset .actus-intro,
+    .actus-intro {
+        font-size: 17px !important;
+    }
+
+
+
+    .md-typeset .actus-tete .actus-rss,
+    .actus-tete .actus-rss {
+        float: right;
+        width: 40px;
+        margin: -59px 0 14px 16px;
+    }
+}
+
+
+/* Écrans très étroits (≤ 350 px) : le bouton ne tient plus sur la ligne
+   du titre sans le recouvrir, il repasse juste sous le titre. */
+@media screen and (max-width: 350px) {
+    .md-typeset .actus-tete .actus-rss,
+    .actus-tete .actus-rss {
+        margin-top: 4px;
+    }
+}
+
+
+/* ------------------------------------------------------------------
+   Mode sombre (13/12/2026).
+   Le thème Material pose data-md-color-scheme="slate" sur <body> quand
+   le visiteur bascule le bouton de l'en-tête (ou selon la préférence de
+   son système). On retourne les couleurs écrites en dur dans ce fichier,
+   composant par composant : aucune structure ne change, seule la palette.
+   ------------------------------------------------------------------ */
+body[data-md-color-scheme="slate"] .actus {
+    --actus-bord: #2b3644;
+    --actus-titre: #e9eef5;
+    --actus-texte: #b9c4d0;
+    --actus-doux: #8d99a8;
+    /* Accents et fonds pleins se séparent : bleu clair pour les textes et
+       les liserés, bleu de marque pour les aplats qui portent du blanc. */
+    --actus-bleu: #6ba7f2;
+    --actus-bleu-fond: #14539f;
+    --actus-brun: #e6a184;
+    --actus-brun-fond: #7a422a;
+}
+
+
+/* --- Textes ------------------------------------------------------- */
+body[data-md-color-scheme="slate"] .actus-intro {
+    color: #c2ccd8 !important;
+}
+
+
+/* --- Surfaces qui étaient blanches -------------------------------- */
+body[data-md-color-scheme="slate"] .actus-dd-toggle,
+body[data-md-color-scheme="slate"] .actus-dd-menu,
+body[data-md-color-scheme="slate"] .md-typeset .actus-rss,
+body[data-md-color-scheme="slate"] .actus-rss,
+body[data-md-color-scheme="slate"] .md-typeset .actus-card,
+body[data-md-color-scheme="slate"] .actus-card,
+body[data-md-color-scheme="slate"] .actus-card .actus-sous-tag {
+    background: #17202b;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-famille-case {
+    background: #17202b;
+    border-color: #4a5666;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-famille--toutes .actus-famille-case {
+    background: var(--actus-bleu-fond);
+    border-color: var(--actus-bleu-fond);
+}
+
+
+body[data-md-color-scheme="slate"] .actus-famille--partielle .actus-famille-case {
+    border-color: var(--actus-bleu);
+}
+
+
+/* --- Survols qui étaient bleu très pâle --------------------------- */
+body[data-md-color-scheme="slate"] .actus-dd-all:hover,
+body[data-md-color-scheme="slate"] .actus-dd-opt:hover,
+body[data-md-color-scheme="slate"] .actus-famille:hover,
+body[data-md-color-scheme="slate"] .actus-dd-date:hover,
+body[data-md-color-scheme="slate"] .md-typeset .actus-rss:hover,
+body[data-md-color-scheme="slate"] .actus-rss:hover {
+    background: #1f2a37;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-dd-date.actif {
+    background: #1c3557;
+}
+
+
+/* --- Liserés bleus des survols et des états actifs ---------------- */
+body[data-md-color-scheme="slate"] .actus-dd-toggle:hover,
+body[data-md-color-scheme="slate"] .actus-rss:hover {
+    border-color: rgba(107, 167, 242, 0.5);
+}
+
+
+body[data-md-color-scheme="slate"] .actus-dd-toggle[aria-expanded="true"],
+body[data-md-color-scheme="slate"] .actus-dd-toggle.actif {
+    border-color: rgba(107, 167, 242, 0.65);
+    box-shadow: 0 0 0 1px rgba(107, 167, 242, 0.3);
+}
+
+
+body[data-md-color-scheme="slate"] .md-typeset .actus-card:hover,
+body[data-md-color-scheme="slate"] .actus-card:hover {
+    border-color: rgba(107, 167, 242, 0.55);
+    box-shadow: 0 0 0 1px rgba(107, 167, 242, 0.35),
+                0 4px 14px -2px rgba(0, 0, 0, 0.55),
+                0 0 18px rgba(107, 167, 242, 0.18);
+}
+
+
+/* --- Étiquette de sous-source ------------------------------------- */
+body[data-md-color-scheme="slate"] .actus-card .actus-sous-tag {
+    border-color: #3d5c80;
+}
+
+
+/* --- Vignette et fondu de bas d'image ----------------------------- */
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette {
+    background: #223040;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-tag {
+    border-color: #17202b;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-card-lien:has(.actus-vignette)::after {
+    background: linear-gradient(to bottom,
+                rgba(23, 32, 43, 0) 0%,
+                rgba(23, 32, 43, 0.82) 78%,
+                #17202b 100%);
+}
+
+
+/* ------------------------------------------------------------------
+   Carrousel de la page d'accueil (13/12/2026).
+   Une seule ligne d'actualités, défilement automatique. Le HTML est
+   construit par javascripts/actus-accueil.js à partir de la page
+   Actualités : rien n'est stocké en double.
+   ------------------------------------------------------------------ */
+
+.actus-accueil {
+    /* Mêmes bleus que la page Actualités, redéclarés ici : le bloc vit
+       hors de `.actus`, il ne peut pas hériter de ses variables. */
+    --aa-bleu: #0b4387;
+    --aa-bord: #e2e8f0;
+    --aa-titre: #12263f;
+    --aa-doux: #6d7885;
+    --aa-fond: #ffffff;
+    position: relative;
+    margin: 6px 0 0;
+}
+
+
+.actus-accueil [hidden] { display: none !important; }
+
+
+/* Attente et message d'absence, remplacés par le JS. */
+.md-typeset .actus-accueil-vide,
+.actus-accueil-vide {
+    margin: 0 !important;
+    font-size: 16px !important;
+    line-height: 1.5 !important;
+    color: var(--aa-doux) !important;
+}
+
+
+/* Rail : une ligne, défilement horizontal natif (le doigt et la molette
+   fonctionnent sans JavaScript), barre de défilement masquée. */
+.actus-accueil-rail {
+    display: flex;
+    /* Chaque carte garde sa hauteur naturelle : sans vignette, elle est
+       courte, sans grand vide blanc au milieu (le flux de la page
+       Actualités mêle des articles avec et sans photo). */
+    align-items: flex-start;
+    gap: 18px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 2px 2px 8px;
+    outline: none;
+}
+
+
+.actus-accueil-rail::-webkit-scrollbar { display: none; }
+
+
+.actus-accueil-rail:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 3px;
+    border-radius: 5px;
+}
+
+
+/* Trois cartes par vue sur ordinateur, deux sur tablette, une sur
+   téléphone. */
+.actus-accueil-carte {
+    flex: 0 0 calc((100% - 36px) / 3);
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    background: var(--aa-fond);
+    border: 1px solid var(--aa-bord);
+    /* Contour des cartes du rail : #CCC comme toutes les cartes des apps
+       mkdocs (demande CEO 16/12/2026). --aa-bord reste en place pour les
+       autres éléments qui l'utilisent. */
+    border-color: #CCC;
+    border-radius: 5px;
+    overflow: hidden;
+    text-decoration: none !important;
+    color: inherit !important;
+    box-shadow: 0 1px 3px rgba(18, 38, 63, 0.06);
+    transition: border-color 0.18s, box-shadow 0.18s;
+}
+
+
+.actus-accueil-carte:hover,
+.actus-accueil-carte:focus-visible {
+    border-color: var(--aa-bleu);
+    box-shadow: 0 6px 18px rgba(11, 67, 135, 0.13);
+}
+
+
+.actus-accueil-carte:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 2px;
+}
+
+
+.actus-accueil-vignette {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #eef2f7;
+}
+
+
+.actus-accueil-vignette img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    /* Même règle que sur la page Actualités : la PHOTO remplit tout le cadre,
+       quitte à être rognée, jamais déformée (demande CEO 15/12/2026). Les
+       logos gardent `contain` plus bas. */
+    object-fit: cover;
+    margin: 0 !important;
+}
+
+
+.actus-accueil-corps {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 18px 16px;
+    flex: 1 1 auto;
+}
+
+
+.actus-accueil-source {
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--aa-bleu);
+}
+
+
+.actus-accueil-titre {
+    font-size: 0.95rem;
+    line-height: 1.35;
+    font-weight: 700;
+    color: var(--aa-titre);
+}
+
+
+.actus-accueil-date {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: 0.72rem;
+    color: var(--aa-doux);
+}
+
+
+/* Flèches : discrètes, posées sur la première et la dernière carte. */
+.actus-accueil-fleche {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    border: 1px solid var(--aa-bord);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.94);
+    color: var(--aa-bleu);
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(18, 38, 63, 0.12);
+    transition: background 0.18s, border-color 0.18s, opacity 0.18s;
+    z-index: 2;
+}
+
+
+.actus-accueil-fleche:hover {
+    background: #fff;
+    border-color: var(--aa-bleu);
+}
+
+
+.actus-accueil-fleche:focus-visible {
+    outline: 2px solid var(--aa-bleu);
+    outline-offset: 2px;
+}
+
+
+.actus-accueil-fleche:disabled {
+    opacity: 0.35;
+    cursor: default;
+    pointer-events: none;
+}
+
+
+.actus-accueil-fleche--prec { left: 4px; }
+
+.actus-accueil-fleche--suiv { right: 4px; }
+
+
+/* Bouton « Plus d'actualités », centré sous le carrousel. */
+.md-typeset .actus-accueil-plus,
+.actus-accueil-plus {
+    margin: 22px 0 0 !important;
+    padding: 0 !important;
+    text-align: center;
+}
+
+
+.actus-accueil-plus .md-button {
+    margin: 0 auto !important;
+}
+
+
+@media screen and (max-width: 960px) {
+    .actus-accueil-carte { flex: 0 0 calc((100% - 18px) / 2); }
+}
+
+
+@media screen and (max-width: 640px) {
+    .actus-accueil-carte { flex: 0 0 100%; }
+    /* Sur téléphone le doigt fait défiler : les flèches encombrent. */
+    .actus-accueil-fleche { display: none; }
+    .actus-accueil-rail { padding: 2px 0 6px; }
+}
+
+
+/* Mode sombre : la page d'accueil impose pour l'instant un fond clair,
+   ces règles gardent le bloc lisible si ce fond change. */
+body[data-md-color-scheme="slate"] .actus-accueil {
+    --aa-bleu: #9dc0f0;
+    --aa-bord: #2d3b4d;
+    --aa-titre: #e8eef6;
+    --aa-doux: #93a1b1;
+    --aa-fond: #17202b;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-accueil-fleche {
+    background: rgba(23, 32, 43, 0.94);
+    color: #9dc0f0;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-accueil-fleche:hover {
+    background: #17202b;
+    border-color: #9dc0f0;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette {
+    background: #223040;
+}
+
+
+/* --- Visuel de remplacement ------------------------------------- */
+/* Le panneau reste CLAIR en mode sombre : les logos des médias sont dessinés
+   pour un fond clair, et un panneau bleu nuit les rendrait invisibles. */
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut {
+    background: #eef2f7;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-card .actus-vignette--defaut.actus-vignette--sombre {
+    background: #12263f;
+}
+
+
+/* Carrousel d'accueil : même traitement du visuel de remplacement. */
+.actus-accueil-vignette--defaut {
+    background: #eef2f7;
+}
+
+
+.actus-accueil-vignette.actus-accueil-vignette--defaut img {
+    object-fit: contain;
+    padding: 20px 22px;
+    box-sizing: border-box;
+}
+
+
+.actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
+    background: #12263f;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut {
+    background: #eef2f7;
+}
+
+
+body[data-md-color-scheme="slate"] .actus-accueil-vignette--defaut.actus-accueil-vignette--sombre {
+    background: #12263f;
+}
+
