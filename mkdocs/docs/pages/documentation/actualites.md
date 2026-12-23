@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/isere-autrans-meaudre-en-vercors-les-domaines-alpin-et-nordique-ouvrent-des-demain" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D224F5B8-E61C-4EC5-B310-67095406D39A/NW_listB/autrans-meaudre-en-vercors-les-domaines-alpin-et-nordique-ouvrent-des-demain-1798037314.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Isère. Autrans-Méaudre-en-Vercors : les domaines alpin et nordique ouvrent dès demain</span>
+      <span class="actus-texte">Grâce aux récentes chutes de neige, les domaines alpin et nordique d’Autrans-Méaudre-en-Vercors accueillent de nouveau les amateurs de glisse dès ce jeudi 24 décembre.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/23/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F536F975-911A-4CF0-854D-6464DA1D093B/NW_listB/le-fcg-et-le-vrdr-en-prime-time-la-programmation-de-la-18e-journee-1798035049.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,15 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B95007DC-C309-4893-81B2-BB43565262E6/NW_listB/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere-1797960809.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Démographie. Vienne passe le cap des 32 000 habitants et reste la ville la plus peuplée du Nord-Isère</span>
       <span class="actus-texte">L’Institut national de la statistique et des études économiques (Insee) a publié, mi-décembre, les chiffres du dernier recensement. Au 1er janvier 2027, la population de Vienne va encore augmenter. Dans le…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/22/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/89570BF1-42B7-4AE9-B462-A763DC6A8319/NW_listB/une-creche-de-noel-a-decouvrir-exceptionnellement-a-la-ferme-aux-mille-lumieres-1797960032.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Les Abrets-en-Dauphiné. Une crèche de Noël à découvrir exceptionnellement à la ferme aux Mille Lumières</span>
-      <span class="actus-texte">Certes, Jean-Claude Guerguy a mis fin, cette année, à l’accueil du public durant la période hivernale dans sa ferme aux Mille Lumières, située aux Abrets-en-Dauphiné.</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
@@ -999,11 +999,11 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Département de l&#x27;Isère" data-jour="2026-11-30">
-    <a class="actus-card-lien" href="https://www.isere.fr/actualites/protegeons-les-amphibiens" target="_blank" rel="noopener">
+    <a class="actus-card-lien" href="https://www.isere.fr/actualites/maison-du-departement-la-bievre-les-travaux-avancent" target="_blank" rel="noopener">
       <span class="actus-tag src-0">Département de l'Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/sources/departement-de-l-isere.svg" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Protégeons les amphibiens</span>
-      <span class="actus-texte">De fin janvier jusqu’au printemps, les amphibiens quittent leur site d’hibernation pour rejoindre les points d’eau et s’y reproduire. Si vous en voyez traverser la route dans le Nord-Isère, contactez…</span>
+      <span class="actus-titre">Maison du Département de la Bièvre : les travaux avancent</span>
+      <span class="actus-texte">Les travaux de construction de la future Maison du Département de la Bièvre située à La Côte Saint-André avancent. Le Département a organisé une visite de chantier le 27 novembre 2026 pour voir les…</span>
       <span class="actus-pied"><span class="actus-date">30 novembre 2026</span></span>
     </a>
   </div>
