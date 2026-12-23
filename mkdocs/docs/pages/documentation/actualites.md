@@ -65,8 +65,8 @@ hide:
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : un immeuble privé d’eau pour au moins deux semaines</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-28-logements-d-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : 28 logements d'un immeuble privé d’eau pour au moins deux semaines</span>
       <span class="actus-texte">Depuis dimanche, 28 logements d’un immeuble sont privés d’eau à la suite d’un incendie en sous-sol. Une situation compliquée pour tous les habitants qui doivent s’organiser en conséquence.</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
     </a>
