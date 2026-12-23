@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/isere-voiron-avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F356B48F-96E6-4990-827F-CC761BEDD6B0/NW_listB/avec-le-calao-de-voiron-des-ateliers-pour-deployer-les-ailes-de-sa-creativite-1798044894.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Voiron. Avec Le Calao de Voiron, des ateliers pour déployer les ailes de sa créativité</span>
+      <span class="actus-texte">Lancée à la rentrée de septembre, l’association Le Calao de Voiron propose des cours de musique et des ateliers d’arts plastiques à la carte pour enfants et adultes. Ils sont encadrés par Léo Vidal…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/23/isere-dix-nouveaux-policiers-adjoints-prendront-bientot-leur-fonction-dans-le-departement" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/E68E85E4-0522-4BCB-B8D3-488264B0A4A5/NW_listB/dix-nouveaux-policiers-adjoints-prendront-bientot-leur-fonction-dans-le-departement-1798043955.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -153,9 +162,18 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/09/01/les-stats-du-fcg-pour-la-saison-2026-2027" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/18046C0C-80A4-4914-9315-AED49AC1E1BF/NW_listB/les-stats-du-fcg-pour-la-saison-2026-2027-lee-warner-davies-et-abescat-leroy-sur-les-sommets-1797262755.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Rugby - Pro D2. Les stats du FCG pour la saison 2026-2027 : Lee-Warner, Davies et Abescat Leroy sur les sommets</span>
+      <span class="actus-texte">Le FC Grenoble dispute sa huitième saison consécutive en Pro D2. Après chacune des trente journées de championnat, nous vous proposons un focus sur les marqueurs, l'indiscipline et les temps de jeu des…</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/culture-loisirs/2026/12/23/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1D4FE97-F893-46C3-B397-081078BA4FD8/NW_listB/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne-1798022614.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B1D4FE97-F893-46C3-B397-081078BA4FD8/NW_listB/on-ne-s-ennuie-pas-avec-les-contes-des-deux-soeurs-de-nathalie-jeanne-1798045198.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Pontcharra. On ne s’ennuie pas avec Les Contes des deux sœurs de Nathalie Jeanne</span>
       <span class="actus-texte">Dans Les Contes des deux sœurs , l’ancienne professeure des écoles, Nathalie Jeanne se replonge dans son enfance normande des années 1970. Au fil de quatre récits teintés d’humour, elle redonne voix à la…</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
@@ -222,24 +240,6 @@ hide:
       <span class="actus-titre">Hockey sur glace - Ligue Magnus. Comment les Brûleurs de loups ont profité des erreurs de Marseille pour s'offrir un troisième succès de rang</span>
       <span class="actus-texte">En déplacement sur la glace des Spartiates de Marseille ce mardi soir, les Grenoblois ont confirmé leur bonne forme du moment en décrochant un troisième succès consécutif (1-4).</span>
       <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/sanchez-parcours-d-un-passionne" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/6708018E-A662-4B1A-820C-D369B488D8DE/NW_listB/deuxieme-clement-sanchez-du-benevolat-a-la-wonderligue-avec-la-tronche-meylan-1797962985.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Entraîneur de l'année. Deuxième - Clément Sanchez, du bénévolat à la Wonderligue avec La Tronche/Meylan</span>
-      <span class="actus-texte">Meilleur entraîneur et champion de la Ligue féminine 2 la saison dernière, Clément Sanchez a grandement participé à la saison historique du Basket club La Tronche/Meylan.</span>
-      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/sport/2026/12/22/grenoble-enchaine-briancon-et-chamonix-se-relancent-gap-encore-battu-les-resultats-de-la-24e-journee" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/76942B67-690E-4641-88AC-CDE89749B781/NW_listB/grenoble-enchaine-briancon-et-chamonix-se-relancent-gap-encore-battu-les-resultats-de-la-24e-journee-1797977078.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Hockey sur glace - Ligue Magnus. Grenoble enchaîne, Briançon et Chamonix se relancent, Gap encore battu... les résultats de la 24e journée</span>
-      <span class="actus-texte">Retrouvez tous les résultats de la 24e journée de la Ligue Magnus jouée ce mardi.</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
   <div class="actus-card" data-source="SYMBHI (Isère et Drac)" data-jour="2026-12-22">
@@ -621,20 +621,20 @@ hide:
     </a>
   </div>
   <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
-    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
-      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
-      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
-      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
-      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
-      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
     <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/deuxieme-billet-dexemple-plus-court/" target="_blank" rel="noopener">
       <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
       <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
       <span class="actus-titre">Deuxième billet d’exemple, plus court</span>
       <span class="actus-texte">Deuxième billet d’exemple, plus court, pour voir comment la page Blog présente plusieurs articles à la suite. Chaque billet affiche son titre, la catégorie Billets, le nom de l’auteur et la date de…</span>
+      <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Parlement de la rivière Isère" data-jour="2026-12-13">
+    <a class="actus-card-lien" href="https://vitrine.parlement-isere.org/billet-dexemple-pour-voir-la-mise-en-page/" target="_blank" rel="noopener">
+      <span class="actus-tag actus-tag--parlement">Parlement de la rivière Isère</span>
+      <img class="actus-vignette actus-vignette--defaut" src="/media/logo-parlement-isere.png" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">
+      <span class="actus-titre">Billet d’exemple pour voir la mise en page</span>
+      <span class="actus-texte">Ceci est un billet d’exemple, publié pour montrer le rendu de la page Blog. Il sera supprimé. Un billet commence par un paragraphe d’introduction, puis se structure avec des intertitres. La largeur de…</span>
       <span class="actus-pied"><span class="actus-date">13 décembre 2026</span><span class="actus-sous-tag">Blog</span></span>
     </a>
   </div>
