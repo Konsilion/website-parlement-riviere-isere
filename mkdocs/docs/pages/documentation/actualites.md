@@ -63,6 +63,15 @@ hide:
   <nav id="actus-pagination-top" class="actus-pagination ksln-pagination--haut" aria-label="Pagination, haut de page"></nav>
   <div class="actus-grid">
   <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
+    <a class="actus-card-lien" href="https://www.ledauphine.com/faits-divers-justice/2026/12/23/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines" target="_blank" rel="noopener">
+      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
+      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/81D122D0-EF63-4F70-868A-CC6B035E2043/NW_listB/des-fetes-gachees-un-immeuble-prive-d-eau-pour-au-moins-deux-semaines-1798037406.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
+      <span class="actus-titre">Bourgoin-Jallieu. « Des fêtes gâchées » : un immeuble privé d’eau pour au moins deux semaines</span>
+      <span class="actus-texte">Depuis dimanche, 28 logements d’un immeuble sont privés d’eau à la suite d’un incendie en sous-sol. Une situation compliquée pour tous les habitants qui doivent s’organiser en conséquence.</span>
+      <span class="actus-pied"><span class="actus-date">23 décembre 2026</span></span>
+    </a>
+  </div>
+  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-23">
     <a class="actus-card-lien" href="https://www.ledauphine.com/economie/2026/12/23/isere-autrans-meaudre-en-vercors-les-domaines-alpin-et-nordique-ouvrent-des-demain" target="_blank" rel="noopener">
       <span class="actus-tag src-5">Le Dauphiné Libéré</span>
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/D224F5B8-E61C-4EC5-B310-67095406D39A/NW_listB/autrans-meaudre-en-vercors-les-domaines-alpin-et-nordique-ouvrent-des-demain-1798037314.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
@@ -230,15 +239,6 @@ hide:
       <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/F88B848E-F640-4C58-9416-E34E5D42A081/NW_listB/on-se-demande-si-la-capi-se-preoccupe-de-la-situation-les-parents-inquiets-apres-la-fermeture-d-une-garderie-pour-six-mois-1797957027.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
       <span class="actus-titre">Isère. « On se demande si la Capi se préoccupe de la situation » : les parents inquiets après la fermeture d’une garderie pour six mois</span>
       <span class="actus-texte">Une halte-garderie gérée par la Capi ne rouvrira pas ses portes entre janvier et juin. L’intercommunalité assure ne pas avoir trouvé une remplaçante à sa directrice, en arrêt maladie. Les parents demandent…</span>
-      <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
-    </a>
-  </div>
-  <div class="actus-card" data-source="Le Dauphiné Libéré" data-jour="2026-12-22">
-    <a class="actus-card-lien" href="https://www.ledauphine.com/societe/2026/12/22/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere" target="_blank" rel="noopener">
-      <span class="actus-tag src-5">Le Dauphiné Libéré</span>
-      <img class="actus-vignette" src="https://cdn-s-www.ledauphine.com/images/B95007DC-C309-4893-81B2-BB43565262E6/NW_listB/vienne-passe-le-cap-des-32-000-habitants-et-reste-la-ville-la-plus-peuplee-du-nord-isere-1797960809.jpg" alt="" data-defaut="/media/sources/le-dauphine-libere.png" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="if(this.dataset.defaut){this.classList.add('actus-vignette--defaut');if(this.dataset.sombre){this.classList.add('actus-vignette--sombre');}this.src=this.dataset.defaut;this.removeAttribute('data-defaut');}else{this.remove();}">
-      <span class="actus-titre">Démographie. Vienne passe le cap des 32 000 habitants et reste la ville la plus peuplée du Nord-Isère</span>
-      <span class="actus-texte">L’Institut national de la statistique et des études économiques (Insee) a publié, mi-décembre, les chiffres du dernier recensement. Au 1er janvier 2027, la population de Vienne va encore augmenter. Dans le…</span>
       <span class="actus-pied"><span class="actus-date">22 décembre 2026</span></span>
     </a>
   </div>
