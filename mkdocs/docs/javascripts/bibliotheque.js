@@ -260,6 +260,7 @@
     var tagSelect = $("biblio-plus-tag");
     var ajouterItemBtn = $("biblio-plus-ajouter-item");
     var boutonZotero = $("biblio-plus-zotero");
+    var barrePlusEl = $("biblio-plus-barre");
     var lectureEl = $("biblio-plus-lecture");
     var aideZoteroEl = $("biblio-plus-zotero-aide");
     var itemsEl = $("biblio-plus-items");
@@ -1344,6 +1345,10 @@
     function appliquerMode() {
         var lecture = estLectureSeule();
         montrer(boutonZotero, lecture);
+        /* La barre du haut ne portait que le choix de la bibliothèque (descendu
+           dans le pied de page) : elle ne réapparaît que pour le bouton Zotero
+           de la consultation seule. */
+        montrer(barrePlusEl, lecture);
         montrer(lectureEl, lecture);
         montrer(aideZoteroEl, lecture);
         if (ajouterItemBtn) { ajouterItemBtn.hidden = lecture; }
@@ -2588,6 +2593,10 @@
             montrer(appPlus, false);
             montrer(app, true);
         }
+        /* Le choix de la bibliothèque (pied de page) n'a de sens que dans la
+           vue Privée : la vue publique ne montre que la « Documentation
+           partagée » statique. */
+        montrer(libSelect, vue === "privee");
         etat.vue = (vue === "privee") ? "privee" : "public";
         majBascule();
     }
@@ -2601,6 +2610,7 @@
        disparaissent avec lui. */
     function afficherVuePublique() {
         montrerCompte(false);
+        montrer(libSelect, false);
         montrer(dashboardEl, false);
         montrer(creationEl, false);
         montrer(activiteEl, false);

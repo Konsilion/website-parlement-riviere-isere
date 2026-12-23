@@ -80,10 +80,12 @@ hide:
   </div>
 
   <section id="biblio-plus-tableau-de-bord" hidden>
-    <div class="actus-bar biblio-plus-barre">
+    <!-- Le choix de la bibliothèque (#biblio-plus-lib) vit dans #biblio-pied, en bas.
+         Cette barre ne sert plus qu'au bouton Zotero de la consultation seule :
+         elle reste masquée (attribut hidden, pilotée par appliquerMode) tant que
+         ce bouton n'est pas affiché. Demande CEO 23/12/2026. -->
+    <div class="actus-bar biblio-plus-barre" id="biblio-plus-barre" hidden>
       <div class="biblio-plus-barre-gauche">
-        <label class="biblio-plus-lib-label" for="biblio-plus-lib">Bibliothèque</label>
-        <select id="biblio-plus-lib" class="biblio-plus-select" aria-label="Bibliothèque"></select>
         <!-- Onglets Bibliothèque/Activité masqués pour le moment (demande CEO, 19/12/2026) : le HTML reste en place, seul l'affichage est coupé. -->
         <nav class="biblio-plus-onglets" aria-label="Onglets" hidden>
           <button type="button" id="biblio-plus-onglet-biblio" class="biblio-plus-onglet actif">Bibliothèque</button>
@@ -136,6 +138,7 @@ hide:
 </div>
 
 <div id="biblio-pied" class="biblio-pied" hidden>
+  <select id="biblio-plus-lib" class="biblio-plus-select biblio-pied-select" aria-label="Bibliothèque" hidden></select>
   <span class="biblio-pied-ident">Connecté : <span id="biblio-pied-nom" class="biblio-pied-nom"></span></span>
   <a class="biblio-pied-lien" href="https://www.zotero.org/settings/keys" target="_blank" rel="noopener">Gérer mes clés Zotero</a>
   <img class="biblio-pied-logo" src="/media/zotero-logo.svg" alt="Zotero" width="54" height="16">

@@ -389,6 +389,9 @@
 }
 
 /* --- Barre du tableau de bord ----------------------------------- */
+/* Depuis le 23/12/2026 le choix de la bibliothèque est dans le pied de page
+   (#biblio-pied) : cette barre ne porte plus que le bouton Zotero de la
+   consultation seule, d'où l'attribut hidden par défaut. */
 .biblio-plus-barre {
     gap: 10px;
     align-items: center;
@@ -396,9 +399,9 @@
     justify-content: space-between;
 }
 
-/* Gauche : filtre de bibliothèque + onglets. Droite : bouton Zotero de la
-   consultation seule. Une seule ligne sur grand écran : seul le select
-   cède de la place. */
+.biblio-plus-barre[hidden] { display: none; }
+
+/* Gauche : onglets (masqués). Droite : bouton Zotero de la consultation seule. */
 .biblio-plus-barre-gauche,
 .biblio-plus-barre-droite {
     display: flex;
@@ -413,12 +416,6 @@
     flex-wrap: nowrap;
 }
 
-.biblio-plus-barre-gauche .biblio-plus-select {
-    flex: 0 1 auto;
-    min-width: 200px;
-}
-
-.biblio-plus-barre-gauche .biblio-plus-lib-label,
 .biblio-plus-barre-gauche .biblio-plus-onglets { flex: none; }
 
 .biblio-plus-barre-droite {
@@ -594,6 +591,20 @@
 }
 
 .biblio-pied[hidden] { display: none; }
+
+/* Le choix de la bibliothèque a quitté la barre du haut : il est ici, sur la
+   dernière ligne, avant « Connecté : … », et seulement dans la vue Privée
+   (hidden posé par afficherVue). Mêmes formes que dans l'ancienne barre, en
+   plus discret pour tenir sur la ligne du compte. */
+.biblio-pied-select {
+    flex: 0 1 auto;
+    max-width: 100%;
+    min-width: 0;
+    height: 32px;
+    font-size: 0.8rem;
+}
+
+.biblio-pied-select[hidden] { display: none; }
 
 .biblio-pied-ident {
     white-space: nowrap;
